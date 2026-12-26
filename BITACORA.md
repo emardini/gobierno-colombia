@@ -243,3 +243,9 @@ Puesto ante la senda de déficit que los datos nuevos contradecían, el autor el
 ## v1.60: Lo que se repite sin fuente
 
 La primera pasada dejó una lista de cifras sin comprobar. Al buscarlas, varias resistieron y otras no. La más incómoda fue la de la tierra: el plan decía que el 1% posee el 65% de la tierra fértil, y el estudio del IGAC da 45% de la tierra rural. Sigue siendo una concentración enorme y la tesis no depende de los veinte puntos de diferencia, pero citar la cifra más alta sin fuente le regala un argumento a quien no quiere discutir el fondo. En graduación universitaria el error iba al revés: el 43% que el plan daba por propio coincide con el promedio de la OCDE, y Colombia está en 16%.
+
+## v1.61: Repartir la tierra que ya es de todos
+
+El autor pidió una reforma agraria legal y sin conflicto. Al revisar las cifras apareció algo que la discusión pública suele saltarse: el Estado dice tener cerca de un millón de hectáreas sin entregar, y pagó 537 predios de los que solo tres estaban a su nombre. Antes de pelear por más tierra había que saber repartir la propia. De ahí el orden nuevo, que deja la compra para el final.
+
+La otra decisión fue sobre la puerta de salida. El plan prohibía vender la parcela durante diez años, por miedo a que volviera a los de siempre. El autor respondió que siempre hay que dejar salida, pero sin quedar como antes. La regla que resultó es sencilla de decir: el que se va recibe lo suyo, y no escoge a quién le queda la tierra. Hacerlo completo exige una ley, porque la norma actual solo permite vender por fuerza mayor.

@@ -2,6 +2,13 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.61] Redistribuir la tierra por la ley y sin conflicto
+
+- **Sección nueva:** [Redistribuir la tierra por la ley y sin conflicto](docs/transversal/redistribuir-tierra-sin-conflicto.md). Ordena la reforma (primero lo que ya es público, luego los baldíos ante los jueces, al final una compra pequeña por subasta), con ocho mecanismos, costo, vía jurídica y límites.
+- **Salida de la parcela, por decisión del autor.** El Frente II prohibía vender durante 10 años. Ahora la familia puede salir por medio del Fondo de Tierras, con comprador tomado de la fila, pago gradual del suelo y tope permanente por beneficiario final. La preferencia del Fondo pasa de precio catastral a precio de avalúo.
+- **Correcciones en el Frente II:** la extinción por inexplotación tiene fase judicial (C-294 de 2024); la ley ordinaria agraria se hundió y volvió a radicarse; el beneficio tributario al vendedor ya existe en parte (DIAN, agosto de 2026); la tierra adjudicada es inembargable siete años (Decreto Ley 902 de 2017), así que no sirve de garantía desde el primer día.
+- Hallazgos 29 a 32 en Fundamentos de investigación; ajustes en Viabilidad jurídica y Resumen.
+
 ## [1.60] Segunda parte del barrido: las cifras que faltaban
 
 - **Tierra.** El 1% de los mayores propietarios tiene el [45% de la tierra rural](https://www.igac.gov.co/noticias/radiografia-actualizada-de-la-tierra-en-colombia-el-igac-lanza-en-icarrd20-la-segunda-edicion-de-su-estudio-sobre-propiedad-rural) (IGAC, frontera agrícola). El plan decía 65% de la tierra fértil, sin fuente. El dato aparece en dos secciones de núcleo; solo cambió la cifra, no la tesis.
