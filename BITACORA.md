@@ -344,6 +344,12 @@ El plan decía que nadie le prestaba a la microempresa urbana. Al revisar, 2,6 m
 
 La primera versión bajaba la tasa a entre 35% y 45% para el más pequeño. El autor la devolvió: seguía siendo muy caro, y nadie debía pagar más de 25% hasta $30 millones. La cuenta mostró que se puede si el Estado paga el costo de conocer al cliente, y que por debajo de $1,5 millones solo funciona con un cupo que se use varias veces. Para las máquinas más caras pidió dejar abiertas todas las salidas. También hubo que aceptar dos cosas: que casi la mitad de quienes no piden crédito le tiene miedo a la deuda, y que a algunos les sirve más otra ayuda que un préstamo.
 
+## v1.77: Recibimos esto, entregamos esto
+
+La meta de déficit había pasado de 4% a 5% y de 5% a 6%, y cada vez se discutía el número sin saber desde dónde se arrancaba. El autor propuso otra cosa: medirse contra lo que se reciba, tratar de bajarlo 2 puntos y no pasar de 7%. Es más honesto, porque nadie sabe qué déficit habrá en 2030. El comité de la regla fiscal habla de 7,5% y Hacienda, de mucho menos.
+
+Al hacer la cuenta apareció algo que no era evidente. Bajar 2 puntos exige más que la meta de 6% que se estaba dejando. Lo que sí se vuelve posible es el techo. Por eso el plan promete lo segundo e informa cada año cuánto avanzó en lo primero. También quedó escrito el límite: un país puede vivir unos años con 7%, pero no quedarse ahí.
+
 ## v1.79: Las críticas a lo que sí estaba escrito
 
 Un lector dijo que el plan no mencionaba el Consejo de Nodo ni la recompetencia. Los dos estaban. Al probar con un lector automático, la página completa se cortó antes de terminar la Columna vertebral, con cerca de 12% del texto leído. Quien opina así no miente: critica el plan que alcanzó a ver.
