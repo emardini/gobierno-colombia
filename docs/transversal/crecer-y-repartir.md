@@ -106,9 +106,9 @@ El empleo directo y la redistribución gastan contra el mismo espacio fiscal. Lo
 El escenario base deja entre $20 y $30 billones si todo rinde, y la mitad si solo rinde una de sus dos palancas. De ahí también salen los nodos, el Servicio Nacional de Vida ($0,3 a $0,6 billones el primer año) y el ajuste para llegar al déficit de 5%. Por eso la canasta de empleo arranca con $5 billones y no con los $10 de su versión completa, que llevaría el total a unos $19 y pondría en riesgo los giros si el espacio resulta ser el más bajo. Aun así, en ese extremo queda poco margen para el ajuste. El orden, dentro de esta cuenta, es (el de todo el plan está en el [Cuadro fiscal](cuadro-fiscal.md)):
 
 1. Los doce giros del adulto mayor. Interrumpirlos golpea a quien no puede trabajar.
-2. El puente a la formalidad, por barato y porque se evalúa rápido.
-3. La canasta de empleo, con $5 billones el primer año. Sube hacia $10 a medida que se compruebe el espacio y que las obras contratadas se ejecuten.
-4. La ampliación del piso contra la pobreza extrema, empezando por los niños.
+2. La primera etapa contra la pobreza extrema, empezando por los niños.
+3. El puente a la formalidad, por barato y porque se evalúa rápido.
+4. La canasta de empleo, con $5 billones el primer año. Sube hacia $10 a medida que se compruebe el espacio y que las obras contratadas se ejecuten.
 
 La primera fuente posible es el subsidio al diésel, cuyo ajuste no pasó en el Congreso en diciembre de 2026. Es un gasto que en 2026 cuesta unos $13,1 billones, más que un año entero de Colombia Mayor. Ya está contado dentro de la eficiencia del gasto del cuadro fiscal, así que no es plata adicional: es la decisión de a quién se le da. Desmontarlo encarece el transporte de alimentos y enfrenta a los camioneros, de modo que va por pasos anunciados y con el piso ya pagado.
 

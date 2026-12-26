@@ -130,12 +130,13 @@ De los $20 a $30 billones del escenario base salen también el Servicio Nacional
 **Qué se protege si falta plata.** Este es el orden, por decisión del autor:
 
 1. Los giros al adulto mayor.
-2. La formalización (el puente) y la canasta de empleo.
-3. El primer nodo.
-4. El catastro.
-5. La compra y redistribución de tierras y las industrias nuevas.
+2. La primera etapa contra la pobreza extrema, monetaria y multidimensional. No hay democracia que se sostenga sobre gente que no tiene con qué comer.
+3. La formalización (el puente) y la canasta de empleo.
+4. El primer nodo.
+5. El catastro.
+6. La compra y redistribución de tierras y las industrias nuevas.
 
-El primer nodo pesa poco en esta cuenta, entre $0,02 y $0,03 billones el primer año, pero ese costeo no incluye agua, salud, colegios ni justicia. Mientras no se costee completo, no se puede afirmar que quepa en cualquier escenario. Quedan dos partidas sin puesto asignado, la primera etapa contra la pobreza extrema ($1,0 billones) y el Servicio voluntario; mientras se define, esperan a que lo protegido esté pagado.
+El primer nodo pesa poco en esta cuenta, entre $0,02 y $0,03 billones el primer año, pero ese costeo no incluye agua, salud, colegios ni justicia. Mientras no se costee completo, no se puede afirmar que quepa en cualquier escenario. El Servicio voluntario no tiene puesto asignado y espera a que lo protegido esté pagado.
 
 Aparte quedan $1,4 billones de compras de tierra anteriores sin pagar, por el monto que pase la auditoría. Tampoco está en la tabla la reserva rotativa de fertilizantes, que inmovilizaría entre $0,19 y $0,37 billones en producto (30 o 60 días de consumo, sin fletes ni bodega): es capital que rota y todavía no tiene fuente.
 
@@ -158,7 +159,7 @@ Las compras de TES por el Banco de la República y el crédito con garantía pú
 | Caso | Espacio | Qué alcanza |
 |---|---|---|
 | Todo rinde | 20 a 30 | Las propuestas nuevas (cerca de 14) y entre 6 y 16 para bajar el déficit |
-| La DIAN no aporta nada durante el piloto | 10 a 15 | Giros, puente, primer nodo y la canasta de empleo, completa en el extremo alto y a tres cuartas partes en el bajo. El catastro y la tierra entran solo cerca del extremo alto. Casi nada para el déficit |
+| La DIAN no aporta nada durante el piloto | 10 a 15 | Giros, pobreza extrema, puente, primer nodo y la canasta de empleo, completa en el extremo alto y a poco más de la mitad en el bajo. El catastro y la tierra entran solo cerca del extremo alto. Casi nada para el déficit |
 | La DIAN rinde la mitad, los ahorros se retrasan dos años y la economía crece un punto menos | 2 a 4,5 | Una parte de los giros, que completos valen 5,7 |
 | Ninguna de las dos palancas rinde | 0 | Nada nuevo, salvo que se recorte otro gasto o suba el déficit |
 
