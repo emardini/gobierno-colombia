@@ -116,7 +116,7 @@ Dos gastos van por otra cuenta. El catastro de esta tabla, a los $65.000 por hec
 | **Costo mientras el nodo opera** | **$102.000M** | **$26.500M** |
 | **Parte del costo que se cubre, como máximo** | **Cerca de 1,5%** | **Cerca de 28%** |
 
-*Cálculos propios, de orden de magnitud, ya con el predial nuevo cobrándose por completo. La inversión sale de la tabla de los tres nodos: por municipio, $345.000M según el Sur de Córdoba (escenario bajo) y $62.000M según La Macarena (escenario alto), repartidos en ocho años.*
+*Cálculos propios, de orden de magnitud, ya con el predial nuevo cobrándose por completo. La inversión sale de la tabla de los tres nodos: por municipio, $345.000M según el Sur de Córdoba (escenario bajo) y $62.000M según La Macarena (escenario alto), repartidos en ocho años. Los aprendices locales no están sumados: cuestan entre $450M y $1.200M al año por nodo y casi no mueven el resultado.*
 
 **Por qué cambió el porcentaje.** Este cuadro decía que un nodo cubría entre 10% y 65% de su costo. Comparaba el ingreso con el equipo, el crédito y un tramo de vía, y dejaba por fuera el agua, los colegios, los puestos de salud y la energía. Con esas obras adentro el porcentaje cae. El 28% es el caso más favorable, porque junta el ingreso alto con el costo de La Macarena. Con la inversión que se hizo en la misma zona del nodo, no pasa de 8% ni siquiera con el ingreso alto. Y todavía falta la operación de hospitales, colegios y justicia, para la que no se encontró una cifra: al sumarla, la parte cubierta sería menor.
 
