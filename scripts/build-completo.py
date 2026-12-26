@@ -16,6 +16,15 @@ SIDEBAR = '_sidebar.md'
 OUT_MD = 'plan-completo.md'
 OUT_HTML = 'completo.html'
 SITE = 'https://emardini.github.io/gobierno-colombia/'
+MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto',
+         'septiembre', 'octubre', 'noviembre', 'diciembre']
+
+def version_y_fecha():
+    """Versión más reciente del CHANGELOG y fecha de generación (hora de Colombia)."""
+    m = re.search(r'^## \[([\d.]+)\]', open('CHANGELOG.md', encoding='utf-8').read(), re.M)
+    hoy = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-5)))
+    fecha = '%d de %s de %d' % (hoy.day, MESES[hoy.month - 1], hoy.year)
+    return ('Versión %s, generada el %s' % (m.group(1), fecha)) if m else 'Generada el ' + fecha
 
 def parse_sidebar(text):
     items, group = [], ''
@@ -79,7 +88,7 @@ def build_md(items):
     out = ['# Estado en el Territorio', '',
            'Plan de gobierno de autor para Colombia. Todo el contenido en un solo '
            'archivo, generado desde los archivos de `docs/`. Versión navegable: ' + SITE, '',
-           f'_Generado el {datetime.date.today().isoformat()}. No editar a mano: '
+           f'_{version_y_fecha()}. No editar a mano: '
            'la fuente son los archivos de `docs/`._', '']
     # Índice con anclas internas
     out += ['## Contenido', '']
@@ -131,6 +140,7 @@ header.bar a{color:var(--ink);text-decoration:none;font-size:.82rem;border:1px s
 header.bar a:hover{border-color:var(--theme);color:var(--theme)}
 .wrap{max-width:860px;margin:0 auto;padding:1.5rem 1.2rem 5rem}
 .lead{color:var(--muted);font-size:.9rem;border-left:4px solid var(--theme);background:var(--soft);padding:.6rem .9rem;border-radius:0 6px 6px 0}
+.version{font-weight:600;color:var(--theme);font-size:.95rem}
 #toc{margin:2rem 0;padding:1.2rem 1.4rem;background:var(--soft);border:1px solid var(--line);border-radius:8px}
 #toc h2{margin:0 0 .6rem;font-size:1rem;color:var(--theme)}
 #toc .grp{margin-top:.8rem;font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:700}
@@ -193,6 +203,7 @@ def build_html(items):
 <nav><a href="index.html">Sitio navegable</a><a href="#" onclick="window.print();return false;">Guardar como PDF</a></nav></header>
 <div class="wrap">
 <p class="lead">Todo el plan en una sola página. Documento estático generado desde los archivos fuente; para navegarlo con barra lateral y buscador, usa el <a href="index.html">sitio navegable</a>.</p>
+<p class="version">{version_y_fecha()}</p>
 {''.join(toc_html)}
 <div id="content">{''.join(body)}</div>
 </div>

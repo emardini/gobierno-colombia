@@ -12,6 +12,20 @@ Todas las decisiones relevantes sobre el plan se registran aquí. El formato sig
 - **Dos seguros, aprobados por el autor:** el CARF certifica el punto de partida, y en recesión no se recorta.
 - Ajustes en Financiar el desarrollo, Frente V, Industrias, Secuencia, Resumen ejecutivo y presentación.
 
+## [1.76] Crédito para el negocio pequeño
+
+Los parámetros son propuesta y quedan abiertos a la revisión del autor.
+
+- **Nadie paga más de 25% anual hasta $30 millones, por decisión del autor.** Es condición del programa, no tope del mercado: el Estado le cubre a quien presta lo que falte. Frente XII, nuevo apartado 12.3 G, sobre A Pulso (antes CREO) y las garantías del FNG.
+- **Primero se baja el costo:** cupo de tres años, trámite digital, cobro automático y grupos. En $3 millones a un año el apoyo sería de unos $580.000; desde $15 millones a tres años, casi ninguno. Por debajo de $1,5 millones solo funciona el cupo.
+- **Máquinas de más de $30 millones, con todas las salidas abiertas por decisión del autor:** leasing, compra entre varios, taller compartido y crédito para pyme.
+- **El que presta asume más de la pérdida.** La cobertura baja de 90% a 70% o 50%, con tope por entidad. Cinco reglas contra el desvío del crédito barato.
+- **Costo:** $0,14 a $0,20 billones el primer año, dentro de los $0,5 de banca de desarrollo. La extensión ($0,7 a $1,0) no tiene fuente.
+- **Corrección al Diagnóstico.** Decía que no había una línea de crédito para la microempresa urbana. Sí la hay; es cara y corta.
+- **El historial de aportes** de la 1.75 queda como señal a favor, desde el Año 2 y si prueba que sirve.
+- Ajustes en Crecer y repartir, Seguridad ciudadana, Financiar el desarrollo, Industrias, Cuadro fiscal y Resumen ejecutivo. Fila 53 en Fundamentos.
+- **El plan completo en un solo documento** muestra ahora su versión y la fecha en que se generó.
+
 ## [1.75] Un aporte que sube y baja con el ingreso
 
 Los parámetros son propuesta y quedan abiertos a la revisión del autor.
