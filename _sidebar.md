@@ -35,6 +35,7 @@
   - [Cuadro fiscal](/docs/transversal/cuadro-fiscal.md)
   - [Fundamentos de investigación](/docs/transversal/fundamentos-investigacion.md)
   - [Productividad y competitividad](/docs/transversal/productividad-competitividad.md)
+  - [Industrias que emplean](/docs/transversal/industrias-que-emplean.md)
   - [Plataforma de trazabilidad del gasto](/docs/transversal/plataforma-trazabilidad.md)
   - [Desmantelamiento de economías ilegales](/docs/transversal/desmantelamiento-economias-ilegales.md)
   - [Comunicación pública y derecho a la información](/docs/transversal/comunicacion-publica.md)

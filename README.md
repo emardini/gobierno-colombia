@@ -56,6 +56,7 @@ El plan está partido en archivos por sección dentro de `docs/`, que son la fue
 - [Cuadro fiscal de dos escenarios](docs/transversal/cuadro-fiscal.md)
 - [Fundamentos en la investigación reciente](docs/transversal/fundamentos-investigacion.md)
 - [Productividad y competitividad nacional](docs/transversal/productividad-competitividad.md)
+- [Industrias que emplean: qué producir, con qué máquinas y para quién](docs/transversal/industrias-que-emplean.md)
 - [Plataforma de trazabilidad del gasto](docs/transversal/plataforma-trazabilidad.md)
 - [Comunicación pública y derecho a la información](docs/transversal/comunicacion-publica.md)
 - [Política exterior: interés nacional, autonomía y principios](docs/transversal/politica-exterior.md)

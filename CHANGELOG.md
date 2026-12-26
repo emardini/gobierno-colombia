@@ -2,6 +2,13 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.61] Industrias que emplean
+
+- **Nueva sección transversal, [Industrias que emplean](docs/transversal/industrias-que-emplean.md).** Compara industrias por empleo, valor agregado, maquinaria nacional e insumo, con la Encuesta Anual Manufacturera de 2025. Propone alimentos con maquinaria colombiana como apuesta principal, confección con condiciones y mejoramiento de vivienda como complemento.
+- **Canasta pública de empleo de $5 billones el primer año**, monto decidido por el autor, con meta de 42.000 a 88.000 empleos (cálculo propio) y cuatro condiciones para subir a $10 billones. El Cuadro Fiscal no se toca aquí: la suma con otros usos queda pendiente.
+- **Empleo de calidad definido con cuatro condiciones**; el empleo temporal de obra y el garantizado se cuentan aparte, y no sirven para activar la fase siguiente de un nodo.
+- Frente X (10.4) y Frente I enlazan la sección; Fundamentos suma la fila 29.
+
 ## [1.60] Segunda parte del barrido: las cifras que faltaban
 
 - **Tierra.** El 1% de los mayores propietarios tiene el [45% de la tierra rural](https://www.igac.gov.co/noticias/radiografia-actualizada-de-la-tierra-en-colombia-el-igac-lanza-en-icarrd20-la-segunda-edicion-de-su-estudio-sobre-propiedad-rural) (IGAC, frontera agrícola). El plan decía 65% de la tierra fértil, sin fuente. El dato aparece en dos secciones de núcleo; solo cambió la cifra, no la tesis.
