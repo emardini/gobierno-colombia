@@ -1,7 +1,10 @@
 - **Inicio**
   - [Presentación del Plan (una página)](https://emardini.github.io/gobierno-colombia/presentacion.html)
+  - [Versión para revisores (corta)](https://emardini.github.io/gobierno-colombia/version-revisores.html)
   - [Plan completo en una sola página](https://emardini.github.io/gobierno-colombia/completo.html)
+  - [Plan completo en PDF](https://emardini.github.io/gobierno-colombia/plan-completo.pdf)
   - [Resumen ejecutivo](/docs/resumen-ejecutivo.md)
+  - [Preguntas de revisores](/docs/preguntas-de-revisores.md)
   - [Introducción completa](/README.md)
   - [Mapa: núcleo y ejecución](/MAPA-NUCLEO-EJECUCION.md)
 
