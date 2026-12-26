@@ -9,7 +9,7 @@ Los números marcados como propuesta quedan abiertos a la revisión del autor.
 - **Transición escrita en el Frente VI (6.2)**: qué pasa con las EPS que siguen, se recuperan o salen, con los pacientes en tratamiento, los contratos, la deuda en disputa y los hospitales públicos. Separa lo que puede hacer el Ejecutivo de lo que pide ley. Propuesta: 90 días de preparación, doce meses con el mismo médico, tope de dos millones de traslados al año y freno si más de 2% de los pacientes prioritarios pierde atención.
 - **Cambia la meta del giro directo.** Era "100% automático en Año 2". La ley reserva entre 8% y 10% para administración, así que ese número no era posible. Ahora se mide qué parte de las facturas verificadas se paga directo y a tiempo.
 - **Rehecha la cuenta de la salud en el Cuadro fiscal**: el faltante es de $10 a $16 billones al año (antes $10 a $14). La Ley 2646 recauda $11,7 billones permanentes para la salud, pero esa plata también está contada en la baja del déficit. Si se queda en la salud, faltan entre $0 y $4 billones y el déficit de partida sube cerca de medio punto del PIB.
-- **Puesto de la salud en el orden de protección**: propuesta de ir tercera, por decidir.
+- **Puesto de la salud en el orden de protección**, por decisión del autor: cuarta, después de la formalización y el empleo y antes de los nodos.
 - **Corregido:** prohibir la integración vertical pide ley, porque la Ley 1122 de 2007 permite hasta 30%. El plan decía que se hacía por vía administrativa.
 - Un indicador nuevo en Medición, fila 48 en Fundamentos, y ajustes en el Anexo Fiscal y el Resumen.
 

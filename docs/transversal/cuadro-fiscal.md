@@ -151,9 +151,10 @@ Esta tabla junta las propuestas para un año inicial, sin contar dos veces lo qu
 | | Pobreza extrema, cobertura completa hacia el Año 4 | 6,8 más | Reforma tributaria progresiva | No; pide ley |
 | 3 | Puente a la formalidad, en régimen | 0,4 | Diésel, después de los giros | No |
 | 3 | Canasta de empleo ([Industrias que emplean](industrias-que-emplean.md)): cuidado 1,5; 25.000 puestos en los nodos 1,2; vivienda 1,0; vías y restauración 0,8; banca de desarrollo y garantías 0,5 | 5,0 | Deuda en pesos, dentro del margen del déficit reservado a inversión y empleo | Depende de la regla fiscal |
-| 4 | Tres nodos completos | 0,1 a 0,4 | Presupuesto de inversión y regalías para la paz ganadas con proyectos | Una parte |
-| 5 | [Catastro](catastro-acelerado.md), primer año | 0,7 a 0,9 | Recaudo adicional de la DIAN o crédito en pesos | No |
-| 6 | [Redistribución de tierra](redistribuir-tierra-sin-conflicto.md) e industrias nuevas | 1,2 | Recaudo adicional de la DIAN | No |
+| 4 | Salud: lo que falte para la tarifa a costo real y los hospitales únicos ([cuenta aparte](#la-salud-la-línea-que-faltaba)) | 0 a 5, fuera del total | Ley 2646, si se suma al aporte de la Nación; el resto, recaudo adicional de la DIAN | No |
+| 5 | Tres nodos completos | 0,1 a 0,4 | Presupuesto de inversión y regalías para la paz ganadas con proyectos | Una parte |
+| 6 | [Catastro](catastro-acelerado.md), primer año | 0,7 a 0,9 | Recaudo adicional de la DIAN o crédito en pesos | No |
+| 7 | [Redistribución de tierra](redistribuir-tierra-sin-conflicto.md) e industrias nuevas | 1,2 | Recaudo adicional de la DIAN | No |
 | Sin puesto | Servicio Nacional de Vida voluntario | 0,3 a 0,6 el Año 1; hasta 2,2 después | Lo que quede | No |
 | | **Total del año inicial** | **cerca de 15** | | |
 
@@ -197,10 +198,10 @@ El plan promete pagar la UPC, la tarifa anual por afiliado, a su costo real. Est
 
 El plan escoge que se quede en la salud, y eso tiene precio: el déficit de partida sube cerca de medio punto del PIB, a unos 7,8%, salvo que Cibest ya hubiera contado el alza de la UPC, algo que no se pudo verificar. El Ejecutivo puede cumplirlo en cada presupuesto que presente. Para que obligue al siguiente se necesita una ley con un piso para el aporte de la Nación.
 
-**El puesto en el orden, por decidir.** Se propone que la salud vaya tercera, después del adulto mayor y la pobreza extrema y antes de la formalización y el empleo. Un tratamiento interrumpido no se recupera, y la Corte ya declaró insuficiente la tarifa y ordenó recalcularla. Lo que desplaza depende de la plata de la ley:
+**El puesto en el orden.** El autor decidió que la salud vaya cuarta, después de la formalización y el empleo y antes de los nodos. Tiene un costo: si la plata no alcanza, la tarifa completa puede quedar sin pagar, aunque la Corte ya la declaró insuficiente y ordenó recalcularla. Lo que ese puesto no permite es cortar un tratamiento en curso, porque lo prohíbe la Ley 1751 de 2015. Lo que desplaza depende de la plata de la ley:
 
-- **Si se queda en la salud**, faltan hasta $5 billones, contando hasta $0,9 para los hospitales que son la única puerta de su territorio ([Frente VI](../frentes/frente-06-salud.md)). Salen de lo que la DIAN pruebe. Esperan las tierras y las industrias nuevas ($1,2 billones) y el Servicio voluntario, y el catastro se paga con crédito. La canasta de empleo no se toca, porque se financia con deuda reservada para eso.
-- **Si reemplaza el aporte de la Nación**, faltan entre $10 y $17 billones y no hay orden que alcance: es tanto o más que toda la tabla de compromisos. En ese caso se paga lo urgente y se dice que la tarifa completa no tiene fuente.
+- **Si se queda en la salud**, faltan hasta $5 billones, contando hasta $0,9 para los hospitales que son la única puerta de su territorio ([Frente VI](../frentes/frente-06-salud.md)). Salen de lo que la DIAN pruebe. Esperan las tierras y las industrias nuevas ($1,2 billones) y el Servicio voluntario, y el catastro se paga con crédito. Los nodos siguen, porque tienen su propia fuente.
+- **Si reemplaza el aporte de la Nación**, faltan entre $10 y $17 billones y no hay orden que alcance: es tanto o más que toda la tabla de compromisos. El empleo se mantiene, se paga lo urgente de la salud y se dice que la tarifa completa no tiene fuente.
 
 **Lo que se paga una sola vez.** La Ley 2646 ordena reconocer como deuda pública lo que la UPC dejó de pagar entre 2021 y 2026, en cuotas hasta 2030. El Gobierno reconoce [$8 billones](https://www.portafolio.co/economia/gobierno/gobierno-reconoce-deficit-de-8-billones-en-la-salud-y-propone-aumentar-un-12-10-la-upc-para-el-507949) por 2025. El gremio de las EPS, parte interesada, calcula [$34,2 billones por 2021 a 2025 y $9,6 por 2026](https://ifmnoticias.com/salud/gobierno-entregara-a-la-corte-constitucional-el-15-de-enero-el-calculo-del-falta/). El cálculo oficial debe llegar a la Corte el 15 de enero de 2027. Con esos extremos son entre 0,4% y 2,1% del PIB de deuda, y entre $1 y $6 billones de intereses al año al 13%. Cumple la regla de este cuadro: deuda en pesos para lo que termina. No se suma a los $27,8 billones que se deben a los hospitales, porque sirve para pagarlos.
 
