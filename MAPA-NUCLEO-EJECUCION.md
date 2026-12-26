@@ -27,7 +27,7 @@ Aquí entran: cifras, vías jurídicas, plazos, criterios de selección de nodos
 | [Frente XIII, Mecanismos](docs/frentes/frente-13-integridad-mecanismos.md) | La filosofía de diseño de mecanismos | Cada mecanismo concreto y sus parámetros |
 | [Cuadro fiscal](docs/transversal/cuadro-fiscal.md) | Que lo duro se financie con lo seguro | Los números de cada escenario |
 | [Financiar el desarrollo](docs/transversal/financiacion-del-desarrollo.md) | Ninguno: es toda de ejecución | Peldaños de emisión, programa de trabajo, contratos y porcentajes |
-| [Crecer y repartir](docs/transversal/crecer-y-repartir.md) | Ninguno: es toda de ejecución | Montos, puente a la formalidad, porción laboral y tarifas |
+| [Crecer y repartir](docs/transversal/crecer-y-repartir.md) | Ninguno: es toda de ejecución | Montos, puente a la formalidad, aporte del trabajador por cuenta propia, porción laboral y tarifas |
 | [Medición y blindaje](docs/cierre/medicion-blindaje.md) | Medir desde el diseño, con tercero independiente | Los indicadores concretos |
 
 > Cada archivo del repositorio lleva un banner al inicio que indica su capa, para que nunca haya duda al proponer un cambio.

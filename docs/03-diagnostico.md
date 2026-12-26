@@ -23,9 +23,9 @@ Una hora de trabajo produce en Colombia cerca de US$21, frente a unos US$71 en p
 | La formación es débil: 71% de los estudiantes no llega al mínimo en matemáticas (PISA 2025) | Segunda | [Frente VII](frentes/frente-07-educacion.md) y Frente XII (12.3 A) |
 | Producir lejos cuesta más, por las vías y la violencia | Primera | [El nodo](05-columna-vertebral.md), [Frente III](frentes/frente-03-seguridad.md) y [Frente IX](frentes/frente-09-infraestructura.md) |
 
-Quedan dos huecos. El primero es el trabajador por cuenta propia, que un mes puede ganar menos del mínimo y al siguiente el doble. La regla no se adapta a eso. Por debajo del mínimo no está obligado a cotizar, y desde septiembre de 2026 puede hacerlo a pensión por semanas. Apenas llega al mínimo debe pagar de golpe cerca de $499.000 al mes (cuenta con el mínimo de 2026), lo mismo que quien gana dos y medio. Ningún frente corrige ese salto, y el puente a la formalidad solo cubre a quien consigue contrato.
+El caso más difícil es el del trabajador por cuenta propia, que un mes puede ganar menos del mínimo y al siguiente el doble. La regla no se adapta a eso. Por debajo del mínimo no está obligado a cotizar, y desde septiembre de 2026 puede hacerlo a pensión por semanas, contadas por días trabajados y no por lo que ganó. Apenas llega al mínimo debe pagar de golpe cerca de $549.000 al mes en 2027, lo mismo que quien gana dos y medio. El plan propone un aporte que suba con el ingreso ([Crecer y repartir](transversal/crecer-y-repartir.md)). El piloto lo puede hacer el Ejecutivo, y quitar el salto exige ley.
 
-El segundo es el crédito. No hay una línea de crédito pensada para la microempresa urbana: las que existen apuntan a la pyme, a la empresa joven, a la cooperativa o al campo.
+Queda un hueco: no hay una línea de crédito pensada para la microempresa urbana. Las que existen apuntan a la pyme, a la empresa joven, a la cooperativa o al campo. El historial de pagos de ese aporte podría servirle de respaldo.
 
 La honestidad de siempre: cada causa tiene respaldo, pero cuánto pesa cada una no está medido, y la cadena que las une es la lectura de este plan. Las fuentes están en [Fundamentos](transversal/fundamentos-investigacion.md), fila 51.
 

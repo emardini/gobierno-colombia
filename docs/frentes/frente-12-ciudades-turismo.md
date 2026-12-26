@@ -66,6 +66,7 @@ Muchas firmas se quedan pequeñas a propósito para no cruzar los umbrales que d
 | Transición suave de obligaciones por tamaño | Que cruzar un umbral de tamaño no dispare costos de golpe: rampa gradual en vez de salto, para que crecer no se castigue | Ley ordinaria (tributaria/laboral) | Años 1-2 |
 | Programa de graduación de firmas | Acompañar a la pequeña formal con potencial para que escale a mediana (crédito, mercados, gestión); meta de tasa de graduación | Decreto + Bancóldex + iNNpulsa | Años 1-4 |
 | Régimen simple ampliado | Simplificar y unificar el cumplimiento para la pyme que crece, reduciendo el costo de ser más grande | Ley ordinaria | Año 2 |
+| Aporte según el ingreso para quien trabaja por su cuenta | Quitar el salto que aparece al llegar al salario mínimo. El piloto empieza en las Zonas de Formalización Urbana y en los nodos (ver [Crecer y repartir](../transversal/crecer-y-repartir.md)) | Decreto (piloto) + ley (quitar el salto) | Año 1 (piloto) |
 
 ### D. Competencia con dientes y costos de insumos
 
