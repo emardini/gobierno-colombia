@@ -293,3 +293,13 @@ La auditoría de viabilidad preguntó de dónde salía la plata segura, y la res
 También decidió que los nodos son tres y no uno, porque son la manera de construir capacidad para ejecutar. Al sumarles la inversión que les faltaba resultaron más caros de lo escrito y todavía pequeños frente al resto. Lo que sí pesa es la salud, que no estaba en el cuadro.
 
 Quedó escrita una verdad difícil. El autor pone el empleo por encima de la regla fiscal, y ese camino es legítimo si se pide por ley. La meta de 5% exigía que saliera todo bien a la vez y que el resto del gasto casi no creciera. Ante esa cuenta, el autor la subió a 6%. El plan dice también lo que eso cuesta: más deuda, más intereses y un ajuste que queda para el gobierno siguiente.
+
+Quedó escrita una verdad difícil. El autor pone el empleo por encima de la regla fiscal, y ese camino es legítimo si se pide por ley. Pero la meta de 5% exige que salga todo bien a la vez. El plan la conserva y dice cuánto cuesta.
+
+## v1.70: Quién responde por el nodo
+
+El plan cambiaba al gerente de cada nodo cada año y medio, por miedo a que lo capturaran. La cuenta era incómoda: en un nodo de seis a diez años pasarían entre cuatro y siete gerentes, y ninguno respondería por el resultado. El autor aprobó que dure una fase completa. El miedo sigue siendo razonable, y por eso el control pasa a un sorteo que nadie puede anticipar.
+
+Al buscar evidencia apareció la crítica más seria al modelo, y venía de Medellín. Allí se multiplicó la presencia del Estado en 40 sectores y en promedio no pasó nada. Donde el Estado era débil, que es donde irán los nodos, tampoco mejoró, y las entidades incumplieron el doble. El plan citaba el éxito de esa ciudad y callaba este experimento. Ahora lo cuenta, y saca de ahí dos reglas sencillas: prometer pocas cosas con fecha y terminar las obras paradas antes de abrir otras.
+
+La última decisión mira al día en que el equipo se va. Lo que sabe se va con él si nadie lo aprendió, así que cada cargo clave tiene desde el comienzo a alguien del territorio que lo va a heredar. Falta saber si los municipios pequeños podrán pagar esos cargos. El plan lo dice y pide acordarlo antes de empezar.

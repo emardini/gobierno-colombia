@@ -93,7 +93,7 @@ El empleo en un nodo no apareció porque alguien lo decretó. Apareció porque, 
 
 *Vecinos.* La violencia que baja en el nodo puede haberse corrido. Homicidios, desplazamiento forzado, extorsión y reclutamiento se miden también en los municipios que lo rodean, y se publican juntos. Si suben en los vecinos más que en la región, el nodo no cambia de fase hasta entender por qué y responder allá.
 
-*Retiro.* El equipo extraordinario sale 12 meses antes de graduar, y vuelve solo si los indicadores caen. Un municipio que se sostiene únicamente con el equipo presente todavía no se graduó. Los servicios corrientes (jueces, médicos, maestros, policía) no se retiran.
+*Retiro.* El equipo extraordinario sale 12 meses antes de graduar, y vuelve solo si los indicadores caen. Para entonces, cada cargo clave lo ejerce la persona local que se formó al lado del equipo ([Frente VIII](frentes/frente-08-capacidad-estatal.md), sección F). Un municipio que se sostiene únicamente con el equipo presente todavía no se graduó. Los servicios corrientes (jueces, médicos, maestros, policía) no se retiran.
 
 El costo es que graduar será más difícil y puede tardar más que los 6 a 10 años previstos.
 
@@ -145,13 +145,20 @@ Fijada la lista del IPN y elegidos los nodos, la velocidad es la única protecci
 
 Los tres nodos no arrancan el mismo día. Entra uno cada tres meses, con los tres en marcha dentro del primer año, y los 100 días de la tabla se cuentan desde el arranque de cada uno. Así ninguno empieza con el equipo a medias y el primero le ahorra errores al segundo. Los convenios con las alcaldías de los tres quedan firmados antes de finales de junio de 2031, porque la ley de garantías cierra esa puerta cuatro meses antes de las elecciones regionales.
 
+**Prometer poco, con fecha, y cumplirlo.** Al arrancar, cada nodo publica entre tres y cinco entregas, cada una con fecha, responsable y costo. Se escogen con el Consejo de Nodo y se anuncian solo cuando tienen plata asignada. Lo demás se trabaja sin prometerlo. Si una entrega se atrasa, el Gerente explica en público por qué y pone fecha nueva, y el atraso queda registrado. La razón es un experimento de Medellín en el que llevar más Estado a los sectores donde era débil no mejoró nada, y allí las entidades incumplieron el doble (Frente VIII).
+
+**Terminar antes de empezar.** Ningún nodo abre obra nueva mientras tenga una inconclusa que se pueda terminar. En los primeros 45 días se revisa cada obra parada del municipio y se decide si se termina, se cierra o se demuele, con concepto técnico, jurídico y financiero. La [Ley 2020 de 2020](https://relatoria.colombiacompra.gov.co/normativa/ley-2020-de-2020) ya obliga a registrar las obras inconclusas y a decidir qué hacer con ellas, pero no pone plazo ni da prioridad a terminarlas. El nodo agrega las dos cosas. En Ghana, donde cerca de un tercio de las obras locales nunca se acaba, el fondo que exigía terminar antes de empezar completó 78,5% de sus proyectos en tres años, frente a 64% del fondo que no lo exigía ([Williams, 2016](https://thedocs.worldbank.org/en/doc/105341466186382250-0050022016/original/MartinWilliamsUnfinishedDevelopmentProjects160531.pdf)).
+
+Hay tres excepciones: las emergencias, el agua potable y la salud que no dan espera, y las obras atadas a un pleito que el nodo no puede resolver. Muchas obras paradas no son del nodo, y terminarlas exige un convenio con su dueño.
+
 | Día | Acción | Responsable | Entregable verificable | Alerta si no ocurre |
 |---|---|---|---|---|
 | 1-7 | Constitución del patrimonio autónomo fiduciario + contrato de desempeño con el alcalde | MinHacienda + DNP + alcaldía | Escritura de la fiducia registrada en notaría | Rojo |
 | 1-14 | Equipo Territorial de Ejecución en territorio (12 personas residentes) | DNP + Presidencia | Registro de presencia verificado por Presidencia | Rojo |
 | 15-30 | Interventoría nacional independiente + primer desembolso a la fiducia | DNP + Colombia Compra + MinHacienda | Publicación SECOP; comprobante en tablero público | Amarillo |
+| 15-45 | Revisión de obras inconclusas del municipio y publicación de las 3 a 5 entregas con fecha | Gerente de nodo + alcaldía + interventoría | Lista de obras con decisión (terminar, cerrar o demoler) y entregas publicadas en el tablero | Amarillo |
 | 30-60 | Inicio catastro multipropósito (brigadas Servicio Nacional de Vida + IGAC) | IGAC + Servicio Nacional de Vida | % hectáreas en plataforma de trazabilidad | Amarillo |
-| 60-100 | Primeros contratos de obras de Fase 0 (conectividad ancla, riego, electrificación) | Gerente de nodo + Colombia Compra | Contratos en SECOP con interventoría activa | Amarillo |
+| 60-100 | Primeros contratos de obras de Fase 0: primero las inconclusas que se puedan terminar; después conectividad ancla, riego y electrificación | Gerente de nodo + Colombia Compra | Contratos en SECOP con interventoría activa | Amarillo |
 | 100 | Primer tablero público de señales tempranas (7 indicadores semanales) | DNP + plataforma trazabilidad | URL pública del tablero | Rojo si no hay tablero |
 
 Alerta roja en los hitos de los primeros 14 días activa revisión del Equipo de Ejecución de Presidencia. Tres semanas consecutivas de retraso en cualquier hito disparan alerta amarilla del Frente XIII.
