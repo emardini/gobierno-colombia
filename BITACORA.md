@@ -243,3 +243,9 @@ Puesto ante la senda de déficit que los datos nuevos contradecían, el autor el
 ## v1.60: Lo que se repite sin fuente
 
 La primera pasada dejó una lista de cifras sin comprobar. Al buscarlas, varias resistieron y otras no. La más incómoda fue la de la tierra: el plan decía que el 1% posee el 65% de la tierra fértil, y el estudio del IGAC da 45% de la tierra rural. Sigue siendo una concentración enorme y la tesis no depende de los veinte puntos de diferencia, pero citar la cifra más alta sin fuente le regala un argumento a quien no quiere discutir el fondo. En graduación universitaria el error iba al revés: el 43% que el plan daba por propio coincide con el promedio de la OCDE, y Colombia está en 16%.
+
+## v1.62: Para quién crece el país
+
+El autor pidió crecimiento equitativo, y después lo precisó: que gran parte del dinero se quede con los trabajadores. Al buscar cómo, aparecieron dos sorpresas. La primera, que el gran reductor de la pobreza en 2025 fue el trabajo y no la ayuda, lo que le da la razón a un plan que pone el empleo adelante. La segunda, que repartir utilidades, la idea que más entusiasma, mueve poco: donde se midió, menos de dos puntos del valor. Lo que decide es el salario, y por eso el plan prefiere preguntar desde la convocatoria cuánto de lo producido llegará a quien lo produce.
+
+También hubo que bajar una cifra propia. El escenario ampliado esperaba de los impuestos progresivos entre $15 y $20 billones sin mostrar la cuenta. Con lo verificable salen entre $8 y $11. Y al sumar todo, no cabía: el autor escogió empezar el empleo con la mitad de lo previsto antes que arriesgar el giro de quien ya no puede trabajar.

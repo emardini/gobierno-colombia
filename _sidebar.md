@@ -34,6 +34,7 @@
   - [Viabilidad jurídica](/docs/transversal/viabilidad-juridica.md)
   - [Cuadro fiscal](/docs/transversal/cuadro-fiscal.md)
   - [Fundamentos de investigación](/docs/transversal/fundamentos-investigacion.md)
+  - [Crecer y repartir](/docs/transversal/crecer-y-repartir.md)
   - [Productividad y competitividad](/docs/transversal/productividad-competitividad.md)
   - [Plataforma de trazabilidad del gasto](/docs/transversal/plataforma-trazabilidad.md)
   - [Desmantelamiento de economías ilegales](/docs/transversal/desmantelamiento-economias-ilegales.md)

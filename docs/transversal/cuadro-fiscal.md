@@ -27,7 +27,9 @@ Con este espacio se financian: los 3 nodos de Ola 1, los Equipos Territoriales, 
 
 | Palanca adicional | Mecanismo | Estimación |
 |---|---|---|
-| Ingresos progresivos | Cerrar exenciones a patrimonios altos; gravar dividendos y grandes patrimonios (>$5.000M), lo que desde 2027 exige volver a crear por ley el impuesto al patrimonio que eliminó la Ley 2646 de 2026; sin más carga a la pyme | +$15-20 billones/año (estimación anterior a esa ley, por recalcular) |
+| Ingresos progresivos | Cerrar exenciones a patrimonios altos; gravar dividendos y grandes patrimonios (>$5.000M), lo que desde 2027 exige volver a crear por ley el impuesto al patrimonio que eliminó la Ley 2646 de 2026; sin más carga a la pyme | +$8-11 billones/año, como techo y sin contar dividendos (ver [Crecer y repartir](crecer-y-repartir.md)) |
+
+**De dónde sale la cifra.** Este cuadro esperaba entre $15 y $20 billones, sin mostrar de dónde salían. La nueva estimación suma entre una cuarta y una tercera parte de los beneficios de renta de las personas naturales, que costaron $28,3 billones en 2024, y los $1,3 billones que recaudaba el impuesto al patrimonio. Es un techo: la Ley 2646 ya bajó algunos topes y los contribuyentes se acomodan. Para una tarifa mayor a los dividendos no se encontró estimación.
 
 El escenario ampliado **acelera las olas** y adelanta la universalidad del Servicio, no habilita el núcleo, lo expande.
 
@@ -82,7 +84,7 @@ La versión anterior tenía dos cifras inconsistentes (≤4% en el Frente V y �
 |---|---|---|
 | Crecimiento 1 pp menor de lo proyectado | Menor recaudo estructural en Años 3-4 | El núcleo no depende del crecimiento alto; las olas siguientes se ralentizan vía el activador por resultado, el diseño ya es contracíclico |
 | El rating no se recupera a tiempo | El ahorro de intereses llega más tarde | El escenario base no presupuesta el ahorro de intereses como financiación de gasto nuevo; es alivio, no fuente |
-| La reforma tributaria no pasa | Sin los +$15-20 billones/año | Se opera en escenario base; las olas se espacian, pero el núcleo se cumple |
+| La reforma tributaria no pasa | Sin los +$8-11 billones/año | Se opera en escenario base; las olas se espacian, pero el núcleo se cumple |
 | Los ahorros de eficiencia del gasto rinden la mitad | $5-7,5 billones/año menos (mitad de los $10-15 billones de esa línea) | Esta línea sí es parte del espacio fiscal duro, y su faltante sí afecta la senda: por eso el rango de espacio fiscal se presenta como $25-38 billones y no como un número único, y las olas siguientes se espacian con el activador por resultado si el recaudo real cae hacia el extremo bajo del rango |
 | El dividendo ético (empleo por reasignación) rinde menos de lo estimado | Menos empleo reasignado (60.000-97.000 es el rango completo) | El dividendo ético se mide en empleos, no en billones, y ningún compromiso duro del núcleo lo presupuesta como fuente fiscal: es *margen al alza* de cohesión social, no de caja, así que su faltante no descuadra ni el núcleo ni la senda de déficit |
 | Cae el precio o la demanda del petróleo antes de lo previsto | El fisco pierde de golpe una renta de la que hoy depende cerca del 41% de las exportaciones (combustibles e industrias extractivas, enero a octubre de 2026) (ver Frente XV) | No es un riesgo hipotético, es tendencial: se trata como certeza de calendario incierto, no como cisne negro. La hoja de ruta fiscal de la transición (Frente XV) reinvierte de forma trazable la renta fósil que aún entra en diversificación productiva, para que el hueco no aparezca de un día para otro cuando el precio caiga |

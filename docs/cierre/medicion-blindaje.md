@@ -10,6 +10,7 @@
 | Valor agregado por trabajador y tasa de graduación de firmas | La productividad real, no solo el número de empleos (corrige la trampa "más empleo, menos productividad") | Headcount; empleo de baja productividad | DANE + Confecámaras + DIAN | Anual |
 | Adicionalidad vs. nodos-control | El efecto causal | El número crudo en el nodo | DNP + tercero | Anual |
 | Incidencia fiscal neta: reducción del Gini por impuestos y transferencias | Si el sistema fiscal de verdad redistribuye (hoy casi no lo hace) | El recaudo bruto o el gasto social sin medir su efecto en la desigualdad | DANE + academia independiente (metodología tipo CEQ) | Anual |
+| Porción laboral de los proyectos con apoyo público | Cuánto del valor agregado llega a los trabajadores, comparado con su sector | Número de empleos sin mirar cuánto pagan | DANE + tercero, con PILA | Anual |
 | Tasa de conversión alerta-imputación | Efectividad del sistema de certeza | Arrestos espectaculares | Contraloría + Fiscalía | Semestral |
 | % ejecución de inversión al 30 de junio | Capacidad ejecutoria | % al 31 de diciembre (siempre alto por el lío) | MinHacienda | Mensual |
 | % cargos directivos críticos por concurso | Despolitización | Total de cargos en carrera | CNSC + DAFP | Semestral |

@@ -1,0 +1,164 @@
+> **EJECUCIÓN, abierto a corrección con evidencia.** Cifras, vías jurídicas, plazos y detalles de diseño se discuten vía *issues* y *pull requests*; ver [CONTRIBUTING](../../CONTRIBUTING.md).
+
+# Crecer y repartir: cómo le llega el crecimiento a la gente
+
+*Cifras con corte a diciembre de 2026.*
+
+Un país puede crecer durante años sin que la mitad de su gente lo note. Para que el crecimiento sea equitativo tienen que funcionar tres cosas: que el trabajo pague y sea formal, que nadie caiga por debajo de un piso, y que quien más gana aporte más. En Colombia la primera avanzó en 2025, la segunda está a medio financiar y la tercera acaba de retroceder. Esta sección ordena los mecanismos que ya existen, propone los que faltan y dice cuánto cuestan y qué no cabe.
+
+## Qué está moviendo hoy la desigualdad
+
+En 2025 la pobreza bajó de 31,8% a 28,0% y el Gini de 0,551 a 0,531. El ingreso real del 20% más pobre creció 11,8% y el del 20% más rico 0,5%. Eso es crecimiento equitativo, y vino sobre todo del trabajo. Las ayudas del Estado sostuvieron por encima de la línea de pobreza a unas 771.000 personas: sin ellas la pobreza habría sido de 29,5%.
+
+El mismo boletín del DANE muestra dónde está la frontera. Cuando quien encabeza el hogar cotiza a pensión, la pobreza es de 7,3%; cuando no cotiza, de 38,8%. La diferencia no se debe toda a la cotización, porque quien cotiza suele tener también más estudio y vivir en ciudad. Pero dice con claridad qué clase de empleo separa a una familia de la pobreza, y 54,5% de los ocupados todavía es informal.
+
+La corrección que hace el Estado con plata es pequeña. El Banco Mundial estimó, con datos de 2021, que los impuestos directos y las transferencias bajan el Gini de 0,543 a 0,508, cerca de 6%. En el promedio de la OCDE la reducción supera el 25%, y casi tres cuartas partes de ella vienen de las transferencias más que de los impuestos. Las dos mediciones no usan el mismo método y 2021 tuvo ayudas extraordinarias de pandemia, así que la comparación sirve como orden de magnitud. La distancia es demasiado grande para que el método la explique.
+
+Dos hallazgos del mismo estudio orientan lo que sigue. La educación y la salud públicas bajan el Gini otras 0,087 unidades, más del doble que los impuestos directos y las transferencias juntos, aunque ese cálculo valora el servicio por lo que cuesta y no por lo bueno que es. Y los impuestos indirectos golpean abajo: el 10% más pobre paga por ellos el equivalente a 24% de su ingreso de mercado, frente a 3,7% del 10% más rico.
+
+De ahí sale el orden: primero trabajo formal, al tiempo un piso que no se interrumpa, y servicios que funcionen. Los impuestos progresivos financian todo eso cuando haya mayoría para aprobarlos.
+
+## Primer mecanismo: un piso que se paga los doce meses
+
+El programa con más alcance es Colombia Mayor. Le gira hasta $230.000 al mes a unos 2,85 millones de personas mayores sin pensión, una suma casi igual a la línea de pobreza extrema de 2025 ($236.580 por persona). Pagarlo completo cuesta cerca de $8 billones al año.
+
+El problema es que no se presupuesta completo. Para 2026 se pidieron $8,4 billones y se asignaron $4,6, y hubo que buscar plata a mitad de año. Según la prensa, el proyecto de presupuesto de 2027 financiaba 3,5 de los 12 giros. Si esa cifra siguiera igual en el presupuesto liquidado, lo que no se pudo confirmar, faltarían unos $5,7 billones. A la vez se anunció un aumento a $400.000 para los mayores de 90 años. **Un piso que depende de una adición en noviembre no es un piso.** El primer compromiso es sencillo de enunciar: los doce giros quedan en el presupuesto inicial, antes de cualquier aumento y de cualquier programa nuevo.
+
+El segundo paso es cerrar la pobreza extrema, que afecta a 4,97 millones de personas. Lo que les falta para llegar a la línea suma unos $5,5 billones al año, un promedio de $91.000 mensuales por persona. Es un mínimo teórico, porque supone acertar siempre. La OCDE calcula que más de 30% del presupuesto de Renta Ciudadana llega a hogares que no son pobres; con esa misma fuga el costo sería cercano a $7,8 billones, 0,4% del PIB. Se llega por etapas, comenzando por los hogares con niños:
+
+- Año 1: $1 billón, que cubriría la brecha de unas 640.000 personas aun con esa fuga, y un solo registro que cruce Sisbén, PILA y registro civil.
+- Años 2 y 3: ampliación solo si la fuga baja, medida por un tercero.
+- Año 4: cobertura completa, si hay fuente.
+
+La evidencia respalda dar plata directa, con sus límites. En Colombia, la compensación del IVA de 2020 mejoró la compra de alimentos y la salud emocional en magnitudes modestas. En Kenia, un giro mucho mayor generó 2,4 pesos de actividad local por cada peso, con muy poca inflación (Egger y coautores, 2022), pero eran aldeas con capacidad sin usar. Con la inflación al doble de la meta, aquí conviene financiar el piso moviendo gasto y no agregándolo.
+
+## Segundo mecanismo: que pasar a la formalidad no castigue
+
+Hoy una familia puede perder la ayuda justo cuando alguien consigue contrato. El riesgo está documentado: cuando Colombia amplió la salud subsidiada en los años noventa, el empleo informal subió unos cuatro puntos porcentuales (Camacho, Conover y Hoyos, 2014). La solución no es quitar el derecho, sino diseñar mejor la salida.
+
+**La ayuda acompaña el contrato.** Quien entra a PILA conserva la transferencia completa seis meses y la mitad otros seis. Se hace por reglamento del programa y casi no cuesta, porque esa familia ya la recibía.
+
+**Un puente para la empresa pequeña.** La mejor evidencia nacional es reciente. El subsidio a la nómina para empresas de menos de 50 trabajadores (PAEF, segunda fase) elevó el empleo formal entre 11 y 18 puntos frente a las empresas no cubiertas, dejó unos 66.500 empleos y su efecto persistía a comienzos de 2024, según el Banco de la República. La rebaja de aportes de 2012 también funcionó, sobre todo en micro y pequeñas empresas, aunque los estudios van de 145.000 a más de 200.000 empleos en el corto plazo y la informalidad no se desplomó.
+
+El plan propone un aporte de 25% del salario mínimo durante el primer año y de 12,5% durante el segundo, solo por empleo formal neto nuevo verificado en PILA, en empresas de menos de 50 trabajadores, dentro de los nodos y de las Zonas de Formalización Urbana. Con 50.000 puestos nuevos por año cuesta cerca de $0,4 billones anuales en régimen. Si la mitad de esos empleos se habría creado de todos modos, cada empleo adicional sale por unos $17 millones en total, menos de la mitad de lo que vale un año de empleo público directo. El PAEF ocurrió en plena recuperación de la pandemia, y no hay garantía de que hoy rinda igual. Por eso arranca como piloto contra municipios control.
+
+**El salario mínimo es parte de la discusión.** Equivale a entre 91% y 100% del salario mediano, la proporción más alta de la OCDE. Protege al que ya es formal y vuelve más difícil que entre el que no lo es, sobre todo fuera de las capitales. El plan no propone bajarlo. Propone que el puente cubra parte de esa distancia mientras sube la productividad.
+
+## Tercer mecanismo: que gran parte del dinero se quede con quien trabaja
+
+De cada $100 que produjo el país en 2022, unos $31 fueron salarios y prestaciones, $22 ingreso de independientes y negocios familiares, y $35 excedente de las empresas y del capital; el resto fueron impuestos. Atraer inversión para exportar puede empeorar ese reparto: una planta con máquinas nuevas que pague el mínimo deja en manos de los trabajadores una porción pequeña. Según la Encuesta Anual Manufacturera de 2025, un trabajador industrial produce en promedio $213 millones al año y con el salario mínimo cuesta unos $38 millones, es decir, 18% de lo que produce.
+
+El plan adopta entonces una medida que hoy casi nadie publica, la **porción laboral**: qué parte del valor agregado de cada proyecto llega a sus trabajadores en salarios, prestaciones, participación y acciones. Hay cinco maneras de subirla, y pesan distinto.
+
+| Vía | Cómo funciona | Cuánto puede mover | Base jurídica |
+|---|---|---|---|
+| Salario | Al asignar crédito de fomento, suelo o recursos públicos de inversión, gana puntos el proyecto que comprometa mayor porción laboral. Se verifica con PILA y se pierde el apoyo si no se cumple | La mayor parte. Llegar a 40% en el ejemplo pediría pagar cerca de 2,2 veces el mínimo | Contrato y reglas de cada convocatoria |
+| Financiar con deuda antes que con acciones | El prestamista cobra la tasa pactada. La ganancia por encima de esa tasa queda en la empresa, donde se puede repartir | Depende del éxito del proyecto | Contrato |
+| Participación en la ganancia | Una parte de lo que exceda la proyección va a todos los trabajadores por igual | Pequeña: 1,8 puntos en Francia | Contrato |
+| Acciones para los trabajadores | La empresa entrega acciones, encima del salario y nunca en su lugar | Lenta; crea patrimonio | Ya es ley (Ley 789 de 2002, art. 44) |
+| Negociación colectiva | Los trabajadores pactan salario según la productividad del sector | Potencialmente grande, a largo plazo | Vigente por empresa; por sector, en disputa |
+
+**El salario es lo que decide.** En México, las plantas que exportaron más pagaron mejor a trabajadores parecidos, según datos que siguen a cada empresa y a cada empleado. No ocurre solo ni en todas partes, y por eso se pide desde la convocatoria. El umbral no puede ser igual para todos: la confección ya destina cerca de 38% de su valor a pagar apenas el mínimo, mientras una planta de alimentos tiene mucho más margen. Se compara a cada proyecto con el promedio de su propio sector y se sube desde ahí.
+
+**La participación ayuda, y se queda corta por sí sola.** Francia obliga a repartir parte de la utilidad extraordinaria. Nimier-David, Sraer y Thesmar (2023) estudiaron qué pasó al extender la regla a empresas de 50 a 100 empleados: los trabajadores ganaron 1,8 puntos más del valor agregado, sobre todo los de menor calificación; la inversión no cayó y la productividad tampoco subió. Lo pagaron los accionistas (77%) y el fisco (23%). El plan la toma en versión contractual, para todo proyecto que reciba apoyo público. Es la cláusula de retorno simétrico del [Frente XIII](../frentes/frente-13-integridad-mecanismos.md) con destino definido: la mitad de la franja va a los trabajadores, por partes iguales, y la otra mitad a reinversión en el municipio. Se calcula sobre ventas por encima de la proyección, porque la utilidad declarada es más fácil de maquillar. La proporción es una propuesta inicial.
+
+**Las acciones usan una ley dormida.** La norma vigente permite repartir en acciones hasta 10% de la utilidad sin que esa parte pague renta en cabeza del empleador, y libera de impuesto al trabajador durante cinco años si las conserva. Aplica a quienes ganan hasta 200 UVT mensuales, unos $11 millones. La revisión de estudios de IZA encuentra una relación positiva y pequeña con el desempeño de la empresa y mayor estabilidad del empleo, sin poder probar que una cause la otra. El riesgo es que el trabajador pierda empleo y ahorro el mismo día si la empresa quiebra, así que las acciones se suman al salario y no reemplazan ni la pensión ni las cesantías.
+
+**La negociación es la pieza más débil.** Según datos de la OIT, está sindicalizado menos de 5% de los ocupados y 9,5% de los asalariados. En las economías avanzadas, una mayor cobertura de los acuerdos colectivos va de la mano de menor desigualdad salarial, aunque la causa se sigue debatiendo (Jäger, Naidu y Schoefer, 2025). El decreto que en marzo de 2026 creó la negociación por niveles (234 de 2026) está suspendido por el Consejo de Estado, así que por esa vía no se puede avanzar hoy. Lo que sí se puede es exigir en los contratos de apoyo respeto pleno a la asociación y una mesa anual de salarios y productividad con representantes elegidos por los trabajadores, y ofrecer facilitación pública a los sectores que quieran pactar en conjunto de forma voluntaria. La mesa no sustituye al sindicato donde exista.
+
+**El límite es la competencia.** Quien presta o invierte compara con otros países, y si el reparto se exige sin mirar la productividad, la planta se va a otra parte. La salida es ofrecer lo que baja costos sin bajar salarios (vía, energía, formación, crédito largo) y pedir a cambio una porción laboral que se conoce antes de firmar.
+
+**La definición de empleo de calidad es una sola en todo el plan:** contrato directo con cotización completa, al menos doce meses, salario por encima del promedio del sector en la región y formación certificada. El puente anterior produce empleo formal, que es menos exigente, y se reporta aparte.
+
+**Falta una condición en el régimen de grandes inversiones.** La Ley 2646 de 2026 les ofrece una tarifa de renta de 20% durante 16 años, frente a la general de 35%, y exige inversión mínima y 30% de compras nacionales. En los resúmenes consultados no aparece un número de empleos exigible. Un reglamento puede pedir que se reporten; volverlos requisito para conservar la tarifa necesita ley, y no debe aplicarse a quien ya firmó.
+
+## Cuarto mecanismo: que aporte más quien más gana
+
+Aquí el país acaba de moverse en la dirección contraria. Desde 2027 desaparece el impuesto al patrimonio, y los dividendos de personas residentes dejan de sumarse a la tabla general, donde el tramo más alto quedaba en cerca de 20% después del descuento, para pagar 10% sobre lo que exceda unos $16,7 millones.
+
+Conviene poner cada pieza en su tamaño. El patrimonio recaudaba $1,3 billones al año; recuperarlo importa por equidad más que por plata. El dinero está en otra parte: los beneficios tributarios de las personas naturales en renta costaron $28,3 billones en 2024, y como el 10% más rico paga cerca de 98% de ese impuesto, son ellos quienes más los aprovechan.
+
+Eso obligó a corregir el escenario ampliado del [Cuadro fiscal](cuadro-fiscal.md), que esperaba entre $15 y $20 billones. Recortar entre una cuarta y una tercera parte de esos beneficios, y recuperar el patrimonio, daría entre $8 y $11 billones antes de que los contribuyentes se acomoden. La cifra real sería menor, porque la ley nueva ya bajó algunos topes. Faltaría sumar los dividendos, para los que no se encontró una estimación de recaudo. **Con lo verificado, los $15 a $20 billones no se pueden sustentar**, y el plan usa ahora la cifra más baja.
+
+| Medida, toda por ley | Qué corrige | Recaudo |
+|---|---|---|
+| Limitar rentas exentas y deducciones en los ingresos más altos | El beneficio que crece con el ingreso | $7 a $9,5 billones, techo |
+| Dividendos con tarifa por tramos, hasta 20% | La ganancia que se reparte paga hoy la mitad que antes en el tramo alto | Sin estimación |
+| Patrimonio con umbral alto y cruce de información del exterior | Concentración y evasión | Cerca de $1,3 billones |
+| Tarifa del RUGE atada a empleos verificados | Beneficio sin contraprestación laboral | No recauda; ordena |
+
+Sobre el patrimonio, la experiencia propia es útil. Londoño-Vélez y Ávila-Mahecha (2021) hallaron que casi 12.000 personas revelaron activos ocultos por 1,73% del PIB cuando la amenaza de ser detectadas se volvió creíble, y que después pagaron 39% más de impuesto de renta. El fruto está en la fiscalización tanto como en la tarifa, y eso sí está al alcance del Ejecutivo.
+
+**¿Gravar más los dividendos hace que la plata se quede en la empresa?** Es tentador prometerlo. La evidencia no alcanza. En Estados Unidos la gran rebaja de 2003 no cambió la inversión (Yagan, 2015), y en Suecia otra rebaja la movió hacia empresas con poca caja sin subir el total (Alstadsæter, Jacob y Michaely, 2017). El estudio más citado a favor, sobre Francia, fue retirado por la revista que lo publicó. La medida se justifica por equidad, y lo prudente es decir que difícilmente dañaría la inversión. Tampoco se propone el modelo de Estonia, que solo grava la utilidad cuando se reparte. Allá se asoció con más inversión, pero en Colombia el recaudo depende demasiado de las empresas para arriesgarlo ahora.
+
+**El IVA de la canasta no se amplía** hasta que la devolución funcione. La OCDE recomienda quitar exenciones y compensar a los pobres con giros. En el papel es más eficiente. Con el piso financiado a medias, el hogar pagaría el impuesto en enero y recibiría la compensación cuando hubiera plata. La ley creó un piloto de IVA cero de doce meses, con tope de $167.019 mensuales por persona; se evalúa primero y se decide después.
+
+## Lo que ya está en el plan y también redistribuye
+
+La tierra es el activo peor repartido, y su ruta (catastro, titulación con paquete completo, predial progresivo con el pequeño exento) está en el [Frente II](../frentes/frente-02-reforma-agraria.md). La salud y la educación están en los [Frentes VI](../frentes/frente-06-salud.md) y [VII](../frentes/frente-07-educacion.md). Aquí se agrega solo un criterio: en igualdad de condiciones, la inversión nueva en calidad va primero al colegio y al hospital donde está el 40% más pobre.
+
+En pensiones, el Ministerio de Hacienda afirmó en 2021 que 74% de los subsidios iba a los dos quintiles más altos. La Ley 2381 busca corregir parte de eso y entra a regir el 1 de abril de 2027, con nueve disposiciones devueltas a la Cámara. La Corte ha revisado hasta ahora el trámite, no el contenido. El plan la implementa si se sostiene y no crea ningún subsidio pensional nuevo por encima del piso.
+
+## La cuenta de empleo y redistribución
+
+El empleo directo y la redistribución gastan contra el mismo espacio fiscal, el del [Cuadro fiscal](cuadro-fiscal.md). Puestos juntos, en un año inicial:
+
+| Uso | Billones al año |
+|---|---|
+| Completar los doce giros de Colombia Mayor, si el faltante se confirma | 5,7 |
+| Primera etapa contra la pobreza extrema | 1,0 |
+| Puente a la formalidad, en régimen | 0,4 |
+| Canasta de empleo (obra, cuidado, vivienda y capital de banca de desarrollo; incluye el programa de empleo en los nodos), monto de arranque | 5,0 |
+| **Subtotal de empleo y redistribución** | **12,1** |
+
+*No incluye la tierra ni el catastro, que suman cerca de $2 billones más y se cuentan con el resto en el [Cuadro fiscal](cuadro-fiscal.md).*
+
+El escenario base deja entre $20 y $30 billones si no se cuenta el ahorro de intereses. De ahí también salen los nodos, el Servicio Nacional de Vida ($2,8 a $5,2 billones) y el ajuste para llegar al déficit de 5%. Por eso la canasta de empleo arranca con $5 billones y no con los $10 de su versión completa, que llevaría este subtotal a $17,1 y pondría en riesgo los giros si el espacio resulta ser el más bajo. Aun así, en ese extremo queda poco margen para el ajuste. El orden es:
+
+1. Los doce giros del adulto mayor. Interrumpirlos golpea a quien no puede trabajar.
+2. El puente a la formalidad, por barato y porque se evalúa rápido.
+3. La canasta de empleo, con $5 billones el primer año. Sube hacia $10 a medida que se compruebe el espacio y que las obras contratadas se ejecuten.
+4. La ampliación del piso contra la pobreza extrema, empezando por los niños.
+
+La primera fuente es el subsidio al diésel, que en 2026 cuesta unos $13,1 billones, más que un año entero de Colombia Mayor. Ya está contado dentro de la eficiencia del gasto del cuadro fiscal, así que no es plata adicional: es la decisión de a quién se le da. Desmontarlo encarece el transporte de alimentos y enfrenta a los camioneros, de modo que va por pasos anunciados y con el piso ya pagado.
+
+## Qué se puede hacer y por qué vía
+
+| Medida | Vía | Plazo |
+|---|---|---|
+| Doce giros en el presupuesto inicial | Ley anual de presupuesto, a iniciativa del Gobierno | Año 1 |
+| Conservar la ayuda al formalizarse; registro único | Decreto y reglamento de los programas | Año 1 |
+| Puente a la formalidad | Partida presupuestal; base legal por confirmar | Piloto en el Año 1 |
+| Porción laboral como puntaje, participación y mesa de salarios en proyectos apoyados | Contrato y reglas de convocatoria | Desde el primer proyecto |
+| Promover la entrega de acciones a trabajadores | Ley ya vigente; divulgación y asistencia | Año 1 |
+| Fiscalización de grandes patrimonios y rentas altas | Ejecución de la DIAN | Año 1 |
+| Medición anual de cuánto redistribuye el Estado | DANE, con academia independiente | Año 1 |
+| Rentas exentas, dividendos, patrimonio y condición de empleo en el RUGE | Ley | Redactada, a la espera de mayoría |
+
+*Análisis de política, no concepto jurídico.*
+
+## Cómo se sabrá si funciona
+
+Cuatro números, publicados cada año. El primero, si el ingreso del 40% más pobre crece más rápido que el promedio. El segundo, cuántos hogares pasan de recibir ayuda a cotizar y siguen cotizando a los doce meses. El tercero es la porción laboral de los proyectos apoyados, comparada con la de su sector. El cuarto es la métrica que el [Frente V](../frentes/frente-05-fiscal.md) ya adoptó: cuánto baja el Gini por impuestos y transferencias. Se mide de nuevo en el Año 1, porque el dato de 2021 está inflado por la pandemia, y la meta es sumar un punto (0,01) al Año 4. Cerrar la pobreza extrema aportaría más o menos eso, según una cuenta propia que supone un ingreso medio de $1,2 millones por persona al mes y debe validarse con microdatos.
+
+## La honestidad de siempre
+
+Un punto de Gini es poco. Colombia seguiría redistribuyendo mucho menos que la OCDE, y llegar más lejos exige recaudar más, con un Congreso que hoy votó lo contrario. Lo que este gobierno puede hacer con sus manos es no fallarle al adulto mayor, abaratar el paso a la formalidad y perseguir la evasión de arriba.
+
+El buen resultado de 2025 tampoco está asegurado. En octubre de 2026 había 325.000 ocupados menos que un año antes, y si el empleo cae, el motor que redujo la pobreza se apaga. Hay además un conflicto que ninguna redacción disuelve: cada peso del piso compite con un peso para crear empleo. Este plan pone primero a quien no puede trabajar y enseguida el trabajo, y acepta el costo: con la canasta a la mitad se crean menos empleos el primer año. Quien prefiera otro orden tiene aquí las cifras para discutirlo.
+
+## Fuentes
+
+Pobreza y desigualdad: [boletín](https://www.dane.gov.co/files/operaciones/PM/bol-PM-2025.pdf) y [comunicado](https://www.dane.gov.co/files/operaciones/PM/cp-PM-2025.pdf) de pobreza monetaria 2025, DANE; [efecto de las ayudas en 2025](https://es-us.noticias.yahoo.com/paradoja-petro-pobreza-cay%C3%B3-m%C3%ADnimo-224909141.html), El Colombiano con datos del DANE; [impactos distributivos de la política fiscal, Banco Mundial](https://documents1.worldbank.org/curated/en/099238407262310909/pdf/IDU069cb4b430e7c3041e10b9320116b07f4c37e.pdf); [redistribución en la OCDE](https://cepr.org/voxeu/columns/income-redistribution-through-taxes-and-transfers-across-oecd-countries); [informalidad](https://abceconomia.co/2026/12/12/informalidad-laboral-colombia-agosto-octubre-2026/).
+
+Transferencias: [costo por giro](https://jeyteinforma.com.co/colombia-mayor/cuantos-pagos/) y [faltante de 2026](https://www.infobae.com/colombia/2026/11/25/piedra-lanzada-por-una-persona-de-la-tercera-edad-contra-sede-de-supergiros-expuso-el-deficit-de-colombia-mayor-faltaron-recursos-para-los-pagos-en-2026/) de Colombia Mayor; [proyecto de presupuesto de 2027](https://www.elcolombiano.com/negocios/presupuesto-2027-recorte-subsidios-pobres-programas-afectados-AH41461908); [aumento para mayores de 90](https://www.eluniversal.com.co/colombia/2026/12/17/colombia-mayor-anuncian-pago-doble-antes-de-navidad-y-aumento-del-subsidio/); [recomendaciones de la OCDE, noviembre de 2026](https://www.portafolio.co/economia/las-medidas-mas-dificiles-que-la-ocde-recomienda-a-colombia-y-que-considera-politicamente-complejas-507021), vía Portafolio; [evaluación de la compensación del IVA](https://plataformadeevidencias.iadb.org/en/casos-avaliados/value-added-tax-vat-refund); [Egger y coautores](https://econpapers.repec.org/RePEc:nbr:nberwo:26600).
+
+Formalidad: [Camacho, Conover y Hoyos](https://openknowledge.worldbank.org/entities/publication/b41e8597-bfac-5f9b-9a02-7db3cc146eae/full); [Bonilla-Mejía y coautores, PAEF](https://ideas.repec.org/p/bdr/borrec/1338.html), con [cifras en Portafolio](https://www.portafolio.co/economia/empleo/subsidios-a-la-nomina-para-pymes-impulsaron-el-empleo-formal-y-dejaron-efectos-persistentes-485806); rebaja de 2012, según [el Banco de la República](https://www.banrep.gov.co/en/borrador-971) y [Bernal y coautores](https://researchonline.lse.ac.uk/id/eprint/123052); [salario mínimo de 2027](https://www.elheraldo.co/colombia/2026/12/24/gobierno-oficializa-salario-minimo-de-1927746-y-auxilio-de-transporte-de-294254-para-2027/).
+
+Reparto del valor: [Encuesta Anual Manufacturera 2025, DANE](https://www.dane.gov.co/files/operaciones/EAM/bol-EAM-2025.pdf); [costo de un trabajador con salario mínimo en 2027](https://www.larepublica.co/economia/contratar-un-empleado-costara-3-17-millones-al-mes-desde-el-proximo-ano-4548745); [cuentas nacionales de 2022, DANE](https://www.dane.gov.co/files/operaciones/PIB/bol-CuentasNalANuales-2022p.pdf); [exportación y salarios en México](https://cdep.sipa.columbia.edu/sites/default/files/content/WP64Verhoogen.pdf); [acciones para trabajadores, reglas vigentes](https://justitax.com/guias/acciones-trabajador-empleador-declaracion-renta); [revisión de IZA sobre propiedad de los empleados](https://wol.iza.org/articles/does-employee-ownership-improve-performance/long); [sindicalización, informe publicado por la ANDI](https://www.andi.com.co/Uploads/Informe%20CESLA%20-%20Negociaci%C3%B3n%20colectiva%20por%20rama,%20industria%20o%20sector%20de%20actividad%20econ%C3%B3mica%20en%20Colombia.pdf), que es parte interesada; [Jäger, Naidu y Schoefer](https://collaborate.princeton.edu/en/publications/collective-bargaining-unions-and-the-wage-structure-an-internatio/); [suspensión del Decreto 234](https://www.lafm.com.co/orden-publico/consejo-de-estado-suspende-decreto-234-sobre-negociacion-colectiva-413341).
+
+Ganancia e impuestos: [Nimier-David, Sraer y Thesmar](https://cepr.org/voxeu/columns/effects-mandatory-profit-sharing-workers-and-firms-evidence-france); [resumen de la Ley 2646, Brigard Urrutia](https://www.bu.com.co/sites/default/files/2026-12/Newsflash_Reforma_tributaria_Ley_Rescate_Fiscal_vfinal.pdf); [requisitos del RUGE](https://www.portafolio.co/economia/impuestos/megaproyectos-tendrian-beneficios-tributarios-por-16-anos-asi-funcionaria-el-nuevo-regimen-de-la-ley-de-rescate-505430); [recaudo del patrimonio](https://www.portafolio.co/economia/reforma-tributaria/casi-30-000-personas-dejaran-de-pagar-impuesto-al-patrimonio-en-2027-que-recaudaba-mas-de-1-2-billones-al-ano-508836); [beneficios tributarios de 2024](https://www.riogrande.com.co/2026/06/29/las-gabelas-tributarias-le-cuestan-al-pais-cinco-reformas-fiscales-minhacienda/); [Londoño-Vélez y Ávila-Mahecha](https://eml.berkeley.edu/~saez/course/londonoAERI21.pdf); [Alstadsæter, Jacob y Michaely](https://econpapers.repec.org/RePEc:eee:pubeco:v:151:y:2017:i:c:p:74-83); [Yagan](https://www.nber.org/papers/w21003); [retiro del estudio sobre Francia](https://collaborate.princeton.edu/en/publications/retraction-dividend-taxes-and-the-allocation-of-capital-american-/); [Estonia](https://www.eestipank.ee/en/publications/working-papers/2011/22011-jaan-masso-jaanika-merikull-and-priit-vahter-gross-profit-taxation-versus-distributed-profit); [subsidio al diésel](https://www.elcolombiano.com/negocios/deficit-fepc-subsidio-diesel-colombia-2026-HK44821701).
+
+Pensiones: [subsidios por quintil](https://www.semana.com/economia/macroeconomia/articulo/el-74-de-los-subsidios-pensionales-se-los-estan-llevando-los-mas-ricos-del-pais-minhacienda/202119/); [sentencia C-264 de 2026](https://www.gerencie.com/sentencia-c-264-de-2026-reforma-pensional.html).
+
+Los costos, las cuentas de brecha y las sumas son cálculos propios. No se consultó el texto oficial de la Ley 2646 ni el decreto de liquidación del presupuesto de 2027, y no se pudo abrir el informe completo de la OCDE.
