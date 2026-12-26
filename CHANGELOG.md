@@ -9,7 +9,7 @@ Todas las decisiones relevantes sobre el plan se registran aquí. El formato sig
 - **Si se recibe más de 9%**, los 2 puntos no alcanzan para llegar a 7%: se compromete la baja y no el techo.
 - **Deuda en el Año 4:** entre 78% y 86% del PIB, según con cuál se empiece. Se agrega a dónde llevaría un déficit permanente de 7% (cerca de 115% del PIB si la economía crece 6,5% nominal).
 - **Regla del margen:** si falla la reasignación, el techo baja medio punto por año, en vez de pasar de 6% a 5%.
-- **Propuesto y sin confirmar por el autor:** que el CARF certifique el punto de partida y que en recesión no se recorte.
+- **Dos seguros, aprobados por el autor:** el CARF certifica el punto de partida, y en recesión no se recorta.
 - Ajustes en Financiar el desarrollo, Frente V, Industrias, Secuencia, Resumen ejecutivo y presentación.
 
 ## [1.75] Un aporte que sube y baja con el ingreso

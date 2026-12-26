@@ -240,7 +240,7 @@ Los pasos anuales son propuesta. Bajar 2 puntos pide mejorar cerca de $43 billon
 
 El último caso hay que decirlo de frente. Pasar de 10% a 7% en cuatro años costaría unos $64 billones al año, el tipo de recorte que destruye el empleo que el plan quiere proteger. Prometer el techo ahí sería falso. Mientras el déficit siga por encima de 7%, los compromisos nuevos solo entran con fuente propia, y se conserva el orden de protección.
 
-**Dos seguros, por confirmar con el autor.** El primero es que un tercero diga cuánto se recibió. El CARF certificaría el déficit con que cerraría 2030 según las decisiones vigentes al 7 de agosto, con las cuentas sin pagar anotadas aparte. Así nadie infla la herencia para lucirse después. El segundo es que en una recesión no se recorta. Eso significa que ese año el déficit puede pasar de 7%, y hay que decirlo antes y no después.
+**Dos seguros.** El primero es que un tercero diga cuánto se recibió. El CARF certificaría el déficit con que cerraría 2030 según las decisiones vigentes al 7 de agosto, con las cuentas sin pagar anotadas aparte. Así nadie infla la herencia para lucirse después. El segundo es que en una recesión no se recorta. Eso significa que ese año el déficit puede pasar de 7%, y hay que decirlo antes y no después.
 
 **¿Se puede cumplir?** Depende sobre todo de cuánto crezca el resto del gasto.
 
