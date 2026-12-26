@@ -184,7 +184,7 @@ La Ley de Rescate, aprobada en diciembre de 2026, suspendió las resoluciones de
 | Subasta y arriendo | Aptitud del suelo, agua y avalúo independiente | Dos zonas piloto |
 | Autoavalúo y predial | Beneficiario final y uso real frente a vocación | Municipios con alcaldía dispuesta |
 
-Pueden avanzar sin catastro completo el inventario del Fondo, la fila pública, la regla sobre invasiones, las mesas y la auditoría de compras. **Separar el mapa del cobro ayuda a los dos:** se mide el territorio completo y el impuesto cambia después, con el pequeño protegido.
+La ruta y los plazos están en [El catastro en el menor tiempo posible](catastro-acelerado.md). Pueden avanzar sin catastro completo el inventario del Fondo, la fila pública, la regla sobre invasiones, las mesas y la auditoría de compras. **Separar el mapa del cobro ayuda a los dos:** se mide el territorio completo y el impuesto cambia después, con el pequeño protegido.
 
 ## Cuánto cuesta
 
