@@ -35,6 +35,7 @@
   - [Cuadro fiscal](/docs/transversal/cuadro-fiscal.md)
   - [Empleo primero: financiar el desarrollo](/docs/transversal/financiacion-del-desarrollo.md)
   - [Fundamentos de investigación](/docs/transversal/fundamentos-investigacion.md)
+  - [Crecer y repartir](/docs/transversal/crecer-y-repartir.md)
   - [Productividad y competitividad](/docs/transversal/productividad-competitividad.md)
   - [Industrias que emplean](/docs/transversal/industrias-que-emplean.md)
   - [Fertilizantes](/docs/transversal/fertilizantes.md)

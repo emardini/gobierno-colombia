@@ -55,6 +55,7 @@ El plan está partido en archivos por sección dentro de `docs/`, que son la fue
 - [Viabilidad jurídica de los mecanismos](docs/transversal/viabilidad-juridica.md)
 - [Cuadro fiscal de dos escenarios](docs/transversal/cuadro-fiscal.md)
 - [Fundamentos en la investigación reciente](docs/transversal/fundamentos-investigacion.md)
+- [Crecer y repartir: cómo le llega el crecimiento a la gente](docs/transversal/crecer-y-repartir.md)
 - [Productividad y competitividad nacional](docs/transversal/productividad-competitividad.md)
 - [Industrias que emplean: qué producir, con qué máquinas y para quién](docs/transversal/industrias-que-emplean.md)
 - [Fertilizantes: producir lo que se pueda y asegurar el resto](docs/transversal/fertilizantes.md)

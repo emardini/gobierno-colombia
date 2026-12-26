@@ -86,7 +86,7 @@ Por eso la escala rápida sale de la obra y el cuidado, y la que dura sale de la
 
 ### El arranque: $5 billones el primer año
 
-La canasta de empleo empieza con $5 billones. La versión completa, de $10 billones, pondría en riesgo los giros al adulto mayor y el apoyo a la formalización, que van primero. Empezar con la mitad crea menos empleos el primer año, y ese costo se acepta.
+La canasta de empleo empieza con $5 billones. La versión completa, de $10 billones, pondría en riesgo los giros al adulto mayor y el apoyo a la formalización, que van primero y se explican en [Crecer y repartir](crecer-y-repartir.md). Empezar con la mitad crea menos empleos el primer año, y ese costo se acepta.
 
 Con menos plata, el orden importa más. Entran primero las opciones que contratan a más personas por peso o que pueden volverse empleo de calidad, y queda reducida la obra que usa más materiales que gente.
 

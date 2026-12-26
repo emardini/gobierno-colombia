@@ -96,7 +96,11 @@ El bosque cae donde el Estado está ausente, así que titular tierra y llevar ec
 
 ### [Cuadro fiscal de dos escenarios](transversal/cuadro-fiscal.md)
 
-El núcleo cabe en el escenario base (25 a 38 billones al año por evasión, eficiencia del gasto y ahorro de intereses), sin depender de la reforma tributaria, que suma 15 a 20 billones y solo acelera (cifra por recalcular, porque la Ley 2646 de 2026 eliminó el impuesto al patrimonio). La brecha hasta la meta de déficit creció: hoy va de 44 a 56 billones para bajar a 5%, y el escenario base no la cierra solo. El costeo del nodo Montería-Tierralta muestra que los tres nodos de Ola 1 cuestan una fracción mínima del espacio fiscal (0,1 a 0,4%), con equilibrio entre los años 6 y 10. La regla que cierra todo: no financiar compromisos duros con fuentes blandas.
+El núcleo cabe en el escenario base (25 a 38 billones al año por evasión, eficiencia del gasto y ahorro de intereses), sin depender de la reforma tributaria, que sumaría como máximo 8 a 11 billones y solo acelera. La brecha hasta la meta de déficit creció: hoy va de 44 a 56 billones para bajar a 5%, y el escenario base no la cierra solo. El costeo del nodo Montería-Tierralta muestra que los tres nodos de Ola 1 cuestan una fracción mínima del espacio fiscal (0,1 a 0,4%), con equilibrio entre los años 6 y 10. La regla que cierra todo: no financiar compromisos duros con fuentes blandas.
+
+### [Crecer y repartir](transversal/crecer-y-repartir.md)
+
+La pobreza bajó en 2025 sobre todo por el trabajo, y los impuestos y las transferencias corrigen poco. El plan propone un piso que se pague los doce meses (Colombia Mayor completo y, por etapas, la pobreza extrema), un puente para que formalizarse no cueste la ayuda, y prioridad en el apoyo público para los proyectos que dejen mayor parte de su valor en salarios. La reforma tributaria progresiva queda redactada a la espera de mayoría. El primer año cuesta unos 7 billones. Con el empleo directo, la tierra y el catastro, las propuestas nuevas suman cerca de 14, y en el extremo bajo del espacio fiscal deja poco margen para el ajuste.
 
 ### [Viabilidad jurídica: qué se puede sin Congreso](transversal/viabilidad-juridica.md)
 

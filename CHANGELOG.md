@@ -2,6 +2,14 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.65] Crecer y repartir
+
+- **Nueva sección transversal, [Crecer y repartir](docs/transversal/crecer-y-repartir.md)**, a pedido del autor: crecimiento equitativo, redistribución eficaz y que gran parte del valor se quede con los trabajadores. Reúne cuatro mecanismos (piso de ingresos, puente a la formalidad, porción laboral e impuestos progresivos), con su vía jurídica, su costo y su límite.
+- **Ingresos progresivos del escenario ampliado: de $15-20 a $8-11 billones al año**, como techo y sin dividendos, en el Cuadro Fiscal, el Frente V, el Anexo Fiscal y el Resumen. El plan no mostraba de dónde salía la cifra anterior.
+- **Orden de gasto del primer año**, por decisión del autor: el empleo directo empieza con $5 billones y no con $10, para proteger primero los giros al adulto mayor y la formalización.
+- El Frente V cuantifica cuánto redistribuye hoy el Estado (cerca de 6% del Gini, con datos de 2021). Medición suma la porción laboral. Fundamentos suma la fila 41.
+- **La suma de costos queda en un solo lugar**, el Cuadro Fiscal, y las secciones nuevas de esta serie se enlazan entre sí.
+
 ## [1.64] Financiar el desarrollo: empleo primero
 
 - **Nueva sección transversal, [Empleo primero: financiar el desarrollo sin disparar la inflación](docs/transversal/financiacion-del-desarrollo.md)**, a pedido del autor. Toma la teoría monetaria moderna como diagnóstico y como guía de cuánta emisión cabe según la inflación, y no la cuenta como ingreso.

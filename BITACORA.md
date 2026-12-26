@@ -265,3 +265,9 @@ La otra decisión fue sobre la puerta de salida. El plan prohibía vender la par
 El autor hizo una pregunta que muchos se hacen y pocos responden bien: si la deuda está en pesos y el Estado emite los pesos, por qué no usarlos. La respuesta fue cambiando con la conversación. Empezó en un no prudente y terminó en una escalera que dice cuánto cabe hoy, cuánto si la inflación cede y cuánto en una emergencia. El autor recordó dos cosas que el primer borrador pesaba mal, que Colombia debe poco en moneda extranjera y que hay máquinas paradas, y los datos le dieron la razón en ambas.
 
 También advirtió que el Banco de la República podía oponerse. De ahí salió una regla sana para cualquier plan: ninguna promesa de empleo público ni de obra depende del permiso de una entidad que el Gobierno no controla. Quedó escrito lo que incomoda, que ni el peldaño más alto en tiempos normales cubre el déficit.
+
+## v1.65: Para quién crece el país
+
+El autor pidió crecimiento equitativo, y después lo precisó: que gran parte del dinero se quede con los trabajadores. Al buscar cómo, aparecieron dos sorpresas. La primera, que el gran reductor de la pobreza en 2025 fue el trabajo y no la ayuda, lo que le da la razón a un plan que pone el empleo adelante. La segunda, que repartir utilidades, la idea que más entusiasma, mueve poco: donde se midió, menos de dos puntos del valor. Lo que decide es el salario, y por eso el plan prefiere preguntar desde la convocatoria cuánto de lo producido llegará a quien lo produce.
+
+También hubo que bajar una cifra propia. El escenario ampliado esperaba de los impuestos progresivos entre $15 y $20 billones sin mostrar la cuenta. Con lo verificable salen entre $8 y $11. Y al sumar todo, no cabía: el autor escogió empezar el empleo con la mitad de lo previsto antes que arriesgar el giro de quien ya no puede trabajar.
