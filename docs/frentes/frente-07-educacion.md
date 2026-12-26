@@ -2,7 +2,7 @@
 
 # Frente VII: Educación
 
-**Metas:** +10 puntos en el puntaje global de Saber 11 en 6 años; detener y revertir el crecimiento de la brecha urbano-rural en Saber 11 (de 26,7 puntos en 2025 a no más de 20 en 4 años, antes de intentar bajarla más); tasa NINI de ~20% a ≤15%; graduación en pregrado público de 43% a ≥55% en el período (la línea base está por precisar: ese 43% no corresponde a la graduación a tiempo, que la OCDE mide en 16%).
+**Metas:** +10 puntos en el puntaje global de Saber 11 en 6 años; detener y revertir el crecimiento de la brecha urbano-rural en Saber 11 (de 26,7 puntos en 2025 a no más de 20 en 4 años, antes de intentar bajarla más); tasa NINI de ~20% a ≤15%; tasa de graduación en universidades de 44,2% (SNIES, 2023) a ≥55% en el período. Esa tasa no mide cuántos se gradúan a tiempo, que según la OCDE es apenas el 16%.
 
 ## 7.0 El diagnóstico que esta versión no se puede seguir saltando
 
