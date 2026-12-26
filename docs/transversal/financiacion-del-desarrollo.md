@@ -319,6 +319,7 @@ El [Frente XV](../frentes/frente-15-medio-ambiente.md) ya le pone dos candados a
 | Lista de bienes a sustituir y a diversificar, con las cuatro condiciones | Decreto y Ministerio de Comercio | Año 1, revisión anual pública |
 | Programa de trabajo en los nodos | Decreto y presupuesto; la forma de vinculación requiere revisión laboral | Año 1 con 25.000 puestos, dentro de la canasta de empleo de $5 billones |
 | Orientar garantías hacia producción y proveedores de exportadores | Ejecución, desde la junta del Fondo Nacional de Garantías | Año 1, con provisión publicada |
+| Crédito para la microempresa urbana: primer préstamo, crecimiento y máquina | Decreto y juntas de Bancóldex y del Fondo Nacional de Garantías | Año 1, $0,43 billones de crédito dentro del primer peldaño ([Frente XII](../frentes/frente-12-ciudades-turismo.md), 12.3 G) |
 | Compra de TES por el Banco en el mercado | Junta del Banco de la República | Por razones monetarias; el Gobierno propone, no ordena |
 | Depósito a la entrada de capital de portafolio | Decreto, con el Banco de la República | Instrumento de reserva, solo ante una entrada excesiva |
 | Fondo cerrado para cambiar TES por inversión productiva | Ejecución, con la FDN o Bancóldex; reglamento del fondo | Piloto con pocos inversionistas; sin beneficio tributario nuevo |

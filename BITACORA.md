@@ -337,3 +337,9 @@ Poner cada causa frente a quien la atiende mostró también lo que falta. El pla
 Se había descrito al trabajador por cuenta propia como alguien que gana menos del mínimo. El autor corrigió: puede que gane menos o que gane más. Con eso cambió la pregunta. Ya no era cómo ayudar al que gana poco, era cómo cobrarle a alguien que no sabe cuánto va a ganar.
 
 Al revisar la norma apareció que el país acababa de moverse. Desde septiembre se puede cotizar por semanas, pero contando días, y la vendedora que trabaja todo el mes para reunir medio mínimo queda igual. También apareció un antecedente que obliga a la modestia: el monotributo de 2017 atrajo a 84 comerciantes. Por eso la propuesta arranca pequeña, sorteada y con una regla para detenerla.
+
+## v1.76: El crédito que ya existía
+
+El plan decía que nadie le prestaba a la microempresa urbana. Al revisar, 2,6 millones de personas ya tenían microcrédito y había un programa público para eso. El problema era otro: prestar $3 millones da casi el mismo trabajo que prestar $30, y ese trabajo se cobra en la tasa.
+
+Con eso cambió la propuesta. En vez de subsidiar el interés, se paga una vez el costo de conocer al cliente y se alarga el plazo de la máquina. También hubo que aceptar dos cosas: que casi la mitad de quienes no piden crédito le tiene miedo a la deuda, y que a algunos les sirve más otra ayuda que un préstamo.

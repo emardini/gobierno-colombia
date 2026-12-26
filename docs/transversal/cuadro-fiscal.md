@@ -174,6 +174,8 @@ No toda la plata del adulto mayor es gasto nuevo. En 2026 se asignaron $4,6 bill
 
 Son unos $16 billones acumulados en cuatro años, cerca de 0,8% del PIB. Si el diésel se detiene, la deuda no lo reemplaza de forma indefinida: el gobierno tiene seis meses para presentar otra fuente, y entretanto se aplazan los compromisos de abajo, nunca los giros. El recaudo que la DIAN pruebe se usa primero para cerrar este puente.
 
+El crédito para la microempresa urbana usa $0,11 a $0,13 de los $0,5 billones de banca de desarrollo y garantías, y algo menos de la mitad no vuelve. Extenderlo costaría entre $0,5 y $0,6 billones al año, sin fuente ([Frente XII](../frentes/frente-12-ciudades-turismo.md), 12.3 G).
+
 El primer presupuesto exige cuidado. El proyecto para 2031 lo presenta en julio de 2030 el gobierno saliente. El nuevo tiene hasta octubre para negociar en el Congreso que los doce giros queden completos desde enero.
 
 **Lo que está por fuera de la tabla.** Quedan $1,4 billones de compras de tierra anteriores sin pagar, por el monto que pase la auditoría, y la reserva rotativa de fertilizantes, que inmovilizaría entre $0,19 y $0,37 billones en producto. Las compras de TES por el Banco de la República y el crédito con garantía pública no aparecen porque no son ingreso ([Financiar el desarrollo](financiacion-del-desarrollo.md)). La salud tampoco está sumada y tiene cuenta propia, en la sección siguiente.

@@ -18,14 +18,14 @@ Una hora de trabajo produce en Colombia cerca de US$21, frente a unos US$71 en p
 | Por qué no crecen | Raíz | Dónde lo atiende el plan |
 |---|---|---|
 | Formalizarse cuesta demasiado. Las obligaciones del empleador pueden llegar a 53% del salario de quien gana el mínimo, y el independiente que gana un mínimo aporta 28,5% de su ingreso a salud y pensión, mientras el que gana dos y medio o más aporta 11,4% | Segunda | [Frente XII](frentes/frente-12-ciudades-turismo.md) (12.2 y 12.3 C) y el puente de [Crecer y repartir](transversal/crecer-y-repartir.md). **Incompleto** |
-| El crédito es caro para el pequeño: 29% anual en promedio la microempresa, 9% la grande | Mixta: prestarle al pequeño también es más costoso y riesgoso | [Financiar el desarrollo](transversal/financiacion-del-desarrollo.md) y Frente XII (12.6). **Incompleto** |
+| El crédito es caro para el pequeño: 29% anual en promedio la microempresa y 9% la grande (informe de 2025). El préstamo urbano de hasta seis salarios mínimos paga 61% (diciembre de 2026) | Mixta: prestarle al pequeño también es más costoso y riesgoso | [Frente XII](frentes/frente-12-ciudades-turismo.md) (12.3 G y 12.6) y [Financiar el desarrollo](transversal/financiacion-del-desarrollo.md) |
 | Las reglas frenan la competencia más que en la OCDE (1,83 frente a 1,34 en su índice, donde más alto es más restrictivo) | Segunda | Frente XII (12.3 D) |
 | La formación es débil: 71% de los estudiantes no llega al mínimo en matemáticas (PISA 2025) | Segunda | [Frente VII](frentes/frente-07-educacion.md) y Frente XII (12.3 A) |
 | Producir lejos cuesta más, por las vías y la violencia | Primera | [El nodo](05-columna-vertebral.md), [Frente III](frentes/frente-03-seguridad.md) y [Frente IX](frentes/frente-09-infraestructura.md) |
 
 El caso más difícil es el del trabajador por cuenta propia, que un mes puede ganar menos del mínimo y al siguiente el doble. La regla no se adapta a eso. Por debajo del mínimo no está obligado a cotizar, y desde septiembre de 2026 puede hacerlo a pensión por semanas, contadas por días trabajados y no por lo que ganó. Apenas llega al mínimo debe pagar de golpe cerca de $549.000 al mes en 2027, lo mismo que quien gana dos y medio. El plan propone un aporte que suba con el ingreso ([Crecer y repartir](transversal/crecer-y-repartir.md)). El piloto lo puede hacer el Ejecutivo, y quitar el salto exige ley.
 
-Queda un hueco: no hay una línea de crédito pensada para la microempresa urbana. Las que existen apuntan a la pyme, a la empresa joven, a la cooperativa o al campo. El historial de pagos de ese aporte podría servirle de respaldo.
+El otro caso es el crédito de la microempresa urbana. Existe y crece, pero es caro para empezar y corto para comprar una máquina, sobre todo porque colocar un préstamo pequeño cuesta casi lo mismo que colocar uno grande. El Frente XII (12.3 G) propone un piloto que ataca ese costo y financia el equipo. Extenderlo no tiene fuente todavía.
 
 La honestidad de siempre: cada causa tiene respaldo, pero cuánto pesa cada una no está medido, y la cadena que las une es la lectura de este plan. Las fuentes están en [Fundamentos](transversal/fundamentos-investigacion.md), fila 51.
 

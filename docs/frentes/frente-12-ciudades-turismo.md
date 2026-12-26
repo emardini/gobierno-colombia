@@ -64,7 +64,7 @@ Muchas firmas se quedan pequeñas a propósito para no cruzar los umbrales que d
 | Medida | Concreción | Vía jurídica | Plazo |
 |---|---|---|---|
 | Transición suave de obligaciones por tamaño | Que cruzar un umbral de tamaño no dispare costos de golpe: rampa gradual en vez de salto, para que crecer no se castigue | Ley ordinaria (tributaria/laboral) | Años 1-2 |
-| Programa de graduación de firmas | Acompañar a la pequeña formal con potencial para que escale a mediana (crédito, mercados, gestión); meta de tasa de graduación | Decreto + Bancóldex + iNNpulsa | Años 1-4 |
+| Programa de graduación de firmas | Acompañar a la pequeña formal con potencial para que escale a mediana (crédito, ver el apartado G, mercados y gestión); meta de tasa de graduación | Decreto + Bancóldex + iNNpulsa | Años 1-4 |
 | Régimen simple ampliado | Simplificar y unificar el cumplimiento para la pyme que crece, reduciendo el costo de ser más grande | Ley ordinaria | Año 2 |
 | Aporte según el ingreso para quien trabaja por su cuenta | Quitar el salto que aparece al llegar al salario mínimo. El piloto empieza en las Zonas de Formalización Urbana y en los nodos (ver [Crecer y repartir](../transversal/crecer-y-repartir.md)) | Decreto (piloto) + ley (quitar el salto) | Año 1 (piloto) |
 
@@ -91,6 +91,67 @@ Bogotá y Medellín ya tienen clústeres de alta productividad y exportables, so
 ### F. La ciudad que funciona
 
 La congestión y la fricción urbana son un impuesto directo a la productividad de quien ya trabaja. Las palancas ya están en 12.2 (formalización urbana y teletrabajo); este módulo las reconoce explícitamente como política de productividad, no solo de movilidad.
+
+### G. Crédito para el negocio pequeño y para quien trabaja por su cuenta
+
+Crédito formal hay. A septiembre de 2026 el microcrédito sumaba $28,4 billones, llegaba a 2,6 millones de personas y crecía más que cualquier otra modalidad. El programa CREO, que desde diciembre de 2025 se llama A Pulso, presta en la ciudad hasta seis salarios mínimos. Lo que no hay es crédito barato para empezar ni crédito largo para comprar la máquina. El préstamo urbano de hasta seis mínimos (unos $11,6 millones en 2027) paga en promedio 61% anual, y el de seis a veinticinco, 43%.
+
+**Por qué cuesta tanto.** Lo que más pesa es el trabajo de prestar poco. Buscar al cliente, visitarlo, analizarlo y cobrarle costaba en 2024 unos $1,1 millones por crédito, casi lo mismo para $1 millón que para $30.
+
+| Puntos de tasa anual que necesita quien presta | $5 millones a 12 meses | $15 millones a 36 meses |
+|---|---|---|
+| Conseguir la plata | 12,5 | 12,5 |
+| Pérdidas esperadas | 4 | 4 |
+| Ganancia | 2,5 | 2,5 |
+| Trabajo de prestar y cobrar | 65 | 7 |
+| **Tasa que cubre todo** | **84%** | **26%** |
+
+*Cálculo propio para un cliente nuevo atendido a mano. Usa el estudio de costos de Emprender y Finagro (nueve entidades, 2024), con el costo operativo llevado a $1,25 millones de 2026 y el fondeo a la tasa del Banco de la República. Las pérdidas son un promedio de toda la cartera; un cliente nuevo pierde más.*
+
+De ahí salen tres conclusiones. Subsidiar la tasa ayuda poco: los cinco puntos que CREO compensaba valen unos $58.000 en un préstamo de $2 millones que cuesta más de un millón colocar. Bajar el tope de usura dejaría a los más pequeños sin oferta: con el tope que Perú puso en 2021, su banco central calcula 218.300 deudores excluidos en tres años. Y el préstamo para la máquina, que es más grande y más largo, ya se podría dar a menos de 30%. Le faltan plazo y garantía, más que subsidio. Sobre la poca competencia no se encontró una medida de cuánto encarece.
+
+La tasa tampoco es lo que más aleja a la gente. De los micronegocios que no pidieron crédito en 2023, 42,5% dijo tener miedo a endeudarse, 31,3% no lo necesitaba y 6,5% mencionó los intereses. A quienes lo pidieron les aprobaron 92,9%. Por eso la meta no puede ser prestar por prestar. En las 24 ciudades principales, 35,6% de quienes buscaron crédito en 2024 acudió al gota a gota.
+
+**Lo que se propone** es corregir A Pulso y las garantías que ya existen, sin crear otra entidad.
+
+| | Primer préstamo | Crecer | La máquina |
+|---|---|---|---|
+| Para qué | Surtir, comprar materia prima | Pedidos más grandes | Equipo que produzca más |
+| Quién entra | Negocio que ya vende, sin crédito en dos años | Quien pagó el primero | Dos años de operación y un crédito pagado o doce meses de ventas comprobables |
+| Monto y plazo de referencia | $3 millones, hasta 12 meses | $8 millones, 18 meses | $15 millones, 36 meses; 48 si es hecha en Colombia y pasa la prueba de desempeño |
+| Tasa esperada, hoy | 35% a 45% (promedio actual, 61%) | 30% a 37% (promedio actual, 61%) | 22% a 28% (promedio actual, 43%) |
+| Apoyo público | Pago de $400.000 a quien presta: la mitad al desembolsar y la mitad cuando el cliente termina de pagar | Solo garantía | Fondeo largo de Bancóldex y garantía |
+| Pérdidas que cubre el FNG | 70% de cada una, hasta 10% de lo prestado por cada entidad | 50%, hasta 5% | 50% de lo que falte después de vender la máquina, hasta 5% |
+
+*Tasas calculadas con el mismo modelo, sin la comisión de la garantía, que ronda 2% del préstamo. La del primer préstamo supone que el trámite digital reduce a la mitad el costo de colocar; si no lo logra, no baja de 90% y la entidad no va a prestar. Montos, pagos y coberturas son propuesta.*
+
+**Quién presta.** Los bancos de microcrédito, las cooperativas, las fundaciones y las empresas de tecnología financiera que ya lo hacen. Bancóldex les pone pesos a largo plazo y el Estado no atiende ventanilla. El pago y el fondeo se asignan por subasta: gana quien ofrezca al cliente la tasa total más baja, seguro y comisión incluidos. Perú usó esa regla en sus créditos con garantía de 2020.
+
+**Quién pierde si no pagan.** El Estado y el que prestó, y este último más que ahora. Hoy la garantía para la economía popular llega a 90%, y quien arriesga 10% tiene pocos motivos para escoger bien. Por encima del tope de cada entidad, toda la pérdida es suya. Las pérdidas se publican por entidad cada trimestre, cosa que no se encontró publicada hoy.
+
+**Qué le pasa al que no paga.** Si las ventas cayeron y puede mostrarlo, se le alarga el plazo una vez. Después se reporta a las centrales de riesgo, como manda la ley, y no recibe otro préstamo con apoyo hasta ponerse al día. En la línea de máquinas, devolver el equipo salda la deuda, salvo fraude. No se pide la casa como garantía. Tampoco hay perdones generales: en México, los Créditos a la Palabra no se reportaban y se recuperó cerca de 20%.
+
+**El historial de aportes ayuda, pero no abre la puerta solo.** Hay un antecedente colombiano alentador: con los pagos de la luz, la tarjeta de Codensa distinguió mejor a los buenos pagadores sin historial (su medida de acierto subió de 0,68 a 0,73, donde 0,5 es azar). No se encontró prueba de que los [aportes del trabajador por cuenta propia](../transversal/crecer-y-repartir.md) sirvan igual, y en la cuenta de arriba el riesgo pesa mucho menos que el trámite. Su mejor uso es ahorrar visitas y papeles, junto con la factura electrónica y las transferencias recibidas. Entra desde el Año 2, con autorización de la persona y **solo a favor**: atrasarse en el aporte nunca cierra el crédito. Antes de usarlo se comprueba con los préstamos del primer año si de verdad predice el pago.
+
+**A quién no conviene prestarle.** A quien todavía no vende, a quien pediría para comer o para tapar otra deuda que no puede pagar, y a quien no quiere deber. Para ellos están los giros, el [empleo](../transversal/industrias-que-emplean.md) y la formación. A algunos les serviría más una herramienta regalada: en Sri Lanka, aportes de US$100 a US$200 rindieron entre 5% y 6% mensual, aunque casi nada en los negocios de mujeres, y en Ghana a ellas les funcionó mejor recibir el equipo que la plata. El piloto incluye 5.000 entregas de este tipo para comparar.
+
+**Cuánto cuesta el primer año.** Son 40.000 primeros préstamos, 20.000 para crecer y 10.000 máquinas: $0,43 billones de crédito en pesos.
+
+| Rubro | Billones | ¿Vuelve? |
+|---|---|---|
+| Pago por colocar y cobrar el primer préstamo | 0,016 | No |
+| Pérdidas de las garantías | 0,013 a 0,028 | No |
+| Herramientas entregadas, acompañamiento y evaluación | 0,012 a 0,018 | No |
+| Capital que respalda los préstamos en Bancóldex | 0,065 | Sí, si se cobra bien |
+| **Total** | **0,11 a 0,13** | |
+
+*Cálculo propio. Supone pérdidas de 7% a 15% en el primer préstamo, 4% a 10% en el segundo y 5% a 10% en las máquinas, y 15% de capital.*
+
+Cabe en los $0,5 billones que la canasta de empleo reserva a la banca de desarrollo, y le quita cerca de una cuarta parte a la industria. El crédito nuevo entra en el [primer peldaño](../transversal/financiacion-del-desarrollo.md), de $1 a $2 billones al año. Multiplicarlo por cinco costaría entre $0,5 y $0,6 billones anuales: **no tiene fuente** y además se sale de ese peldaño, así que esperaría a que ceda la inflación.
+
+El piloto es pequeño frente a los más de $11 billones de crédito a microempresas que el FNG respaldó en 2026. La palanca grande es cambiar las reglas de esas garantías (menos cobertura, tope por entidad y premio a la tasa más baja), y no pide plata nueva. Todo va por decreto y por las juntas de Bancóldex y del FNG.
+
+**Lo que puede salir mal.** Seis experimentos en seis países no hallaron que el microcrédito subiera el ingreso total del hogar. El mejor resultado es de Pakistán: financiar equipos a clientes que ya habían pagado un crédito subió 11% las ganancias del negocio, con menos de 4% de incumplimiento. Tampoco conviene aflojar las cuotas desde el comienzo: en Barranquilla y Cartagena, dejar aplazar pagos a clientes nuevos elevó el incumplimiento de 10% a 13% del capital, sin más ventas. Por eso el piloto se sortea entre quienes cumplen los requisitos, y cada línea crece solo si pierde menos de 12% y si a los 18 meses sus clientes ganan más que quienes quedaron por fuera. Los empleos que aparezcan se reportan aparte de la meta de 100.000. Fuentes en [Fundamentos](../transversal/fundamentos-investigacion.md), fila 53.
 
 ### Métricas de productividad (no solo de empleo)
 

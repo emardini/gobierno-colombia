@@ -2,6 +2,18 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.76] Crédito para el negocio pequeño
+
+Los parámetros son propuesta y quedan abiertos a la revisión del autor.
+
+- **Frente XII, nuevo apartado 12.3 G.** Corrige el programa A Pulso (antes CREO) y las garantías del FNG, sin crear entidad: primer préstamo, crédito para crecer y crédito largo para la máquina.
+- **Se paga el costo de colocar, en vez de subsidiar la tasa.** En un préstamo de $5 millones, el trabajo de prestar pesa 65 de los 84 puntos de tasa que lo cubrirían todo.
+- **El que presta asume más de la pérdida.** La cobertura baja de 90% a 70% o 50%, con tope por entidad.
+- **Costo:** $0,11 a $0,13 billones el primer año, dentro de los $0,5 de banca de desarrollo. La extensión ($0,5 a $0,6) no tiene fuente.
+- **Corrección al Diagnóstico.** Decía que no había una línea de crédito para la microempresa urbana. Sí la hay; es cara y corta.
+- **El historial de aportes** de la 1.75 queda como señal a favor, desde el Año 2 y si prueba que sirve.
+- Ajustes en Crecer y repartir, Seguridad ciudadana, Financiar el desarrollo, Industrias, Cuadro fiscal y Resumen ejecutivo. Fila 53 en Fundamentos.
+
 ## [1.75] Un aporte que sube y baja con el ingreso
 
 Los parámetros son propuesta y quedan abiertos a la revisión del autor.
