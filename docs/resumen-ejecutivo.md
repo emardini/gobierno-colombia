@@ -6,29 +6,29 @@
 
 Colombia no tiene veinte problemas, tiene dos raíces: un Estado que no controla ni sirve buena parte de su territorio, e instituciones débiles con un fisco frágil, donde el Estado no cumple sus reglas y las reglas castigan al que produce, contrata y se formaliza. Casi todo lo demás cuelga de ahí, y atacar síntomas sin tocar las raíces es gasto sin resultado.
 
-El método para atacarlas es el nodo: en vez de repartir pedazos de Estado por todo el país, el Estado llega completo y al mismo tiempo a un municipio (seguridad, economía, servicios, instituciones y tierra), lo transforma y solo entonces pasa al siguiente. El plan asume gobernar en minoría, con cerca del 30% del Congreso, así que ejecuta su núcleo por decreto y contrato y deja redactado, para cuando haya mayoría, lo que exige ley. Lo ordenan cuatro disciplinas: honestidad fiscal (cada promesa con su fuente), secuencia (primero lo que se puede, se mide, se expande por resultado), contrapesos antes que confianza en cualquier actor, y una carga que en seguridad, impuestos y ajuste nunca recae sobre los más pobres. El horizonte es 2042, cuatro gobiernos, con la honestidad de decir que ninguno lo termina solo.
+El método para atacarlas es el nodo: en vez de repartir pedazos de Estado por todo el país, el Estado llega completo y al mismo tiempo a un municipio (seguridad, economía, servicios, instituciones y tierra), empieza por tres, uno cada tres meses, y solo se expande cuando hay resultados. El plan asume gobernar en minoría, con cerca del 30% del Congreso, así que ejecuta su núcleo por decreto y contrato y deja redactado, para cuando haya mayoría, lo que exige ley. Lo ordenan cuatro disciplinas: honestidad fiscal (cada promesa con su fuente), secuencia (primero lo que se puede, se mide, se expande por resultado), contrapesos antes que confianza en cualquier actor, y una carga que en seguridad, impuestos y ajuste nunca recae sobre los más pobres. El horizonte es 2042, cuatro gobiernos, con la honestidad de decir que ninguno lo termina solo.
 
 ## Fundamentos
 
 ### [Visión 2042](01-vision-2042.md)
 
-No es una promesa de campaña sino una brújula que da coherencia a 16 años de decisiones. Fija metas de generación frente al presente de 2026: PIB por habitante de al menos 17.000 dólares (cerca de 8.600 en 2025), pobreza por debajo del 10%, Gini de 0,42 o menos y control del 98% del territorio. Reconoce que la continuidad estratégica entre gobiernos de distinto signo, como en Corea del Sur, Estonia o Singapur, es la condición para llegar.
+No es una promesa de campaña sino una brújula que da coherencia a 16 años de decisiones. Fija metas de generación: PIB por habitante de al menos 17.000 dólares (cerca de 8.600 en 2025), pobreza por debajo del 10%, Gini de 0,42 o menos y control del 98% del territorio. En defensa pone primero la soberanía: al menos 70% del valor agregado en el país en mantenimiento, munición y armamento ligero, y ningún insumo crítico en manos de un solo proveedor extranjero. Llegar exige continuidad entre gobiernos de distinto signo.
 
 ### [Diagnóstico: dos raíces](03-diagnostico.md)
 
-La primera raíz, el Estado ausente, produce inseguridad, economías ilegales e informalidad (54,5% nacional y 82,4% rural, con unos 28.800 integrantes de grupos armados en 2026). La segunda, instituciones débiles y fisco frágil, se ve en pasivos de las EPS por 40,3 billones, un déficit del Gobierno Nacional Central que pasó de 6,4% del PIB en 2025 a entre 7,2% y 7,8% en 2026, y una calificación crediticia partida. También se ve en las ciudades, donde el Estado sí está y 40,6% de los ocupados son informales: formalizarse cuesta demasiado, el crédito es caro para el pequeño, hay poca competencia y la formación es débil. La baja productividad es el síntoma de esa cadena. Todo el programa se define como atacar estas dos raíces.
+La primera raíz, el Estado ausente, produce inseguridad, economías ilegales e informalidad (54,5% nacional y 82,4% rural, con unos 28.800 integrantes de grupos armados en 2026). La segunda, instituciones débiles y fisco frágil, se ve en pasivos de las EPS por 40,3 billones, un déficit del Gobierno Nacional Central que pasó de 6,4% del PIB en 2025 a entre 7,2% y 7,8% en 2026, y una calificación crediticia partida. También se ve en las ciudades, donde el Estado sí está y 40,6% de los ocupados son informales: formalizarse cuesta demasiado, el crédito es caro para el pequeño, hay poca competencia y la formación es débil. La baja productividad es el síntoma de esa cadena.
 
 ### [El modelo de país: la brújula](02-modelo-de-pais.md)
 
-Tres anclajes derivados de decisiones concretas y no de etiquetas: universalidad en los derechos pero prioridad y secuencia en la inversión, porque los recursos no alcanzan para todo a la vez; un pragmatismo institucional vigilado, donde Estado y mercado actúan donde cada uno rinde, siempre bajo contrapesos; y una postura que corrige y construye sobre lo que sirve en vez de refundar. Estado en el territorio, contrapesos fuertes, honestidad como estrategia.
+Tres anclajes: universalidad en los derechos pero prioridad y secuencia en la inversión, porque los recursos no alcanzan para todo a la vez; un pragmatismo institucional vigilado, donde Estado y mercado actúan donde cada uno rinde, siempre bajo contrapesos; y una postura que corrige y construye sobre lo que sirve en vez de refundar.
 
 ### [La columna vertebral: el nodo](05-columna-vertebral.md)
 
-Las cinco piezas del nodo entran juntas porque separadas fracasan: cada una hace funcionar a las demás. El nodo se gradúa cuando el empleo formal se sostiene y el municipio empieza a caminar solo, y la expansión la dispara el resultado verificable, no el calendario ni el favor político. Tres pruebas lo hacen creíble: solo cuenta el empleo adicional frente a municipios comparables, se mide si la violencia se corrió a los vecinos y el equipo extraordinario se retira 12 meses antes de graduar. Si el modelo falla esa prueba, se cambia el modelo. Cada nodo tiene un gerente que responde por una fase completa y al que se audita por sorteo, promete pocas entregas con fecha, termina las obras paradas antes de abrir otras y forma a la persona local que se quedará con cada cargo clave. La Ola 1 arranca con tres nodos que se escogerán cuando el plan se vaya a ejecutar, con un índice que primero descarta los municipios donde manda un grupo armado y después mide necesidad, potencial productivo y capacidad, más un nodo de aprendizaje en zona dura. Seis capas de irreversibilidad blindan lo construido, con una rampa de salida legítima si fracasa, y un piso universal garantiza derechos en todo el país mientras los nodos maduran. La advertencia honesta: ningún gobierno verá un nodo graduado dentro de su período, porque eso toma entre 6 y 10 años. Lo que se promete a cuatro años es más pequeño: tres nodos con el Estado completo, al menos uno con 200 empleos formales netos, el piso universal en todo el país y la segunda ola lista, sin lanzarla.
+Las cinco piezas del nodo entran juntas porque separadas fracasan: cada una hace funcionar a las demás. El nodo se gradúa cuando el empleo formal se sostiene y el municipio empieza a caminar solo, y la expansión la dispara el resultado verificable, no el calendario ni el favor político. Tres pruebas lo hacen creíble: solo cuenta el empleo adicional frente a municipios comparables, se mide si la violencia se corrió a los vecinos y el equipo extraordinario se retira 12 meses antes de graduar. Si el modelo falla esa prueba, se cambia el modelo. Cada nodo tiene un gerente que responde por una fase completa y al que se audita por sorteo, promete pocas entregas con fecha, termina las obras paradas antes de abrir otras y forma a quien se quedará con cada cargo clave. Frente a él hay un Consejo de Nodo, con juntas comunales y consejos de planeación, que prioriza obras secundarias y puede pausar un contrato hasta recibir respuesta. La Ola 1 son tres nodos escalonados, más uno de aprendizaje en zona dura. Se escogen cuando el plan se vaya a ejecutar, con un índice que descarta primero los municipios donde manda un grupo armado y después mide necesidad, potencial productivo y capacidad. Seis capas blindan lo construido, con una salida legítima si fracasa, y un piso universal llega entretanto a todo el país. Ningún gobierno verá un nodo graduado en su período, porque eso toma entre 6 y 10 años. Lo que se promete a cuatro años es más pequeño: tres nodos con el Estado completo, al menos uno con 200 empleos formales netos, el piso universal en todo el país y la segunda ola lista, sin lanzarla.
 
 ### [Por qué concentrar multiplica](06-rendimiento-compuesto.md)
 
-Concentrar todas las inversiones en el mismo lugar y momento hace que cada una mueva varias metas a la vez: la conectividad habilita empleo digital, salud y trazabilidad; el catastro alimenta titulación, predial y planeación; el título da colateral para el crédito y ayuda a salir de la coca. El mismo acoplamiento es fuerza y fragilidad, porque si una pieza falla arrastra a las demás, así que el modelo describe el premio cuando la ejecución sale bien, no una promesa de que saldrá.
+Concentrar todas las inversiones en el mismo lugar y momento hace que cada una mueva varias metas a la vez: la conectividad habilita empleo digital, salud y trazabilidad; el catastro alimenta titulación, predial y planeación; el título da colateral para el crédito y ayuda a salir de la coca. El mismo acoplamiento es su fragilidad: si una pieza falla, arrastra a las demás.
 
 ## Los quince frentes
 
@@ -46,11 +46,11 @@ Control territorial y desmonte de economías ilegales, con la fuerza como últim
 
 ### [IV. Anticorrupción](frentes/frente-04-anticorrupcion.md)
 
-La corrupción es un sistema que captura instituciones, no delitos sueltos. El instrumento central cruza datos que ya existen (SECOP, PILA, catastro y más) para detectar anomalías por dato y no por denuncia, con alertas que congelan el pago del contrato dudoso sin tocar servicios esenciales. El documento es honesto sobre lo que la herramienta no puede, y suma dos compromisos verificables: publicar el criterio ciego de selección y aplicar la vara más dura primero hacia adentro.
+La corrupción es un sistema que captura instituciones, no delitos sueltos. El instrumento central cruza datos que ya existen (SECOP, PILA, catastro y más) para detectar anomalías por dato y no por denuncia, con alertas que congelan el pago del contrato dudoso sin tocar servicios esenciales. Suma dos compromisos verificables: publicar el criterio ciego de selección y aplicar la vara más dura primero hacia adentro.
 
 ### [V. Sostenibilidad fiscal](frentes/frente-05-fiscal.md)
 
-La meta de déficit se mide contra lo que se reciba: intentar bajarlo 2 puntos del PIB y no pasar de 7%. El ajuste es lento para proteger el empleo, a cambio de que la deuda siga subiendo durante el cuatrienio, hasta entre 78% y 86% del PIB según con cuál se empiece. El techo se puede cumplir si el resto del gasto crece 1,5% al año sobre la inflación. Los 2 puntos son una aspiración: piden que rindan el diésel, la DIAN (de 10 a 15 billones al año, por confirmar con un piloto) y la reforma tributaria, y que lo demás casi no crezca. Si se recibe más de 9%, se compromete la baja y no el techo. También pide una ley que ajuste por cuatro años la regla fiscal, con el margen reservado a inversión y empleo. La reforma tributaria progresiva queda armada para la ventana de urgencia que traerá la caída de la renta fósil.
+La meta de déficit se mide contra lo que se reciba: intentar bajarlo 2 puntos del PIB y no pasar de 7%. El ajuste es lento para proteger el empleo, a cambio de que la deuda siga subiendo durante el cuatrienio, hasta entre 78% y 86% del PIB según con cuál se empiece. El techo se puede cumplir si el resto del gasto crece 1,5% al año sobre la inflación. Los 2 puntos son una aspiración: piden que rindan el diésel, la DIAN (de 10 a 15 billones al año, por confirmar con un piloto) y la reforma tributaria, y que lo demás casi no crezca. El CARF certifica cuánto se recibió, en recesión no se recorta y, si se recibe más de 9%, se compromete la baja y no el techo. Todo eso pide una ley que ajuste la regla fiscal por cuatro años, con el margen reservado a inversión y empleo. La reforma tributaria progresiva queda armada para la ventana de urgencia que traerá la caída de la renta fósil.
 
 ### [VI. Salud](frentes/frente-06-salud.md)
 
@@ -62,7 +62,7 @@ Ninguna medida requiere ley nueva. La apuesta de mayor retorno es enseñar al ni
 
 ### [VIII. Capacidad del Estado](frentes/frente-08-capacidad-estatal.md)
 
-Es la condición de posibilidad de todos los demás frentes. Diagnostica por qué el Estado colombiano diseña bien y ejecuta mal (mímica isomórfica y sobrecarga prematura) y responde construyendo capacidad al hacer, concentrada en pocos nodos que se expanden por resultado. Estudia sin adornos cuatro fracasos previos (entre ellos Consolidación Territorial y PDET) y ata su diseño a corregir esas causas de muerte, con alta dirección por concurso y presupuesto plurianual.
+Es la condición de posibilidad de todos los demás frentes. Diagnostica por qué el Estado colombiano diseña bien y ejecuta mal (mímica isomórfica y sobrecarga prematura) y responde construyendo capacidad al hacer, concentrada en pocos nodos que se expanden por resultado. Estudia cuatro fracasos previos (entre ellos Consolidación Territorial y PDET) y ata su diseño a corregir esas causas, con alta dirección por concurso y presupuesto plurianual. Recoge también una advertencia de Medellín: donde el Estado era más débil, llevar más presencia no mejoró nada. Llegar sin cumplir puede ser peor que no prometer.
 
 ### [IX. Infraestructura](frentes/frente-09-infraestructura.md)
 
@@ -70,7 +70,7 @@ Activar lo que el país ya pagó rinde más que anunciar obra nueva. Prioriza ci
 
 ### [X. Industria avanzada](frentes/frente-10-industria.md)
 
-La capa de valor agregado sobre cadenas que otros frentes activan. Cinco apuestas con ventaja real (naval y fluvial, ingredientes farmacéuticos, antidrones, minerales de transición, bioeconomía), con el Estado como primer cliente y transferencia de tecnología obligatoria. El apoyo vence y se devuelve si no hay empleo formal y productividad medidos por terceros. La defensa es el tercer motor industrial del plan. Es ante todo un asunto de soberanía, poder fabricar, reparar y mantener lo que usa la Fuerza Pública, y después de exportación. No se juzga por los dólares ni por los empleos que deje al comienzo.
+La capa de valor agregado sobre cadenas que otros frentes activan. Cinco apuestas con ventaja real (naval y fluvial, ingredientes farmacéuticos, antidrones, minerales de transición, bioeconomía), con el Estado como primer cliente y transferencia de tecnología obligatoria. El apoyo vence y se devuelve si no hay empleo formal y productividad medidos por terceros. La defensa es el tercer motor industrial del plan. Es primero un asunto de soberanía, poder fabricar, reparar y mantener lo que usa la Fuerza Pública, y después de exportación. No se juzga por los dólares ni los empleos que deje al comienzo. Falta medir de dónde se parte, tarea del Año 1.
 
 ### [XI. Servicios básicos](frentes/frente-11-servicios-basicos.md)
 
@@ -78,11 +78,11 @@ Acceso real, no de papel, a agua, saneamiento y conectividad en los nodos. El di
 
 ### [XII. Ciudades, turismo y productividad urbana](frentes/frente-12-ciudades-turismo.md)
 
-El 80% vive en ciudades y ahí se genera el recaudo que financia todo lo demás. Un módulo de productividad urbana ataca la caída de valor por trabajador recualificando al adulto, difundiendo tecnología a las pymes y quitando el castigo tributario al crecer. Agrega un piloto de crédito para el negocio pequeño, a 25% anual como máximo hasta 30 millones, y leasing, compra entre varios o taller compartido para la máquina más cara. Suma un motor de emprendimiento donde el Estado nunca escoge la empresa, y en turismo elimina fricciones para pasar de 11.000 a entre 17.000 y 20.000 millones de dólares en divisas.
+El 80% vive en ciudades y ahí se genera el recaudo que financia todo lo demás. Un módulo de productividad urbana ataca la caída de valor por trabajador recualificando al adulto, difundiendo tecnología a las pymes y quitando el castigo tributario al crecer. Agrega un piloto de crédito para el negocio pequeño, a 25% anual como máximo hasta 30 millones, y leasing, compra entre varios o taller compartido para la máquina más cara. Suma un motor de emprendimiento donde el Estado nunca escoge la empresa. El turismo se reparte en pocas rutas regionales completas, que abren solo si el municipio pasa el filtro de seguridad, y exige afiliación en PILA a los operadores apoyados. La meta, exigente, es pasar de 11.000 a entre 17.000 y 20.000 millones de dólares.
 
 ### [XIII. Integridad y diseño de mecanismos](frentes/frente-13-integridad-mecanismos.md)
 
-La arquitectura que convierte los valores en práctica verificable. Austeridad republicana (techo salarial, un recorte que libera entre 800 mil millones y 1,5 billones al año) y optimización de cargos sin tocar maestros ni médicos, con un ahorro por calcular. Mide el racismo y el clasismo con índices públicos, con meta de reducir cada brecha al menos 20%. Su corazón son ocho mecanismos anticorrupción que operan por el peor caso y atan la consecuencia al desembolso, no a la condena.
+La arquitectura que convierte los valores en práctica verificable. Austeridad republicana (techo salarial, un recorte que libera entre 800 mil millones y 1,5 billones al año) y optimización de cargos sin tocar maestros ni médicos, con un ahorro por calcular. Mide el racismo y el clasismo con índices públicos y una meta de reducción de al menos 20%. Su corazón son ocho mecanismos anticorrupción que operan por el peor caso y atan la consecuencia al desembolso, no a la condena.
 
 ### [XIV. Servicio Nacional de Vida](frentes/frente-14-servicio-nacional.md)
 
@@ -112,7 +112,7 @@ Son industria estratégica: emplean a pocos, pero sin ellos no hay cosecha. El p
 
 ### [Crecer y repartir](transversal/crecer-y-repartir.md)
 
-La pobreza bajó en 2025 sobre todo por el trabajo, y los impuestos y las transferencias corrigen poco. El plan propone un piso que se pague los doce meses (Colombia Mayor completo y, por etapas, la pobreza extrema), un puente para que formalizarse no cueste la ayuda, un aporte que suba y baje con el ingreso para quien trabaja por su cuenta (piloto por decreto, el resto por ley), y prioridad en el apoyo público para los proyectos que dejen mayor parte de su valor en salarios. La reforma tributaria progresiva queda redactada a la espera de mayoría. El primer año cuesta unos 7 billones.
+La pobreza bajó en 2025 sobre todo por el trabajo, y los impuestos y las transferencias corrigen poco. El plan propone un piso que se pague los doce meses (Colombia Mayor completo y, por etapas, la pobreza extrema), un puente para que formalizarse no cueste la ayuda, un aporte que suba y baje con el ingreso para quien trabaja por su cuenta (piloto por decreto, el resto por ley), y prioridad en el apoyo público para los proyectos que dejen mayor parte de su valor en salarios. La meta propuesta es bajar la pobreza monetaria extrema de 9,6% a 8,5% en cuatro años, o a 5% si pasa la reforma tributaria progresiva, que queda redactada a la espera de mayoría. El primer año cuesta unos 7 billones.
 
 ### [El catastro en el menor tiempo posible](transversal/catastro-acelerado.md)
 
@@ -148,7 +148,7 @@ Una plataforma de trazabilidad sigue cada peso público e interopera por módulo
 
 ### [Medición y blindaje](cierre/medicion-blindaje.md)
 
-Regla anti-Goodhart: métricas registradas en público antes de ejecutar, datos abiertos y evaluación por un tercero que no depende de quien gasta. Las mismas métricas activan la caducidad por fracaso, así que la medición sirve a la rendición de cuentas en los dos sentidos, y cada indicador aclara lo que no mide.
+Regla anti-Goodhart: métricas registradas en público antes de ejecutar, datos abiertos y evaluación por un tercero que no depende de quien gasta. Las mismas métricas activan la caducidad por fracaso, y cada indicador aclara lo que no mide.
 
 ### [Secuencia](cierre/secuencia-gobierno.md) e [hitos](cierre/hitos-credibilidad.md)
 
@@ -156,11 +156,11 @@ Los años se cuentan desde la posesión del gobierno que adopte el plan, y la tr
 
 ### [Riesgos y límites honestos](cierre/riesgos-limites.md)
 
-Una tabla enumera los riesgos reales con su probabilidad, señal temprana, umbral de pausa y la mitigación ya incorporada, desde que la Ola 1 no genere empleo hasta que las plantas de agua no operen. El cierre dice lo que ningún gobierno honesto puede prometer (Colombia sin coca con demanda global, cero muertos, resultados culturales en un período); lo serio es voltear la curva.
+Una tabla enumera los riesgos con su probabilidad, señal temprana, umbral de pausa y mitigación. El cierre dice lo que ningún gobierno honesto puede prometer (Colombia sin coca con demanda global, cero muertos, resultados culturales en un período); lo serio es voltear la curva.
 
 ### [El patriotismo como resultado](cierre/patriotismo.md)
 
-El sentido patrio no se decreta, es el efecto de un Estado que cumple. Un patriotismo abierto, que tolera la autocrítica y no necesita enemigos, cultivado con instituciones dignas de orgullo y una historia nacional que incluya a la periferia, los afros, los indígenas y los campesinos.
+El sentido patrio no se decreta, es el efecto de un Estado que cumple. Un patriotismo abierto a la autocrítica, sin necesidad de enemigos, con una historia nacional que incluya a la periferia, los afros, los indígenas y los campesinos.
 
 ---
 
