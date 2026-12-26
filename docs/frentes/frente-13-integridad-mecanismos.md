@@ -17,13 +17,13 @@ Este frente se ocupa de la arquitectura institucional que convierte los valores 
 
 ## 13.2 Optimización del Estado: liberar recursos para empleo real
 
-No es ideológica, es técnica. No "menos Estado" en los servicios que la gente necesita, sino eliminar la capa de burocracia que consume sin producir. Entre el 15% y el 20% de los cargos directivos y asesores no tienen productos verificables; eliminarlos libera $3-5 billones/año sin tocar un maestro, médico, policía ni técnico de campo.
+No es ideológica, es técnica. No "menos Estado" en los servicios que la gente necesita, sino eliminar la capa de burocracia que consume sin producir. Entre el 15% y el 20% de los cargos directivos y asesores no tienen productos verificables; eliminarlos libera recursos, en un monto por calcular, sin tocar un maestro, médico, policía ni técnico de campo.
 
 | Reforma | Qué elimina | Qué libera | Vía / Plazo |
 |---|---|---|---|
 | Presupuesto basado en resultados | El incrementalismo histórico que financia entidades "porque siempre existieron" | Cada peso justificado por un resultado verificable | Ley + reglamento. Año 1 (piloto 10 entidades), Año 3 (universal) |
 | Consolidación de entidades de desarrollo rural | 14 entidades con funciones solapadas (MADR, ANT, UPRA, ADR, Finagro, Banco Agrario, SENA agro, AGROSAVIA, IGAC, DNP rural, etc.) | Arquitectura de 3 capas: política (MinAgricultura), ejecución (ADR como operador único), crédito (Finagro + Banco Agrario). Una ventanilla real para el campesino | Ley. Años 1-2 |
-| Eliminación de cargos sin función verificable | Asesores y coordinadores sin productos ni indicadores; se identifican cruzando el organigrama contra el plan de acción | $3-5 billones/año redirigidos a técnicos del Frente VIII, operadores de agua del XI, catastro del II | Decreto + acto administrativo. Año 1 (diagnóstico), Año 2 (eliminación) |
+| Eliminación de cargos sin función verificable | Asesores y coordinadores sin productos ni indicadores; se identifican cruzando el organigrama contra el plan de acción | Por calcular con el diagnóstico (los $3-5 billones anteriores no tenían sustento, y la Ley 2646 ya ordena un recorte de personal); lo que resulte va a técnicos del Frente VIII, operadores de agua del XI, catastro del II | Decreto + acto administrativo. Año 1 (diagnóstico), Año 2 (eliminación) |
 | Digitalización como reductor de trámites | La capa que recibe, verifica y transmite papeles (modelo Estonia "una sola vez") | Funcionarios reasignados a funciones de mayor valor; los que no, retiro digno con plazo | Decreto. Años 1-3 |
 
 > El dinero que libera esta reforma no desaparece, se redirige. **Importante (ajuste fiscal):** este ahorro se trata como *margen al alza* del escenario base, no como la fuente que financia compromisos duros (ver Cuadro Fiscal). Los ahorros de eficiencia son históricamente difíciles de capturar a la escala proyectada; no se construye sobre ellos ningún gasto que no pueda sostenerse sin ellos.

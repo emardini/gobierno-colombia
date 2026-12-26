@@ -103,14 +103,14 @@ En pensiones, el Ministerio de Hacienda afirmó en 2021 que 74% de los subsidios
 
 El empleo directo y la redistribución gastan contra el mismo espacio fiscal. Lo propio de esta sección suma $7,1 billones en un año inicial: $5,7 para completar los doce giros de Colombia Mayor, si el faltante se confirma, $1,0 para la primera etapa contra la pobreza extrema y $0,4 para el puente a la formalidad. La canasta de [Industrias que emplean](industrias-que-emplean.md) agrega $5 billones. Con la tierra y el catastro, el total se acerca a $14 billones, y la suma completa está en el [Cuadro fiscal](cuadro-fiscal.md).
 
-El escenario base deja entre $20 y $30 billones si todo rinde, y la mitad si solo rinde una de sus dos palancas. De ahí también salen los nodos, el Servicio Nacional de Vida ($0,3 a $0,6 billones el primer año) y el ajuste para llegar al déficit de 5%. Por eso la canasta de empleo arranca con $5 billones y no con los $10 de su versión completa, que llevaría el total a unos $19 y pondría en riesgo los giros si el espacio resulta ser el más bajo. Aun así, en ese extremo queda poco margen para el ajuste. El orden, dentro de esta cuenta, es (el de todo el plan está en el [Cuadro fiscal](cuadro-fiscal.md)):
+Ninguna fuente nueva está asegurada hoy. La reducción gradual del diésel pagaría hacia el Año 4 cerca de $6 de los $7,1 billones de esta sección, y mientras tanto la diferencia se cubre con deuda en pesos que baja cada año. La canasta de empleo se financia aparte, con deuda dentro del margen para inversión y empleo. Por eso arranca con $5 billones y no con los $10 de su versión completa. El orden, dentro de esta cuenta, es (el de todo el plan está en el [Cuadro fiscal](cuadro-fiscal.md)):
 
 1. Los doce giros del adulto mayor. Interrumpirlos golpea a quien no puede trabajar.
 2. La primera etapa contra la pobreza extrema, empezando por los niños.
 3. El puente a la formalidad, por barato y porque se evalúa rápido.
 4. La canasta de empleo, con $5 billones el primer año. Sube hacia $10 a medida que se compruebe el espacio y que las obras contratadas se ejecuten.
 
-La primera fuente posible es el subsidio al diésel, cuyo ajuste no pasó en el Congreso en diciembre de 2026. Es un gasto que en 2026 cuesta unos $13,1 billones, más que un año entero de Colombia Mayor. Ya está contado dentro de la eficiencia del gasto del cuadro fiscal, así que no es plata adicional: es la decisión de a quién se le da. Desmontarlo encarece el transporte de alimentos y enfrenta a los camioneros, de modo que va por pasos anunciados y con el piso ya pagado.
+La primera fuente posible es el subsidio al diésel, cuyo ajuste no pasó en el Congreso en diciembre de 2026. Es un gasto que en 2026 cuesta unos $13,1 billones, más que un año entero de Colombia Mayor. El autor decidió reducirlo poco a poco. La propuesta es de $100 por galón al mes, después de seis meses dedicados al apoyo para el transportador pequeño y el transporte público. La cuenta, su efecto en los precios y el freno están en el [Cuadro fiscal](cuadro-fiscal.md). No es plata adicional: es la decisión de a quién se le da.
 
 ## Qué se puede hacer y por qué vía
 
@@ -130,6 +130,15 @@ La primera fuente posible es el subsidio al diésel, cuyo ajuste no pasó en el 
 ## Cómo se sabrá si funciona
 
 Cuatro números, publicados cada año. El primero, si el ingreso del 40% más pobre crece más rápido que el promedio. El segundo, cuántos hogares pasan de recibir ayuda a cotizar y siguen cotizando a los doce meses. El tercero es la porción laboral de los proyectos apoyados, comparada con la de su sector. El cuarto es la métrica que el [Frente V](../frentes/frente-05-fiscal.md) ya adoptó: cuánto baja el Gini por impuestos y transferencias. Se mide de nuevo en el Año 1, porque el dato de 2021 está inflado por la pandemia, y la meta es sumar un punto (0,01) al Año 4. Cerrar la pobreza extrema aportaría más o menos eso, según una cuenta propia que supone un ingreso medio de $1,2 millones por persona al mes y debe validarse con microdatos.
+
+**Dos pobrezas extremas, dos maneras de bajarlas.** El plan tenía línea de base para la monetaria y una meta a 2042, sin meta para el cuatrienio. Para la multidimensional no tenía meta. Estas se proponen y están por decidir:
+
+| | Línea de base 2025 | Meta propuesta al Año 4 | Qué la mueve |
+|---|---|---|---|
+| Pobreza monetaria extrema | [9,6%](https://www.dane.gov.co/files/operaciones/PM/bol-PM-2025.pdf), 4,97 millones de personas | 8,5% con la primera etapa; 5% o menos si la reforma tributaria paga la cobertura completa | Giros bien dirigidos y empleo |
+| Pobreza multidimensional | [9,9% en el país; 22,4% en centros poblados y zona rural](https://www.dane.gov.co/files/operaciones/PM/cp-PMultidimensional-2025.pdf) | 8% en el país y 17% en la zona rural | Agua, saneamiento, vivienda, escuela, salud y trabajo formal |
+
+La primera cifra sale de una cuenta: $1 billón cubriría a unas 640.000 personas, 1,2 puntos. Las otras son metas de gestión y no una proyección. El DANE no publica una medida de pobreza multidimensional extrema en su comunicado, así que se usa la general y se siguen aparte tres carencias rurales que muestran dónde está lo más grave: 30,7% de los hogares sin fuente de agua mejorada, 18,7% sin eliminación adecuada de excretas y 25,1% con rezago escolar. En los nodos, la pobreza multidimensional debe bajar más que en municipios comparables. Una familia puede recibir un giro y seguir sin agua, y por eso las dos se publican juntas y ninguna compensa a la otra.
 
 ## La honestidad de siempre
 

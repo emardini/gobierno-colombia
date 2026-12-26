@@ -285,3 +285,11 @@ Llegaron cuatro críticas y casi todas apuntaban al hueco fiscal. Parte de ese r
 La crítica que más dolió fue la de ingenuidad política, y el autor la aceptó. El camino es estrecho. La respuesta fue escoger tres batallas para el primer año, poner en el calendario unas elecciones regionales que el plan no mencionaba y decir en público qué se negocia. El autor fue más lejos: quiere que otros adopten el plan, algo mucho más grande que una persona.
 
 De ahí salieron dos renuncias. El Servicio Nacional de Vida será voluntario, aunque mezcle menos. Y el modelo de nodos, que era intocable, se cambia si falla la prueba que el mismo plan le pone.
+
+## v1.69: Ponerle nombre a la plata
+
+La auditoría de viabilidad preguntó de dónde salía la plata segura, y la respuesta fue que no había. Lo que el cuadro llamaba eficiencia era el diésel, que el Congreso no dejó tocar, y una nómina que otra ley ya recorta. El autor decidió reducir el diésel poco a poco. Con esa decisión se pudo rehacer la cuenta: cada compromiso tiene ahora una fuente con nombre, y mientras el diésel entra, el piso social se sostiene con una deuda que baja cada año.
+
+También decidió que los nodos son tres y no uno, porque son la manera de construir capacidad para ejecutar. Al sumarles la inversión que les faltaba resultaron más caros de lo escrito y todavía pequeños frente al resto. Lo que sí pesa es la salud, que no estaba en el cuadro.
+
+Quedó escrita una verdad difícil. El autor pone el empleo por encima de la regla fiscal, y ese camino es legítimo si se pide por ley. La meta de 5% exigía que saliera todo bien a la vez y que el resto del gasto casi no creciera. Ante esa cuenta, el autor la subió a 6%. El plan dice también lo que eso cuesta: más deuda, más intereses y un ajuste que queda para el gobierno siguiente.

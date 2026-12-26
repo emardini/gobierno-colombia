@@ -50,7 +50,7 @@ La corrupción es un sistema que captura instituciones, no delitos sueltos. El i
 
 ### [V. Sostenibilidad fiscal](frentes/frente-05-fiscal.md)
 
-Déficit del 5% del PIB o menos en el año 4, un ajuste más lento para proteger el empleo, a cambio de que la deuda no se estabilice dentro del cuatrienio. Se apoya en un escenario base que no requiere Congreso: menos evasión (una unidad de la DIAN pagada por desempeño aportaría de 10 a 15 billones al año, por confirmar con un piloto) y menos gasto ineficiente. La reforma tributaria progresiva queda armada para la ventana de urgencia que traerá la caída de la renta fósil, no como acelerador opcional.
+Déficit del 6% del PIB o menos en el año 4, un ajuste más lento para proteger el empleo, a cambio de que la deuda siga subiendo durante el cuatrienio, hasta cerca de 79% del PIB. Esa meta es exigente: si rinden el diésel, la DIAN (de 10 a 15 billones al año, por confirmar con un piloto) y la reforma tributaria, el resto del gasto puede crecer apenas 1,5% al año sobre la inflación; si solo entra el diésel, casi nada. También pide una ley que ajuste por cuatro años la regla fiscal, con el margen reservado a inversión y empleo. La reforma tributaria progresiva queda armada para la ventana de urgencia que traerá la caída de la renta fósil.
 
 ### [VI. Salud](frentes/frente-06-salud.md)
 
@@ -82,7 +82,7 @@ El 80% vive en ciudades y ahí se genera el recaudo que financia todo lo demás.
 
 ### [XIII. Integridad y diseño de mecanismos](frentes/frente-13-integridad-mecanismos.md)
 
-La arquitectura que convierte los valores en práctica verificable. Austeridad republicana (techo salarial, un recorte que libera entre 800 mil millones y 1,5 billones al año) y optimización que libera de 3 a 5 billones anuales sin tocar maestros ni médicos. Mide el racismo y el clasismo con índices públicos, con meta de reducir cada brecha al menos 20%. Su corazón son ocho mecanismos anticorrupción que operan por el peor caso y atan la consecuencia al desembolso, no a la condena.
+La arquitectura que convierte los valores en práctica verificable. Austeridad republicana (techo salarial, un recorte que libera entre 800 mil millones y 1,5 billones al año) y optimización de cargos sin tocar maestros ni médicos, con un ahorro por calcular. Mide el racismo y el clasismo con índices públicos, con meta de reducir cada brecha al menos 20%. Su corazón son ocho mecanismos anticorrupción que operan por el peor caso y atan la consecuencia al desembolso, no a la condena.
 
 ### [XIV. Servicio Nacional de Vida](frentes/frente-14-servicio-nacional.md)
 
@@ -96,7 +96,7 @@ El bosque cae donde el Estado está ausente, así que titular tierra y llevar ec
 
 ### [Cuadro fiscal de dos escenarios](transversal/cuadro-fiscal.md)
 
-El núcleo cabe en el escenario base, sin depender de la reforma tributaria, que sumaría como máximo 8 a 11 billones y solo acelera. Ese escenario deja de 20 a 30 billones al año si todo rinde, y de 10 a 15 si solo rinde una de sus dos palancas, el recaudo o la eficiencia. Ninguna está asegurada hoy: el ajuste del diésel no pasó en el Congreso y el recorte de nómina ya lo usa la Ley 2646. El ahorro de intereses ya no se cuenta. La brecha hasta la meta de déficit creció: hoy va de 44 a 56 billones para bajar a 5%, y el escenario base no la cierra solo. El costeo del nodo Montería-Tierralta da para los tres nodos de Ola 1 una fracción mínima del espacio fiscal (0,1 a 0,5%), pero no incluye el empleo garantizado, el agua, la salud, los colegios ni la justicia. Un nodo no se paga solo mientras opera: los ingresos que se pueden estimar cubren entre 10% y 65% de su costo anual, y se justifica por lo que cambia, no por lo que devuelve. Las propuestas nuevas de empleo, transferencias, tierra y catastro suman cerca de 14 billones en un año inicial. Si falta plata, el orden es: adulto mayor, pobreza extrema, formalización y empleo, primer nodo, catastro y, de último, tierras e industrias nuevas. La regla que cierra todo: no financiar compromisos duros con fuentes blandas.
+Hoy no hay plata nueva asegurada. El Congreso sacó de la ley el ajuste del diésel, el recorte de nómina ya lo usa la Ley 2646 y el recaudo adicional de la DIAN está por probar. El plan reduce el subsidio al diésel poco a poco, 100 pesos por galón al mes, con apoyo previo al transportador pequeño y al transporte público. Eso daría cerca de 0,3 billones netos el primer año y 6 en el cuarto, y no se cuenta hasta que entre. Con esa plata se paga el piso social; mientras llega, la diferencia se cubre con deuda en pesos que baja cada año. Los tres nodos completos costarían entre 0,1 y 0,4 billones al año, sin la operación de hospitales, colegios y justicia, y no se pagan solos mientras operan: se justifican por lo que cambian. Las propuestas suman cerca de 15 billones en un año inicial. La salud necesita además entre 10 y 14 al año que hoy no tienen fuente. Si falta plata, el orden es: adulto mayor, pobreza extrema, formalización y empleo, los tres nodos, catastro y, de último, tierras e industrias nuevas. Poner el empleo primero cuesta más deuda e intereses, y por eso el cuadro trae señales publicadas que obligan a frenar.
 
 ### [Empleo primero: financiar el desarrollo](transversal/financiacion-del-desarrollo.md)
 

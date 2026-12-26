@@ -2,7 +2,9 @@
 
 # Cuadro Fiscal de Dos Escenarios
 
-Responde a la crítica de que el financiamiento descansaba en leyes que el propio programa duda conseguir y en ahorros burocráticos que rara vez se materializan a la escala proyectada. La solución es construir dos escenarios y demostrar que el **núcleo del programa cabe en el escenario base**.
+Responde a la crítica de que el financiamiento descansaba en leyes que el propio programa duda conseguir y en ahorros burocráticos que rara vez se materializan a la escala proyectada. La solución es construir dos escenarios, ponerle a cada compromiso una fuente con nombre y decir qué queda sin pagar cuando esa fuente falla.
+
+Lo esencial cabe en cuatro frases. Hoy no hay plata nueva asegurada. El subsidio al diésel, reducido poco a poco, puede pagar hacia el Año 4 casi todo el piso social, y mientras tanto hay que cubrir la diferencia con deuda en pesos, cada año menor. Los tres nodos cuestan más de lo que decía este cuadro, pero son una parte pequeña de la cuenta. Y la meta de déficit, que el autor subió de 5% a 6% del PIB para cuidar el empleo, sigue siendo exigente: pide que el resto del gasto crezca menos que la economía durante cuatro años.
 
 ## Punto de partida
 
@@ -12,19 +14,38 @@ Responde a la crítica de que el financiamiento descansaba en leyes que el propi
 
 ## Escenario base: sin reforma tributaria
 
-Vive solo de lo que el Ejecutivo controla más directamente. Demuestra que el núcleo (los 3 nodos, la maquinaria de ejecución, el piso universal) es viable aun si el Congreso no aprueba la tributaria.
+Cuenta solo lo que el Ejecutivo puede mover sin crear impuestos. Una medida entra cuando tiene norma, responsable y cifra comprobada. Antes de eso vale cero.
 
-| Palanca | Mecanismo | Estimación anual | Control |
+| Palanca | Qué se cuenta hoy | Qué puede dar | Cuándo entra |
 |---|---|---|---|
-| Reducción de evasión | Cruce DIAN-PILA-catastro; cobro corto; DIAN técnica | +$10-15 billones, **por confirmar** con el piloto del [Frente V](../frentes/frente-05-fiscal.md) | Ejecutivo + administración tributaria |
-| Eficiencia del gasto | Subsidios regresivos (FEPC), nóminas, lo recuperado por anticorrupción | −$10-15 billones, **por confirmar** medida por medida | Ejecutivo, con alto costo político |
-| **Espacio fiscal del escenario base** | | **$20-30 billones/año si todo rinde; $10-15 si solo rinde una de las dos palancas; nada está asegurado hoy** | |
+| Diésel, de forma gradual | $0 | Cerca de $0,3 billones el Año 1 y $6 el Año 4, ya descontado el apoyo a los transportadores | Cada trimestre, por el ahorro que el fondo de combustibles certifique |
+| Menos evasión | $0 | $10 a $15 billones al año, **por confirmar** con el piloto del [Frente V](../frentes/frente-05-fiscal.md) | Cuando el piloto muestre recaudo adicional |
+| Nómina directiva | $0 | Nada que se pueda sumar | La recorta ya la Ley 2646 |
+| Lo recuperado por anticorrupción | $0 | Sin estimación | Cuando la plata esté en caja |
 
-**Tres correcciones a la versión anterior, que hablaba de $25-38 billones.** El ahorro de intereses ($5-8 billones) sale de la suma: depende de que primero baje el déficit, y contarlo para bajar el déficit era un razonamiento circular. Si llega, es alivio. El recaudo adicional de la DIAN deja de tratarse como seguro. La entidad sumó más de 10.000 empleados, hasta pasar de 21.900, y el recaudo siguió cerca de 14,5% del PIB ([El Colombiano, mayo de 2026](https://www.elcolombiano.com/negocios/dian-sumo-10000-empleos-y-no-mejoro-recaudo-KL36974619)). Más gente, por sí sola, no trajo más recaudo. Hasta que el piloto muestre plata nueva, ningún gasto permanente se apoya en ella.
+**La cifra anterior se retira.** Este cuadro hablaba de $20 a $30 billones al año si todo rendía. La mitad eran ahorros de eficiencia que dependían sobre todo del diésel y de la nómina. El Congreso [sacó de la Ley de Rescate](https://www.elheraldo.co/politica/2026/12/21/ley-de-rescate-economico-que-quedo-que-cambio-y-que-se-cayo-tras-la-conciliacion-en-el-congreso/) los artículos que acercaban el diésel al precio internacional. Y el ahorro de $3 a $5 billones en cargos directivos era demasiado grande: toda la rama ejecutiva central y sus establecimientos públicos cuestan [$15,7 billones al año](https://www.eltiempo.com/economia/sectores/aumento-la-nomina-publica-en-el-presupuesto-general-de-la-nacion-para-3581894), con 107.927 cargos. La ley nueva ordena bajar 20% el gasto de personal en 2028, con excepciones, así que ese recorte ya está en las proyecciones.
 
-La eficiencia del gasto tampoco es caja segura. Su pieza más grande es el diésel, y en diciembre de 2026 el presidente pidió [sacar ese ajuste](https://cambiocolombia.com/economia/articulo/2026/12/subsidio-diesel-deficit-fepc-ley-de-rescate) de la Ley de Rescate y [las plenarias lo quitaron](https://www.semana.com/economia/macroeconomia/articulo/ley-de-rescate-fiscal-que-cambio-en-el-congreso-y-cuales-son-los-puntos-que-deberan-definirse-en-la-conciliacion/202600/); falta confirmar el texto final. La nómina ya la recorta esa misma ley, así que ese ahorro no se puede contar otra vez. Cada medida entra a la cuenta cuando tenga norma, responsable y cifra comprobada. Los giros al adulto mayor y la formalización necesitan una fuente con nombre propio antes de anunciarse.
+**La DIAN sigue por confirmar.** Sumó más de 10.000 empleados, hasta pasar de 21.900, y el recaudo siguió cerca de 14,5% del PIB ([El Colombiano, mayo de 2026](https://www.elcolombiano.com/negocios/dian-sumo-10000-empleos-y-no-mejoro-recaudo-KL36974619)). Más gente, por sí sola, no trajo más recaudo. El ahorro de intereses tampoco se suma, porque depende de que primero baje el déficit.
 
-Con este espacio se financian: los 3 nodos de Ola 1, los Equipos Territoriales, el piso universal, el estándar mínimo de calidad y el costo neto del Servicio Nacional de Vida, que es voluntario. **Ningún compromiso duro del núcleo se construye sobre el dividendo ético ni sobre la reforma tributaria.**
+## El diésel, poco a poco
+
+El autor decidió reducir este subsidio de forma gradual. En 2026 el diésel le cuesta al fondo de combustibles (FEPC) [$14,7 billones](https://www.elcolombiano.com/negocios/deficit-fepc-subsidio-diesel-colombia-2026-HK44821701), que bajan a $13,1 con lo que aporta la gasolina. El galón está cerca de $11.300 y la distancia con el precio internacional va de $5.600 a $6.500, según la fecha. Reparte mal: según el Ministerio de Hacienda, el 10% de mayores ingresos recibe [27,3% del beneficio del fondo y el 10% más pobre, 2,8%](https://www.cerlatam.com/wp-content/uploads/2025/07/Proyecto-de-decreto-mecanismo-vehiculos-diesel-VFOAJ-y-Memoria-y-Documento-Tecnico-2.pdf).
+
+El Gobierno propuso cerrar la brecha en 18 meses y tuvo que retirarlo. La propuesta de este plan es más lenta: $100 por galón cada mes, empezando seis meses después de la posesión. El precio subiría $600 el primer año y $1.200 en cada uno de los siguientes.
+
+| | Año 1 | Año 2 | Año 3 | Año 4 |
+|---|---|---|---|---|
+| Alza acumulada al cierre, por galón | $600 | $1.800 | $3.000 | $4.200 |
+| Ahorro bruto, billones | 0,3 | 2,5 | 4,9 | 7,3 |
+| Ahorro neto, tras reservar 20% para los transportadores | 0,3 | 2,0 | 3,9 | 5,8 |
+
+*Cálculo propio con 2.000 millones de galones al año. El consumo se dedujo del costo del subsidio y puede estar entre 1.800 y 2.300 millones, lo que mueve el Año 4 bruto entre $6,6 y $8,4 billones.*
+
+**Primero el apoyo, después el alza.** La carga y los buses consumen, cada uno, [cerca de 47% del diésel](https://www.portafolio.co/economia/subsidio-o-costo-de-oportunidad-el-precio-del-diesel-choca-en-la-ley-de-rescate-con-los-costos-de-los-fletes-507891), y para un camión el combustible es 40% del costo. En 2024 un alza de una sola vez terminó en paro y en [un acuerdo por $800](https://www.larepublica.co/economia/paro-camionero-se-levanta-tras-acordar-incremento-de-800-en-el-galon-del-diesel-3946530). Por eso los seis primeros meses sirven para tres cosas: cobrar precio pleno a los vehículos particulares, diplomáticos y oficiales, actualizar los fletes mínimos con cada alza, y abrir el apoyo al dueño de uno o dos camiones y al transporte público. La reserva de 20% es una propuesta por confirmar con el autor y con los gremios.
+
+**Lo que le cuesta a la gente.** Cada $1.000 de alza sumaría a la inflación [entre 0,22 y 0,30 puntos](https://www.elcolombiano.com/negocios/diesel-subida-precio-alimentos-canasta-familiar-colombia-transporte-GN44583162) según el Banco de la República y Hacienda, o [entre 0,35 y 0,55](https://es-us.noticias.yahoo.com/transportadores-advierten-alza-di%C3%A9sel-elevar%C3%ADa-013000200.html) según otra estimación que citan los gremios. A este ritmo son entre 0,3 y 0,7 puntos al año. Ir a $150 mensuales ahorraría la mitad más, con una inflación también mayor. Si la inflación total pasa de 9% durante tres meses, el alza se detiene. Ese era el freno del proyecto de ley, y tiene sentido conservarlo.
+
+**Tres cosas pueden dañar esta cuenta.** El costo del subsidio depende del petróleo y del dólar: para 2027 va de $9,9 billones en el escenario central a $21,8 en el adverso. El Estado suele pagar el faltante tiempo después de causado, así que el alivio en caja llega con rezago. Y hay una mesa abierta entre el Gobierno y los transportadores. Si el subsidio se desmonta antes de 2030, el siguiente gobierno encontrará ese ahorro ya gastado, y el piso social necesitará otra fuente.
 
 ## Escenario ampliado: si la reforma tributaria pasa
 
@@ -34,9 +55,9 @@ Con este espacio se financian: los 3 nodos de Ola 1, los Equipos Territoriales, 
 
 **De dónde sale la cifra.** Este cuadro esperaba entre $15 y $20 billones, sin mostrar de dónde salían. La nueva estimación suma entre una cuarta y una tercera parte de los beneficios de renta de las personas naturales, que costaron $28,3 billones en 2024, y los $1,3 billones que recaudaba el impuesto al patrimonio. Es un techo: la Ley 2646 ya bajó algunos topes y los contribuyentes se acomodan. Para una tarifa mayor a los dividendos no se encontró estimación.
 
-El escenario ampliado **acelera las olas**: no habilita el núcleo, lo expande.
+El escenario ampliado hace dos cosas que el base no puede. Paga la cobertura completa contra la pobreza extrema y acerca el déficit a su meta. Los nodos y los giros al adulto mayor pueden arrancar sin él, apoyados en deuda decreciente.
 
-Una precisión que evita malentender ese "acelera, no habilita": el escenario ampliado es opcional para el núcleo, pero no para la desigualdad. Es la reconstrucción del contrato fiscal (progresividad, cierre de exenciones al capital, tributación directa) que la restricción del Congreso hoy impide y que la caída de la renta fósil vuelve, con el tiempo, obligatoria y no opcional (ver [Frente V](../frentes/frente-05-fiscal.md) y [Frente XV](../frentes/frente-15-medio-ambiente.md)). Se deja el instrumento listo desde ya para moverlo cuando concurran la mayoría y la urgencia.
+La reforma tampoco es opcional frente a la desigualdad. Es la reconstrucción del contrato fiscal (progresividad, cierre de exenciones al capital, tributación directa) que la restricción del Congreso hoy impide y que la caída de la renta fósil vuelve, con el tiempo, obligatoria y no opcional (ver [Frente V](../frentes/frente-05-fiscal.md) y [Frente XV](../frentes/frente-15-medio-ambiente.md)). Se deja el instrumento listo desde ya para moverlo cuando concurran la mayoría y la urgencia.
 
 ## Costeo de un nodo: Montería + Tierralta/Valencia como caso base
 
@@ -60,7 +81,24 @@ Hasta aquí el cuadro fiscal solo tenía ingresos y espacio; le faltaba la contr
 | Brigada del Servicio Nacional de Vida (catastro y agua) | Costo ya contabilizado en el Frente XIV, no se duplica aquí | El Servicio aporta mano de obra, no gasto adicional del nodo |
 | **Subtotal Fase 1** | **~$6.000-11.000M/año** | |
 
-**Costo total anualizado del nodo.** El primer año cuesta entre $19.000M y $31.000M, con el catastro incluido. Después, mientras el nodo opera, entre $11.000M y $16.000M al año: los $6.000-11.000M de la Fase 1 más los $5.200M del equipo territorial, que sigue ahí hasta la graduación. La versión anterior dejaba ese equipo por fuera de los años siguientes y el costo parecía menor. Para los tres nodos de Ola 1, con escala comparable, son $60.000-90.000M el primer año y $34.000-49.000M en los demás. Sigue siendo del orden de 0,1 a 0,5% del espacio del escenario base ($20-30 billones al año). **El problema fiscal del programa no está en el costo de los nodos, está en que el escenario base no alcanza a cerrar, además, la senda de déficit que el plan se fija** (ver la reconciliación más abajo).
+**Costo total anualizado del nodo.** El primer año cuesta entre $19.000M y $31.000M, con el catastro incluido. Después, mientras el nodo opera, entre $11.000M y $16.000M al año: los $6.000-11.000M de la Fase 1 más los $5.200M del equipo territorial, que sigue ahí hasta la graduación. La versión anterior dejaba ese equipo por fuera de los años siguientes y el costo parecía menor. Para los tres nodos de Ola 1, con escala comparable, son $60.000-90.000M el primer año y $34.000-49.000M en los demás. Esa cuenta cubre el equipo, el catastro, el crédito y un tramo de vía. No es un nodo completo.
+
+**Los tres nodos, con la inversión que les falta.** El autor decidió que sean tres. Un nodo completo lleva además agua, energía, riego, puestos de salud, colegios y justicia. Mientras no haya diseños, lo mejor que se puede hacer es mirar cuánto se invirtió en municipios parecidos.
+
+| Referencia | Inversión por municipio | Tres nodos, por año |
+|---|---|---|
+| Plan de Consolidación de La Macarena: [hasta US$107 millones en seis municipios](https://ageconsearch.umn.edu/record/107426/files/cede%202011-13%20ingles%20web%20_2_.pdf), 89% en infraestructura | Cerca de $62.000M a la tasa de cambio de hoy, sin ajustar por inflación | Cerca de $62.000M |
+| Inversión PDET en el Sur de Córdoba, donde están Tierralta y Valencia: [$987.000M de 2016 en cinco municipios](https://www.renovacionterritorio.gov.co/sites/default/files/2026-02/6_MegaFicha_SurdeCordoba.pdf), a junio de 2025 | Cerca de $345.000M de hoy | Cerca de $345.000M |
+| Más el equipo, el crédito y la vía que ya estaban costeados | | $34.000-49.000M |
+| **Total de los tres nodos** | | **$0,1 a $0,4 billones al año** |
+
+*Cálculo propio. Supone ocho municipios en total, sin contar las capitales, y reparte la inversión en ocho años. El plan solo nombra los del primer nodo, así que el número está por definir.*
+
+El presupuesto debe reservar el extremo alto, $0,4 billones al año, porque es el que viene de la misma zona. Tres nodos siguen siendo una parte pequeña del programa. Faltan por sumar la operación de los hospitales y colegios, los jueces y los policías adicionales. No se encontró con qué estimarlos y no se deben dar por incluidos.
+
+Parte de esa inversión ya tiene dueño y fuente. El OCAD Paz, que reparte regalías para los municipios PDET, [aprobó $1,76 billones en una sola convocatoria](https://www.dnp.gov.co/Prensa_/Noticias/Paginas/historica-aprobacion-ocad-paz-1-76-billones-proyectos-municipios-pdet-la-mayor-asignacion-registrada-en-convocatorias.aspx) en octubre de 2025. El equipo del nodo debe llegar con proyectos listos para competir por esa plata, sin contarla antes de ganarla. Hay también una advertencia: el Sur de Córdoba ya recibió esa inversión, y la pobreza multidimensional de la subregión era de 29,8% en 2022. La plata sola no alcanza. Lo que el nodo tiene que aportar es que las obras lleguen juntas, funcionen y se mantengan.
+
+**Cómo arrancan.** Uno cada tres meses, con los tres en marcha dentro del primer año. Los convenios con las tres alcaldías quedan firmados antes de finales de junio de 2031, cuando la ley de garantías cierra la puerta por cuatro meses.
 
 Dos gastos van por otra cuenta. El catastro de esta tabla, a los $65.000 por hectárea que usa la [sección de catastro](catastro-acelerado.md), alcanza para entre 120.000 y 230.000 hectáreas: es el núcleo productivo, y el resto de los tres municipios se paga con el programa nacional. Los 25.000 puestos de empleo garantizado que irían a los nodos cuestan $1,2 billones al año, mucho más que los nodos mismos, y están sumados en la canasta de empleo.
 
@@ -96,51 +134,113 @@ El nodo se justifica por lo que cambia en la vida de la gente y por lo poco que 
 
 **El límite de este costeo, sin rodeos.** Estas cifras son un modelo de orden de magnitud, no un presupuesto ejecutado ni una partida aprobada. Los rubros de vía y catastro se apoyan en comparaciones externas (costos típicos de proyectos similares en Colombia) y no en un estudio de ingeniería del nodo específico, que solo existiría tras la Fase 0. Tampoco incluyen los servicios que completan el nodo (agua, salud, colegios, justicia), que se pagan con otros presupuestos y no están sumados. El valor de este ejercicio es que cualquiera puede recalcularlo si tiene mejor información: cambiar el supuesto del salario, del costo por predio, del predial o de los empleos, y ver si la conclusión se sostiene.
 
-## Senda de déficit reconciliada
+## A cada compromiso, su fuente
 
-La senda bajaba antes a 4% en el Año 4. Con los datos de diciembre de 2026 y la prioridad puesta en el empleo, la vigente es esta:
+Esta tabla junta las propuestas para un año inicial, sin contar dos veces lo que comparten, y dice de dónde sale cada peso. La regla es sencilla: **lo permanente se paga con ingresos permanentes, y la deuda en pesos queda para lo que termina o deja una obra.** Los giros tienen una excepción con fecha, explicada abajo.
 
-| Momento | Meta de déficit | Cómo |
-|---|---|---|
-| Año 1 | ≤7% PIB | Ancla fiscal + freno al gasto improductivo |
-| Año 2 | ≤6,3% PIB | Eficiencia rinde; la evasión, si el piloto la confirma |
-| Año 3 | ≤5,6% PIB | Crecimiento de los nodos + (si pasó) reforma tributaria |
-| Año 4 | ≤5% PIB | Recaudo estructural por crecimiento; primeros pasos de vuelta hacia el grado de inversión (hoy solo Moody's lo conserva, con perspectiva negativa; S&P y Fitch están dos o tres escalones por debajo) |
+| Orden | Compromiso | Billones al año | Fuente con nombre | ¿Está asegurada? |
+|---|---|---|---|---|
+| 1 | Doce giros completos de Colombia Mayor ([Crecer y repartir](crecer-y-repartir.md)), si se confirma el faltante de 2027 | 5,7 | Diésel; mientras entra, deuda en pesos que baja cada año | No |
+| 2 | Pobreza extrema, primera etapa (misma sección) | 1,0 | La misma | No |
+| | Pobreza extrema, cobertura completa hacia el Año 4 | 6,8 más | Reforma tributaria progresiva | No; pide ley |
+| 3 | Puente a la formalidad, en régimen | 0,4 | Diésel, después de los giros | No |
+| 3 | Canasta de empleo ([Industrias que emplean](industrias-que-emplean.md)): cuidado 1,5; 25.000 puestos en los nodos 1,2; vivienda 1,0; vías y restauración 0,8; banca de desarrollo y garantías 0,5 | 5,0 | Deuda en pesos, dentro del margen del déficit reservado a inversión y empleo | Depende de la regla fiscal |
+| 4 | Tres nodos completos | 0,1 a 0,4 | Presupuesto de inversión y regalías para la paz ganadas con proyectos | Una parte |
+| 5 | [Catastro](catastro-acelerado.md), primer año | 0,7 a 0,9 | Recaudo adicional de la DIAN o crédito en pesos | No |
+| 6 | [Redistribución de tierra](redistribuir-tierra-sin-conflicto.md) e industrias nuevas | 1,2 | Recaudo adicional de la DIAN | No |
+| Sin puesto | Servicio Nacional de Vida voluntario | 0,3 a 0,6 el Año 1; hasta 2,2 después | Lo que quede | No |
+| | **Total del año inicial** | **cerca de 15** | | |
 
-**La aritmética completa, sin maquillaje.** Con un PIB nominal de unos $2.012 billones en 2026, bajar el déficit desde donde está hoy (7,2% según el Gobierno, 7,8% según el CARF) hasta 5% equivale a un ajuste de entre 2,2 y 2,8 puntos, es decir, entre $44 y $56 billones. Llegar a 4%, la meta anterior, pediría entre $64 y $76 billones. El espacio del escenario base ($20-30 billones/año) equivale a entre el 36% y el 68% de esa brecha, y eso antes de financiar las propuestas nuevas, que lo usan primero. El escenario base no es el ajuste fiscal completo, es la parte que el Ejecutivo controla sin el Congreso. El resto del cierre viene de tres fuentes que no son seguras y por eso no se cuentan aquí: el crecimiento nominal de la economía, la recomposición del gasto ya presupuestado y, si llega, el ahorro de intereses. El Año 1 (≤7%) sigue pidiendo algo más que la inercia, porque el Grupo Cibest proyecta 7,3% para 2027 aun con la ley aprobada. Si el crecimiento decepciona, la senda se retrasa, no se abandona, y la prueba de resistencia ya lo reconoce.
+El orden es decisión del autor. El Servicio voluntario no tiene puesto todavía y espera a que lo protegido esté pagado. El cuidado, que son $1,5 billones de la canasta, se parece más a un gasto permanente que a una obra: si se queda, necesita ingreso propio, y no deuda.
 
-**Por qué 5% y no 4%, y lo que cuesta.** El plan prefiere un ajuste más lento a uno que frene el empleo. El margen que se gana, cerca de un punto del PIB en el Año 4 (unos $20 billones de hoy), no es plata disponible: es recorte que se deja de hacer, y se justifica solo si protege inversión y trabajo formal, no gasto corriente. El costo es que la deuda deja de estabilizarse dentro del cuatrienio. Con una deuda neta de 65% del PIB, un déficit de 5% solo la frena si la economía crece cerca de 8% anual en pesos corrientes, sumando crecimiento real e inflación, y para 2027 el Gobierno programó 5,6%. Con ese ritmo, lo que la estabiliza es un déficit de unos 3,5%. Por eso 5% es una estación y no un destino: el siguiente gobierno tendría que seguir bajando, y entretanto se pagan más intereses y se aleja la recuperación del grado de inversión.
+La pobreza extrema va de segunda porque no hay democracia que se sostenga sobre gente que no tiene con qué comer. Ese dinero ataca la pobreza monetaria. La multidimensional baja con agua, vivienda, escuela, salud y trabajo formal. Las líneas de base y las metas propuestas de ambas están en [Crecer y repartir](crecer-y-repartir.md).
 
-## Lo que piden las propuestas nuevas, sumado una sola vez
+No toda la plata del adulto mayor es gasto nuevo. En 2026 se asignaron $4,6 billones y en noviembre el Congreso [agregó $1,1](https://www.infobae.com/colombia/2026/11/26/colombia-mayor-gobierno-preve-pagar-el-subsidio-a-28-millones-de-adultos-mayores-antes-de-navidad/). Una parte se paga todos los años, tarde y por adición. Ponerla desde enero la vuelve visible, y la cifra de este cuadro usa el faltante completo por prudencia.
 
-Cinco propuestas gastan contra el mismo espacio del escenario base. Esta tabla las junta para un año inicial, sin contar dos veces lo que comparten. Son estimaciones de orden de magnitud.
+**El puente de deuda, año por año.** Los giros, la pobreza extrema y la formalización suman $7,1 billones permanentes. El diésel los va cubriendo así:
 
-| Uso | Billones al año |
+| Billones | Año 1 | Año 2 | Año 3 | Año 4 |
+|---|---|---|---|---|
+| Piso social y formalización | 7,1 | 7,1 | 7,1 | 7,1 |
+| Diésel neto | 0,3 | 2,0 | 3,9 | 5,8 |
+| **Se cubre con deuda en pesos** | **6,8** | **5,1** | **3,2** | **1,3** |
+
+Son unos $16 billones acumulados en cuatro años, cerca de 0,8% del PIB. Si el diésel se detiene, la deuda no lo reemplaza de forma indefinida: el gobierno tiene seis meses para presentar otra fuente, y entretanto se aplazan los compromisos de abajo, nunca los giros. El recaudo que la DIAN pruebe se usa primero para cerrar este puente.
+
+El primer presupuesto exige cuidado. El proyecto para 2031 lo presenta en julio de 2030 el gobierno saliente. El nuevo tiene hasta octubre para negociar en el Congreso que los doce giros queden completos desde enero.
+
+**Lo que está por fuera de la tabla.** Quedan $1,4 billones de compras de tierra anteriores sin pagar, por el monto que pase la auditoría, y la reserva rotativa de fertilizantes, que inmovilizaría entre $0,19 y $0,37 billones en producto. Las compras de TES por el Banco de la República y el crédito con garantía pública no aparecen porque no son ingreso ([Financiar el desarrollo](financiacion-del-desarrollo.md)). Falta también la salud, que por su tamaño necesita cuenta aparte.
+
+## La salud, la línea que faltaba
+
+El plan promete pagar la UPC, la tarifa anual por afiliado, a su costo real, y este cuadro no decía cuánto vale. Las señales disponibles son grandes. Según la ANDI, que es parte interesada, en 2025 las EPS gastaron 105,9% de lo que recibieron y perdieron $10,2 billones en la operación. El Ministerio de Salud [pidió $13,9 billones adicionales para 2027](https://consultorsalud.com/presupuesto-de-salud-2027-andi-upc/), un año en que la UPC sube 12,1%.
+
+La presión anual sin fuente puede estar entonces entre $10 y $14 billones, cerca de medio punto del PIB o algo más. Es más que todo el piso social. No se suma a la tabla porque las dos cifras miden cosas distintas y no hay un cálculo independiente. Tampoco se puede esconder.
+
+El giro directo no la resuelve. En septiembre de 2026 ya cubría [89% del régimen subsidiado y 88% del contributivo](https://www.elcolombiano.com/colombia/salud/adres-giro-directo-61-billones-hospitales-clinicas-colombia-2026-PN43284649), y aun así las EPS debían $27,8 billones. Ordena por dónde pasa la plata, no cuánta hay. Lo que el plan compromete en el primer año es un cálculo actuarial hecho por un tercero, una deuda auditada y un calendario de pago. La cifra que salga entra a este cuadro con su fuente, y si no la hay, se dice antes de prometer la tarifa.
+
+## Senda de déficit y lo que exige
+
+| Momento | Meta de déficit |
 |---|---|
-| Doce giros completos de Colombia Mayor ([Crecer y repartir](crecer-y-repartir.md)), si se confirma el faltante de 2027 | 5,7 |
-| Primera etapa contra la pobreza extrema (misma sección) | 1,0 |
-| Puente a la formalidad, en régimen (misma sección) | 0,4 |
-| Canasta de empleo ([Industrias que emplean](industrias-que-emplean.md)), monto de arranque: cuidado 1,5; 25.000 puestos en los nodos 1,2; vivienda 1,0; vías y restauración 0,8; banca de desarrollo y provisión de garantías 0,5 | 5,0 |
-| [Redistribución de tierra sin conflicto](redistribuir-tierra-sin-conflicto.md) | 1,2 |
-| [Catastro](catastro-acelerado.md), primer año | 0,7 a 0,9 |
-| **Total** | **cerca de 14** |
+| Año 1 | ≤7% del PIB |
+| Año 2 | ≤6,7% |
+| Año 3 | ≤6,3% |
+| Año 4 | ≤6% |
 
-De los $20 a $30 billones del escenario base salen también el Servicio Nacional de Vida ($0,3 a $0,6 billones el primer año, hasta $2,2 después), los nodos y el ajuste del déficit. En el extremo bajo casi no queda nada para el ajuste, y con una sola palanca no cabe todo.
+El autor fijó la meta del Año 4 en 6%; antes era 5%. Los topes de los años 2 y 3 reparten la baja de forma gradual y son propuesta. Partiendo de los 7,3% que el Grupo Cibest proyecta para 2027 con la Ley de Rescate, llegar a 6% pide mejorar unos $28 billones al año, en vez de los $49 billones que pedía el 5%. La diferencia es ajuste que se deja de hacer, no plata nueva.
 
-**Qué se protege si falta plata.** Este es el orden, por decisión del autor:
+| Caso, Año 4 | Déficit si el resto del gasto crece igual que la economía | Déficit si el resto del gasto crece solo con la inflación | Cuánto puede crecer el resto del gasto, sobre la inflación, para cumplir 6% |
+|---|---|---|---|
+| Solo entra el diésel. Se paga hasta los nodos (12,5) | 7,6% | 5,7% | 0,4% al año |
+| Entra el diésel y la DIAN rinde la mitad. Se paga todo (16,7) | 7,5% | 5,6% | 0,5% al año |
+| Entran el diésel, la DIAN completa y la reforma tributaria. Se paga todo | 6,8% | 4,9% | 1,5% al año |
 
-1. Los giros al adulto mayor.
-2. La primera etapa contra la pobreza extrema. No hay democracia que se sostenga sobre gente que no tiene con qué comer. Este dinero ataca la pobreza monetaria; la multidimensional (agua, vivienda, escuela, salud) depende de los frentes que prestan esos servicios.
-3. La formalización (el puente) y la canasta de empleo.
-4. El primer nodo.
-5. El catastro.
-6. La compra y redistribución de tierras y las industrias nuevas.
+*Cálculo propio, de orden de magnitud, con un PIB de 2027 de unos $2.125 billones, gasto primario de 20% del PIB y crecimiento real de 2,5% anual. "Todo" incluye el tope del Servicio voluntario, pero no la cobertura completa de la pobreza extrema ni la salud, que agregaría entre 0,5 y 0,7 puntos.*
 
-El primer nodo pesa poco en esta cuenta, entre $0,02 y $0,03 billones el primer año, pero ese costeo no incluye agua, salud, colegios ni justicia. Mientras no se costee completo, no se puede afirmar que quepa en cualquier escenario. El Servicio voluntario no tiene puesto asignado y espera a que lo protegido esté pagado.
+**Con 6% la meta deja de exigir que todo salga bien a la vez, pero sigue exigiendo disciplina.** Si rinden el diésel, la DIAN y la reforma tributaria, el resto del gasto puede crecer cerca de 1,5% al año por encima de la inflación. Si solo entra el diésel, casi no puede crecer. Eso es difícil, porque pensiones, salud y transferencias a las regiones suben por ley, y el CARF espera que el gasto primario pase de 20,0% del PIB en 2027 a 20,8% en 2030. La meta debe presentarse con esas condiciones y no como algo garantizado por el escenario base. Si solo entra el diésel, el déficit del Año 4 quedaría entre 5,7% y 7,6%. Y si hay que pagar el faltante completo de la salud, el 6% solo se cumple con todas las fuentes rindiendo y el resto del gasto casi quieto.
 
-Aparte quedan $1,4 billones de compras de tierra anteriores sin pagar, por el monto que pase la auditoría. Tampoco está en la tabla la reserva rotativa de fertilizantes, que inmovilizaría entre $0,19 y $0,37 billones en producto (30 o 60 días de consumo, sin fletes ni bodega): es capital que rota y todavía no tiene fuente.
+**La regla fiscal.** Desde 2028 vuelve a aplicarse completa. La [Ley 2155 de 2021](https://leyes.co/se_expide_la_ley_de_inversion_social/60.htm) exige, con una deuda neta por encima de su límite de 71% del PIB, un superávit primario de al menos 1,8%: recaudar más de lo que se gasta antes de pagar intereses. Con intereses de 4% a 5% del PIB, un déficit de 6% deja un resultado primario entre −1% y −2%. Faltan entre tres y cuatro puntos, uno más que con la meta anterior. Por eso el 6% necesita una ley, y decir que el escenario base no pasa por el Congreso era un error.
 
-Las compras de TES por el Banco de la República y el crédito con garantía pública no aparecen porque no son ingreso ([Financiar el desarrollo](financiacion-del-desarrollo.md)). La provisión de esas garantías sí está dentro de la canasta de empleo.
+El autor pone el empleo y el desarrollo por encima de la regla. La forma legal de hacerlo es cambiarla, no incumplirla. El plan lleva escrito un artículo de transición con cuatro partes:
+
+1. Una senda por ley de cuatro años, con fecha de cierre.
+2. Un margen que solo financia inversión y empleo, certificado cada año por el CARF.
+3. Regreso automático a la regla ordinaria si ese margen se usa en otra cosa.
+4. Las señales de freno de la sección siguiente.
+
+Si el Congreso no lo aprueba, se cumple la regla vigente, y entonces el orden de protección decide qué se aplaza. No hay tercera opción.
+
+## Lo que cuesta poner el empleo primero
+
+La decisión es legítima y tiene precio. Colombia emite la moneda en la que debe la mayor parte de su deuda y no va a quebrar como una familia. Paga de otras maneras.
+
+**Más deuda.** Si se parte de una deuda neta de 71% del PIB, la que Cibest proyecta para 2030, y la economía crece 6,5% al año en pesos corrientes, cumplir la senda la lleva a cerca de 79% en el Año 4. Con la meta anterior de 5% llegaba a 77%, y con un déficit que se queda en 7,5% llega a 83%. Para no crecer desde 71% tendría que haber un déficit de 4,3%, y para detenerla en 79%, uno de 4,8%. Con 6% la deuda todavía sube al terminar el gobierno, y el siguiente recibe ese ajuste pendiente.
+
+**Más intereses.** Pasar de la senda de 5% a la de 6% suma unos dos puntos del PIB de deuda en cuatro años, cerca de $45 billones de hoy. Al 13% que pagan los TES, son entre $5 y $6 billones más de intereses al año al final del período, tanto como los doce giros del adulto mayor. Aparte está el riesgo de que suba la tasa. Hacienda prevé colocar entre $120 y $151 billones de deuda interna en 2027. Por cada punto que suba la tasa, esa emisión cuesta entre $1,2 y $1,5 billones más cada año. Si el alza dura los cuatro años, ese costo se acumula hasta otros $5 o $6 billones al año.
+
+**Más inflación, si se va muy rápido.** La básica está en 5,9%, casi el doble de la meta. El diésel suma entre 0,3 y 0,7 puntos al año. Si a eso se agrega gasto donde ya faltan trabajadores o materiales, el Banco responde con tasas más altas, y el empleo que se quería crear se pierde en la construcción y la industria. La inflación golpea más al pobre, justo a quien reciben los giros.
+
+A cambio, el país evita un recorte de varios puntos del PIB que también destruye empleo. Cuál de los dos daños es mayor depende de en qué se use el margen. Una vía que saca cosecha y un taller que contrata pueden pagarlo. El gasto corriente no.
+
+## Señales de freno
+
+Se publican cada trimestre y las certifica el CARF. Los umbrales son una propuesta inicial.
+
+| Señal | Qué se hace |
+|---|---|
+| La inflación básica sube dos trimestres seguidos | Se congela en su nivel la canasta de empleo y no se abren tierras ni industrias nuevas. Se retrocede un peldaño en el crédito |
+| La inflación total pasa de 9% durante tres meses | Se detiene el alza del diésel. El faltante lo cubre el orden de protección, sin deuda adicional |
+| La tasa de los TES a diez años sube más de un punto en un trimestre y no ocurre lo mismo en países comparables | Se suspende todo compromiso nuevo que pase de un año |
+| Menos de la mitad del margen financió inversión y empleo | El margen se pierde y la meta vuelve a 4%, como dice [Financiar el desarrollo](financiacion-del-desarrollo.md). Con la meta en 6% esa vuelta vale dos puntos, unos $42 billones, y no cabe en un año: la ley de transición debe fijar por etapas cómo se hace |
+| La DIAN no llega a la mitad de lo previsto al cerrar el piloto | Su aporte sale del cuadro. Catastro, tierras e industrias esperan |
+| El desempleo sube dos trimestres seguidos | El programa de trabajo crece, aunque haya que recortar otro gasto |
+
+Los giros al adulto mayor no se frenan con ninguna. Si dos señales chocan, por ejemplo más inflación y más desempleo al tiempo, el programa de trabajo crece quitándole plata a otra partida y no agregando gasto.
+
+## Antes de usar estas cifras
+
+Todo está en pesos y con la situación de 2026 y 2027. El primer gobierno que podría aplicar el plan completo empieza en agosto de 2030, con otro precio del petróleo, otra deuda y quizá otro subsidio al diésel. Antes de esa fecha hay que rehacer la cuenta completa. Lo que se mantiene es el método: orden, fuente con nombre y señales de freno.
 
 ## Prueba de resistencia: qué pasa si las cosas salen peor
 
@@ -148,22 +248,21 @@ Las compras de TES por el Banco de la República y el crédito con garantía pú
 |---|---|---|
 | Crecimiento 1 pp menor de lo proyectado | Menor recaudo estructural en Años 3-4 | El núcleo no depende del crecimiento alto; las olas siguientes se ralentizan vía el activador por resultado, el diseño ya es contracíclico |
 | El rating no se recupera a tiempo | El ahorro de intereses llega más tarde | El escenario base no presupuesta el ahorro de intereses como financiación de gasto nuevo; es alivio, no fuente |
-| La reforma tributaria no pasa | Sin los +$8-11 billones/año | Se opera en escenario base; las olas se espacian, pero el núcleo se cumple |
-| Los ahorros de eficiencia del gasto rinden la mitad | $5-7,5 billones/año menos | Se aplica el orden de protección y las olas siguientes se espacian |
+| La reforma tributaria no pasa | Sin los +$8-11 billones/año | No hay cobertura completa de la pobreza extrema y el 6% solo se cumple si el resto del gasto casi no crece. Los giros y los nodos siguen, con el puente de deuda |
+| El diésel se detiene a mitad de camino | Cerca de $3 billones menos de ahorro neto en el Año 4 | Otra fuente en seis meses; entretanto se aplaza lo de abajo, nunca los giros |
 | El dividendo ético (empleo por reasignación) rinde menos de lo estimado | Menos empleo reasignado (60.000-97.000 es el rango completo) | El dividendo ético se mide en empleos, no en billones, y ningún compromiso duro del núcleo lo presupuesta como fuente fiscal: es *margen al alza* de cohesión social, no de caja, así que su faltante no descuadra ni el núcleo ni la senda de déficit |
 | Cae el precio o la demanda del petróleo antes de lo previsto | El fisco pierde de golpe una renta de la que hoy depende cerca del 41% de las exportaciones (combustibles e industrias extractivas, enero a octubre de 2026) (ver Frente XV) | No es un riesgo hipotético, es tendencial: se trata como certeza de calendario incierto, no como cisne negro. La hoja de ruta fiscal de la transición (Frente XV) reinvierte de forma trazable la renta fósil que aún entra en diversificación productiva, para que el hueco no aparezca de un día para otro cuando el precio caiga |
 | Un desastre climático mayor (inundación, sequía prolongada) golpea el gasto y el recaudo a la vez | Gasto de emergencia no presupuestado y caída simultánea de recaudo en la zona afectada | El fondo de contingencia de desastres se dimensiona como compromiso duro, no como discrecional de coyuntura, y el criterio de nodo prioriza la reconstrucción sobre municipios ya mapeados por riesgo climático, para no empezar de cero cada vez |
 
-**Si varias cosas fallan a la vez.** La tabla mira cada golpe por separado, y en la vida real llegan juntos. Esta es la cuenta combinada, en billones al año. Son cálculos propios, de orden de magnitud.
+**Si varias cosas fallan a la vez.** La tabla mira cada golpe por separado, y en la vida real llegan juntos. En billones del Año 4, con cálculos propios:
 
-| Caso | Espacio | Qué alcanza |
+| Caso | Plata nueva | Qué alcanza sin aumentar la deuda |
 |---|---|---|
-| Todo rinde | 20 a 30 | Las propuestas nuevas (cerca de 14) y entre 6 y 16 para bajar el déficit |
-| La DIAN no aporta nada durante el piloto | 10 a 15 | Giros, pobreza extrema, puente, primer nodo y la canasta de empleo, completa en el extremo alto y a poco más de la mitad en el bajo. El catastro y la tierra entran solo cerca del extremo alto. Casi nada para el déficit |
-| La DIAN rinde la mitad, los ahorros se retrasan dos años y la economía crece un punto menos | 2 a 4,5 | Una parte de los giros, que completos valen 5,7 |
-| Ninguna de las dos palancas rinde | 0 | Nada nuevo, salvo que se recorte otro gasto o suba el déficit |
+| Todo rinde, sin reforma tributaria | 16 a 21 | Todo lo de la tabla de compromisos. Casi nada para bajar el déficit |
+| Solo entra el diésel | 5 a 7 | Los giros, y parte de la pobreza extrema y la formalización. El empleo queda en deuda |
+| El diésel va a la mitad, la DIAN no rinde y la economía crece un punto menos | Cerca de cero | Nada nuevo. Los giros piden recortar otro gasto |
 
-El tercer renglón suma $5 a $7,5 billones de la DIAN, cero de eficiencia, y resta cerca de $3 billones, que es lo que deja de recaudarse con un punto menos de PIB y un recaudo de 14,5%.
+El último renglón resta cerca de $3 billones, que es lo que deja de recaudarse con un punto menos de PIB y un recaudo de 14,5%.
 
 **Qué se hace depende de por qué falta la plata.** Hay dos faltantes distintos, y confundirlos sale caro.
 
@@ -171,8 +270,8 @@ El primero viene de una recesión. Si la economía cae y la inflación básica e
 
 El segundo viene de que la DIAN no recaudó, con la economía andando normal. Ahí hay poca capacidad ociosa que activar, y tapar el hueco con emisión presionaría los precios. Se aplaza gasto siguiendo el orden de arriba, o se busca otro ingreso. La teoría monetaria moderna responde a la primera pregunta. La segunda sigue siendo de recaudo.
 
-**Un riesgo que este cuadro debe nombrar: el nuevo SGP.** La reforma que sube el Sistema General de Participaciones al 39,5% de los ingresos corrientes (Acto Legislativo 03 de 2024) tenía prevista su rampa desde 2027, pero no arranca hasta que el Congreso apruebe la ley de competencias, que a diciembre de 2026 sigue sin aprobarse. Cuando arranque añadirá una presión fiscal grande: Hacienda la calculó en $3 billones el primer año, $15 billones el segundo y $47 billones en 2035 ([Descentralización](descentralizacion.md)). Este cuadro no la ignora: el plan apoya que esa rampa sea gradual, atada a capacidad y condicionada a la regla fiscal, y trata su costo como parte del ajuste, no como plata aparte. Si el recaudo del escenario base cae hacia el extremo bajo y la rampa del SGP presiona al tiempo, la respuesta es la misma del resto del cuadro: espaciar las olas con el activador por resultado, sin financiar lo permanente con fuentes inciertas.
+**Un riesgo que este cuadro debe nombrar: el nuevo SGP.** La reforma que sube el Sistema General de Participaciones al 39,5% de los ingresos corrientes (Acto Legislativo 03 de 2024) tenía prevista su rampa desde 2027, pero no arranca hasta que el Congreso apruebe la ley de competencias, que a diciembre de 2026 sigue sin aprobarse. Cuando arranque añadirá una presión fiscal grande: Hacienda la calculó en $3 billones el primer año, $15 billones el segundo y $47 billones en 2035 ([Descentralización](descentralizacion.md)). Este cuadro no la ignora: el plan apoya que esa rampa sea gradual, atada a capacidad y condicionada a la regla fiscal, y trata su costo como parte del ajuste, no como plata aparte. Si las fuentes del escenario base no aparecen y la rampa del SGP presiona al tiempo, la respuesta es la misma del resto del cuadro: espaciar las olas con el activador por resultado, sin financiar lo permanente con fuentes inciertas.
 
-> El principio que cierra el cuadro: financiar compromisos duros con fuentes blandas es como se desfondan los programas. Aquí, lo duro se financia con lo seguro (escenario base) y lo ambicioso espera a lo incierto (escenario ampliado).
+> El principio que cierra el cuadro: financiar compromisos duros con fuentes blandas es como se desfondan los programas. Aquí lo permanente necesita un ingreso permanente con nombre, la deuda se reserva para el empleo y la inversión salvo un puente con fecha, y lo demás espera.
 
 ---
