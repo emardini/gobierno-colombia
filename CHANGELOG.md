@@ -4,7 +4,7 @@ Todas las decisiones relevantes sobre el plan se registran aquí. El formato sig
 
 ## [1.61] El catastro en el menor tiempo posible
 
-- **Nueva sección transversal**, a pedido del autor: [El catastro en el menor tiempo posible](docs/transversal/catastro-acelerado.md). Borrador de mapa nacional en 12 meses, 90% del territorio verificado en cuatro años y el resto en seis. Costo estimado de $4,4 a $6 billones, cuenta propia de orden de magnitud.
+- **Nueva sección transversal**, a pedido del autor: [El catastro en el menor tiempo posible](docs/transversal/catastro-acelerado.md). Borrador de mapa nacional en 12 meses, 90% del territorio verificado en cuatro años y el resto en seis. Costo estimado de $4,4 a $6 billones, cuenta propia de orden de magnitud, pagado casi todo en pesos (TES y crédito a municipios), sin un segundo crédito externo.
 - **El cobro del nuevo predial se aplaza**, por decisión del autor, para que el mapa avance más rápido y el pequeño propietario quede protegido antes.
 - **Frente II corregido.** El paso 1 pasa de "Años 1-8" a la ruta acelerada. El "recaudo por más de cinco" parece ser suma de avalúos. La frase "el avalúo no se des-actualiza" se retira por la suspensión que ordenó la Ley 2646 de 2026. Se precisa qué predios no cubre el tope de la Ley 1995 de 2019.
 - Fila 29 en Fundamentos de investigación. Las fuentes están en la sección nueva.
