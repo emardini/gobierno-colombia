@@ -61,7 +61,7 @@ La reforma tampoco es opcional frente a la desigualdad. Es la reconstrucción de
 
 ## Costeo de un nodo: Montería + Tierralta/Valencia como caso base
 
-Hasta aquí el cuadro fiscal solo tenía ingresos y espacio; le faltaba la contraparte de gasto, y sin ella el Principio Rector "cada promesa con su fuente" no se puede verificar. Esta sección construye el costeo con Montería-Tierralta, el nodo mejor documentado, con cada supuesto visible y su fuente, para que se pueda mover una cifra y ver si el nodo se sostiene. Donde el plan ya tiene un dato duro, se usa; donde no, se advierte que es una estimación de orden de magnitud, no un presupuesto ejecutado.
+Hasta aquí el cuadro fiscal solo tenía ingresos y espacio; le faltaba la contraparte de gasto, y sin ella el Principio Rector "cada promesa con su fuente" no se puede verificar. Esta sección construye el costeo con Montería-Tierralta, el ejemplo mejor documentado (no una selección), con cada supuesto visible y su fuente, para que se pueda mover una cifra y ver si el nodo se sostiene. Donde el plan ya tiene un dato duro, se usa; donde no, se advierte que es una estimación de orden de magnitud, no un presupuesto ejecutado.
 
 **Fase 0 (Preparación): seguridad, presencia, catastro.**
 

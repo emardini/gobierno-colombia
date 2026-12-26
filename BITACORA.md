@@ -313,3 +313,9 @@ La última decisión mira al día en que el equipo se va. Lo que sabe se va con 
 Al preparar la presentación apareció un porcentaje que ya no cuadraba. El plan decía que un nodo cubría entre 10% y 65% de su costo, y al mismo tiempo advertía que en ese costo faltaban el agua, los colegios y la salud. Cuando se calculó la inversión completa de los tres nodos, nadie volvió sobre esa división. Rehecha, la parte cubierta es mucho menor. La conclusión de fondo es la misma, y ahora pesa más: el nodo se justifica por lo que cambia en la vida de la gente, no porque devuelva la plata.
 
 En la misma versión cambió la regla del margen. El plan castigaba la mala ejecución volviendo a un déficit de 4%, es decir, recortando la inversión que quería proteger. El autor recordó que su prioridad es la inversión y el empleo. Ahora la plata que un programa no usa pasa primero a otro que sí puede usarla, y la meta baja a 5% solo si eso también falla.
+
+## v1.73: Un pueblo tranquilo puede tener dueño
+
+El índice para escoger nodos premiaba a los municipios donde bajaban los homicidios. Sonaba razonable hasta que se hizo la prueba. El mejor de diez resultó ser Montelíbano, y la Defensoría dice que allí manda un grupo armado. La calma era del grupo, no del Estado. Tampoco servía agregar las denuncias de extorsión, porque donde da miedo denunciar casi no hay denuncias.
+
+Ahora la primera pregunta es quién manda, y ninguna otra virtud del municipio la compensa. La prueba también tocó los ejemplos del propio plan, que ya no pasan sin reparos. El autor aclaró que no hace falta escoger municipios mientras el plan no se vaya a ejecutar, así que quedan como ejemplos. Lo que se corrige es la forma de escoger.

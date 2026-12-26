@@ -11,7 +11,7 @@ Las victorias tempranas no tienen que ser las más grandes, tienen que ser las m
 | Hito | Acción | Coalición que genera |
 |---|---|---|
 | 40 concursos directivos abiertos | Los 40 cargos más críticos con la CNSC; nombramientos consumados el día de la posesión | Técnicos del Estado y sociedad civil |
-| 3 patrimonios fiduciarios constituidos | Montería, Florencia, Valledupar, si siguen cumpliendo con datos frescos; el primero al empezar y los otros dos cada tres meses; el vehículo jurídico requiere concepto previo | El Año 1 no se pierde organizándose |
+| 3 patrimonios fiduciarios estructurados | Documentos listos en la transición. Se constituyen después de la posesión, en los municipios que resulten del índice (Columna vertebral, 3.3); el primero al empezar y los otros dos cada tres meses; el vehículo jurídico requiere concepto previo | El Año 1 no se pierde organizándose |
 | Licitación dragado Buenaventura abierta | Proceso de 12 meses; abierto en transición = canal listo en Año 2 | Exportadores, sindicato portuario, comunidades |
 | Adjudicación $2,3 billones La Guajira en 90 días | Estructuración prevista para jul-2026, sin adjudicación pública encontrada a dic-2026; meta 500.000 beneficiarios | El hito más simbólico del período |
 | APP Río Magdalena desbloqueada | El contrato ya existe; solo destrabar | Exportadores e industria de toda la cuenca |
@@ -21,7 +21,7 @@ Las victorias tempranas no tienen que ser las más grandes, tienen que ser las m
 | Hito | Acción |
 |---|---|
 | Tablero de trazabilidad en vivo | Cualquier ciudadano ve qué se contrató y cuánto se ejecutó; los nodos entran primero |
-| 3 Equipos Territoriales en terreno | Tropa + juez + médico + maestro; Montería, Florencia, Valledupar, uno cada tres meses y los tres dentro del primer año |
+| 3 Equipos Territoriales en terreno | Tropa + juez + médico + maestro en los municipios escogidos con el índice, uno cada tres meses y los tres dentro del primer año |
 | Canal del Dique: obras iniciadas | APP adjudicada; beneficia el 80% del PIB de la cuenca |
 | 4G + 5G: todos activos | Contratos ya firmados; solo supervisión |
 | Tumaco: acueducto terminado | El 20% restante (avance cercano al 80% en mayo de 2026) + entrega con O&M; conectado con seguridad del nodo |
@@ -38,7 +38,7 @@ Las victorias tempranas no tienen que ser las más grandes, tienen que ser las m
 | Año 3 | 500.000 personas con agua real en La Guajira | Verificado por DANE y Superservicios |
 | Año 3 | Primer nodo de Ola 1 en Fase 1, o diagnóstico independiente publicado | Si a los 36 meses ningún nodo llega a Fase 1, se activa la revisión de la Columna vertebral (3.7) |
 | Año 4 | ≥100.000 empleos formales netos | Netos, persistentes, con adicionalidad. Los nodos aportan muy poco de esta cifra; ver la nota de abajo |
-| Año 4 | Los tres nodos de Ola 1 en Fase 0 completa y al menos uno en Fase 1 | Títulos del núcleo productivo en firme y homicidios en descenso en los tres; en el primero, 200 empleos formales netos y adicionales en PILA y una empresa ancla operando |
+| Año 4 | Los tres nodos de Ola 1 en Fase 0 completa y al menos uno en Fase 1 | Títulos del núcleo productivo en firme y homicidios en descenso en los tres, sin señales de control armado; en el primero, 200 empleos formales netos y adicionales en PILA y una empresa ancla operando |
 | Año 4 | Ola 2 lista, sin lanzarla | Criterios y municipios candidatos publicados. Si el primer nodo cumple antes el activador, la ola puede empezar antes; es una ganancia posible y no una promesa |
 | Año 4 | Municipios prioritarios de agua entregados y operando (La Guajira, Tumaco, Buenaventura, Quibdó) | Plantas operando, medido por Contraloría; la meta de 5 millones es del horizonte 5-8 años, no del cuatrienio |
 | Año 4 | Sistema multimodal completo | Río + tren + puertos integrados |

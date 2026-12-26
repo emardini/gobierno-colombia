@@ -41,7 +41,7 @@ El límite también está documentado. Un estudio comercial de 2023 describe la 
 
 La prioridad son las cadenas con materia prima propia: café tostado y soluble, cacao y chocolate, aceite de palma y derivados, pulpas y frutas deshidratadas, lácteos, yuca y panela. Los concentrados para animales quedan fuera de la primera etapa mientras dependan de maíz y soya importados. El cacao pide cautela: exportó US$413 millones en 2025, pero entre enero y octubre de 2026 las ventas de grano cayeron 64,5% en valor. Es un argumento para vender chocolate, y también un aviso de que el precio no lo decide Colombia.
 
-Esta apuesta encaja con los nodos de la primera ola: cacao en Florencia, cacao y café en Valledupar, carne y lácteos en Montería. También ayuda contra la inflación, porque secar y almacenar bien evita que una cosecha se pierda.
+Esta apuesta encaja con los ejemplos de nodo de la primera ola: cacao en Florencia, cacao y café en Valledupar, carne y lácteos en Montería. También ayuda contra la inflación, porque secar y almacenar bien evita que una cosecha se pierda.
 
 ## La apuesta de choque: confección
 
