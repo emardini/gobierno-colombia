@@ -2,13 +2,20 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
-## [1.61] Industrias que emplean
+## [1.62] Industrias que emplean
 
 - **Nueva sección transversal, [Industrias que emplean](docs/transversal/industrias-que-emplean.md).** Compara industrias por empleo, valor agregado, maquinaria nacional e insumo, con la Encuesta Anual Manufacturera de 2025. Propone alimentos con maquinaria colombiana como apuesta principal, confección con condiciones y mejoramiento de vivienda como complemento.
 - **Canasta pública de empleo de $5 billones el primer año**, monto decidido por el autor, con meta de 42.000 a 88.000 empleos (cálculo propio) y cuatro condiciones para subir a $10 billones. El Cuadro Fiscal no se toca aquí: la suma con otros usos queda pendiente.
 - **Empleo de calidad definido con cuatro condiciones**; el empleo temporal de obra y el garantizado se cuentan aparte, y no sirven para activar la fase siguiente de un nodo.
 - **Nueva sección transversal, [Fertilizantes](docs/transversal/fertilizantes.md).** Industria estratégica, no de empleo: opciones para nitrógeno, fósforo y potasio, meta de pasar de 12% a 22% de producción nacional en diez años (cálculo propio), reserva rotativa, recomendación sobre Monómeros y potencial de exportación. La reserva queda sin fuente asignada en el Cuadro Fiscal.
-- Frente X (10.4) y Frente I enlazan la primera sección, y Frente X también la segunda; Fundamentos suma las filas 29 y 30.
+- Frente X (10.4) y Frente I enlazan la primera sección, y Frente X también la segunda; Fundamentos suma las filas 30 y 31.
+
+## [1.61] El catastro en el menor tiempo posible
+
+- **Nueva sección transversal**, a pedido del autor: [El catastro en el menor tiempo posible](docs/transversal/catastro-acelerado.md). Borrador de mapa nacional en 12 meses, 90% del territorio verificado en cuatro años y el resto en seis. Costo estimado de $4,4 a $6 billones, cuenta propia de orden de magnitud, pagado casi todo en pesos (TES y crédito a municipios), sin un segundo crédito externo.
+- **El cobro del nuevo predial se aplaza**, por decisión del autor, para que el mapa avance más rápido y el pequeño propietario quede protegido antes.
+- **Frente II corregido.** El paso 1 pasa de "Años 1-8" a la ruta acelerada. El "recaudo por más de cinco" parece ser suma de avalúos. La frase "el avalúo no se des-actualiza" se retira por la suspensión que ordenó la Ley 2646 de 2026. Se precisa qué predios no cubre el tope de la Ley 1995 de 2019.
+- Fila 29 en Fundamentos de investigación. Las fuentes están en la sección nueva.
 
 ## [1.60] Segunda parte del barrido: las cifras que faltaban
 
