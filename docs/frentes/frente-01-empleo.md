@@ -18,6 +18,7 @@ En este plan el empleo no es un frente aparte, es un resultado, y tiene dos moto
 | Tierra, titulación y catastro | Frente II |
 | Bienes públicos del territorio (vía, riego, energía, conectividad) | El nodo (Columna Vertebral) |
 | Industria avanzada y MRO exportador | Frente X |
+| Industrias intensivas en empleo (alimentos, confección, vivienda) y canasta pública de empleo | [Industrias que emplean](../transversal/industrias-que-emplean.md) |
 
 ## I.1 Las palancas propias de la periferia (operativas)
 
