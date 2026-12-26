@@ -2,6 +2,11 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.83] La Secuencia coincide con los Hitos
+
+- **Los nodos se escogen y sus fiducias se constituyen después de la posesión**, como dicen los Hitos y la Columna vertebral desde la 1.73. La Secuencia, el Frente VIII y Viabilidad jurídica todavía lo ponían en la transición o el 7 de agosto.
+- En la transición quedan los documentos de las fiducias y un cálculo preliminar del índice. Los equipos llegan uno cada tres meses, los tres dentro del primer año.
+
 ## [1.81] Versión para revisores, PDF y texto
 
 - **Versión para revisores.** Tesis, cuentas, ruta política, riesgos, preguntas frecuentes e índice de todo el plan, en página web, PDF y texto. Se arma con apartados de `docs/`, según `scripts/plantilla-revisores.md`, y se regenera con cada publicación.
