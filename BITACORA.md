@@ -355,3 +355,9 @@ Al hacer la cuenta apareció algo que no era evidente. Bajar 2 puntos exige más
 El autor trajo un modelo de desarrollo en cuatro fases y se quedó con una idea: empezar por las industrias que necesitan poco de afuera. Después la completó con tres motores, agroindustria, turismo y defensa, y con una esperanza concreta, que el campo termine enseñando a fabricar máquinas.
 
 Los datos del DANE le dieron la razón en lo principal e incomodaron en los detalles. El café, la panela y el turismo gastan pocos dólares y emplean mucho. La vivienda, que se creía nacional, gasta casi tantos como la confección. Y la defensa importa mucho y emplea a poca gente, y ahí el autor puso el criterio: la defensa es un tema de soberanía y luego de exportación, de modo que no se juzga por los dólares ni por los puestos que crea. También cambió el orden de las fases: la obra pública importa desde el primer día, así que ganar dólares no puede esperar a que termine.
+
+## v1.80: Juntarse para tener voz
+
+El autor recordó algo que el plan daba por sentado: también se trata de que la gente se asocie, porque es más fácil prestarle a una cooperativa y dialogar con quien tiene fuerza para negociar. La idea estaba regada en varias secciones y ninguna decía qué se gana.
+
+La evidencia le dio la razón a medias. Un préstamo grande sale más barato que cuarenta pequeños. Pagar bien es otra cosa: hay grupos que pagan mejor que los individuos y cooperativas con la mitad de los préstamos en mora. Además, cuando la plata llega antes que el trabajo en común, el grupo se arma para recibirla. De ahí salió el orden que propone el plan: primero un negocio juntos, después el crédito, y siempre la puerta abierta para el que quiera seguir solo.

@@ -28,7 +28,7 @@ Son cuatro, y cada una quita una fricción concreta que hoy mantiene informal a 
 |---|---|---|---|
 | Incentivo tributario atado a empleo formal | Rediseñar ZOMAC (Ley 1819/2016, cuya tarifa reducida expira en 2027) y ZESE (art. 268 Ley 1955/2019, con inscripción ya cerrada) para que el beneficio se gane por **empleo formal neto verificado en PILA**, con cláusula de reversión si el empleo desaparece. Es a la vez rediseño y reactivación, porque ambos regímenes vencen o están cerrados | **Ley** (la tarifa y las causales de pérdida del beneficio son reserva de ley, art. 338 CP y C-602/2015; el reglamento solo define el cruce con PILA y el procedimiento de reversión) | Año 1 (ley), 1-2 (impl.) |
 | Ventanilla única de verdad, menos de 5 días | Fortalecer la Ventanilla Única Empresarial que **ya existe** (Decreto 1875/2017 y 2106/2019), cerrando la interoperabilidad entre cámara de comercio, RUT (DIAN) y afiliación a seguridad social, hasta que abrir una microempresa tome menos de 5 días en cualquier municipio de nodo | **Decreto** (es interoperabilidad administrativa, no requiere ley) | Año 1 |
-| Cooperativa rural barata y rápida | Bajar el costo y el tiempo de constituir una cooperativa con plantillas de estatutos, registro digital por la misma ventanilla, curso de economía solidaria virtual, y garantía del FNG (ya habilitada por vía administrativa, cobertura hasta 90%) para el primer crédito. El mínimo de asociados ya bajó a 3 (art. 22 Ley 2069/2020), así que la fricción que queda es de costo y trámite, no de umbral | **Decreto + reglamento** (la exención total de los costos de registro sí requiere ley) | Año 1 |
+| Cooperativa rural barata y rápida | Bajar el costo y el tiempo de constituir una cooperativa con plantillas de estatutos, registro digital por la misma ventanilla, curso de economía solidaria virtual, y garantía del FNG para el primer crédito, que hoy llega a 90% y baja a 70%, igual que en el [Frente XII](frente-12-ciudades-turismo.md) (12.3 G), para que quien presta escoja con cuidado. El mínimo de asociados ya bajó a 3 (art. 22 Ley 2069/2020), así que la fricción que queda es de costo y trámite. Qué gana quien se asocia, y con qué reglas, está en I.4 | **Decreto + reglamento** (la exención total de los costos de registro sí requiere ley) | Año 1 |
 | Compra pública que jalona a la empresa pequeña | Usar ya lo que la Ley 2069/2020 (arts. 30-36) permite por reglamento (convocatorias limitadas a MiPyme y desempate a su favor), y tramitar por ley una reserva de un porcentaje de la compra pública para la empresa pequeña y periférica, estructurada **por debajo del umbral de los TLC** (~US$125.000) para no chocar con el trato nacional | **Reglamento** (lo vigente, Día 1) **+ Ley** (la reserva porcentual) | Año 1 (reglamento), 1-2 (ley) |
 
 **El mecanismo, no solo la palanca.** La palanca tributaria es, en rigor, un mecanismo de diseño coherente con el resto del plan: no premia instalarse en la periferia (que es falsificable y se capturó antes), premia el empleo formal neto verificado en PILA, y lo revierte si el empleo se cae. Se paga por el resultado difícil de fingir, no por la promesa. Es la misma lógica del Contrato de Habilitación (Frente XIII) y del apoyo por resultados (Frente X): condicional, verificable y reversible.
@@ -48,3 +48,41 @@ El nodo no apuesta solo al autoempleo y las cooperativas. El seguimiento a diez 
 Para que ese paso no le cueste a la familia la ayuda que recibe, y para que la empresa pequeña pueda asumir los primeros meses de cotización, el puente a la formalidad se detalla en [Crecer y repartir](../transversal/crecer-y-repartir.md).
 
 Para el adulto desocupado que necesita ingreso mientras llega ese empleo, el plan prueba un programa de trabajo en los nodos que empieza con 25.000 puestos. Su costo y sus límites están en [Industrias que emplean](../transversal/industrias-que-emplean.md).
+
+## I.4 Asociarse: que convenga, sin que sea obligatorio
+
+Un Estado que quiere hablar con miles de productores termina hablando con nadie, o con el que tiene contactos. Con organizaciones de verdad puede acordar compras, precios y obras. El que se asocia también gana: compra por volumen, vende en lote y tiene con qué decir que no. En la ciudad ya funciona. Coopidrogas, la cooperativa de las droguerías de barrio, vendió $4,6 billones en 2025 y surte 10.159 puntos, cerca de 34% de las unidades del mercado. En el campo falta casi todo: según el censo de 2014, solo 14,7% de las unidades productivas pertenecía a alguna organización.
+
+**¿Es más fácil prestarle a una cooperativa? Es más barato, pero no siempre se paga mejor.** Estudiar un préstamo cuesta casi lo mismo sea grande o pequeño. En 3.556 préstamos a cooperativas y empresas del campo de varios países, hacerlo y cobrarlo costó unos US$24.000 en todos los tamaños, y se perdió 5,9% al año en los de menos de US$250.000 frente a 2,4% en los de más de un millón. El pago depende de cómo esté hecho el grupo. En Tailandia los préstamos a grupos se pagaron mejor que los individuales (82% contra 66%), pero sus cooperativas de crédito tuvieron más de la mitad de los préstamos en mora, frente a entre 10% y 30% de los agricultores individuales. En Zimbabue los grupos pagaron mejor en los años normales y peor en el de mala cosecha.
+
+| Cuarenta productores, $8 millones cada uno, 18 meses, al 25% | Lo que pone el Estado |
+|---|---|
+| Cuarenta préstamos individuales | $18 a $44 millones |
+| Un préstamo de $320 millones a la organización, más su parte de un contador compartido | $13 a $19 millones |
+
+*Cálculo propio con el modelo del Frente XII. Supone que estudiar a la organización cuesta diez veces lo que cuesta una persona, que se pierde lo mismo y que un contador de $6 millones mensuales, con prestaciones, atiende a diez organizaciones.*
+
+El ahorro va de $5 a $25 millones y existe solo si el contador se comparte: uno propio costaría más de lo que se ahorra.
+
+**Qué gana quien se asocia**
+
+| Ventaja | Cómo funciona | Con qué se hace |
+|---|---|---|
+| Un solo crédito | La organización recibe, reparte y cobra. Al socio nunca le cuesta más de 25% todo incluido. Cada socio responde solo por su parte, y lo que falte sale de las reservas de la organización | Líneas y garantías del Frente XII |
+| Un comprador | La ley ya pide que 30% de lo que las entidades gastan en alimentos se compre a pequeños productores locales o a sus organizaciones. Se publica cuánto cumple cada entidad y se ofrecen lotes del tamaño de una organización, con pago en 15 días | Ley 2046 de 2020 |
+| Quien lleve las cuentas y quien venda | Un contador y un asesor comercial para cada diez organizaciones. El apoyo baja cada año y termina en el tercero | Unidad Solidaria y SENA |
+| Voz | Las organizaciones escogen un vocero ante el Gerente de Nodo, que responde por escrito en 15 días. Los productores sin organización tienen otro, sacado por sorteo, para que asociarse no sea el precio de ser oído | Decreto; se suma al Consejo de Nodo sin darle poder sobre contratos |
+
+**El que prefiera seguir solo no pierde nada.** Conserva el crédito individual, con la misma tasa máxima, y la misma asistencia técnica.
+
+**Cómo se evita la cooperativa de papel.** Cuando la plata llega primero, el grupo se arma para recibirla. En Kenia, financiar grupos de mujeres atrajo a otras más jóvenes, con más estudio y mejor situación, y se fueron muchas de las mayores. Por eso:
+
+- **Primero trabajan juntos, después llega el crédito.** Se piden dos compras o ventas conjuntas con factura. El primer préstamo es pequeño y crece si se paga.
+- **No la controla una familia.** Para estas ventajas se piden al menos diez socios, y una misma familia no puede tener más de una quinta parte de los votos ni más de un puesto en la junta. Los grupos de tres siguen teniendo la compra entre varios del Frente XII.
+- **Rigen las reglas del [Frente XI](frente-11-servicios-basicos.md) (11.2):** un socio, un voto; junta de dos años con una sola reelección; actas publicadas. Se agrega un revisor que la junta no escoge, y cada rechazo de un socio se explica por escrito. En un condado de China, 40% de los agricultores encuestados quedó excluido, sobre todo los más pequeños.
+- **No sirve para esconder empleados.** La ley prohíbe usar cooperativas de trabajo asociado para la intermediación laboral que afecte derechos. Aquí entran las que venden un producto o un servicio con medios propios. La que recibe más de la mitad de su ingreso de una sola empresa por poner gente a trabajar pierde el apoyo, y el caso pasa al inspector de trabajo.
+- **No se apuesta la cosecha entera a un precio fijo.** La Cooperativa de Caficultores de Andes, con unos 4.000 socios, vio incumplido 84% de su café a futuro y perdió $44.975 millones en 2021, cuando muchos dejaron de entregarle. Se propone comprometer a precio fijo un tercio de la cosecha como máximo; el resto sigue al mercado, con pago de una parte al entregar.
+
+**Cuánto cuesta y cuándo se frena.** Un piloto de 200 organizaciones pide 20 contadores y 20 asesores, unos $2.900 millones al año. El apoyo que se deja de pagar en créditos individuales cubriría de tres cuartas partes en adelante, si los cuarenta de cada organización de verdad iban a pedirlo. El resto sale del acompañamiento del Frente XII. Se compara con productores no asociados: si a los dos años no venden mejor, o la mora pasa de 12%, no se amplía.
+
+**Lo que no se puede prometer.** Una revisión de 234 estudios en India y África encontró que cerca de la mitad de las organizaciones mejoró los ingresos de sus socios. En Colombia, el Banco Mundial reporta 30% más de ingreso neto en las Alianzas Productivas, pero es un balance del propio financiador. Muchas organizaciones se disuelven apenas reciben el recurso, y estas reglas bajan ese riesgo sin eliminarlo. Tampoco se encontró una comparación colombiana de mora entre crédito asociativo e individual. Umbrales, plazos y montos son propuesta. Fuentes en [Fundamentos](../transversal/fundamentos-investigacion.md), fila 54.

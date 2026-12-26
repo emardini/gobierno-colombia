@@ -131,7 +131,7 @@ Desde unos $15 millones a tres años, 25% se sostiene casi sin subsidio: hacen f
 1. **Un cupo de tres años en vez de un préstamo nuevo cada año.** Se estudia al cliente una sola vez. Con $3 millones en uso, el apoyo baja de $580.000 a unos $240.000 por año; con la mitad en uso, a unos $270.000. La cuenta supone $100.000 anuales de seguimiento.
 2. **Trámite digital**, con factura electrónica, transferencias recibidas y, si la persona autoriza, su historial de aportes. En el préstamo de $3 millones ahorra $650.000.
 3. **Cobro automático** de la cuota desde la cuenta donde entran las ventas, en la fecha que escoja el cliente.
-4. **Grupos voluntarios** para los montos más pequeños, con una sola visita. En un experimento en Mongolia pagaron igual que los individuales.
+4. **Grupos voluntarios** para los montos más pequeños, con una sola visita. En un experimento en Mongolia pagaron igual que los individuales. Las organizaciones de diez socios o más pueden pedir un solo crédito para todos ([Frente I](frente-01-empleo.md), I.4).
 5. **Fondeo barato en pesos.** Es lo que menos ayuda en lo pequeño: si la tasa del Banco de la República bajara a 9%, el préstamo de $3 millones ahorraría unos $50.000. En uno de $15 millones a tres años, $700.000.
 
 **Cómo funciona, sobre A Pulso y las garantías que ya existen**
@@ -223,7 +223,7 @@ El turismo es uno de los tres motores industriales del plan, junto con la agroin
 |---|---|---|---|---|
 | Visa de nómada digital | 1-2 años para trabajadores remotos extranjeros; 100% digital en 5 días; sin cuota de empleo nacional | ~$5-10 mil millones | 50.000 nómadas = $150-400 millones USD/año en divisas (modelo Costa Rica, Portugal, México) | Decreto Año 1 |
 | Certificación de guías en los nodos (SENA + ProColombia) | Programa bilingüe de 6 meses por nodo (Sinú, selva amazónica del Caquetá, Sierra Nevada del Cesar) | $15-25 mil millones (presupuesto SENA existente) | 500-1.000 guías/nodo; descongestiona los tres destinos | Fase 1 |
-| Marcas territoriales de nodos | "Caquetá Salvaje", "Caribe Profundo", "Valles del Cesar", propiedad de cooperativas locales, promovidas por ProColombia | $30-50 mil millones (presupuesto ProColombia redirigido) | De 3 a 8-10 destinos con reconocimiento internacional en 4 años | Años 1-4 |
+| Marcas territoriales de nodos | "Caquetá Salvaje", "Caribe Profundo", "Valles del Cesar", propiedad de cooperativas locales con las reglas del [Frente I](frente-01-empleo.md) (I.4), promovidas por ProColombia | $30-50 mil millones (presupuesto ProColombia redirigido) | De 3 a 8-10 destinos con reconocimiento internacional en 4 años | Años 1-4 |
 | Turismo interno que descongestione | Deducción 120% para congresos en ciudades secundarias; 30% de descuento aéreo a destinos de nodos en temporada baja (cargo a aerolíneas) | Mínimo | Distribuye ingresos hacia los nodos; el colombiano como primer turista de los nuevos destinos | Año 1 |
 | Formalización de la cadena turística | Registro obligatorio de plataformas en la DIAN con retención en la fuente; Fondo de competitividad con el 1% de las transacciones de plataformas externas | Cero costo fiscal | Recupera $80-120M USD/año; capitaliza a operadores locales | Ley/Decreto Año 1 |
 
