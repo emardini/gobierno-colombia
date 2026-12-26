@@ -2,6 +2,15 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.66] Resumen al día, plazos conciliados y costo real del nodo
+
+- **Hitos ajustados a la Columna vertebral (3.11).** Sale "Ola 2 lanzada" del Año 2 y queda "Ola 2 lista, sin lanzarla" en el Año 4. "Nodos de Ola 1 en Fase 2" en el Año 3 pasa a "primer nodo en Fase 1, o diagnóstico publicado". Se alinean la Secuencia, un umbral de Riesgos y la fase del Año 2 del Frente XIV.
+- **Fechas relativas en los hitos.** La transición "mayo a julio de 2026" ya pasó; los años se cuentan desde la posesión del gobierno que adopte el plan.
+- **Meta de 100.000 empleos: el número no cambia, sí su explicación.** La segunda ola aportaba entre 600 y 3.000 empleos. La meta descansa en la industria y en el puente a la formalidad, con margen estrecho.
+- **Se retira el equilibrio del nodo entre los años 6 y 10.** Con los ingresos estimables, un nodo cubre entre 10% y 65% de su costo anual mientras opera. El plazo de graduación no cambia. El costo anual sube de $6.000-11.000M a $11.000-16.000M porque faltaba contar el equipo territorial.
+- **Resumen ejecutivo actualizado** con financiación, industrias, fertilizantes, catastro, tierra e hitos.
+- **Cinco enlaces rotos corregidos** en la Columna vertebral, sin tocar su texto. Fila 42 en Fundamentos.
+
 ## [1.65] Crecer y repartir
 
 - **Nueva sección transversal, [Crecer y repartir](docs/transversal/crecer-y-repartir.md)**, a pedido del autor: crecimiento equitativo, redistribución eficaz y que gran parte del valor se quede con los trabajadores. Reúne cuatro mecanismos (piso de ingresos, puente a la formalidad, porción laboral e impuestos progresivos), con su vía jurídica, su costo y su límite.

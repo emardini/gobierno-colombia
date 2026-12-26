@@ -24,7 +24,7 @@ Tres anclajes derivados de decisiones concretas y no de etiquetas: universalidad
 
 ### [La columna vertebral: el nodo](05-columna-vertebral.md)
 
-Las cinco piezas del nodo entran juntas porque separadas fracasan: cada una hace funcionar a las demás. El nodo se gradúa cuando el empleo formal se sostiene y el municipio se financia solo, y la expansión la dispara el resultado verificable, no el calendario ni el favor político. La Ola 1 arranca con tres nodos elegidos por un índice del DANE (Córdoba, Caquetá y Cesar) más un nodo de aprendizaje en zona dura. Seis capas de irreversibilidad blindan lo construido, con una rampa de salida legítima si fracasa, y un piso universal garantiza derechos en todo el país mientras los nodos maduran. La advertencia honesta: ningún gobierno verá un nodo graduado dentro de su período.
+Las cinco piezas del nodo entran juntas porque separadas fracasan: cada una hace funcionar a las demás. El nodo se gradúa cuando el empleo formal se sostiene y el municipio empieza a caminar solo, y la expansión la dispara el resultado verificable, no el calendario ni el favor político. La Ola 1 arranca con tres nodos elegidos por un índice del DANE (Córdoba, Caquetá y Cesar) más un nodo de aprendizaje en zona dura. Seis capas de irreversibilidad blindan lo construido, con una rampa de salida legítima si fracasa, y un piso universal garantiza derechos en todo el país mientras los nodos maduran. La advertencia honesta: ningún gobierno verá un nodo graduado dentro de su período, porque eso toma entre 6 y 10 años. Lo que se promete a cuatro años es más pequeño: tres nodos con el Estado completo, al menos uno con 200 empleos formales netos, el piso universal en todo el país y la segunda ola lista, sin lanzarla.
 
 ### [Por qué concentrar multiplica](06-rendimiento-compuesto.md)
 
@@ -34,11 +34,11 @@ Concentrar todas las inversiones en el mismo lugar y momento hace que cada una m
 
 ### [I. Empleo](frentes/frente-01-empleo.md)
 
-El empleo no es un frente aparte, es un resultado con dos motores: la productividad urbana para el 80% que vive en ciudades, y el nodo para la periferia rural. Rediseña los incentivos tributarios para premiar empleo formal verificado en PILA y no la mera ubicación, abre una microempresa en menos de cinco días, y usa la compra pública para jalonar a la empresa pequeña.
+El empleo no es un frente aparte, es un resultado con dos motores: la productividad urbana para el 80% que vive en ciudades, y el nodo para la periferia rural. Rediseña los incentivos tributarios para premiar empleo formal verificado en PILA y no la mera ubicación, abre una microempresa en menos de cinco días, y usa la compra pública para jalonar a la empresa pequeña. Lo acompaña una canasta pública de empleo que arranca con 5 billones ([detalle](transversal/industrias-que-emplean.md)).
 
 ### [II. Reforma agraria](frentes/frente-02-reforma-agraria.md)
 
-Titular tres millones de hectáreas en cuatro años, siempre con paquete habilitador (crédito, asistencia, mercado y vía) y nunca el título solo. Dos carriles según quién controle el territorio: el nodo lleva el Estado completo a la frontera violenta antes de tocar la tierra, y un motor georgista municipal (impuesto progresivo al suelo ocioso) vuelve ruinoso retener latifundio improductivo donde ya hay control y catastro. Se apoya en herramientas que ya son ley. La redistribución empieza por la tierra que ya es pública, y quien recibe una parcela puede salir sin que vuelva a concentrarse ([detalle](transversal/redistribuir-tierra-sin-conflicto.md)).
+Titular tres millones de hectáreas en cuatro años, en su mayoría a quien ya las trabaja, siempre con paquete habilitador (crédito, asistencia, mercado y vía) y nunca el título solo. Dos carriles según quién controle el territorio: el nodo lleva el Estado completo a la frontera violenta antes de tocar la tierra, y un motor georgista municipal (impuesto progresivo al suelo ocioso) encarece retener latifundio improductivo donde ya hay control y catastro, aunque hoy lo limitan los topes de ley y el cobro aplazado del nuevo predial. Se apoya en herramientas que ya son ley. La redistribución empieza por la tierra que ya es pública, y quien recibe una parcela puede salir sin que vuelva a concentrarse ([detalle](transversal/redistribuir-tierra-sin-conflicto.md)).
 
 ### [III. Seguridad, soberanía e inteligencia](frentes/frente-03-seguridad.md)
 
@@ -70,7 +70,7 @@ Activar lo que el país ya pagó rinde más que anunciar obra nueva. Prioriza ci
 
 ### [X. Industria avanzada](frentes/frente-10-industria.md)
 
-La capa de valor agregado sobre cadenas que otros frentes activan. Cinco apuestas con ventaja real (naval y fluvial, ingredientes farmacéuticos, antidrones, minerales de transición, bioeconomía), con el Estado como primer cliente y transferencia de tecnología obligatoria. Todo apoyo se condiciona a ingreso por exportación verificado por terceros, con vencimiento y reversión, disciplina tomada del modelo coreano.
+La capa de valor agregado sobre cadenas que otros frentes activan. Cinco apuestas con ventaja real (naval y fluvial, ingredientes farmacéuticos, antidrones, minerales de transición, bioeconomía), con el Estado como primer cliente y transferencia de tecnología obligatoria. El apoyo vence y se devuelve si no hay resultado, medido por terceros con exportaciones o productividad, disciplina tomada del modelo coreano. Falta un concepto jurídico, porque las reglas de la OMC prohíben atar ayudas a la exportación. Estas apuestas crean tecnología más que empleo, y por eso el plan suma otras dos secciones, sobre industrias que emplean y fertilizantes.
 
 ### [XI. Servicios básicos](frentes/frente-11-servicios-basicos.md)
 
@@ -96,11 +96,31 @@ El bosque cae donde el Estado está ausente, así que titular tierra y llevar ec
 
 ### [Cuadro fiscal de dos escenarios](transversal/cuadro-fiscal.md)
 
-El núcleo cabe en el escenario base (25 a 38 billones al año por evasión, eficiencia del gasto y ahorro de intereses), sin depender de la reforma tributaria, que sumaría como máximo 8 a 11 billones y solo acelera. La brecha hasta la meta de déficit creció: hoy va de 44 a 56 billones para bajar a 5%, y el escenario base no la cierra solo. El costeo del nodo Montería-Tierralta muestra que los tres nodos de Ola 1 cuestan una fracción mínima del espacio fiscal (0,1 a 0,4%), con equilibrio entre los años 6 y 10. La regla que cierra todo: no financiar compromisos duros con fuentes blandas.
+El núcleo cabe en el escenario base (25 a 38 billones al año por evasión, eficiencia del gasto y ahorro de intereses), sin depender de la reforma tributaria, que sumaría como máximo 8 a 11 billones y solo acelera. La brecha hasta la meta de déficit creció: hoy va de 44 a 56 billones para bajar a 5%, y el escenario base no la cierra solo. El costeo del nodo Montería-Tierralta muestra que los tres nodos de Ola 1 cuestan una fracción mínima del espacio fiscal (0,1 a 0,4%), sin contar el empleo garantizado que irá a esos municipios. Un nodo no se paga solo mientras opera: los ingresos que se pueden estimar cubren entre 10% y 65% de su costo anual, y se justifica por lo que cambia, no por lo que devuelve. Las propuestas nuevas de empleo, transferencias, tierra y catastro suman cerca de 14 billones en un año inicial, contra 20 a 30 disponibles si no se cuenta el ahorro de intereses. En el extremo bajo no cabe todo, y van primero los giros al adulto mayor. La regla que cierra todo: no financiar compromisos duros con fuentes blandas.
+
+### [Empleo primero: financiar el desarrollo](transversal/financiacion-del-desarrollo.md)
+
+Colombia emite su moneda y debe en ella 78% de su deuda pública, así que no quiebra como una familia. Su límite son la inflación (6,6% en noviembre de 2026), los dólares y lo que el país alcanza a producir. El plan toma de la teoría monetaria moderna una escalera que dice cuánta emisión cabe según la inflación. Hoy no cabe ninguna adicional por razones fiscales; cuando ceda, entre 12 y 16 billones al año en compras de TES. Nada de eso se cuenta como ingreso, y ningún empleo ni obra depende del permiso del Banco de la República. Mientras tanto se usa lo que el Gobierno sí maneja: garantías y banca de desarrollo hacia la producción, deuda en pesos por defecto y dólares solo con justificación. A quien hoy le presta al Estado se le ofrece cambiar sus bonos, de forma voluntaria, por inversión productiva a 10 o 12 años.
+
+### [Industrias que emplean](transversal/industrias-que-emplean.md)
+
+La apuesta principal es transformar alimentos con maquinaria hecha en Colombia, porque la materia prima es del campo propio y varias de esas máquinas ya se fabrican aquí. La acompañan la confección, con condiciones laborales, y el mejoramiento de vivienda. Con 5 billones, la meta del primer año es de 42.000 a 88.000 empleos, y sube solo si se ejecuta, si los puestos aparecen en PILA, si hay espacio fiscal y si la inflación cede. Los puestos temporales se cuentan aparte y no se presentan como empleo de calidad. Ninguna industria resuelve sola el desempleo: aun creciendo 20%, estas emplearían al 2% de los desocupados.
+
+### [Fertilizantes](transversal/fertilizantes.md)
+
+Son industria estratégica: emplean a pocos, pero sin ellos no hay cosecha. El país produce hasta 12% de los nutrientes que usa y la meta es 22% en diez años, con uso más eficiente, el amoniaco de Cartagena y fosfato nacional. El potasio se seguirá importando, de al menos dos países. Con Monómeros se empieza por contratos, y la compra de una participación queda sujeta a condiciones. La reserva de 30 días, de unos 54 millones de dólares, todavía no tiene fuente.
 
 ### [Crecer y repartir](transversal/crecer-y-repartir.md)
 
-La pobreza bajó en 2025 sobre todo por el trabajo, y los impuestos y las transferencias corrigen poco. El plan propone un piso que se pague los doce meses (Colombia Mayor completo y, por etapas, la pobreza extrema), un puente para que formalizarse no cueste la ayuda, y prioridad en el apoyo público para los proyectos que dejen mayor parte de su valor en salarios. La reforma tributaria progresiva queda redactada a la espera de mayoría. El primer año cuesta unos 7 billones. Con el empleo directo, la tierra y el catastro, las propuestas nuevas suman cerca de 14, y en el extremo bajo del espacio fiscal deja poco margen para el ajuste.
+La pobreza bajó en 2025 sobre todo por el trabajo, y los impuestos y las transferencias corrigen poco. El plan propone un piso que se pague los doce meses (Colombia Mayor completo y, por etapas, la pobreza extrema), un puente para que formalizarse no cueste la ayuda, y prioridad en el apoyo público para los proyectos que dejen mayor parte de su valor en salarios. La reforma tributaria progresiva queda redactada a la espera de mayoría. El primer año cuesta unos 7 billones.
+
+### [El catastro en el menor tiempo posible](transversal/catastro-acelerado.md)
+
+El país lleva 41% de su territorio con catastro al día. El plan separa el mapa del cobro: un borrador de lo que falta en 12 meses, 90% verificado en cuatro años y el resto en seis, con el cobro del nuevo predial aplazado hasta que el pequeño propietario esté protegido por una norma. Cuesta entre 4,4 y 6 billones en seis años, casi todo en pesos. Exige trabajar una vez y media más rápido que hasta ahora, y los municipios reciben su dinero más tarde.
+
+### [Redistribuir la tierra sin conflicto](transversal/redistribuir-tierra-sin-conflicto.md)
+
+El Estado dice tener cerca de un millón de hectáreas sin entregar, y por ahí se empieza. Siguen los baldíos que un juez puede recuperar, y al final una compra pequeña por subasta. Invadir no adelanta el turno, y desalojar por mano propia tampoco. La familia que recibe puede vender, sin escoger al comprador, para que la tierra no vuelva a concentrarse; hacerlo por cualquier motivo necesita ley. Son unas 60.000 familias en cuatro años y 1,2 billones anuales. No baja en un período la desigualdad de la tierra.
 
 ### [Viabilidad jurídica: qué se puede sin Congreso](transversal/viabilidad-juridica.md)
 
@@ -129,6 +149,10 @@ Una plataforma de trazabilidad sigue cada peso público e interopera por módulo
 ### [Medición y blindaje](cierre/medicion-blindaje.md)
 
 Regla anti-Goodhart: métricas registradas en público antes de ejecutar, datos abiertos y evaluación por un tercero que no depende de quien gasta. Las mismas métricas activan la caducidad por fracaso, así que la medición sirve a la rendición de cuentas en los dos sentidos, y cada indicador aclara lo que no mide.
+
+### [Secuencia](cierre/secuencia-gobierno.md) e [hitos](cierre/hitos-credibilidad.md)
+
+Los años se cuentan desde la posesión del gobierno que adopte el plan, y la transición son los cerca de 90 días anteriores. Los dos primeros años ordenan la casa y los dos siguientes muestran resultados. La meta de 100.000 empleos formales netos al Año 4 descansa en la industria y en el apoyo a la formalización, no en los nodos, que en ese plazo aportan muy pocos. El margen es estrecho, y si al cerrar el Año 2 las cuentas no dan, se corrige en público.
 
 ### [Riesgos y límites honestos](cierre/riesgos-limites.md)
 
