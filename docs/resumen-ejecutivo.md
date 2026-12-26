@@ -34,7 +34,7 @@ Concentrar todas las inversiones en el mismo lugar y momento hace que cada una m
 
 ### [I. Empleo](frentes/frente-01-empleo.md)
 
-El empleo no es un frente aparte, es un resultado con dos motores: la productividad urbana para el 80% que vive en ciudades, y el nodo para la periferia rural. Rediseña los incentivos tributarios para premiar empleo formal verificado en PILA y no la mera ubicación, abre una microempresa en menos de cinco días, y usa la compra pública para jalonar a la empresa pequeña. Lo acompaña una canasta pública de empleo que arranca con 5 billones ([detalle](transversal/industrias-que-emplean.md)).
+El empleo no es un frente aparte, es un resultado con dos motores: la productividad urbana para el 80% que vive en ciudades, y el nodo para la periferia rural. Rediseña los incentivos tributarios para premiar empleo formal verificado en PILA y no la mera ubicación, abre una microempresa en menos de cinco días, y usa la compra pública para jalonar a la empresa pequeña. Quien se asocia gana un solo crédito para todos, comprador, contador compartido y voz; quien no, conserva el crédito individual. Lo acompaña una canasta pública de empleo que arranca con 5 billones ([detalle](transversal/industrias-que-emplean.md)).
 
 ### [II. Reforma agraria](frentes/frente-02-reforma-agraria.md)
 

@@ -2,6 +2,15 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.82] Asociarse, que convenga sin ser obligatorio
+
+La idea de promover la asociatividad es decisión del autor. Umbrales, plazos y montos son propuesta y quedan abiertos a su revisión.
+
+- **Frente I, I.4 (nuevo apartado):** qué gana quien se asocia (un solo crédito, comprador, contador compartido y voz), qué dice la evidencia y cómo se evitan las cooperativas de papel, las de una sola familia y las que esconden empleados. El crédito individual sigue igual.
+- **Evidencia matizada:** prestarle a una organización cuesta menos, pero no siempre se paga mejor.
+- **Corregido:** la garantía del FNG para la cooperativa rural baja de 90% a 70%, como en el Frente XII. Los dos frentes decían cosas distintas.
+- Enlaces desde crédito, turismo, tierra, agroindustria, integridad y participación. Fila 54 de Fundamentos.
+
 ## [1.81] Versión para revisores, PDF y texto
 
 - **Versión para revisores.** Tesis, cuentas, ruta política, riesgos, preguntas frecuentes e índice de todo el plan, en página web, PDF y texto. Se arma con apartados de `docs/`, según `scripts/plantilla-revisores.md`, y se regenera con cada publicación.
