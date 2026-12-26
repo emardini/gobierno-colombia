@@ -124,7 +124,7 @@ El Estado dice tener cerca de un millón de hectáreas sin entregar, y por ahí 
 
 ### [Viabilidad jurídica: qué se puede sin Congreso](transversal/viabilidad-juridica.md)
 
-Cada mecanismo declara si se hace por decreto o exige ley. Lo administrativo se hace el primer día (fiducias, equipos, catastro); lo demás entra al paquete legislativo con plazo realista. Si el Congreso hunde la Ley de Régimen de Nodos, sobreviven tres sustitutos no legislativos, aunque ninguno obliga a un alcalde que se niega a cooperar.
+Cada mecanismo declara si se hace por decreto o exige ley. Lo administrativo arranca con el gobierno (fiducias, equipos, catastro); lo demás entra al paquete legislativo con plazo realista. Si el Congreso hunde la Ley de Régimen de Nodos, sobreviven tres sustitutos no legislativos, aunque ninguno obliga a un alcalde que se niega a cooperar.
 
 ### [Economía política de la transición](transversal/economia-politica-transicion.md)
 
