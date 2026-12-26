@@ -2,16 +2,16 @@
 
 # Frente X: Industria Avanzada y Capacidad Tecnológica
 
-En lugar de un frente paralelo a los demás, es la capa de valor agregado que el programa ya construye. La tecnología avanzada es el siguiente eslabón de cadenas que los frentes anteriores activan.
+En lugar de un frente paralelo a los demás, es la capa de valor agregado que el programa ya construye. La tecnología avanzada es el siguiente eslabón de cadenas que los frentes anteriores activan. El desarrollo industrial del plan tiene tres motores, agroindustria, turismo y defensa, y este frente se ocupa del tercero. Los dos primeros, el orden en que entra cada industria y las cuatro fases están en [Industrias que emplean](../transversal/industrias-que-emplean.md).
 
 ## 10.1 Lo que Colombia ya tiene y no escala
 
 | Activo | Capacidad real | Lo que falta |
 |---|---|---|
-| COTECMAR (Cartagena) | Astillero público; diseño naval propio; ingresos operacionales de unos $484 mil millones en 2025; exportó patrulleras a Honduras y lanchas a Brasil | Estrategia de exportación regional deliberada |
-| CIAC (aeronáutica) | Certificación FAA y Airbus D&S; repara C-130; construye drones y aviones de entrenamiento | Política comercial de centro MRO regional |
+| COTECMAR (Cartagena) | Astillero público; diseño naval propio; unas 1.300 personas; ingresos operacionales de unos $484 mil millones en 2025, 15,8% de exportación; exportó patrulleras a Honduras y lanchas a Brasil. Proveedores extranjeros: 30% del valor de sus compras | Estrategia de exportación regional deliberada |
+| CIAC (aeronáutica) | Certificación FAA y Airbus D&S; repara C-130; construye drones y aviones de entrenamiento. Ingresos de unos $240 mil millones en 2025; 82,5% de lo que contrató fue afuera y casi todos sus clientes son el Estado | Política comercial de centro MRO regional |
 | Industria farmacéutica | 3er mercado de AL; produce 54,5% de las unidades que compra el sistema de salud, pero apenas 13,1% del valor (2025); 34.3% de solicitudes de patentes son farma + biotech | Integración vertical: 80% de APIs se importan. La cadena está rota en el eslabón más valioso |
-| Indumil | Armamento, explosivos, municiones; pistola Córdova 9mm | Transferencia tecnológica en cada compra de defensa |
+| Indumil | Armamento, explosivos, municiones; pistola Córdova 9mm. Vendió unos $803 mil millones en 2024: 73% fueron explosivos y emulsiones, y 0,9% exportación | Transferencia tecnológica en cada compra de defensa |
 | Ecosistema biotech Bogotá | U. Andes, IDCBIS, DreamBio, CellRep; alianza Harvard Data Science | El sistema de salud como primer cliente cautivo |
 
 ## 10.2 Las cinco apuestas con ventaja comparativa real
@@ -23,6 +23,14 @@ En lugar de un frente paralelo a los demás, es la capa de valor agregado que el
 | Exportación naval regional | Identificar 10 países con necesidades de patrullaje fluvial; misión comercial Min. Defensa + ProColombia; COTECMAR como proveedor oficial | Min. Defensa + Min. Comercio | Año 1 |
 | Centro MRO aeronáutico | Zona franca de mantenimiento en Bogotá o Medellín; aprovechar certificación FAA | Min. Comercio + CIAC + ProColombia | Años 1-2 |
 | Transferencia tecnológica en defensa | 20% de compensación industrial (offset) mínima; 10 ingenieros formados por contrato; manufactura local progresiva | Min. Defensa | Año 1 |
+
+**Primero soberanía, después exportación.** La industria de defensa existe para que la Fuerza Pública no dependa de un proveedor o de un gobierno extranjero para operar. Ese es su primer resultado y completa la diversificación de proveedores del [Frente III](frente-03-seguridad.md) (III.6). La exportación es la segunda etapa: ayuda a pagar los costos fijos y prueba la calidad, pero no decide qué se fabrica.
+
+**Lo que la limita.** COTECMAR, CIAC e Indumil son una base real, pero pequeña. CIAC le vende casi todo al Estado, Indumil vive más de los explosivos que de las armas, y solo COTECMAR exporta una parte visible. El primer buque de guerra grande que construye COTECMAR usa diseño neerlandés y sistema de combate sueco. Exportar armas exige además permisos y decidir a quién no se le vende. Y la contratación necesita luz: en noviembre de 2025 Indumil reconoció que guardaba material bélico que debía haber destruido, y en diciembre de 2026 la Superintendencia de Industria y Comercio averiguaba, de forma preliminar, ocho de sus contratos. Esas compras van a la [plataforma de trazabilidad](../transversal/plataforma-trazabilidad.md), con reserva solo para lo que de verdad la necesite.
+
+Las reglas de comercio dejan más espacio para comprar nacional en defensa, con matices. El tratado con Estados Unidos admite medidas para proteger la seguridad esencial y excluye la comida y la ropa de las Fuerzas Armadas y la Policía, que pueden ser la primera compra grande para la agroindustria y la confección. En lo demás que cubre, el tratado prohíbe exigir contenido local o transferencia de tecnología, y su lista incluye a Indumil. El 20% de compensación necesita concepto jurídico contrato por contrato. Brauer y Dunne (2009) encuentran, además, que estas compensaciones suelen encarecer la compra, crean poco empleo duradero y rara vez transfieren tecnología. Se exige entonces una capacidad concreta, con nombre y fecha.
+
+**El puente con la maquinaria del campo** está en los oficios: soldar, mecanizar, reparar motores, integrar electrónica. Indumil ya tiene un centro de mecanizado de cinco ejes y talleres de fundición, pero la metalmecánica es 0,7% de sus ventas. No se encontró evidencia de que hoy los mismos talleres atiendan los dos mercados. El primer paso es modesto: banco de pruebas y certificación compartidos, y proveedores del campo invitados a fabricar repuestos para la defensa.
 
 **B. APIs farmacéuticos.** Colombia produce algo más de la mitad de las unidades que compra el sistema de salud (54,5% en 2025), pero solo el 13,1% del valor, e importa cerca del 80% de los ingredientes. El cierre lo da el poder de compra del pagador único de salud como primer cliente cautivo.
 
@@ -51,21 +59,21 @@ En lugar de un frente paralelo a los demás, es la capa de valor agregado que el
 
 ## 10.3 El mecanismo que convierte la intención en sistema
 
-El crédito, las garantías y la inversión extranjera que sostienen este mecanismo se detallan en [Financiar el desarrollo](../transversal/financiacion-del-desarrollo.md). Hay un punto por resolver con concepto jurídico: el acuerdo de subvenciones de la OMC prohíbe las ayudas atadas a exportar, y el apoyo descrito abajo se condiciona a exportación verificada. Mientras se aclara, la exportación sirve para medir el resultado, y la condición para recibir ayuda pública es la productividad medida por un tercero.
+El crédito, las garantías y la inversión extranjera que sostienen este mecanismo se detallan en [Financiar el desarrollo](../transversal/financiacion-del-desarrollo.md).
 
 - **Compras públicas estratégicas como primer cliente:** salud compra APIs nacionales, Defensa compra antidrones colombianos, la FAC usa MRO nacional. Sin gasto adicional, redirige compras existentes.
 - **Transferencia tecnológica obligatoria** en todo contrato de importación de tecnología estratégica.
 - **Concentración de recursos escasos:** dos o tres clústeres con ventaja real, no financiar todo un poco. Esa valentía distingue una política industrial de un catálogo.
-- **Disciplina por desempeño externo (el principio que separa a Corea de la sustitución de importaciones fallida).** La nueva economía de la política industrial (Juhász, Lane y Rodrik, 2024) muestra que la política industrial funciona cuando el apoyo es *condicional, temporal y atado a una métrica externa difícil de falsificar*, y fracasa cuando es permanente, multiplica objetivos y se captura. El empuje coreano de industria pesada funcionó porque ató el apoyo a **exportaciones**: una métrica que un comprador extranjero debe pagar. Por eso, el escalamiento del apoyo a COTECMAR, los APIs y los antidrones se condiciona a **ingreso por exportación verificado por terceros** (o, en su defecto, a productividad medida por un evaluador independiente), no a producción ni a empleo, que son falsificables. El apoyo tiene cláusula de reversión y vencimiento: quien no alcanza el umbral de exportación pierde el beneficio. La compra pública doméstica es la rampa de entrada; la exportación es la prueba de que la apuesta funciona.
+- **Disciplina que no se pueda falsificar.** La nueva economía de la política industrial (Juhász, Lane y Rodrik, 2024) muestra que el apoyo funciona cuando es *condicional, temporal y atado a una medida externa*, y fracasa cuando es permanente, multiplica objetivos y se captura. Corea lo ató a exportar. Colombia no puede copiar eso, porque la OMC prohíbe las ayudas condicionadas a la exportación o a usar insumos nacionales. Aquí se ata a empleo formal en PILA y a productividad, calidad y precio medidos por un tercero, con vencimiento y devolución. Las exportaciones y las **divisas netas** (lo que exporta y reemplaza, menos todo lo que importa y las utilidades que salen) se publican cada año y sirven para decidir en qué sectores se sigue.
 
 ## 10.4 Las industrias que emplean
 
-Las cinco apuestas anteriores construyen tecnología, y ninguna va a contratar en masa a una persona bachiller sin experiencia. Esa tarea les corresponde a otras industrias, que tienen su sección propia, [Industrias que emplean](../transversal/industrias-que-emplean.md): transformar alimentos con maquinaria hecha en Colombia como apuesta principal, la confección con condiciones, y el mejoramiento de vivienda como motor rápido. Una canasta pública de empleo, que arranca con $5 billones, las acompaña.
-
-La disciplina de 10.3 se adapta a ellas sin abandonarla. El apoyo exige dos llaves: empleo formal neto verificado en PILA, el mismo registro que usa el [Frente I](frente-01-empleo.md), y al tercer año ventas externas o un precio cercano al internacional. La exportación sigue siendo la prueba final; la PILA evita que se llegue a ella con empleo informal.
-
-Los fertilizantes son un caso aparte. Emplean a poca gente y entran como industria estratégica, porque de ellos depende la comida. Sus metas se miden en nutrientes producidos aquí y en meses de reserva, no en puestos ni en exportaciones. Van en [Fertilizantes](../transversal/fertilizantes.md).
+Las cinco apuestas anteriores construyen tecnología, y ninguna va a contratar en masa a una persona bachiller sin experiencia. Esa tarea les corresponde a la agroindustria y al turismo, con la confección y la vivienda como apoyo, y a una canasta pública de empleo que arranca con $5 billones ([Industrias que emplean](../transversal/industrias-que-emplean.md)). Los [fertilizantes](../transversal/fertilizantes.md) son un caso aparte: emplean a poca gente y se miden por nutrientes producidos aquí y meses de reserva.
 
 ## La plataforma de trazabilidad: un ejemplo de "primer cliente"
 
-La plataforma de trazabilidad del gasto (el "Sistema Nervioso" del Estado) es una capacidad tecnológica nacional que el Frente X impulsa, y de la que el propio Estado es el primer cliente: un caso de "cómprate lo que predicas". Pero su descripción no vive aquí, porque no es política industrial sino infraestructura del Estado entero, transversal a la anticorrupción, la salud, la seguridad y los nodos. Se detalla en su sección propia, [Plataforma de Trazabilidad del Gasto Público](../transversal/plataforma-trazabilidad.md), y su aplicación anticorrupción, en el Frente IV.
+La plataforma de trazabilidad del gasto (el "Sistema Nervioso" del Estado) es una capacidad nacional que este frente impulsa, y el propio Estado es su primer cliente. Como sirve a todo el Estado, tiene [sección propia](../transversal/plataforma-trazabilidad.md); su aplicación anticorrupción está en el Frente IV.
+
+## Fuentes de defensa
+
+[COTECMAR, informe 2025](https://cotecmar.com/sites/default/files/media/documentos/2026-06/PUBLICACI%C3%93N_ESAL_2025_0.pdf); [CIAC, informe 2025](https://ciac.gov.co/wp-content/uploads/2026/04/2026.pdf); [Indumil, informe 2024](https://www.indumil.gov.co/wp-content/uploads/2020/01/INFORME-DE-SOSTENIBILIDAD-Y-GESTION-2024.pdf), [inventario](https://www.infobae.com/colombia/2025/11/10/indumil-reconoce-fallas-en-manejo-de-su-inventario-de-material-belico-tras-denuncia-por-irregularidades/) y [averiguación de la SIC](https://www.infobae.com/colombia/2026/12/01/la-sic-puso-la-lupa-sobre-contratos-de-indumil-por-presuntas-irregularidades-en-el-manejo-de-explosivos/); [fragata](https://www.webinfomil.com/2026/02/historico-cotecmar-inicio-la.html); tratado con Estados Unidos: [compras](https://www.ustr.gov/archive/assets/Trade_Agreements/Bilateral/Colombia_FTA/Final_Text/asset_upload_file739_10140.pdf), [entidades](https://www.ustr.gov/archive/assets/Trade_Agreements/Bilateral/Colombia_FTA/Final_Text/asset_upload_file275_10139.pdf) y [seguridad esencial](https://www.trade.gov/sites/default/files/2023-09/Exceptions.pdf); [Brauer y Dunne, 2009](https://ideas.repec.org/p/uwe/wpaper/0910.html).

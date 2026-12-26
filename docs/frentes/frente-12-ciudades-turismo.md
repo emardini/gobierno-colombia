@@ -217,7 +217,7 @@ Concentrar esfuerzo en las firmas urbanas que ya existen puede afianzar a los in
 
 ## 12.4 El turismo: estrategia de alto impacto dentro del presupuesto
 
-La estrategia consiste en redirigir lo que ya se gasta y eliminar fricciones, no en gastar más. **El diagnóstico:** $11.166M USD en 2025 (+9,4%) y unos $12.000M USD esperados en 2026 (cerca de +5%); 92% concentrado en tres destinos saturados; las divisas crecen pero los ingresos de agencias caen 1,5% y el empleo del sector 3,7%, las plataformas externas capturan el valor.
+El turismo es uno de los tres motores industriales del plan, junto con la agroindustria y la defensa ([Industrias que emplean](../transversal/industrias-que-emplean.md)). De cada $100 que gasta un visitante extranjero, unos $13 se van en importaciones, sin contar utilidades y comisiones que salen. **El diagnóstico:** las divisas crecen, pero en 2026 llegaron cerca de 4% menos visitantes (enero a septiembre), los ingresos reales de los hoteles venían cayendo y 73% de quienes trabajan en hoteles y restaurantes es informal. El gremio hotelero culpa a la inseguridad y al peso fuerte. Por eso se empieza por quitar fricciones y formalizar, antes que por construir hoteles.
 
 | Instrumento | Concreción | Costo fiscal | Impacto | Plazo |
 |---|---|---|---|---|
@@ -227,11 +227,17 @@ La estrategia consiste en redirigir lo que ya se gasta y eliminar fricciones, no
 | Turismo interno que descongestione | Deducción 120% para congresos en ciudades secundarias; 30% de descuento aéreo a destinos de nodos en temporada baja (cargo a aerolíneas) | Mínimo | Distribuye ingresos hacia los nodos; el colombiano como primer turista de los nuevos destinos | Año 1 |
 | Formalización de la cadena turística | Registro obligatorio de plataformas en la DIAN con retención en la fuente; Fondo de competitividad con el 1% de las transacciones de plataformas externas | Cero costo fiscal | Recupera $80-120M USD/año; capitaliza a operadores locales | Ley/Decreto Año 1 |
 
-## 12.5 El turismo como puente entre los nodos y las ciudades
+## 12.5 Repartir el turismo entre regiones
 
-El turista que llega a Bogotá o Medellín es el candidato natural del segundo viaje al Caquetá o al Cesar. La seguridad consolidada habilita el turismo; el turismo genera empleo formal de alta densidad social (el guía certificado tiene contrato, el operador tiene PILA). El empleo formal en turismo de los nodos es indistinguible del de las ciudades: mismo PILA, mismo SENA, misma Ley 2466.
+Hoy Bogotá, Medellín y Cartagena reciben cerca de 79% de los extranjeros que llegan (enero a septiembre de 2026, cálculo propio). El plan lo reparte en pocas rutas completas, no en muchos destinos sueltos. Cada ruta une una ciudad con aeropuerto y un destino nuevo, y mezcla al menos dos tipos de viajero y dos temporadas altas. Las tres marcas de la tabla anterior son las primeras candidatas. Una ruta abre solo si el municipio pasa el filtro de seguridad de los [nodos](../05-columna-vertebral.md), y se suspende si deja de pasarlo.
 
-> **Meta de turismo al final del período:** de $11.000M a $17.000-20.000M USD en divisas. No duplicando turistas en los tres destinos actuales, sino distribuyéndolos hacia 8-10 destinos, subiendo el gasto por visitante con el nómada digital y recuperando el valor que capturan las plataformas externas.
+Los datos apoyan la idea a medias. En los diez primeros meses de 2026 los ingresos hoteleros subieron 5,1% en la Amazonía y cayeron 13,2% en el Eje Cafetero, así que las regiones no se mueven igual. Pero cayeron en once de las doce que mide el DANE: repartir protege de un mal año local, y no de un golpe nacional como la inseguridad o el peso caro.
+
+El colchón es el viajero colombiano. En 2025 gastó $23,7 billones dentro del país, menos de la mitad de los $54,7 que dejaron los extranjeros, y 14,8% más que el año anterior. Los colombianos gastaron otros $23,9 billones viajando afuera, y cada viaje que se quede aquí ahorra dólares. En México, un estudio de los municipios costeros halló que 10% más de ingresos turísticos se asocia con 2,8% más de empleo local, pero apenas 0,3% más de salario (Faber y Gaubert, 2019). El turismo emplea; que pague bien hay que exigirlo, con afiliación en PILA para todo operador apoyado.
+
+> **Meta de turismo al final del período:** de $11.000M a $17.000-20.000M USD en divisas, en 8 a 10 destinos y con más gasto por visitante. Exige crecer entre 9% y 14% al año, por encima del 6,1% de 2026. Con menos visitantes llegando, es una meta exigente y depende primero de la seguridad.
+
+*Fuentes: [visitantes](https://www.elcolombiano.com/negocios/turismo-extranjero-colombia-medellin-caida-visitantes-2026-GA43078079), [llegadas por ciudad](https://www.opinioncaribe.com/2026/12/26/el-espejismo-de-la-pospandemia/) y [total de extranjeros](https://julicarqui.substack.com/p/el-millon-que-sigue-ahi); [hoteles por región](https://www.pymenoticias.com/post/ingresos-hoteles-colombia-octubre-dane-regiones); [gasto, DANE](https://www.dane.gov.co/files/operaciones/CST/bol-CST-2025.pdf); [informalidad](https://www.infobae.com/colombia/2026/11/26/colombia-sumo-552000-ocupados-pero-la-informalidad-alcanzo-el-546-los-restos-del-empleo-en-colombia-segun-estudio-de-sectorial/); [causas, según Cotelco](https://elnorte.com.co/se-frena-el-turismo-en-colombia-menos-visitantes-extranjeros-y-la-inseguridad-golpea-al-sector/); [Faber y Gaubert](https://www.aeaweb.org/doi/10.1257/aer.20161434). No se midió la temporada alta de cada región; hay que hacerlo antes de trazar las rutas.*
 
 ## 12.6 Motor de emprendimiento dinámico: crear y escalar firmas jóvenes, donde nace el empleo
 

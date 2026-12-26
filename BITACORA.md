@@ -349,3 +349,9 @@ La primera versión bajaba la tasa a entre 35% y 45% para el más pequeño. El a
 La meta de déficit había pasado de 4% a 5% y de 5% a 6%, y cada vez se discutía el número sin saber desde dónde se arrancaba. El autor propuso otra cosa: medirse contra lo que se reciba, tratar de bajarlo 2 puntos y no pasar de 7%. Es más honesto, porque nadie sabe qué déficit habrá en 2030. El comité de la regla fiscal habla de 7,5% y Hacienda, de mucho menos.
 
 Al hacer la cuenta apareció algo que no era evidente. Bajar 2 puntos exige más que la meta de 6% que se estaba dejando. Lo que sí se vuelve posible es el techo. Por eso el plan promete lo segundo e informa cada año cuánto avanzó en lo primero. También quedó escrito el límite: un país puede vivir unos años con 7%, pero no quedarse ahí.
+
+## v1.78: Empezar por lo que no gasta dólares
+
+El autor trajo un modelo de desarrollo en cuatro fases y se quedó con una idea: empezar por las industrias que necesitan poco de afuera. Después la completó con tres motores, agroindustria, turismo y defensa, y con una esperanza concreta, que el campo termine enseñando a fabricar máquinas.
+
+Los datos del DANE le dieron la razón en lo principal e incomodaron en los detalles. El café, la panela y el turismo gastan pocos dólares y emplean mucho. La vivienda, que se creía nacional, gasta casi tantos como la confección. Y la defensa importa mucho y emplea a poca gente, y ahí el autor puso el criterio: la defensa es un tema de soberanía y luego de exportación, de modo que no se juzga por los dólares ni por los puestos que crea. También cambió el orden de las fases: la obra pública importa desde el primer día, así que ganar dólares no puede esperar a que termine.
