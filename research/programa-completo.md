@@ -4,7 +4,7 @@ subtitle: "Empleo de calidad, instituciones honestas y carga justa"
 date: "Version reorganizada e integrada"
 lang: es
 ---
-<!-- ARCHIVO GENERADO POR build/build.py. NO LO EDITES A MANO. Edita los archivos de docs/ y vuelve a correr el build. -->
+> **Copia histórica, no es el plan vigente.** Guarda el texto de una versión anterior y muchas de sus cifras y propuestas ya cambiaron. El plan vigente está en [docs/](../README.md) y, completo, en [una sola página](https://emardini.github.io/gobierno-colombia/completo.html).
 
 # Nota de esta versión
 

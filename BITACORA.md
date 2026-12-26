@@ -371,3 +371,9 @@ La salida no fue escribir más, sino armar una versión corta con pedazos del mi
 El autor recordó algo que el plan daba por sentado: también se trata de que la gente se asocie, porque es más fácil prestarle a una cooperativa y dialogar con quien tiene fuerza para negociar. La idea estaba regada en varias secciones y ninguna decía qué se gana.
 
 La evidencia le dio la razón a medias. Un préstamo grande sale más barato que cuarenta pequeños. Pagar bien es otra cosa: hay grupos que pagan mejor que los individuos y cooperativas con la mitad de los préstamos en mora. Además, cuando la plata llega antes que el trabajo en común, el grupo se arma para recibirla. De ahí salió el orden que propone el plan: primero un negocio juntos, después el crédito, y siempre la puerta abierta para el que quiera seguir solo.
+
+## v1.84: Lo que el plan decía de sí mismo
+
+El autor pidió poner al día todo lo que depende del plan. El contenido había cambiado muchas veces en pocos días y varios documentos seguían contando el plan anterior. La figura de Wílmer graduaba el nodo en tres años, cuando el texto dice que toma entre seis y diez. El índice de la portada omitía ocho secciones.
+
+Lo que se genera solo estaba bien; lo atrasado era lo que se escribe a mano. Por eso cada documento manual dice ahora con qué versión está al día, y la comprobación avisa cuando se queda atrás. Una máquina puede comparar cifras e índices. Que una frase siga siendo cierta todavía hay que leerlo.

@@ -33,9 +33,9 @@ Si vas a revisarlo o a pedirle una opinión a alguien, empieza por la [versión 
 2. [El Modelo de País](docs/02-modelo-de-pais.md), la brújula
 3. [Diagnóstico: dos raíces](docs/03-diagnostico.md)
 4. [Principios rectores](docs/04-principios.md)
-5. [La Columna Vertebral: Estado en el territorio](docs/05-columna-vertebral.md), el modelo de nodos
+5. [La Columna Vertebral: Estado en el territorio](docs/05-columna-vertebral.md), el modelo de nodos (mixta: el modelo es núcleo, sus parámetros no)
 
-### Los quince frentes (ejecución)
+### Los quince frentes (ejecución, con tres mixtos: V, XIII y XV)
 - [I, Empleo de calidad](docs/frentes/frente-01-empleo.md)
 - [II, Reforma agraria integral](docs/frentes/frente-02-reforma-agraria.md)
 - [III, Seguridad, soberanía e inteligencia](docs/frentes/frente-03-seguridad.md)
@@ -56,15 +56,23 @@ Si vas a revisarlo o a pedirle una opinión a alguien, empieza por la [versión 
 - [El rendimiento compuesto del modelo](docs/06-rendimiento-compuesto.md)
 - [Viabilidad jurídica de los mecanismos](docs/transversal/viabilidad-juridica.md)
 - [Cuadro fiscal de dos escenarios](docs/transversal/cuadro-fiscal.md)
+- [Empleo primero: financiar el desarrollo sin disparar la inflación](docs/transversal/financiacion-del-desarrollo.md)
 - [Fundamentos en la investigación reciente](docs/transversal/fundamentos-investigacion.md)
 - [Crecer y repartir: cómo le llega el crecimiento a la gente](docs/transversal/crecer-y-repartir.md)
 - [Productividad y competitividad nacional](docs/transversal/productividad-competitividad.md)
 - [Industrias que emplean: qué producir, con qué máquinas y para quién](docs/transversal/industrias-que-emplean.md)
 - [Fertilizantes: producir lo que se pueda y asegurar el resto](docs/transversal/fertilizantes.md)
 - [Plataforma de trazabilidad del gasto](docs/transversal/plataforma-trazabilidad.md)
+- [Desmantelamiento de economías ilegales: dinero, minería y captura institucional](docs/transversal/desmantelamiento-economias-ilegales.md)
 - [Comunicación pública y derecho a la información](docs/transversal/comunicacion-publica.md)
 - [Política exterior: interés nacional, autonomía y principios](docs/transversal/politica-exterior.md)
 - [La dimensión deliberativa: legitimidad, participación y reconciliación](docs/transversal/dimension-deliberativa.md)
+- [Economía política de la transición: la coalición y el relato que sostienen el plan](docs/transversal/economia-politica-transicion.md)
+- [El catastro en el menor tiempo posible](docs/transversal/catastro-acelerado.md)
+- [Descentralización: por qué más plata al territorio no basta](docs/transversal/descentralizacion.md)
+- [Seguridad ciudadana: el delito que vive el 80%](docs/transversal/seguridad-ciudadana.md)
+- [Redistribuir la tierra por la ley y sin conflicto](docs/transversal/redistribuir-tierra-sin-conflicto.md)
+- [La expansión: cómo el modelo llega a cubrir el país](docs/transversal/expansion-y-cobertura.md)
 
 ### Cierre
 - [Secuencia de gobierno y transición](docs/cierre/secuencia-gobierno.md)
@@ -93,17 +101,17 @@ Lee [CONTRIBUTING.md](CONTRIBUTING.md) antes de proponer, y [GOVERNANCE.md](GOVE
 
 ## Una nota honesta sobre qué es esto y qué no
 
-Esto es un ejercicio intelectual, no una campaña. Su valor no depende de que alguien lo adopte ni de que reciba muchos colaboradores. La constitución crowdsourced de Islandia nunca se ratificó y aun así cambió la conversación global sobre cómo se escriben las constituciones. Un plan como este puede importar como referencia, como provocación o como material para pensar problemas de país, aunque nadie gobierne jamás con él, .
+Esto es un ejercicio intelectual, no una campaña. Su valor no depende de que alguien lo adopte ni de que reciba muchos colaboradores. La constitución que Islandia redactó con aportes de los ciudadanos nunca se ratificó y aun así cambió la conversación global sobre cómo se escriben las constituciones. Un plan como este puede importar como referencia, como provocación o como material para pensar problemas de país, aunque nadie gobierne jamás con él.
 
 Los análisis jurídicos y fiscales son **análisis de política, no conceptos vinculantes**, y deben confirmarse con asesoría especializada. Las cifras provienen de fuentes oficiales 2025-2026 y están sujetas a revisión.
 
 ## Todo el contenido junto
 
-No hay paso de compilación: los archivos de `docs/` son la fuente de verdad y el sitio los arma solo. Si quieres el plan entero en un único lugar, abre [la página de plan completo](https://emardini.github.io/gobierno-colombia/completo.html), que reúne todas las secciones en una sola página leyendo los mismos archivos fuente, sin versionar nada generado. También está [en PDF](https://emardini.github.io/gobierno-colombia/plan-completo.pdf) y [en texto](https://emardini.github.io/gobierno-colombia/plan-completo.txt). Para un asistente de inteligencia artificial sirve más el [índice de direcciones](https://emardini.github.io/gobierno-colombia/llms.txt), porque muchos cortan los documentos largos y ahí cada sección se abre por separado. Todos estos archivos se regeneran solos con cada cambio publicado, y cada uno dice su versión y su fecha.
+Los archivos de `docs/` son la fuente de verdad. Si quieres el plan entero en un único lugar, abre [la página de plan completo](https://emardini.github.io/gobierno-colombia/completo.html), que reúne todas las secciones en una sola página. También está [en PDF](https://emardini.github.io/gobierno-colombia/plan-completo.pdf) y [en texto](https://emardini.github.io/gobierno-colombia/plan-completo.txt). Para un asistente de inteligencia artificial sirve más el [índice de direcciones](https://emardini.github.io/gobierno-colombia/llms.txt), porque muchos cortan los documentos largos y ahí cada sección se abre por separado. Todos estos archivos se regeneran solos con cada cambio publicado, y cada uno dice su versión y su fecha.
 
 ## Ver el plan como sitio web
 
-El repositorio ya viene listo para publicarse como un sitio navegable (con barra lateral y buscador) usando GitHub Pages. Los archivos necesarios ya están incluidos. Los pasos están en [COMO-PUBLICAR.md](COMO-PUBLICAR.md): en resumen, Settings, Pages, Source "Deploy from a branch", rama `main`, carpeta `/ (root)`, y el sitio queda en `https://TU-USUARIO.github.io/TU-REPO/`.
+El repositorio ya viene listo para publicarse como un sitio navegable (con barra lateral y buscador) usando GitHub Pages. Si haces tu propia copia, los pasos están en [COMO-PUBLICAR.md](COMO-PUBLICAR.md): en resumen, Settings, Pages, Source "GitHub Actions". Cada cambio en la rama `master` se publica solo, y el sitio queda en `https://TU-USUARIO.github.io/TU-REPO/`.
 
 ## Licencia
 

@@ -2,6 +2,14 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.84] Los documentos que dependen del plan, al día
+
+- **Presentación:** la industria empieza por agroindustria y turismo, los nodos se escogen con el índice y entran uno cada tres meses, y se nombra el crédito para el negocio pequeño, solo o asociado. Enlaza la versión para revisores.
+- **Historia de Wílmer y su figura:** la figura graduaba el nodo en el Año 3 y el texto decía que empezaba a pagarse solo. El plan dice que toma entre 6 y 10 años y que no se paga mientras opera.
+- **README:** el índice omitía ocho secciones transversales. **Mapa de capas:** decía catorce frentes y le faltaban nueve secciones mixtas.
+- **Guía de publicación** reescrita: describía un método que ya no se usa. La nota de la versión 1.1 y el texto de `research/` quedan marcados como históricos.
+- **La generación avisa** si el resumen, las preguntas o la presentación van atrasados, y detiene el *pull request* si el índice, el mapa o una cifra vigilada dejan de coincidir con `docs/`.
+
 ## [1.83] La Secuencia coincide con los Hitos
 
 - **Los nodos se escogen y sus fiducias se constituyen después de la posesión**, como dicen los Hitos y la Columna vertebral desde la 1.73. La Secuencia, el Frente VIII y Viabilidad jurídica todavía lo ponían en la transición o el 7 de agosto.
