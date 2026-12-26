@@ -1,6 +1,6 @@
 # Estado en el Territorio: resumen ejecutivo
 
-> **RESUMEN.** Síntesis del plan para lectura rápida. El desarrollo completo, las cifras con su fuente y los matices están en cada sección enlazada. Si algo aquí y el detalle difieren, manda el detalle. El plan completo, todo en una página, está en [completo.html](https://emardini.github.io/gobierno-colombia/completo.html).
+> **RESUMEN.** Síntesis del plan para lectura rápida. El desarrollo completo, las cifras con su fuente y los matices están en cada sección enlazada. Si algo aquí y el detalle difieren, manda el detalle. Al día con la versión 1.84. El plan completo, todo en una página, está en [completo.html](https://emardini.github.io/gobierno-colombia/completo.html).
 
 ## La tesis en breve
 

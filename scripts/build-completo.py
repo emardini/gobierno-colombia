@@ -430,11 +430,92 @@ def imprimir(html, pdf):
         sys.exit(f'No se pudo generar {pdf}:\n{p.stderr[-2000:]}')
     return len(re.findall(rb'/Type\s*/Page\b', open(pdf, 'rb').read()))
 
+# ---------- Documentos que se actualizan a mano ----------
+README = 'README.md'
+MAPA = 'MAPA-NUCLEO-EJECUCION.md'
+PRESENTACION = 'presentacion.html'
+AL_DIA = (RESUMEN, 'docs/preguntas-de-revisores.md', PRESENTACION)
+_FISCAL = 'docs/transversal/cuadro-fiscal.md'
+_CATASTRO = 'docs/transversal/catastro-acelerado.md'
+# (documento manual, texto que cita, sección fuente, texto que debe seguir en la fuente)
+CIFRAS_VIGILADAS = [
+    (PRESENTACION, 'de 6,4% del PIB en 2025', _FISCAL, '6,4%'),
+    (PRESENTACION, 'no pasa de 7% del PIB', _FISCAL, 'techo de 7%'),
+    (PRESENTACION, 'entre 0,1 y 0,4 billones', _FISCAL, '$0,1 a $0,4 billones al año'),
+    (PRESENTACION, 'cerca de 15 billones', _FISCAL, '**cerca de 15**'),
+    (PRESENTACION, '42.000 a 88.000', 'docs/transversal/industrias-que-emplean.md', '42.000 a 88.000'),
+    (PRESENTACION, '(hoy es 41%)', _CATASTRO, 'va en 41%'),
+    (PRESENTACION, '90% del territorio en cuatro años', _CATASTRO, 'cerca de 90% del territorio'),
+    (PRESENTACION, '60.000 familias', 'docs/transversal/redistribuir-tierra-sin-conflicto.md', '60.000 familias en 4 años'),
+    (PRESENTACION, 'entre 6 y 10 años', 'docs/05-columna-vertebral.md', '6 a 10 años'),
+    (PRESENTACION, '200 empleos formales netos', 'docs/cierre/hitos-credibilidad.md', '200 empleos formales netos'),
+    (RESUMEN, 'entre 0,1 y 0,4 billones al año', _FISCAL, '$0,1 a $0,4 billones al año'),
+    (RESUMEN, 'suman cerca de 15 billones', _FISCAL, '**cerca de 15**'),
+    (RESUMEN, 'entre 10 y 16 al año', _FISCAL, '**10 a 16**'),
+    (RESUMEN, 'no pasar de 7%', _FISCAL, 'techo de 7%'),
+    (RESUMEN, 'entre 78% y 86% del PIB', _FISCAL, '86%'),
+    (RESUMEN, '42.000 a 88.000', 'docs/transversal/industrias-que-emplean.md', '42.000 a 88.000'),
+    (RESUMEN, '100.000 empleos formales netos', 'docs/cierre/hitos-credibilidad.md', '100.000 empleos formales netos'),
+    (RESUMEN, 'de 9,6% a 8,5%', 'docs/transversal/crecer-y-repartir.md', '8,5%'),
+]
+
+def revisar_manuales(items):
+    """Compara con docs/ lo que se escribe a mano. Devuelve (errores, avisos):
+    los errores son contradicciones comprobables; los avisos, documentos cuya
+    línea "Al día con la versión X" va detrás del CHANGELOG."""
+    leer = lambda f: open(f, encoding='utf-8').read()
+    errores, avisos = [], []
+    readme, mapa = leer(README), leer(MAPA)
+    propios = {README, MAPA, *AL_DIA}
+    for _, titulo, href in items:
+        if href in propios:
+            continue
+        if f']({href})' not in readme:
+            errores.append((README, f'el índice no incluye "{titulo}" ({href})'))
+    # El mapa lista una por una las secciones de núcleo y las mixtas
+    partes = re.split(r'^## ', mapa, flags=re.M)
+    for clave, banner in (('Núcleo:', 'NÚCLEO'), ('Mixto:', 'MIXTO')):
+        bloque = next((p for p in partes if clave in p.split('\n')[0]), '')
+        en_mapa = set(re.findall(r'^\| \[[^\]]+\]\(([^)]+)\)', bloque, re.M))
+        en_docs = {h for _, _, h in items if leer(h).startswith('> **' + banner)}
+        for h in sorted(en_docs - en_mapa):
+            errores.append((MAPA, f'falta {h}, que se declara {banner}'))
+        for h in sorted(en_mapa - en_docs):
+            errores.append((MAPA, f'{h} figura como {banner} y su encabezado dice otra cosa'))
+    for doc, cita, fuente, original in CIFRAS_VIGILADAS:
+        if cita not in leer(doc):
+            errores.append((doc, f'ya no dice "{cita}"; ajusta CIFRAS_VIGILADAS en scripts/build-completo.py'))
+        if original not in leer(fuente):
+            errores.append((doc, f'dice "{cita}", pero {fuente} ya no dice "{original}"'))
+    m = re.search(r'^## \[([\d.]+)\]', leer('CHANGELOG.md'), re.M)
+    vigente = m.group(1) if m else ''
+    for doc in AL_DIA:
+        v = re.search(r'Al día con la versión (\d+(?:\.\d+)*)', leer(doc))
+        if not v:
+            errores.append((doc, 'falta la línea "Al día con la versión X"'))
+        elif v.group(1) != vigente:
+            avisos.append((doc, f'está al día con la versión {v.group(1)} y el plan va en la {vigente}: '
+                                'hay que releerlo'))
+    return errores, avisos
+
+def informar_manuales(items):
+    """En un pull request los errores detienen la comprobación. Al publicar solo
+    avisan, para que un índice atrasado no impida publicar el plan."""
+    errores, avisos = revisar_manuales(items)
+    actions = bool(os.environ.get('GITHUB_ACTIONS'))
+    estricto = os.environ.get('GITHUB_EVENT_NAME') == 'pull_request'
+    for lista, nivel in ((errores, 'error' if estricto else 'warning'), (avisos, 'warning')):
+        for doc, texto in lista:
+            print(f'::{nivel} file={doc}::{doc}: {texto}' if actions else f'{"ERROR" if lista is errores else "AVISO"}: {doc}: {texto}')
+    if errores and estricto:
+        sys.exit(1)
+
 def main():
     items = parse_sidebar(open(SIDEBAR, encoding='utf-8').read())
     faltan = [h for _, _, h in items if not os.path.exists(h)]
     if faltan:
         print('FALTAN:', faltan, file=sys.stderr); sys.exit(1)
+    informar_manuales(items)
     build_md(items)
     build_html(items)
     try:

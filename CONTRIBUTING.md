@@ -55,4 +55,4 @@ Quien mantiene el repositorio (el autor) revisa cada propuesta y decide si se in
 
 ## Una expectativa realista
 
-Un plan de autor casi nunca atrae multitudes de colaboradores, es el problema del arranque en frío, . Si llegas hasta aquí y propones algo con cuidado, eres exactamente el tipo de aporte de alto valor que este proyecto busca. Gracias.
+Un plan de autor casi nunca atrae multitudes de colaboradores, es el problema del arranque en frío. Si llegas hasta aquí y propones algo con cuidado, eres exactamente el tipo de aporte de alto valor que este proyecto busca. Gracias.

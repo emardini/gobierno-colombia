@@ -26,7 +26,7 @@ Las victorias tempranas no tienen que ser las más grandes, tienen que ser las m
 | 4G + 5G: todos activos | Contratos ya firmados; solo supervisión |
 | Tumaco: acueducto terminado | El 20% restante (avance cercano al 80% en mayo de 2026) + entrega con O&M; conectado con seguridad del nodo |
 | Tren del Caribe: licitación lanzada | ~$5,7 billones. *En revisión:* a diciembre de 2026 apenas empieza la factibilidad (12 meses), así que licitar en el Año 1 supone que esos estudios cierren a tiempo |
-| **Ley de Régimen de Nodos radicada** | Da piso estatutario a la autoridad del Gerente y consagra el caducidad por fracaso |
+| **Ley de Régimen de Nodos radicada** | Da piso estatutario a la autoridad del Gerente y consagra la caducidad por fracaso |
 
 ## Años 2-4: Resultados que blindan la continuidad
 

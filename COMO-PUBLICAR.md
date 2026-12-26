@@ -1,29 +1,32 @@
-# Cómo publicar el sitio en GitHub Pages
+# Cómo se publica el sitio
 
-Este repositorio ya trae todo lo necesario para verse como un sitio web navegable, con barra lateral y buscador, usando Docsify (no requiere compilación). Los archivos `index.html`, `_sidebar.md` y `.nojekyll` ya están en la raíz.
+El sitio se publica solo. Cada cambio que entra a la rama `master` pone en marcha `.github/workflows/pages.yml`, que genera los archivos derivados y despliega todo en GitHub Pages. Suele tardar uno o dos minutos.
 
-## Pasos
+## Qué se genera y qué se actualiza a mano
 
-1. Sube el repositorio a GitHub (si aún no lo has hecho).
-2. En `index.html`, cambia la línea `repo: 'TU-USUARIO/TU-REPO'` por la ruta real de tu repositorio (por ejemplo, `tunombre/estado-en-el-territorio`). Eso solo agrega el enlace "ver en GitHub"; no es obligatorio.
-3. En tu repositorio, entra a **Settings**.
-4. En la barra lateral, sección "Code and automation", haz clic en **Pages**.
-5. En "Build and deployment", en "Source", elige **Deploy from a branch**.
-6. En "Branch", elige la rama `main` y la carpeta `/ (root)`. Guarda con **Save**.
-7. Espera unos minutos. Tu sitio quedará en `https://TU-USUARIO.github.io/TU-REPO/`.
+| Archivo | Cómo se actualiza |
+|---|---|
+| Sitio navegable (`index.html` con `_sidebar.md`) | Muestra los archivos de `docs/` tal como están; no hay que generarlo |
+| `completo.html`, `plan-completo` (PDF, texto y Markdown), `version-revisores` (página, PDF y Markdown) y `llms.txt` | Los arma `scripts/build-completo.py` en cada publicación. No se editan ni se guardan en el repositorio |
+| `docs/resumen-ejecutivo.md`, `docs/preguntas-de-revisores.md` y `presentacion.html` | A mano. Cada uno dice con qué versión está al día |
+| `README.md` (índice), `MAPA-NUCLEO-EJECUCION.md` y las figuras de `docs/img/` | A mano, cuando cambia una sección, su capa o lo que muestra la figura |
+
+En cada *pull request*, `.github/workflows/comprobar.yml` corre la misma generación sin publicar. Falla si falta un archivo o un apartado citado, si una sección no está en el índice del README, si el mapa no coincide con la capa que declara cada sección, o si la presentación, el resumen o el README citan una cifra vigilada que ya no aparece en su fuente. Si un documento manual va atrasado frente al CHANGELOG, deja un aviso y no bloquea. No detecta todo: una frase vieja sin cifra solo la encuentra quien la lee.
+
+## Al publicar una versión nueva
+
+1. Anota el cambio en `CHANGELOG.md`. De ahí sale el número de versión de los archivos generados.
+2. Relee el resumen, las preguntas y la presentación. Corrige lo que cambió y actualiza la línea "Al día con la versión".
+3. Abre el *pull request* y espera la comprobación.
+
+Para generar todo en tu computador: `pip install markdown` y `python3 scripts/build-completo.py`. Los PDF necesitan Chrome o Chromium.
+
+## Si haces tu propia copia
+
+1. En `index.html`, cambia la línea `repo:` por la ruta de tu repositorio. En `scripts/build-completo.py`, cambia `SITE` por la dirección de tu sitio.
+2. En GitHub, entra a **Settings**, **Pages** y, en "Source", elige **GitHub Actions**.
+3. Haz un cambio en `master`, o lanza el flujo a mano desde la pestaña **Actions**. El sitio queda en `https://TU-USUARIO.github.io/TU-REPO/`.
 
 ## Por qué Docsify y no Jekyll
 
-GitHub Pages, por defecto, procesa el repositorio con Jekyll y convierte cada archivo `.md` en `.html`. Eso rompería los enlaces internos del plan, que apuntan a archivos `.md`. Docsify, en cambio, sirve los `.md` directamente en el navegador, así que todos los enlaces funcionan sin tocar el contenido. El archivo `.nojekyll` (vacío) le indica a Pages que no use Jekyll, lo que también evita que ignore archivos que empiezan por guion bajo como `_sidebar.md`.
-
-## Si ves un error 404 al principio
-
-La primera publicación a veces tarda o falla. Suele resolverse esperando unos minutos o haciendo un commit adicional (incluso vacío) para forzar un nuevo despliegue.
-
-## Cuando el sitio esté vivo
-
-Pega la URL en el campo "About" del repositorio (el engranaje junto a la descripción) para que sea visible y fácil de compartir.
-
-## Opción más pulida (futuro)
-
-Si más adelante quieres un sitio con aspecto de documentación profesional (tema con modo claro/oscuro, búsqueda indexada), MkDocs con el tema Material es el estándar. Requiere un archivo `mkdocs.yml` y un flujo de GitHub Actions, y en Pages elegirías "Source: GitHub Actions" en lugar de "Deploy from a branch".
+Jekyll, que GitHub Pages usa por defecto, convierte cada `.md` en `.html` y rompería los enlaces internos del plan. Docsify muestra los `.md` directamente en el navegador. El archivo `.nojekyll`, vacío, le indica a Pages que no use Jekyll y que no ignore los archivos que empiezan por guion bajo, como `_sidebar.md`.
