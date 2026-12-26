@@ -4,7 +4,7 @@
 
 Responde a la crítica de que el financiamiento descansaba en leyes que el propio programa duda conseguir y en ahorros burocráticos que rara vez se materializan a la escala proyectada. La solución es construir dos escenarios, ponerle a cada compromiso una fuente con nombre y decir qué queda sin pagar cuando esa fuente falla.
 
-Lo esencial cabe en cuatro frases. Hoy no hay plata nueva asegurada. El subsidio al diésel, reducido poco a poco, puede pagar hacia el Año 4 casi todo el piso social, y mientras tanto hay que cubrir la diferencia con deuda en pesos, cada año menor. Los tres nodos cuestan más de lo que decía este cuadro, pero son una parte pequeña de la cuenta. Y la meta de 5% de déficit no se cumple solo con las medidas de este plan: pide además que el resto del gasto casi no crezca durante cuatro años.
+Lo esencial cabe en cuatro frases. Hoy no hay plata nueva asegurada. El subsidio al diésel, reducido poco a poco, puede pagar hacia el Año 4 casi todo el piso social, y mientras tanto hay que cubrir la diferencia con deuda en pesos, cada año menor. Los tres nodos cuestan más de lo que decía este cuadro, pero son una parte pequeña de la cuenta. Y la meta de déficit, que el autor subió de 5% a 6% del PIB para cuidar el empleo, sigue siendo exigente: pide que el resto del gasto crezca menos que la economía durante cuatro años.
 
 ## Punto de partida
 
@@ -184,23 +184,23 @@ El giro directo no la resuelve. En septiembre de 2026 ya cubría [89% del régim
 | Momento | Meta de déficit |
 |---|---|
 | Año 1 | ≤7% del PIB |
-| Año 2 | ≤6,3% |
-| Año 3 | ≤5,6% |
-| Año 4 | ≤5% |
+| Año 2 | ≤6,7% |
+| Año 3 | ≤6,3% |
+| Año 4 | ≤6% |
 
-La senda no cambia. Cambia lo que se puede afirmar de ella. Partiendo de los 7,3% que el Grupo Cibest proyecta para 2027 con la Ley de Rescate, llegar a 5% pide mejorar unos $49 billones al año, y ninguna versión de este cuadro los reúne con medidas propias.
+El autor fijó la meta del Año 4 en 6%; antes era 5%. Los topes de los años 2 y 3 reparten la baja de forma gradual y son propuesta. Partiendo de los 7,3% que el Grupo Cibest proyecta para 2027 con la Ley de Rescate, llegar a 6% pide mejorar unos $28 billones al año, en vez de los $49 billones que pedía el 5%. La diferencia es ajuste que se deja de hacer, no plata nueva.
 
-| Caso, Año 4 | Déficit si el resto del gasto crece igual que la economía | Déficit si el resto del gasto crece solo con la inflación |
-|---|---|---|
-| Solo entra el diésel. Se paga hasta los nodos (12,5) | 7,6% | 5,7% |
-| Entra el diésel y la DIAN rinde la mitad. Se paga todo (16,7) | 7,5% | 5,6% |
-| Entran el diésel, la DIAN completa y la reforma tributaria. Se paga todo | 6,8% | 4,9% |
+| Caso, Año 4 | Déficit si el resto del gasto crece igual que la economía | Déficit si el resto del gasto crece solo con la inflación | Cuánto puede crecer el resto del gasto, sobre la inflación, para cumplir 6% |
+|---|---|---|---|
+| Solo entra el diésel. Se paga hasta los nodos (12,5) | 7,6% | 5,7% | 0,4% al año |
+| Entra el diésel y la DIAN rinde la mitad. Se paga todo (16,7) | 7,5% | 5,6% | 0,5% al año |
+| Entran el diésel, la DIAN completa y la reforma tributaria. Se paga todo | 6,8% | 4,9% | 1,5% al año |
 
 *Cálculo propio, de orden de magnitud, con un PIB de 2027 de unos $2.125 billones, gasto primario de 20% del PIB y crecimiento real de 2,5% anual. "Todo" incluye el tope del Servicio voluntario, pero no la cobertura completa de la pobreza extrema ni la salud, que agregaría entre 0,5 y 0,7 puntos.*
 
-La conclusión es incómoda. **Con el empleo primero, 5% solo se alcanza si sale todo bien y además el resto del gasto casi no crece durante cuatro años.** Eso es muy difícil, porque pensiones, salud y transferencias a las regiones suben por ley, y el CARF espera que el gasto primario pase de 20,0% del PIB en 2027 a 20,8% en 2030. La meta se conserva por decisión del autor. Debe presentarse como el resultado de esas condiciones y no como algo garantizado por el escenario base. Si solo entra el diésel, el déficit del Año 4 quedaría entre 5,7% y 7,6%, según cuánto crezca el resto del gasto.
+**Con 6% la meta deja de exigir que todo salga bien a la vez, pero sigue exigiendo disciplina.** Si rinden el diésel, la DIAN y la reforma tributaria, el resto del gasto puede crecer cerca de 1,5% al año por encima de la inflación. Si solo entra el diésel, casi no puede crecer. Eso es difícil, porque pensiones, salud y transferencias a las regiones suben por ley, y el CARF espera que el gasto primario pase de 20,0% del PIB en 2027 a 20,8% en 2030. La meta debe presentarse con esas condiciones y no como algo garantizado por el escenario base. Si solo entra el diésel, el déficit del Año 4 quedaría entre 5,7% y 7,6%. Y si hay que pagar el faltante completo de la salud, el 6% solo se cumple con todas las fuentes rindiendo y el resto del gasto casi quieto.
 
-**La regla fiscal.** Desde 2028 vuelve a aplicarse completa. La [Ley 2155 de 2021](https://leyes.co/se_expide_la_ley_de_inversion_social/60.htm) exige, con una deuda neta por encima de su límite de 71% del PIB, un superávit primario de al menos 1,8%: recaudar más de lo que se gasta antes de pagar intereses. Con intereses de 4% a 5% del PIB, un déficit de 5% deja un resultado primario entre cero y −1%. Faltan entre dos y tres puntos. Por eso el 5% necesita una ley, y decir que el escenario base no pasa por el Congreso era un error.
+**La regla fiscal.** Desde 2028 vuelve a aplicarse completa. La [Ley 2155 de 2021](https://leyes.co/se_expide_la_ley_de_inversion_social/60.htm) exige, con una deuda neta por encima de su límite de 71% del PIB, un superávit primario de al menos 1,8%: recaudar más de lo que se gasta antes de pagar intereses. Con intereses de 4% a 5% del PIB, un déficit de 6% deja un resultado primario entre −1% y −2%. Faltan entre tres y cuatro puntos, uno más que con la meta anterior. Por eso el 6% necesita una ley, y decir que el escenario base no pasa por el Congreso era un error.
 
 El autor pone el empleo y el desarrollo por encima de la regla. La forma legal de hacerlo es cambiarla, no incumplirla. El plan lleva escrito un artículo de transición con cuatro partes:
 
@@ -215,9 +215,9 @@ Si el Congreso no lo aprueba, se cumple la regla vigente, y entonces el orden de
 
 La decisión es legítima y tiene precio. Colombia emite la moneda en la que debe la mayor parte de su deuda y no va a quebrar como una familia. Paga de otras maneras.
 
-**Más deuda.** Si se parte de una deuda neta de 71% del PIB, la que Cibest proyecta para 2030, y la economía crece 6,5% al año en pesos corrientes, cumplir la senda la lleva a cerca de 77% en el Año 4. Con un déficit que se queda en 6,5% llega a 79%, y en 7,5%, a 83%. Para no crecer desde 71% tendría que haber un déficit de 4,3%.
+**Más deuda.** Si se parte de una deuda neta de 71% del PIB, la que Cibest proyecta para 2030, y la economía crece 6,5% al año en pesos corrientes, cumplir la senda la lleva a cerca de 79% en el Año 4. Con la meta anterior de 5% llegaba a 77%, y con un déficit que se queda en 7,5% llega a 83%. Para no crecer desde 71% tendría que haber un déficit de 4,3%, y para detenerla en 79%, uno de 4,8%. Con 6% la deuda todavía sube al terminar el gobierno, y el siguiente recibe ese ajuste pendiente.
 
-**Más intereses.** Hacienda prevé colocar entre $120 y $151 billones de deuda interna en 2027. Por cada punto que suba la tasa, esa emisión cuesta entre $1,2 y $1,5 billones más cada año. Si el alza dura los cuatro años, el costo se acumula hasta unos $5 o $6 billones al año, casi todo un año de giros completos.
+**Más intereses.** Pasar de la senda de 5% a la de 6% suma unos dos puntos del PIB de deuda en cuatro años, cerca de $45 billones de hoy. Al 13% que pagan los TES, son entre $5 y $6 billones más de intereses al año al final del período, tanto como los doce giros del adulto mayor. Aparte está el riesgo de que suba la tasa. Hacienda prevé colocar entre $120 y $151 billones de deuda interna en 2027. Por cada punto que suba la tasa, esa emisión cuesta entre $1,2 y $1,5 billones más cada año. Si el alza dura los cuatro años, ese costo se acumula hasta otros $5 o $6 billones al año.
 
 **Más inflación, si se va muy rápido.** La básica está en 5,9%, casi el doble de la meta. El diésel suma entre 0,3 y 0,7 puntos al año. Si a eso se agrega gasto donde ya faltan trabajadores o materiales, el Banco responde con tasas más altas, y el empleo que se quería crear se pierde en la construcción y la industria. La inflación golpea más al pobre, justo a quien reciben los giros.
 
@@ -232,7 +232,7 @@ Se publican cada trimestre y las certifica el CARF. Los umbrales son una propues
 | La inflación básica sube dos trimestres seguidos | Se congela en su nivel la canasta de empleo y no se abren tierras ni industrias nuevas. Se retrocede un peldaño en el crédito |
 | La inflación total pasa de 9% durante tres meses | Se detiene el alza del diésel. El faltante lo cubre el orden de protección, sin deuda adicional |
 | La tasa de los TES a diez años sube más de un punto en un trimestre y no ocurre lo mismo en países comparables | Se suspende todo compromiso nuevo que pase de un año |
-| Menos de la mitad del margen financió inversión y empleo | El margen se pierde y la meta vuelve a 4%, como dice [Financiar el desarrollo](financiacion-del-desarrollo.md) |
+| Menos de la mitad del margen financió inversión y empleo | El margen se pierde y la meta vuelve a 4%, como dice [Financiar el desarrollo](financiacion-del-desarrollo.md). Con la meta en 6% esa vuelta vale dos puntos, unos $42 billones, y no cabe en un año: la ley de transición debe fijar por etapas cómo se hace |
 | La DIAN no llega a la mitad de lo previsto al cerrar el piloto | Su aporte sale del cuadro. Catastro, tierras e industrias esperan |
 | El desempleo sube dos trimestres seguidos | El programa de trabajo crece, aunque haya que recortar otro gasto |
 
@@ -248,7 +248,7 @@ Todo está en pesos y con la situación de 2026 y 2027. El primer gobierno que p
 |---|---|---|
 | Crecimiento 1 pp menor de lo proyectado | Menor recaudo estructural en Años 3-4 | El núcleo no depende del crecimiento alto; las olas siguientes se ralentizan vía el activador por resultado, el diseño ya es contracíclico |
 | El rating no se recupera a tiempo | El ahorro de intereses llega más tarde | El escenario base no presupuesta el ahorro de intereses como financiación de gasto nuevo; es alivio, no fuente |
-| La reforma tributaria no pasa | Sin los +$8-11 billones/año | No hay cobertura completa de la pobreza extrema y el déficit queda lejos de 5%. Los giros y los nodos siguen, con el puente de deuda |
+| La reforma tributaria no pasa | Sin los +$8-11 billones/año | No hay cobertura completa de la pobreza extrema y el 6% solo se cumple si el resto del gasto casi no crece. Los giros y los nodos siguen, con el puente de deuda |
 | El diésel se detiene a mitad de camino | Cerca de $3 billones menos de ahorro neto en el Año 4 | Otra fuente en seis meses; entretanto se aplaza lo de abajo, nunca los giros |
 | El dividendo ético (empleo por reasignación) rinde menos de lo estimado | Menos empleo reasignado (60.000-97.000 es el rango completo) | El dividendo ético se mide en empleos, no en billones, y ningún compromiso duro del núcleo lo presupuesta como fuente fiscal: es *margen al alza* de cohesión social, no de caja, así que su faltante no descuadra ni el núcleo ni la senda de déficit |
 | Cae el precio o la demanda del petróleo antes de lo previsto | El fisco pierde de golpe una renta de la que hoy depende cerca del 41% de las exportaciones (combustibles e industrias extractivas, enero a octubre de 2026) (ver Frente XV) | No es un riesgo hipotético, es tendencial: se trata como certeza de calendario incierto, no como cisne negro. La hoja de ruta fiscal de la transición (Frente XV) reinvierte de forma trazable la renta fósil que aún entra en diversificación productiva, para que el hueco no aparezca de un día para otro cuando el precio caiga |

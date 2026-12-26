@@ -50,7 +50,7 @@ La corrupción es un sistema que captura instituciones, no delitos sueltos. El i
 
 ### [V. Sostenibilidad fiscal](frentes/frente-05-fiscal.md)
 
-Déficit del 5% del PIB o menos en el año 4, un ajuste más lento para proteger el empleo, a cambio de que la deuda no se estabilice dentro del cuatrienio. Esa meta es exigente: pide que rindan el diésel, la DIAN (de 10 a 15 billones al año, por confirmar con un piloto) y la reforma tributaria, y que el resto del gasto casi no crezca. También pide una ley que ajuste por cuatro años la regla fiscal, con el margen reservado a inversión y empleo. La reforma tributaria progresiva queda armada para la ventana de urgencia que traerá la caída de la renta fósil.
+Déficit del 6% del PIB o menos en el año 4, un ajuste más lento para proteger el empleo, a cambio de que la deuda siga subiendo durante el cuatrienio, hasta cerca de 79% del PIB. Esa meta es exigente: si rinden el diésel, la DIAN (de 10 a 15 billones al año, por confirmar con un piloto) y la reforma tributaria, el resto del gasto puede crecer apenas 1,5% al año sobre la inflación; si solo entra el diésel, casi nada. También pide una ley que ajuste por cuatro años la regla fiscal, con el margen reservado a inversión y empleo. La reforma tributaria progresiva queda armada para la ventana de urgencia que traerá la caída de la renta fósil.
 
 ### [VI. Salud](frentes/frente-06-salud.md)
 
@@ -82,7 +82,7 @@ El 80% vive en ciudades y ahí se genera el recaudo que financia todo lo demás.
 
 ### [XIII. Integridad y diseño de mecanismos](frentes/frente-13-integridad-mecanismos.md)
 
-La arquitectura que convierte los valores en práctica verificable. Austeridad republicana (techo salarial, un recorte que libera entre 800 mil millones y 1,5 billones al año) y optimización que libera de 3 a 5 billones anuales sin tocar maestros ni médicos. Mide el racismo y el clasismo con índices públicos, con meta de reducir cada brecha al menos 20%. Su corazón son ocho mecanismos anticorrupción que operan por el peor caso y atan la consecuencia al desembolso, no a la condena.
+La arquitectura que convierte los valores en práctica verificable. Austeridad republicana (techo salarial, un recorte que libera entre 800 mil millones y 1,5 billones al año) y optimización de cargos sin tocar maestros ni médicos, con un ahorro por calcular. Mide el racismo y el clasismo con índices públicos, con meta de reducir cada brecha al menos 20%. Su corazón son ocho mecanismos anticorrupción que operan por el peor caso y atan la consecuencia al desembolso, no a la condena.
 
 ### [XIV. Servicio Nacional de Vida](frentes/frente-14-servicio-nacional.md)
 

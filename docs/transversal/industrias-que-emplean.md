@@ -125,7 +125,7 @@ La subida no llega por calendario. Se propone revisar la canasta cada año y aum
 
 Si falla la ejecución, más dinero solo agranda el problema, así que se corrige antes de ampliar. Si el espacio fiscal se encoge, se recorta en este orden: obra contratada, vivienda, cuadrillas. El cuidado y el empleo garantizado se protegen al final, porque son los que más gente sostienen por peso. Hay una excepción: si el desempleo sube dos trimestres seguidos, el empleo garantizado crece aunque falten las otras condiciones, moviendo plata de otro gasto.
 
-La versión de $20 billones, cerca de 1% del PIB, queda como referencia lejana y fuera de este cuatrienio salvo que sobre capacidad en toda la economía. Subir de 4% a 5% la meta final de déficit no la financia: solo hace que el ajuste sea menor.
+La versión de $20 billones, cerca de 1% del PIB, queda como referencia lejana y fuera de este cuatrienio salvo que sobre capacidad en toda la economía. Subir de 4% a 6% la meta final de déficit no la financia: solo hace que el ajuste sea menor.
 
 ### El empleo garantizado, la propuesta laboral de la TMM
 

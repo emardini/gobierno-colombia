@@ -2,7 +2,7 @@
 
 # Frente V: Sostenibilidad Fiscal
 
-**Meta:** déficit ≤5% PIB en Año 4, con el empleo como prioridad; frenar el ritmo al que crece la deuda, cuya estabilización queda para después del cuatrienio; encaminar la vuelta al grado de inversión (hoy solo Moody's lo conserva, con perspectiva negativa desde diciembre de 2026; S&P y Fitch están por debajo). El punto de partida es un déficit de 7,2% a 7,8% del PIB en 2026, más alto que el 6,4% de 2025. *(La senda intermedia y los dos escenarios se desarrollan en la sección "Cuadro Fiscal de Dos Escenarios".)*
+**Meta:** déficit ≤6% PIB en Año 4, con el empleo como prioridad; frenar el ritmo al que crece la deuda, cuya estabilización queda para después del cuatrienio; encaminar la vuelta al grado de inversión (hoy solo Moody's lo conserva, con perspectiva negativa desde diciembre de 2026; S&P y Fitch están por debajo). El punto de partida es un déficit de 7,2% a 7,8% del PIB en 2026, más alto que el 6,4% de 2025. *(La senda intermedia y los dos escenarios se desarrollan en la sección "Cuadro Fiscal de Dos Escenarios".)*
 
 | Fuente | Medida | Estimación | Plazo | Escenario |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@
 | Ingresos progresivos | Cerrar exenciones a patrimonios altos; gravar dividendos y grandes patrimonios (>$5.000M; desde 2027 exige volver a crear el impuesto al patrimonio, eliminado por la Ley 2646 de 2026); NO más carga a la pyme | +$8-11 billones/año (techo, sin dividendos) | Años 1-2 | **Ampliado** (requiere Congreso) |
 | Crecimiento | La agenda productiva entera recauda sin subir tasas | +recaudo estructural | Años 3-8 | Ambos |
 
-> Los años 1-2 son de ordenar la casa, no de repartir. El piso social (adulto mayor, primera infancia, vulnerable) queda fuera del ajuste. **Los giros y los nodos pueden arrancar en el escenario base, con un puente de deuda en pesos que baja cada año. La cobertura completa de la pobreza extrema y la meta de 5% necesitan la reforma tributaria, y la senda de déficit necesita una ley que ajuste la regla fiscal** (ver [Cuadro fiscal](../transversal/cuadro-fiscal.md)).
+> Los años 1-2 son de ordenar la casa, no de repartir. El piso social (adulto mayor, primera infancia, vulnerable) queda fuera del ajuste. **Los giros y los nodos pueden arrancar en el escenario base, con un puente de deuda en pesos que baja cada año. La cobertura completa de la pobreza extrema necesita la reforma tributaria. La meta de 6% es mucho más difícil sin ella, y la senda de déficit necesita una ley que ajuste la regla fiscal** (ver [Cuadro fiscal](../transversal/cuadro-fiscal.md)).
 
 La reforma tributaria progresiva no es un lujo opcional. Que el programa arranque sin ella es una decisión de prudencia y credibilidad bajo una restricción dura: con cerca del 30% del Congreso, la reforma que grava patrimonios y dividendos no se aprueba, y por decreto no se puede (los impuestos son reserva de ley, art. 338). El plan no renuncia a la redistribución tributaria, la secuencia: la construye cuando exista la mayoría que hoy falta (Columna Vertebral, 3.10b), y mientras tanto avanza la redistribución que sí controla sin el Congreso, que es la de la tierra (catastro, predial georgista, extinción por inexplotación, Frente II).
 

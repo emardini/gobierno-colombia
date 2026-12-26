@@ -292,4 +292,4 @@ La auditoría de viabilidad preguntó de dónde salía la plata segura, y la res
 
 También decidió que los nodos son tres y no uno, porque son la manera de construir capacidad para ejecutar. Al sumarles la inversión que les faltaba resultaron más caros de lo escrito y todavía pequeños frente al resto. Lo que sí pesa es la salud, que no estaba en el cuadro.
 
-Quedó escrita una verdad difícil. El autor pone el empleo por encima de la regla fiscal, y ese camino es legítimo si se pide por ley. Pero la meta de 5% exige que salga todo bien a la vez. El plan la conserva y dice cuánto cuesta.
+Quedó escrita una verdad difícil. El autor pone el empleo por encima de la regla fiscal, y ese camino es legítimo si se pide por ley. La meta de 5% exigía que saliera todo bien a la vez y que el resto del gasto casi no creciera. Ante esa cuenta, el autor la subió a 6%. El plan dice también lo que eso cuesta: más deuda, más intereses y un ajuste que queda para el gobierno siguiente.

@@ -9,7 +9,7 @@ Todas las decisiones relevantes sobre el plan se registran aquí. El formato sig
 - **Cada compromiso lleva una fuente con nombre.** El piso social se paga con el diésel y, mientras entra, con deuda en pesos que baja cada año. El empleo, con deuda dentro del margen para inversión.
 - **Tres nodos completos y escalonados**, por decisión del autor: $0,1 a $0,4 billones al año, según lo invertido en La Macarena y en el Sur de Córdoba. Falta sumar la operación de salud, colegios y justicia.
 - **La salud entra al cuadro** como presión sin fuente, de $10 a $14 billones al año.
-- **La meta de 5% se conserva y se dice lo que exige**, incluida una ley que ajuste la regla fiscal. Nuevas secciones sobre el costo de poner el empleo primero y las señales de freno.
+- **La meta de déficit del Año 4 pasa de 5% a 6% del PIB**, por decisión del autor, con topes propuestos de 7%, 6,7% y 6,3% en los años anteriores. Se dice lo que exige, incluida una ley que ajuste la regla fiscal, y lo que cuesta: deuda cerca de 79% del PIB y entre $5 y $6 billones más de intereses al año que con 5%. Nuevas secciones sobre el costo de poner el empleo primero y las señales de freno.
 - **Metas propuestas para la pobreza extrema** monetaria y para la multidimensional, en Crecer y repartir. Fila 44 en Fundamentos.
 
 ## [1.68] Corregir después de cuatro críticas
