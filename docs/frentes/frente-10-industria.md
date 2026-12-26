@@ -62,6 +62,8 @@ Las cinco apuestas anteriores construyen tecnología, y ninguna va a contratar e
 
 La disciplina de 10.3 se adapta a ellas sin abandonarla. El apoyo exige dos llaves: empleo formal neto verificado en PILA, el mismo registro que usa el [Frente I](frente-01-empleo.md), y al tercer año ventas externas o un precio cercano al internacional. La exportación sigue siendo la prueba final; la PILA evita que se llegue a ella con empleo informal.
 
+Los fertilizantes son un caso aparte. Emplean a poca gente y entran como industria estratégica, porque de ellos depende la comida. Sus metas se miden en nutrientes producidos aquí y en meses de reserva, no en puestos ni en exportaciones. Van en [Fertilizantes](../transversal/fertilizantes.md).
+
 ## La plataforma de trazabilidad: un ejemplo de "primer cliente"
 
 La plataforma de trazabilidad del gasto (el "Sistema Nervioso" del Estado) es una capacidad tecnológica nacional que el Frente X impulsa, y de la que el propio Estado es el primer cliente: un caso de "cómprate lo que predicas". Pero su descripción no vive aquí, porque no es política industrial sino infraestructura del Estado entero, transversal a la anticorrupción, la salud, la seguridad y los nodos. Se detalla en su sección propia, [Plataforma de Trazabilidad del Gasto Público](../transversal/plataforma-trazabilidad.md), y su aplicación anticorrupción, en el Frente IV.

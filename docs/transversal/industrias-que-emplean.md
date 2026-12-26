@@ -53,6 +53,12 @@ Tiene además un techo. Cada trabajador de la confección produce unos $101 mill
 
 La mayor oportunidad puede estar en formalizar. El DANE cuenta 63.600 personas en los establecimientos de confección que encuesta, mientras una columna reciente estima 406.000 empleos en toda la actividad. Las fuentes no son comparables con exactitud, pero la distancia sugiere que la mayoría trabaja en talleres pequeños, muchos de ellos satélites de una marca.
 
+## La industria estratégica: fertilizantes
+
+Los fertilizantes no pasan la prueba del empleo. Monómeros, una de las empresas más conocidas, tiene unos 600 trabajadores directos, y casi toda la materia prima se importa. Entran por otra puerta: sin abono no hay cosecha, y sin cosecha no hay apuesta de alimentos. Se tratan como una industria estratégica, que se mide por seguridad de abastecimiento y no por puestos creados.
+
+El país produce hoy hasta 12% de los nutrientes que usa (cálculo propio). La meta es llegar a 22% en diez años, con mejor uso del abono, el amoniaco de Cartagena, roca fosfórica sin cadmio excesivo, una reserva y al menos dos países proveedores por nutriente. El potasio se seguirá importando. Las opciones, el caso de Monómeros y lo que se puede exportar están en [Fertilizantes](fertilizantes.md).
+
 ## La cuenta que hay que mirar de frente
 
 Toda la industria que mide el DANE ocupa a 735.000 personas, la tercera parte de los desempleados del país. Si el empleo en confección y en esos cinco grupos de alimentos creciera 20%, una meta exigente, serían unos 44.000 puestos directos: 2% de los desocupados. Faltaría sumar el campo, el transporte y los talleres de maquinaria, que esta cuenta no incluye porque no se encontró un multiplicador reciente y confiable.
