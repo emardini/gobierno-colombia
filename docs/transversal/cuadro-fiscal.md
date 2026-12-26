@@ -151,9 +151,10 @@ Esta tabla junta las propuestas para un año inicial, sin contar dos veces lo qu
 | | Pobreza extrema, cobertura completa hacia el Año 4 | 6,8 más | Reforma tributaria progresiva | No; pide ley |
 | 3 | Puente a la formalidad, en régimen | 0,4 | Diésel, después de los giros | No |
 | 3 | Canasta de empleo ([Industrias que emplean](industrias-que-emplean.md)): cuidado 1,5; 25.000 puestos en los nodos 1,2; vivienda 1,0; vías y restauración 0,8; banca de desarrollo y garantías 0,5 | 5,0 | Deuda en pesos, dentro del margen del déficit reservado a inversión y empleo | Depende de la regla fiscal |
-| 4 | Tres nodos completos | 0,1 a 0,4 | Presupuesto de inversión y regalías para la paz ganadas con proyectos | Una parte |
-| 5 | [Catastro](catastro-acelerado.md), primer año | 0,7 a 0,9 | Recaudo adicional de la DIAN o crédito en pesos | No |
-| 6 | [Redistribución de tierra](redistribuir-tierra-sin-conflicto.md) e industrias nuevas | 1,2 | Recaudo adicional de la DIAN | No |
+| 4 | Salud: lo que falte para la tarifa a costo real y los hospitales únicos (cuenta aparte, más abajo) | 0 a 5, fuera del total | Ley 2646, si se suma al aporte de la Nación; el resto, recaudo adicional de la DIAN | No |
+| 5 | Tres nodos completos | 0,1 a 0,4 | Presupuesto de inversión y regalías para la paz ganadas con proyectos | Una parte |
+| 6 | [Catastro](catastro-acelerado.md), primer año | 0,7 a 0,9 | Recaudo adicional de la DIAN o crédito en pesos | No |
+| 7 | [Redistribución de tierra](redistribuir-tierra-sin-conflicto.md) e industrias nuevas | 1,2 | Recaudo adicional de la DIAN | No |
 | Sin puesto | Servicio Nacional de Vida voluntario | 0,3 a 0,6 el Año 1; hasta 2,2 después | Lo que quede | No |
 | | **Total del año inicial** | **cerca de 15** | | |
 
@@ -175,15 +176,38 @@ Son unos $16 billones acumulados en cuatro años, cerca de 0,8% del PIB. Si el d
 
 El primer presupuesto exige cuidado. El proyecto para 2031 lo presenta en julio de 2030 el gobierno saliente. El nuevo tiene hasta octubre para negociar en el Congreso que los doce giros queden completos desde enero.
 
-**Lo que está por fuera de la tabla.** Quedan $1,4 billones de compras de tierra anteriores sin pagar, por el monto que pase la auditoría, y la reserva rotativa de fertilizantes, que inmovilizaría entre $0,19 y $0,37 billones en producto. Las compras de TES por el Banco de la República y el crédito con garantía pública no aparecen porque no son ingreso ([Financiar el desarrollo](financiacion-del-desarrollo.md)). Falta también la salud, que por su tamaño necesita cuenta aparte.
+**Lo que está por fuera de la tabla.** Quedan $1,4 billones de compras de tierra anteriores sin pagar, por el monto que pase la auditoría, y la reserva rotativa de fertilizantes, que inmovilizaría entre $0,19 y $0,37 billones en producto. Las compras de TES por el Banco de la República y el crédito con garantía pública no aparecen porque no son ingreso ([Financiar el desarrollo](financiacion-del-desarrollo.md)). La salud tampoco está sumada y tiene cuenta propia, en la sección siguiente.
 
 ## La salud, la línea que faltaba
 
-El plan promete pagar la UPC, la tarifa anual por afiliado, a su costo real, y este cuadro no decía cuánto vale. Las señales disponibles son grandes. Según la ANDI, que es parte interesada, en 2025 las EPS gastaron 105,9% de lo que recibieron y perdieron $10,2 billones en la operación. El Ministerio de Salud [pidió $13,9 billones adicionales para 2027](https://consultorsalud.com/presupuesto-de-salud-2027-andi-upc/), un año en que la UPC sube 12,1%.
+El plan promete pagar la UPC, la tarifa anual por afiliado, a su costo real. Esta es la cuenta, en billones de 2027.
 
-La presión anual sin fuente puede estar entonces entre $10 y $14 billones, cerca de medio punto del PIB o algo más. Es más que todo el piso social. No se suma a la tabla porque las dos cifras miden cosas distintas y no hay un cálculo independiente. Tampoco se puede esconder.
+| Paso | Billones al año | De dónde sale |
+|---|---|---|
+| Lo que sube el costo de la UPC en 2027 con el alza propuesta de 12,1% | 17,4 | [Cálculo de Fedesalud](https://www.sur.org.co/impacto-del-proyecto-de-resolucion-de-upc-2027-upc-nominal-frente-a-upc-reconocida-cuanto-se-pagara-realmente-por-afiliado-en-2027-y-que-explica-el-aumento/), con el envejecimiento y las primas por riesgo |
+| Lo que ya tenía fuente: presupuesto y cotizaciones | 6,5 a 7,3 | La misma |
+| **Falta para pagar esa tarifa** | **10 a 11** | Resta |
+| Falta para llegar a la tarifa que piden los expertos | 0 a 5 | Piden entre [15%](https://es-us.noticias.yahoo.com/plata-espera-recaudar-gobierno-salud-232828802.html) y [17%](https://www.infobae.com/colombia/2026/12/13/upc-de-2027-subiria-1210-expertos-advierten-que-el-aumento-no-resolveria-la-crisis-financiera-de-la-salud/); cada punto vale cerca de $1 billón. El cero supone que las primas por riesgo ya cubren esa diferencia |
+| **Total sin la Ley de Rescate** | **10 a 16** | Entre 0,5% y 0,8% del PIB |
+| Lo que la Ley 2646 recauda para la salud cada año | 11,7 | [Ministerio de Salud](https://www.portafolio.co/economia/gobierno/gobierno-busca-inyectar-12-6-billones-al-sistema-de-salud-en-2027-de-donde-saldria-la-plata-y-quienes-aportan-508898): anuncia 12,6, de los que 0,9 entran una sola vez |
+| **Total si esa plata se suma** | **0 a 4** | Resta |
 
-El giro directo no la resuelve. En septiembre de 2026 ya cubría [89% del régimen subsidiado y 88% del contributivo](https://www.elcolombiano.com/colombia/salud/adres-giro-directo-61-billones-hospitales-clinicas-colombia-2026-PN43284649), y aun así las EPS debían $27,8 billones. Ordena por dónde pasa la plata, no cuánta hay. Lo que el plan compromete en el primer año es un cálculo actuarial hecho por un tercero, una deuda auditada y un calendario de pago. La cifra que salga entra a este cuadro con su fuente, y si no la hay, se dice antes de prometer la tarifa.
+*Cálculo propio de orden de magnitud. Reemplaza el rango de $10 a $14 billones que traía este cuadro, que mezclaba una pérdida de 2025 con una solicitud de presupuesto.*
+
+**Esa plata está contada dos veces.** El Ministerio de Salud la presenta como adicional. El Grupo Cibest incluye [cerca de $11 billones de seguridad social y salud](https://www.elnuevosiglo.com.co/economia/ajuste-fiscal-con-ley-de-rescate-economico-sera-menor-al-esperado-por-el-gobierno) en la mejora fiscal con la que llega al déficit de 7,3%, el punto de partida de este plan. El proyecto original decía que el nuevo aporte de los empleadores reduce ["en igual magnitud"](https://decilion.com/es/insights/ley-rescate-salud-publica/) el aporte de la Nación, y la ley [derogó la reserva](https://consultorsalud.com/ley-de-rescate-establece-pagos-de-rezago-de-upc/) de 4,4 puntos del impuesto de renta de las empresas para la salud. Falta confirmarlo con el texto sancionado y con Hacienda.
+
+El plan escoge que se quede en la salud, y eso tiene precio: el déficit de partida sube cerca de medio punto del PIB, a unos 7,8%, salvo que Cibest ya hubiera contado el alza de la UPC, algo que no se pudo verificar. El Ejecutivo puede cumplirlo en cada presupuesto que presente. Para que obligue al siguiente se necesita una ley con un piso para el aporte de la Nación.
+
+**El puesto en el orden.** El autor decidió que la salud vaya cuarta, después de la formalización y el empleo y antes de los nodos. Tiene un costo: si la plata no alcanza, la tarifa completa puede quedar sin pagar, aunque la Corte ya la declaró insuficiente y ordenó recalcularla. Lo que ese puesto no permite es cortar un tratamiento en curso, porque lo prohíbe la Ley 1751 de 2015. Lo que desplaza depende de la plata de la ley:
+
+- **Si se queda en la salud**, faltan hasta $5 billones, contando hasta $0,9 para los hospitales que son la única puerta de su territorio ([Frente VI](../frentes/frente-06-salud.md)). Salen de lo que la DIAN pruebe. Esperan las tierras y las industrias nuevas ($1,2 billones) y el Servicio voluntario, y el catastro se paga con crédito. Los nodos siguen, porque tienen su propia fuente.
+- **Si reemplaza el aporte de la Nación**, faltan entre $10 y $17 billones y no hay orden que alcance: es tanto o más que toda la tabla de compromisos. El empleo se mantiene, se paga lo urgente de la salud y se dice que la tarifa completa no tiene fuente.
+
+**Lo que se paga una sola vez.** La Ley 2646 ordena reconocer como deuda pública lo que la UPC dejó de pagar entre 2021 y 2026, en cuotas hasta 2030. El Gobierno reconoce [$8 billones](https://www.portafolio.co/economia/gobierno/gobierno-reconoce-deficit-de-8-billones-en-la-salud-y-propone-aumentar-un-12-10-la-upc-para-el-507949) por 2025. El gremio de las EPS, parte interesada, calcula [$34,2 billones por 2021 a 2025 y $9,6 por 2026](https://ifmnoticias.com/salud/gobierno-entregara-a-la-corte-constitucional-el-15-de-enero-el-calculo-del-falta/). El cálculo oficial debe llegar a la Corte el 15 de enero de 2027. Con esos extremos son entre 0,4% y 2,1% del PIB de deuda, y entre $1 y $6 billones de intereses al año al 13%. Cumple la regla de este cuadro: deuda en pesos para lo que termina. No se suma a los $27,8 billones que se deben a los hospitales, porque sirve para pagarlos.
+
+**Y seguirá creciendo.** Según el [CARF](https://www.carf.gov.co/documents/d/guest/documento-tecnico-de-la-reforma-a-la-salud-1), sin reforma el aporte de la Nación a la salud sube cerca de 7% al año por encima de la inflación. Son entre $4 y $5 billones más cada año, cerca de $18 al cabo de cuatro. Todo el margen que deja la meta de 6% para que crezca el resto del gasto va de $7 a $26 billones en ese lapso. La salud sola se llevaría dos terceras partes en el mejor caso, y en el peor no cabría. Esa proyección es anterior a la Ley 2646, que aliviaría una parte si reemplaza aporte de la Nación, pero entonces no alcanza para subir la tarifa.
+
+Dos fuentes más quedan en cero hasta que se prueben: los [$3 billones](https://ifmnoticias.com/gobierno/minsalud-pide-tiempo-antes-de-liquidar-las-eps-intervenidas-lo-mas-facil-es-liqu/) que el Ministerio espera recuperar de quienes pueden cotizar y no lo hacen, y el ahorro por hospitalizaciones evitadas.
 
 ## Senda de déficit y lo que exige
 
@@ -202,7 +226,7 @@ El autor fijó la meta del Año 4 en 6%; antes era 5%. Los topes de los años 2 
 | Entra el diésel y la DIAN rinde la mitad. Se paga todo (16,7) | 7,5% | 5,6% | 0,5% al año |
 | Entran el diésel, la DIAN completa y la reforma tributaria. Se paga todo | 6,8% | 4,9% | 1,5% al año |
 
-*Cálculo propio, de orden de magnitud, con un PIB de 2027 de unos $2.125 billones, gasto primario de 20% del PIB y crecimiento real de 2,5% anual. "Todo" incluye el tope del Servicio voluntario, pero no la cobertura completa de la pobreza extrema ni la salud, que agregaría entre 0,5 y 0,7 puntos.*
+*Cálculo propio, de orden de magnitud, con un PIB de 2027 de unos $2.125 billones, gasto primario de 20% del PIB y crecimiento real de 2,5% anual. "Todo" incluye el tope del Servicio voluntario, pero no la cobertura completa de la pobreza extrema ni la salud, que agregaría entre 0,5 y 0,8 puntos.*
 
 **Con 6% la meta deja de exigir que todo salga bien a la vez, pero sigue exigiendo disciplina.** Si rinden el diésel, la DIAN y la reforma tributaria, el resto del gasto puede crecer cerca de 1,5% al año por encima de la inflación. Si solo entra el diésel, casi no puede crecer. Eso es difícil, porque pensiones, salud y transferencias a las regiones suben por ley, y el CARF espera que el gasto primario pase de 20,0% del PIB en 2027 a 20,8% en 2030. La meta debe presentarse con esas condiciones y no como algo garantizado por el escenario base. Si solo entra el diésel, el déficit del Año 4 quedaría entre 5,7% y 7,6%. Y si hay que pagar el faltante completo de la salud, el 6% solo se cumple con todas las fuentes rindiendo y el resto del gasto casi quieto.
 
