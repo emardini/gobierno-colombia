@@ -33,6 +33,7 @@
   - [Rendimiento compuesto](/docs/06-rendimiento-compuesto.md)
   - [Viabilidad jurídica](/docs/transversal/viabilidad-juridica.md)
   - [Cuadro fiscal](/docs/transversal/cuadro-fiscal.md)
+  - [Empleo primero: financiar el desarrollo](/docs/transversal/financiacion-del-desarrollo.md)
   - [Fundamentos de investigación](/docs/transversal/fundamentos-investigacion.md)
   - [Productividad y competitividad](/docs/transversal/productividad-competitividad.md)
   - [Plataforma de trazabilidad del gasto](/docs/transversal/plataforma-trazabilidad.md)

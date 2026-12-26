@@ -243,3 +243,9 @@ Puesto ante la senda de déficit que los datos nuevos contradecían, el autor el
 ## v1.60: Lo que se repite sin fuente
 
 La primera pasada dejó una lista de cifras sin comprobar. Al buscarlas, varias resistieron y otras no. La más incómoda fue la de la tierra: el plan decía que el 1% posee el 65% de la tierra fértil, y el estudio del IGAC da 45% de la tierra rural. Sigue siendo una concentración enorme y la tesis no depende de los veinte puntos de diferencia, pero citar la cifra más alta sin fuente le regala un argumento a quien no quiere discutir el fondo. En graduación universitaria el error iba al revés: el 43% que el plan daba por propio coincide con el promedio de la OCDE, y Colombia está en 16%.
+
+## v1.61: Cuánto se puede hacer con pesos propios
+
+El autor hizo una pregunta que muchos se hacen y pocos responden bien: si la deuda está en pesos y el Estado emite los pesos, por qué no usarlos. La respuesta fue cambiando con la conversación. Empezó en un no prudente y terminó en una escalera que dice cuánto cabe hoy, cuánto si la inflación cede y cuánto en una emergencia. El autor recordó dos cosas que el primer borrador pesaba mal, que Colombia debe poco en moneda extranjera y que hay máquinas paradas, y los datos le dieron la razón en ambas.
+
+También advirtió que el Banco de la República podía oponerse. De ahí salió una regla sana para cualquier plan: ninguna promesa de empleo público ni de obra depende del permiso de una entidad que el Gobierno no controla. Quedó escrito lo que incomoda, que ni el peldaño más alto en tiempos normales cubre el déficit.
