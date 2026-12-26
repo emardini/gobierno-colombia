@@ -20,6 +20,8 @@
 | % egresados del Servicio con empleo formal a 6 meses | Que el servicio produce valor | Número de jóvenes que prestaron servicio | DANE + SENA + PILA | Anual |
 | % plantas de tratamiento operando | Sostenibilidad real | Plantas construidas | Contraloría + Superservicios | Semestral |
 | Personas con acceso real a agua (no nominal) | Resultado del Frente XI | Municipios con proyecto | DANE + CRA | Anual |
+| Entregas del nodo cumplidas en su fecha, y obras en uso un año después | Si el nodo cumple lo que prometió | Obras contratadas o inauguradas | Tercero independiente | Semestral |
+| Cargos clave en manos de la persona local formada, 12 meses después del retiro del equipo | La capacidad que queda | Personas capacitadas | Tercero independiente | Anual, desde el retiro |
 | Tablero semanal de señales tempranas (nodos Ola 1) | Si el proceso corre | Resultado final | DNP + Presidencia | Semanal |
 
 ---
