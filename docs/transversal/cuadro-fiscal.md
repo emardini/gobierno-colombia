@@ -149,7 +149,7 @@ Esta tabla junta las propuestas para un año inicial, sin contar dos veces lo qu
 | 1 | Doce giros completos de Colombia Mayor ([Crecer y repartir](crecer-y-repartir.md)), si se confirma el faltante de 2027 | 5,7 | Diésel; mientras entra, deuda en pesos que baja cada año | No |
 | 2 | Pobreza extrema, primera etapa (misma sección) | 1,0 | La misma | No |
 | | Pobreza extrema, cobertura completa hacia el Año 4 | 6,8 más | Reforma tributaria progresiva | No; pide ley |
-| 3 | Puente a la formalidad, en régimen | 0,4 | Diésel, después de los giros | No |
+| 3 | Puente a la formalidad, en régimen. El Año 1 incluye el piloto para quien trabaja por su cuenta (0,1) | 0,4 | Diésel, después de los giros | No |
 | 3 | Canasta de empleo ([Industrias que emplean](industrias-que-emplean.md)): cuidado 1,5; 25.000 puestos en los nodos 1,2; vivienda 1,0; vías y restauración 0,8; banca de desarrollo y garantías 0,5 | 5,0 | Deuda en pesos, dentro del margen del déficit reservado a inversión y empleo | Depende de la regla fiscal |
 | 4 | Salud: lo que falte para la tarifa a costo real y los hospitales únicos (cuenta aparte, más abajo) | 0 a 5, fuera del total | Ley 2646, si se suma al aporte de la Nación; el resto, recaudo adicional de la DIAN | No |
 | 5 | Tres nodos completos | 0,1 a 0,4 | Presupuesto de inversión y regalías para la paz ganadas con proyectos | Una parte |
@@ -177,6 +177,8 @@ Son unos $16 billones acumulados en cuatro años, cerca de 0,8% del PIB. Si el d
 El primer presupuesto exige cuidado. El proyecto para 2031 lo presenta en julio de 2030 el gobierno saliente. El nuevo tiene hasta octubre para negociar en el Congreso que los doce giros queden completos desde enero.
 
 **Lo que está por fuera de la tabla.** Quedan $1,4 billones de compras de tierra anteriores sin pagar, por el monto que pase la auditoría, y la reserva rotativa de fertilizantes, que inmovilizaría entre $0,19 y $0,37 billones en producto. Las compras de TES por el Banco de la República y el crédito con garantía pública no aparecen porque no son ingreso ([Financiar el desarrollo](financiacion-del-desarrollo.md)). La salud tampoco está sumada y tiene cuenta propia, en la sección siguiente.
+
+El aporte según el ingreso para el trabajador por cuenta propia solo está sumado en su primer año. Mantener el piloto cuesta $0,1 billones anuales desde el segundo, cuando el subsidio a la nómina ya ocupa toda la línea. Extenderlo costaría entre $0,4 y $1,5 billones, y quitar el salto al llegar al mínimo, entre $1,2 y $2,3 más, como techo. Ninguna de esas etapas tiene fuente, y no arrancan hasta tenerla ([Crecer y repartir](crecer-y-repartir.md)).
 
 ## La salud, la línea que faltaba
 

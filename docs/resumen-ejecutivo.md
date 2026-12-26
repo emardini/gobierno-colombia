@@ -112,7 +112,7 @@ Son industria estratégica: emplean a pocos, pero sin ellos no hay cosecha. El p
 
 ### [Crecer y repartir](transversal/crecer-y-repartir.md)
 
-La pobreza bajó en 2025 sobre todo por el trabajo, y los impuestos y las transferencias corrigen poco. El plan propone un piso que se pague los doce meses (Colombia Mayor completo y, por etapas, la pobreza extrema), un puente para que formalizarse no cueste la ayuda, y prioridad en el apoyo público para los proyectos que dejen mayor parte de su valor en salarios. La reforma tributaria progresiva queda redactada a la espera de mayoría. El primer año cuesta unos 7 billones.
+La pobreza bajó en 2025 sobre todo por el trabajo, y los impuestos y las transferencias corrigen poco. El plan propone un piso que se pague los doce meses (Colombia Mayor completo y, por etapas, la pobreza extrema), un puente para que formalizarse no cueste la ayuda, un aporte que suba y baje con el ingreso para quien trabaja por su cuenta (piloto por decreto, el resto por ley), y prioridad en el apoyo público para los proyectos que dejen mayor parte de su valor en salarios. La reforma tributaria progresiva queda redactada a la espera de mayoría. El primer año cuesta unos 7 billones.
 
 ### [El catastro en el menor tiempo posible](transversal/catastro-acelerado.md)
 

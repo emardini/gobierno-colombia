@@ -2,6 +2,16 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.75] Un aporte que sube y baja con el ingreso
+
+Los parámetros son propuesta y quedan abiertos a la revisión del autor.
+
+- **Trabajador por cuenta propia, en Crecer y repartir.** Aporta 8% de su ingreso hasta un salario mínimo y el Estado pone otro tanto; desde ahí sube poco a poco hasta la regla actual en dos mínimos y medio. La cuenta se cierra por año, para que el mes bueno cubra el malo.
+- **Costo:** piloto de 100.000 personas por $0,1 billones, dentro del puente a la formalidad en el Año 1. La extensión ($0,4 a $1,5 billones) y la subida gradual ($1,2 a $2,3, como techo) no tienen fuente y no arrancan sin ella.
+- **Vía:** el piloto es del Ejecutivo. Quitar el salto al llegar al mínimo y cerrar la cuenta por año exigen ley.
+- **Diagnóstico:** se cierra en el papel uno de los dos huecos de la 1.74 y se actualiza el aporte a 2027 ($549.000). Sigue abierto el crédito para la microempresa urbana.
+- Ajustes en Frente XII, Cuadro fiscal, Resumen ejecutivo y Mapa. Fila 52 en Fundamentos.
+
 ## [1.74] La segunda raíz incluye las reglas
 
 - **Cambio al núcleo, por decisión del autor.** Siguen siendo dos raíces. La segunda se precisa: un Estado que no cumple sus reglas, y reglas que castigan al que produce, contrata y se formaliza.
