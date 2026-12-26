@@ -338,7 +338,19 @@ Se había descrito al trabajador por cuenta propia como alguien que gana menos d
 
 Al revisar la norma apareció que el país acababa de moverse. Desde septiembre se puede cotizar por semanas, pero contando días, y la vendedora que trabaja todo el mes para reunir medio mínimo queda igual. También apareció un antecedente que obliga a la modestia: el monotributo de 2017 atrajo a 84 comerciantes. Por eso la propuesta arranca pequeña, sorteada y con una regla para detenerla.
 
-## v1.77: Empezar por lo que no gasta dólares
+## v1.76: El crédito que ya existía
+
+El plan decía que nadie le prestaba a la microempresa urbana. Al revisar, 2,6 millones de personas ya tenían microcrédito y había un programa público para eso. El problema era otro: prestar $3 millones da casi el mismo trabajo que prestar $30, y ese trabajo se cobra en la tasa.
+
+La primera versión bajaba la tasa a entre 35% y 45% para el más pequeño. El autor la devolvió: seguía siendo muy caro, y nadie debía pagar más de 25% hasta $30 millones. La cuenta mostró que se puede si el Estado paga el costo de conocer al cliente, y que por debajo de $1,5 millones solo funciona con un cupo que se use varias veces. Para las máquinas más caras pidió dejar abiertas todas las salidas. También hubo que aceptar dos cosas: que casi la mitad de quienes no piden crédito le tiene miedo a la deuda, y que a algunos les sirve más otra ayuda que un préstamo.
+
+## v1.77: Recibimos esto, entregamos esto
+
+La meta de déficit había pasado de 4% a 5% y de 5% a 6%, y cada vez se discutía el número sin saber desde dónde se arrancaba. El autor propuso otra cosa: medirse contra lo que se reciba, tratar de bajarlo 2 puntos y no pasar de 7%. Es más honesto, porque nadie sabe qué déficit habrá en 2030. El comité de la regla fiscal habla de 7,5% y Hacienda, de mucho menos.
+
+Al hacer la cuenta apareció algo que no era evidente. Bajar 2 puntos exige más que la meta de 6% que se estaba dejando. Lo que sí se vuelve posible es el techo. Por eso el plan promete lo segundo e informa cada año cuánto avanzó en lo primero. También quedó escrito el límite: un país puede vivir unos años con 7%, pero no quedarse ahí.
+
+## v1.78: Empezar por lo que no gasta dólares
 
 El autor trajo un modelo de desarrollo en cuatro fases y se quedó con una idea: empezar por las industrias que necesitan poco de afuera. Después la completó con tres motores, agroindustria, turismo y defensa, y con una esperanza concreta, que el campo termine enseñando a fabricar máquinas.
 

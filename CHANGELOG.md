@@ -2,7 +2,7 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
-## [1.77] Tres motores industriales, ordenados por los dólares que gastan
+## [1.78] Tres motores industriales, ordenados por los dólares que gastan
 
 Los tres motores y empezar por industrias que gastan poco afuera son decisión del autor. Umbrales, señales y peldaños son propuesta y quedan abiertos a su revisión.
 
@@ -14,6 +14,30 @@ Los tres motores y empezar por industrias que gastan poco afuera son decisión d
 - **Turismo repartido por regiones** en pocas rutas (Frente XII, 12.5). Corregido: decía que el empleo turístico es formal, y 73% es informal en hoteles y restaurantes.
 - **La defensa se mide primero por soberanía** (Industrias y Frente X), y sale del indicador de divisas netas. El Frente X gana sus límites, con cifras de COTECMAR, CIAC e Indumil.
 - Se recortan repeticiones en Financiar el desarrollo, que remite a Industrias.
+
+## [1.77] El déficit se mide contra lo que se recibe
+
+- **La meta fija de 6% sale**, por decisión del autor. Ahora son dos compromisos: intentar entregar el déficit 2 puntos del PIB por debajo del recibido, y no pasar de 7%.
+- **Caso central: se recibe 7,5%**, la proyección del CARF para 2030. Bajar 2 puntos pide cerca de $43 billones al año; quedarse en 7%, unos $11. El cuadro dice que el techo es creíble y los 2 puntos, una aspiración.
+- **Si se recibe más de 9%**, los 2 puntos no alcanzan para llegar a 7%: se compromete la baja y no el techo.
+- **Deuda en el Año 4:** entre 78% y 86% del PIB, según con cuál se empiece. Se agrega a dónde llevaría un déficit permanente de 7% (cerca de 115% del PIB si la economía crece 6,5% nominal).
+- **Regla del margen:** si falla la reasignación, el techo baja medio punto por año, en vez de pasar de 6% a 5%.
+- **Dos seguros, aprobados por el autor:** el CARF certifica el punto de partida, y en recesión no se recorta.
+- Ajustes en Financiar el desarrollo, Frente V, Industrias, Secuencia, Resumen ejecutivo y presentación.
+
+## [1.76] Crédito para el negocio pequeño
+
+Los parámetros son propuesta y quedan abiertos a la revisión del autor.
+
+- **Nadie paga más de 25% anual hasta $30 millones, por decisión del autor.** Es condición del programa, no tope del mercado: el Estado le cubre a quien presta lo que falte. Frente XII, nuevo apartado 12.3 G, sobre A Pulso (antes CREO) y las garantías del FNG.
+- **Primero se baja el costo:** cupo de tres años, trámite digital, cobro automático y grupos. En $3 millones a un año el apoyo sería de unos $580.000; desde $15 millones a tres años, casi ninguno. Por debajo de $1,5 millones solo funciona el cupo.
+- **Máquinas de más de $30 millones, con todas las salidas abiertas por decisión del autor:** leasing, compra entre varios, taller compartido y crédito para pyme.
+- **El que presta asume más de la pérdida.** La cobertura baja de 90% a 70% o 50%, con tope por entidad. Cinco reglas contra el desvío del crédito barato.
+- **Costo:** $0,14 a $0,20 billones el primer año, dentro de los $0,5 de banca de desarrollo. La extensión ($0,7 a $1,0) no tiene fuente.
+- **Corrección al Diagnóstico.** Decía que no había una línea de crédito para la microempresa urbana. Sí la hay; es cara y corta.
+- **El historial de aportes** de la 1.75 queda como señal a favor, desde el Año 2 y si prueba que sirve.
+- Ajustes en Crecer y repartir, Seguridad ciudadana, Financiar el desarrollo, Industrias, Cuadro fiscal y Resumen ejecutivo. Fila 53 en Fundamentos.
+- **El plan completo en un solo documento** muestra ahora su versión y la fecha en que se generó.
 
 ## [1.75] Un aporte que sube y baja con el ingreso
 

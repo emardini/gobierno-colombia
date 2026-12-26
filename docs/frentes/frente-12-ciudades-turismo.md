@@ -64,7 +64,7 @@ Muchas firmas se quedan pequeñas a propósito para no cruzar los umbrales que d
 | Medida | Concreción | Vía jurídica | Plazo |
 |---|---|---|---|
 | Transición suave de obligaciones por tamaño | Que cruzar un umbral de tamaño no dispare costos de golpe: rampa gradual en vez de salto, para que crecer no se castigue | Ley ordinaria (tributaria/laboral) | Años 1-2 |
-| Programa de graduación de firmas | Acompañar a la pequeña formal con potencial para que escale a mediana (crédito, mercados, gestión); meta de tasa de graduación | Decreto + Bancóldex + iNNpulsa | Años 1-4 |
+| Programa de graduación de firmas | Acompañar a la pequeña formal con potencial para que escale a mediana (crédito, ver el apartado G, mercados y gestión); meta de tasa de graduación | Decreto + Bancóldex + iNNpulsa | Años 1-4 |
 | Régimen simple ampliado | Simplificar y unificar el cumplimiento para la pyme que crece, reduciendo el costo de ser más grande | Ley ordinaria | Año 2 |
 | Aporte según el ingreso para quien trabaja por su cuenta | Quitar el salto que aparece al llegar al salario mínimo. El piloto empieza en las Zonas de Formalización Urbana y en los nodos (ver [Crecer y repartir](../transversal/crecer-y-repartir.md)) | Decreto (piloto) + ley (quitar el salto) | Año 1 (piloto) |
 
@@ -91,6 +91,114 @@ Bogotá y Medellín ya tienen clústeres de alta productividad y exportables, so
 ### F. La ciudad que funciona
 
 La congestión y la fricción urbana son un impuesto directo a la productividad de quien ya trabaja. Las palancas ya están en 12.2 (formalización urbana y teletrabajo); este módulo las reconoce explícitamente como política de productividad, no solo de movilidad.
+
+### G. Crédito para el negocio pequeño y para quien trabaja por su cuenta
+
+Crédito formal hay. A septiembre de 2026 el microcrédito sumaba $28,4 billones, llegaba a 2,6 millones de personas y crecía más que cualquier otra modalidad. El programa CREO, que desde diciembre de 2025 se llama A Pulso, presta en la ciudad hasta seis salarios mínimos. Lo que no hay es crédito barato para empezar ni crédito largo para comprar la máquina. El préstamo urbano de hasta seis mínimos (unos $11,6 millones en 2027) paga en promedio 61% anual, y el de seis a veinticinco, 43%.
+
+**Por qué cuesta tanto.** Lo que más pesa es el trabajo de prestar poco. Buscar al cliente, visitarlo, analizarlo y cobrarle costaba en 2024 unos $1,1 millones por crédito, casi lo mismo para $1 millón que para $30.
+
+| Puntos de tasa anual que necesita quien presta | $5 millones a 12 meses | $15 millones a 36 meses |
+|---|---|---|
+| Conseguir la plata | 12,5 | 12,5 |
+| Pérdidas esperadas | 4 | 4 |
+| Ganancia | 2,5 | 2,5 |
+| Trabajo de prestar y cobrar | 65 | 7 |
+| **Tasa que cubre todo** | **84%** | **26%** |
+
+*Cálculo propio para un cliente nuevo atendido a mano. Usa el estudio de costos de Emprender y Finagro (nueve entidades, 2024), con el costo operativo llevado a $1,25 millones de 2026 y el fondeo a la tasa del Banco de la República. Las pérdidas son un promedio de toda la cartera; un cliente nuevo pierde más.*
+
+La tasa tampoco es lo que más aleja a la gente. De los micronegocios que no pidieron crédito en 2023, 42,5% dijo tener miedo a endeudarse, 31,3% no lo necesitaba y 6,5% mencionó los intereses. Aun así pesa sobre quien sí pide: en las 24 ciudades principales, 35,6% de quienes buscaron crédito en 2024 acudió al gota a gota.
+
+**La meta, por decisión del autor: nadie paga más de 25% anual, todo incluido, en préstamos de hasta $30 millones del programa.** Es una condición para recibir el apoyo, no un tope para todo el mercado. Con el tope general que Perú puso en 2021, su banco central calcula 218.300 deudores excluidos en tres años. Aquí el Estado cubre lo que falte y a la entidad le sigue sirviendo prestar.
+
+**Cuánto apoyo pide cada préstamo**
+
+| Préstamo | Cuota al 25% | Apoyo si el trámite digital baja el costo a la mitad | Apoyo si todo se hace a mano |
+|---|---|---|---|
+| $1,5 millones, 12 meses | $141.000 | $590.000 (39% del préstamo) | $1.240.000 (83%) |
+| $3 millones, 12 meses | $282.000 | $580.000 (19%) | $1.230.000 (41%) |
+| $8 millones, 18 meses | $528.000 | $450.000 (6%) | $1.100.000 (14%) |
+| $15 millones, 36 meses | $577.000 | Ninguno | $460.000 (3%) |
+| $30 millones, 48 meses | $954.000 | Ninguno | Ninguno |
+
+*Cálculo propio con el modelo anterior y la comisión de la garantía (2%) incluida.*
+
+Desde unos $15 millones a tres años, 25% se sostiene casi sin subsidio: hacen falta plazo, fondeo y garantía. **Por debajo de $1,5 millones no es viable préstamo por préstamo**, porque el apoyo se acerca a la mitad de lo prestado o la pasa. Para esos montos se propone un cupo que se usa y se paga varias veces.
+
+**Primero se baja el costo, después se subsidia.** En orden de lo que rinde:
+
+1. **Un cupo de tres años en vez de un préstamo nuevo cada año.** Se estudia al cliente una sola vez. Con $3 millones en uso, el apoyo baja de $580.000 a unos $240.000 por año; con la mitad en uso, a unos $270.000. La cuenta supone $100.000 anuales de seguimiento.
+2. **Trámite digital**, con factura electrónica, transferencias recibidas y, si la persona autoriza, su historial de aportes. En el préstamo de $3 millones ahorra $650.000.
+3. **Cobro automático** de la cuota desde la cuenta donde entran las ventas, en la fecha que escoja el cliente.
+4. **Grupos voluntarios** para los montos más pequeños, con una sola visita. En un experimento en Mongolia pagaron igual que los individuales.
+5. **Fondeo barato en pesos.** Es lo que menos ayuda en lo pequeño: si la tasa del Banco de la República bajara a 9%, el préstamo de $3 millones ahorraría unos $50.000. En uno de $15 millones a tres años, $700.000.
+
+**Cómo funciona, sobre A Pulso y las garantías que ya existen**
+
+| | Primer préstamo o cupo | Crecer | La máquina, hasta $30 millones |
+|---|---|---|---|
+| Quién entra | Negocio que ya vende, sin crédito en dos años | Quien pagó el primero | Dos años de operación y un crédito pagado o doce meses de ventas comprobables |
+| Referencia | $3 millones, 12 meses, o cupo de tres años | $8 millones, 18 meses | $15 millones, 36 meses; 48 si es hecha en Colombia y pasa la prueba de desempeño |
+| Tasa máxima | 25% (promedio de hoy, 61%) | 25% (promedio de hoy, 61%) | 25% (promedio de hoy, 43%) |
+| Apoyo a quien presta | Cerca de $580.000 | Cerca de $450.000 | Fondeo largo; hasta $460.000 si el cliente es nuevo |
+| Pérdidas que cubre el FNG | 70% de cada una, hasta 10% de lo prestado por cada entidad | 50%, hasta 5% | 50% de lo que falte después de vender la máquina, hasta 5% |
+
+*Montos, apoyos y coberturas son propuesta. El apoyo se paga la mitad al desembolsar y la mitad cuando el cliente termina de pagar.*
+
+**Quién presta.** Los bancos de microcrédito, las cooperativas, las fundaciones y las empresas de tecnología financiera que ya lo hacen. Bancóldex les pone pesos a largo plazo y el Estado no atiende ventanilla. El apoyo se asigna por subasta: con la tasa fija en 25%, gana quien pida menos. Así se descubre el costo verdadero en vez de adivinarlo.
+
+**Quién pierde si no pagan.** El Estado y el que prestó, y este último más que ahora. Hoy la garantía para la economía popular llega a 90%, y quien arriesga 10% tiene pocos motivos para escoger bien. Por encima del tope de cada entidad, toda la pérdida es suya. Las pérdidas se publican por entidad cada trimestre, cosa que no se encontró publicada hoy.
+
+**Qué le pasa al que no paga.** Si las ventas cayeron y puede mostrarlo, se le alarga el plazo una vez. Después se reporta a las centrales de riesgo, como manda la ley, y no recibe otro préstamo con apoyo hasta ponerse al día. En la línea de máquinas, devolver el equipo salda la deuda, salvo fraude. No se pide la casa como garantía. Tampoco hay perdones generales: en México, los Créditos a la Palabra no se reportaban y se recuperó cerca de 20%.
+
+**Que la plata barata no se desvíe.** Quien recibe $8 millones al 25% se ahorra cerca de $1,9 millones frente al promedio de hoy, y eso tienta a quien no lo necesita y a quien quiera prestarla más cara. Quien tiene salario y buen historial ya consigue crédito de consumo cerca de 19,5%, así que gana poco entrando. Para los demás hay cinco reglas:
+
+- El pago va directo al proveedor del surtido o de la máquina cuando se pueda.
+- La cuota no pasa de una quinta parte de las ventas comprobadas.
+- Hay un solo apoyo vigente por persona, cruzado por cédula entre todas las entidades.
+- Si piden más de los que caben, se sortea, y nadie escoge a dedo.
+- Una muestra al azar se visita. A quien represtó se le cancela el apoyo, y la entidad pierde la segunda mitad.
+
+Queda un margen de abuso que ninguna regla cierra: la plata en efectivo no deja rastro.
+
+**Cuando la máquina cuesta más de $30 millones** están abiertas todas las salidas, y cada negocio escoge.
+
+| Salida | A quién le sirve | Cómo funciona | Su límite |
+|---|---|---|---|
+| Leasing | A quien ya tiene pedidos que llenan la máquina | La entidad compra el equipo, el negocio paga un canon y al final puede quedarse con él. Bancóldex ya financia hasta 100% del activo | Sus requisitos generales piden ventas cercanas a $2.300 millones al año. Se propone una puerta para el micronegocio, con garantía del FNG |
+| Compra entre varios | A tres o más talleres que se conocen y la usarían por turnos | El grupo firma quién la opera, los turnos, un fondo de mantenimiento y cómo sale un socio. Cada uno responde por su parte y la máquina respalda el resto | Los socios se pueden pelear, y no se encontró una evaluación que mida qué tan seguido pasa |
+| Taller compartido | Al más pequeño, y a quien quiere probar antes de endeudarse | Se paga por hora, con operario y mantenimiento incluidos. Parte de los centros ZASCA, que ya existen | Depende de que quede cerca y de que alguien lo sostenga |
+| Crédito para pyme | A quien ya creció y lleva cuentas | Línea de modernización de Bancóldex: hasta $3.000 millones, siete años y uno de gracia, abierta también a la microempresa | La tasa la negocia cada quien con su banco |
+
+En estos montos el trámite casi no pesa. Con la misma cuenta, $60 millones a cinco años salen cerca de 20% anual, con una cuota cercana a $1,5 millones, así que 25% también sirve de techo para la puerta del leasing. Las salidas se pueden encadenar: las horas pagadas en el taller son prueba de ventas para pedir el leasing.
+
+El taller compartido tiene buen respaldo, con cautela. En Uganda, menos de 10% de las carpinterías tenía cepilladora y más de la mitad la alquilaba; un modelo con esos datos calcula hasta 12% más de producción por trabajador donde alquilar es fácil. En Colombia había 68 centros ZASCA en octubre de 2024, con cerca de $120.000 millones invertidos. En el primero, 72 talleres de confección pasaron de vender $1 millón a $3,2 millones al mes, según iNNpulsa y sin grupo de comparación. Son programas con fecha de cierre, de diez meses en ese caso. Lo que se propone es que cinco se queden abiertos y cobren por hora.
+
+**El historial de aportes ayuda, pero no abre la puerta solo.** Hay un antecedente colombiano alentador: con los pagos de la luz, la tarjeta de Codensa distinguió mejor a los buenos pagadores sin historial (su medida de acierto subió de 0,68 a 0,73, donde 0,5 es azar). No se encontró prueba de que los [aportes del trabajador por cuenta propia](../transversal/crecer-y-repartir.md) sirvan igual. Entran desde el Año 2, con autorización de la persona y **solo a favor**: atrasarse en el aporte nunca cierra el crédito. Antes de usarlos se comprueba con los préstamos del primer año si de verdad predicen el pago.
+
+**A quién no conviene prestarle.** A quien todavía no vende, a quien pediría para comer o para tapar otra deuda que no puede pagar, y a quien no quiere deber. Para ellos están los giros, el [empleo](../transversal/industrias-que-emplean.md) y la formación. A algunos les serviría más una herramienta regalada: en Sri Lanka, aportes de US$100 a US$200 rindieron entre 5% y 6% mensual, aunque casi nada en los negocios de mujeres, y en Ghana a ellas les funcionó mejor recibir el equipo que la plata. El piloto incluye 5.000 entregas de este tipo para comparar.
+
+**Cuánto cuesta el primer año.** Son 40.000 primeros préstamos, 20.000 para crecer, 10.000 máquinas de hasta $30 millones y 500 más grandes: $0,46 billones de crédito en pesos.
+
+| Rubro | Billones | ¿Vuelve? |
+|---|---|---|
+| Apoyo para que el cliente pague 25% | 0,03 a 0,08 | No |
+| Pérdidas de las garantías | 0,014 a 0,028 | No |
+| Herramientas entregadas, acompañamiento y evaluación | 0,012 a 0,018 | No |
+| Cinco talleres compartidos | 0,01 | No |
+| Capital que respalda los préstamos en Bancóldex | 0,07 | Sí, si se cobra bien |
+| **Total** | **0,14 a 0,20** | |
+
+*Cálculo propio. El extremo bajo del apoyo supone que el trámite cuesta la mitad y el alto, que todo se hace a mano. Supone pérdidas de 7% a 15% en el primer préstamo, 4% a 10% en el segundo y 5% a 10% en las máquinas, 15% de capital, y el costo promedio de un centro ZASCA. Si el apoyo sale más caro, se presta a menos gente y no se sube la tasa.*
+
+Cabe en los $0,5 billones que la canasta de empleo reserva a la banca de desarrollo, y le quita entre una cuarta parte y 40% a la industria. El crédito nuevo entra en el [primer peldaño](../transversal/financiacion-del-desarrollo.md), de $1 a $2 billones al año.
+
+**A escala no tiene fuente.** Multiplicar el piloto por cinco costaría entre $0,7 y $1,0 billones anuales y además se sale de ese peldaño, así que esperaría a que ceda la inflación. Llevar a 25% todo el microcrédito de hoy, unos 1,9 millones de préstamos al año, pediría entre $0,6 y $1,4 billones cada año solo en apoyo, y más si la tasa baja atrae más gente. Por eso crecer depende de que el costo del trámite baje de verdad.
+
+La otra palanca son los más de $11 billones de crédito a microempresas que el FNG respaldó en 2026. Cambiar las reglas de esas garantías (menos cobertura, tope por entidad y premio a la tasa más baja) no pide plata nueva. Todo va por decreto y por las juntas de Bancóldex y del FNG.
+
+**Lo que puede salir mal.** Seis experimentos en seis países no hallaron que el microcrédito subiera el ingreso total del hogar. El mejor resultado es de Pakistán: financiar equipos a clientes que ya habían pagado un crédito subió 11% las ganancias del negocio, con menos de 4% de incumplimiento. En Brasil, la rebaja de tasa para comprar máquinas subió cerca de 6% el empleo de las empresas pequeñas, un efecto que se borró a los dos años, y las medianas y grandes solo cambiaron deuda cara por barata. Tampoco conviene aflojar las cuotas desde el comienzo: en Barranquilla y Cartagena, dejar aplazar pagos a clientes nuevos elevó el incumplimiento de 10% a 13% del capital, sin más ventas. Por eso el piloto se sortea, y cada línea crece solo si pierde menos de 12% y si a los 18 meses sus clientes ganan más que quienes quedaron por fuera. Los empleos que aparezcan se reportan aparte de la meta de 100.000. Fuentes en [Fundamentos](../transversal/fundamentos-investigacion.md), fila 53.
 
 ### Métricas de productividad (no solo de empleo)
 

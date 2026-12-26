@@ -4,13 +4,15 @@
 
 Responde a la crítica de que el financiamiento descansaba en leyes que el propio programa duda conseguir y en ahorros burocráticos que rara vez se materializan a la escala proyectada. La solución es construir dos escenarios, ponerle a cada compromiso una fuente con nombre y decir qué queda sin pagar cuando esa fuente falla.
 
-Lo esencial cabe en cuatro frases. Hoy no hay plata nueva asegurada. El subsidio al diésel, reducido poco a poco, puede pagar hacia el Año 4 casi todo el piso social, y mientras tanto hay que cubrir la diferencia con deuda en pesos, cada año menor. Los tres nodos cuestan más de lo que decía este cuadro, pero son una parte pequeña de la cuenta. Y la meta de déficit, que el autor subió de 5% a 6% del PIB para cuidar el empleo, sigue siendo exigente: pide que el resto del gasto crezca menos que la economía durante cuatro años.
+Lo esencial cabe en cuatro frases. Hoy no hay plata nueva asegurada. El subsidio al diésel, reducido poco a poco, puede pagar hacia el Año 4 casi todo el piso social, y mientras tanto hay que cubrir la diferencia con deuda en pesos, cada año menor. Los tres nodos cuestan más de lo que decía este cuadro, pero son una parte pequeña de la cuenta. Y el déficit deja de tener una cifra fija: el plan intenta entregarlo 2 puntos del PIB por debajo del que reciba, y se compromete a no pasar de 7%. Lo primero es muy difícil y lo segundo se puede cumplir.
 
 ## Punto de partida
 
 *Cifras con corte a diciembre de 2026.* El déficit del Gobierno Nacional Central cerró 2025 en 6,4% del PIB y sigue subiendo: para 2026 el Gobierno estima 7,2% y el Comité Autónomo de la Regla Fiscal (CARF) 7,8%. La deuda neta pasó de 58,6% del PIB en 2025 a cerca de 60% en 2026, y el Grupo Cibest la proyecta en 71% para 2030 aun con la ley fiscal recién aprobada. Los intereses cuestan entre $76,6 y $78,8 billones en 2026, cerca de 3,8% del PIB. La calificación crediticia está partida (Fitch en BB, S&P en BB- tras la rebaja de abril de 2026, y solo Moody's conserva el grado de inversión en Baa3, con perspectiva negativa desde el 17 de diciembre). En el presupuesto de 2027 el servicio de la deuda, que suma intereses y amortizaciones, toma $147 de los $635 billones, casi 1 de cada 4 pesos.
 
 **Lo que cambió con la Ley de Rescate (Ley 2646 de 2026).** Sancionada el 24 de diciembre, elimina el impuesto al patrimonio desde 2027, sube ingresos por IVA y aportes a la seguridad social, y ordena recortes de personal y contratación. El Grupo Cibest calcula una mejora de $42,2 billones en 2027 (2% del PIB) y Corficolombiana unos $32,8 billones, y aun así el primero espera un déficit de 7,3% del PIB ese año. Esa mejora no se le suma al espacio fiscal de los escenarios de abajo, porque parte de ella sale de las mismas palancas (control de la evasión y recorte del gasto) y contarla otra vez sería contar dos veces la misma plata. Son cálculos de analistas recogidos por la prensa; falta contrastarlos con el texto oficial de la ley.
+
+**Con qué se recibiría en 2030.** Nadie lo sabe, y los cálculos serios no coinciden. El [CARF](https://www.carf.gov.co/documents/d/guest/pronunciamiento-ley-de-rescate-economico) proyecta para ese año, con la ley, un déficit de 7,5% del PIB, con 5,8% solo de intereses, y una deuda neta de 78,1%. [Corficolombiana](https://www.bloomberglinea.com/latinoamerica/colombia/ley-de-rescate-no-salvaria-las-finanzas-de-colombia-y-el-pais-necesitaria-nuevas-reformas/) y Cibest ven la deuda cerca de 71%. Hacienda espera 64% y un pequeño superávit antes de intereses. Este cuadro usa como caso central el 7,5% del CARF, por ser independiente del Gobierno y por prudencia. Lo calculó en noviembre, sobre el proyecto y no sobre la ley final, que salió sin el ajuste del diésel.
 
 ## Escenario base: sin reforma tributaria
 
@@ -174,6 +176,8 @@ No toda la plata del adulto mayor es gasto nuevo. En 2026 se asignaron $4,6 bill
 
 Son unos $16 billones acumulados en cuatro años, cerca de 0,8% del PIB. Si el diésel se detiene, la deuda no lo reemplaza de forma indefinida: el gobierno tiene seis meses para presentar otra fuente, y entretanto se aplazan los compromisos de abajo, nunca los giros. El recaudo que la DIAN pruebe se usa primero para cerrar este puente.
 
+El crédito para la microempresa urbana usa $0,14 a $0,20 de los $0,5 billones de banca de desarrollo y garantías, y entre la mitad y dos terceras partes no vuelven. Extenderlo costaría entre $0,7 y $1,0 billones al año, sin fuente ([Frente XII](../frentes/frente-12-ciudades-turismo.md), 12.3 G).
+
 El primer presupuesto exige cuidado. El proyecto para 2031 lo presenta en julio de 2030 el gobierno saliente. El nuevo tiene hasta octubre para negociar en el Congreso que los doce giros queden completos desde enero.
 
 **Lo que está por fuera de la tabla.** Quedan $1,4 billones de compras de tierra anteriores sin pagar, por el monto que pase la auditoría, y la reserva rotativa de fertilizantes, que inmovilizaría entre $0,19 y $0,37 billones en producto. Las compras de TES por el Banco de la República y el crédito con garantía pública no aparecen porque no son ingreso ([Financiar el desarrollo](financiacion-del-desarrollo.md)). La salud tampoco está sumada y tiene cuenta propia, en la sección siguiente.
@@ -196,9 +200,9 @@ El plan promete pagar la UPC, la tarifa anual por afiliado, a su costo real. Est
 
 *Cálculo propio de orden de magnitud. Reemplaza el rango de $10 a $14 billones que traía este cuadro, que mezclaba una pérdida de 2025 con una solicitud de presupuesto.*
 
-**Esa plata está contada dos veces.** El Ministerio de Salud la presenta como adicional. El Grupo Cibest incluye [cerca de $11 billones de seguridad social y salud](https://www.elnuevosiglo.com.co/economia/ajuste-fiscal-con-ley-de-rescate-economico-sera-menor-al-esperado-por-el-gobierno) en la mejora fiscal con la que llega al déficit de 7,3%, el punto de partida de este plan. El proyecto original decía que el nuevo aporte de los empleadores reduce ["en igual magnitud"](https://decilion.com/es/insights/ley-rescate-salud-publica/) el aporte de la Nación, y la ley [derogó la reserva](https://consultorsalud.com/ley-de-rescate-establece-pagos-de-rezago-de-upc/) de 4,4 puntos del impuesto de renta de las empresas para la salud. Falta confirmarlo con el texto sancionado y con Hacienda.
+**Esa plata está contada dos veces.** El Ministerio de Salud la presenta como adicional. El Grupo Cibest incluye [cerca de $11 billones de seguridad social y salud](https://www.elnuevosiglo.com.co/economia/ajuste-fiscal-con-ley-de-rescate-economico-sera-menor-al-esperado-por-el-gobierno) en la mejora fiscal con la que llega al déficit de 7,3% en 2027. El proyecto original decía que el nuevo aporte de los empleadores reduce ["en igual magnitud"](https://decilion.com/es/insights/ley-rescate-salud-publica/) el aporte de la Nación, y la ley [derogó la reserva](https://consultorsalud.com/ley-de-rescate-establece-pagos-de-rezago-de-upc/) de 4,4 puntos del impuesto de renta de las empresas para la salud. Falta confirmarlo con el texto sancionado y con Hacienda.
 
-El plan escoge que se quede en la salud, y eso tiene precio: el déficit de partida sube cerca de medio punto del PIB, a unos 7,8%, salvo que Cibest ya hubiera contado el alza de la UPC, algo que no se pudo verificar. El Ejecutivo puede cumplirlo en cada presupuesto que presente. Para que obligue al siguiente se necesita una ley con un piso para el aporte de la Nación.
+El plan escoge que se quede en la salud, y eso tiene precio: el déficit de partida sube cerca de medio punto del PIB, salvo que las proyecciones ya hubieran contado el alza de la UPC, algo que no se pudo verificar. El Ejecutivo puede cumplirlo en cada presupuesto que presente. Para que obligue al siguiente se necesita una ley con un piso para el aporte de la Nación.
 
 **El puesto en el orden.** El autor decidió que la salud vaya cuarta, después de la formalización y el empleo y antes de los nodos. Tiene un costo: si la plata no alcanza, la tarifa completa puede quedar sin pagar, aunque la Corte ya la declaró insuficiente y ordenó recalcularla. Lo que ese puesto no permite es cortar un tratamiento en curso, porque lo prohíbe la Ley 1751 de 2015. Lo que desplaza depende de la plata de la ley:
 
@@ -207,38 +211,58 @@ El plan escoge que se quede en la salud, y eso tiene precio: el déficit de part
 
 **Lo que se paga una sola vez.** La Ley 2646 ordena reconocer como deuda pública lo que la UPC dejó de pagar entre 2021 y 2026, en cuotas hasta 2030. El Gobierno reconoce [$8 billones](https://www.portafolio.co/economia/gobierno/gobierno-reconoce-deficit-de-8-billones-en-la-salud-y-propone-aumentar-un-12-10-la-upc-para-el-507949) por 2025. El gremio de las EPS, parte interesada, calcula [$34,2 billones por 2021 a 2025 y $9,6 por 2026](https://ifmnoticias.com/salud/gobierno-entregara-a-la-corte-constitucional-el-15-de-enero-el-calculo-del-falta/). El cálculo oficial debe llegar a la Corte el 15 de enero de 2027. Con esos extremos son entre 0,4% y 2,1% del PIB de deuda, y entre $1 y $6 billones de intereses al año al 13%. Cumple la regla de este cuadro: deuda en pesos para lo que termina. No se suma a los $27,8 billones que se deben a los hospitales, porque sirve para pagarlos.
 
-**Y seguirá creciendo.** Según el [CARF](https://www.carf.gov.co/documents/d/guest/documento-tecnico-de-la-reforma-a-la-salud-1), sin reforma el aporte de la Nación a la salud sube cerca de 7% al año por encima de la inflación. Son entre $4 y $5 billones más cada año, cerca de $18 al cabo de cuatro. Todo el margen que deja la meta de 6% para que crezca el resto del gasto va de $7 a $26 billones en ese lapso. La salud sola se llevaría dos terceras partes en el mejor caso, y en el peor no cabría. Esa proyección es anterior a la Ley 2646, que aliviaría una parte si reemplaza aporte de la Nación, pero entonces no alcanza para subir la tarifa.
+**Y seguirá creciendo.** Según el [CARF](https://www.carf.gov.co/documents/d/guest/documento-tecnico-de-la-reforma-a-la-salud-1), sin reforma el aporte de la Nación a la salud sube cerca de 7% al año por encima de la inflación. Son entre $4 y $5 billones más cada año, cerca de $18 al cabo de cuatro. Con el techo de 7%, el resto del gasto puede crecer entre $28 y $45 billones en ese lapso, y la salud sola se llevaría entre 40% y 65%. Si se busca bajar los 2 puntos, no cabe: aun con todas las fuentes rindiendo quedan unos $10 billones. Esa proyección es anterior a la Ley 2646, que aliviaría una parte si reemplaza aporte de la Nación, pero entonces no alcanza para subir la tarifa.
 
 Dos fuentes más quedan en cero hasta que se prueben: los [$3 billones](https://ifmnoticias.com/gobierno/minsalud-pide-tiempo-antes-de-liquidar-las-eps-intervenidas-lo-mas-facil-es-liqu/) que el Ministerio espera recuperar de quienes pueden cotizar y no lo hacen, y el ahorro por hospitalizaciones evitadas.
 
 ## Senda de déficit y lo que exige
 
-| Momento | Meta de déficit |
-|---|---|
-| Año 1 | ≤7% del PIB |
-| Año 2 | ≤6,7% |
-| Año 3 | ≤6,3% |
-| Año 4 | ≤6% |
+El autor cambió la forma de la meta. En vez de una cifra fija (antes 6%), son dos compromisos:
 
-El autor fijó la meta del Año 4 en 6%; antes era 5%. Los topes de los años 2 y 3 reparten la baja de forma gradual y son propuesta. Partiendo de los 7,3% que el Grupo Cibest proyecta para 2027 con la Ley de Rescate, llegar a 6% pide mejorar unos $28 billones al año, en vez de los $49 billones que pedía el 5%. La diferencia es ajuste que se deja de hacer, no plata nueva.
+1. **Intentar** entregar el déficit 2 puntos del PIB por debajo del que se reciba.
+2. **No pasar de 7%** del PIB. Es el techo.
 
-| Caso, Año 4 | Déficit si el resto del gasto crece igual que la economía | Déficit si el resto del gasto crece solo con la inflación | Cuánto puede crecer el resto del gasto, sobre la inflación, para cumplir 6% |
-|---|---|---|---|
-| Solo entra el diésel. Se paga hasta los nodos (12,5) | 7,6% | 5,7% | 0,4% al año |
-| Entra el diésel y la DIAN rinde la mitad. Se paga todo (16,7) | 7,5% | 5,6% | 0,5% al año |
-| Entran el diésel, la DIAN completa y la reforma tributaria. Se paga todo | 6,8% | 4,9% | 1,5% al año |
+Una cifra escrita hoy puede quedar absurda en 2030. Comparar lo recibido con lo entregado se entiende mejor y se puede verificar.
 
-*Cálculo propio, de orden de magnitud, con un PIB de 2027 de unos $2.125 billones, gasto primario de 20% del PIB y crecimiento real de 2,5% anual. "Todo" incluye el tope del Servicio voluntario, pero no la cobertura completa de la pobreza extrema ni la salud, que agregaría entre 0,5 y 0,8 puntos.*
+| Caso central: se recibe 7,5% | Año 1 | Año 2 | Año 3 | Año 4 |
+|---|---|---|---|---|
+| Se logran los 2 puntos | 7% | 6,5% | 6% | 5,5% |
+| Se queda en el techo | 7% | 7% | 7% | 7% |
 
-**Con 6% la meta deja de exigir que todo salga bien a la vez, pero sigue exigiendo disciplina.** Si rinden el diésel, la DIAN y la reforma tributaria, el resto del gasto puede crecer cerca de 1,5% al año por encima de la inflación. Si solo entra el diésel, casi no puede crecer. Eso es difícil, porque pensiones, salud y transferencias a las regiones suben por ley, y el CARF espera que el gasto primario pase de 20,0% del PIB en 2027 a 20,8% en 2030. La meta debe presentarse con esas condiciones y no como algo garantizado por el escenario base. Si solo entra el diésel, el déficit del Año 4 quedaría entre 5,7% y 7,6%. Y si hay que pagar el faltante completo de la salud, el 6% solo se cumple con todas las fuentes rindiendo y el resto del gasto casi quieto.
+Los pasos anuales son propuesta. Bajar 2 puntos pide mejorar cerca de $43 billones al año, a precios de hoy. Quedarse en 7% pide unos $11 billones. La meta anterior, de 6%, pedía unos $28 billones porque partía de 7,3%: los 2 puntos son un esfuerzo mayor, y el techo, uno menor.
 
-**La regla fiscal.** Desde 2028 vuelve a aplicarse completa. La [Ley 2155 de 2021](https://leyes.co/se_expide_la_ley_de_inversion_social/60.htm) exige, con una deuda neta por encima de su límite de 71% del PIB, un superávit primario de al menos 1,8%: recaudar más de lo que se gasta antes de pagar intereses. Con intereses de 4% a 5% del PIB, un déficit de 6% deja un resultado primario entre −1% y −2%. Faltan entre tres y cuatro puntos, uno más que con la meta anterior. Por eso el 6% necesita una ley, y decir que el escenario base no pasa por el Congreso era un error.
+**Qué pasa según lo que se reciba.**
+
+| Déficit recibido | 2 puntos menos | Qué hace el plan |
+|---|---|---|
+| Menos de 7% (por ejemplo, 6%) | 4% | Intenta bajar. El techo no es un permiso para subir: lo que pase de lo recibido solo puede financiar inversión y empleo |
+| Entre 7% y 9% (por ejemplo, 8%) | 6% | Baja cerca de medio punto por año. El techo se cumple cuando la baja lo alcanza, el Año 2 en este ejemplo |
+| 9% | 7% | Las dos metas coinciden en el Año 4 |
+| Más de 9% (por ejemplo, 10%) | 8% | Con los 2 puntos no alcanza. Se compromete la baja, no el techo, y la ley fija la fecha en que se llega a 7% |
+
+El último caso hay que decirlo de frente. Pasar de 10% a 7% en cuatro años costaría unos $64 billones al año, el tipo de recorte que destruye el empleo que el plan quiere proteger. Prometer el techo ahí sería falso. Mientras el déficit siga por encima de 7%, los compromisos nuevos solo entran con fuente propia, y se conserva el orden de protección.
+
+**Dos seguros.** El primero es que un tercero diga cuánto se recibió. El CARF certificaría el déficit con que cerraría 2030 según las decisiones vigentes al 7 de agosto, con las cuentas sin pagar anotadas aparte. Así nadie infla la herencia para lucirse después. El segundo es que en una recesión no se recorta. Eso significa que ese año el déficit puede pasar de 7%, y hay que decirlo antes y no después.
+
+**¿Se puede cumplir?** Depende sobre todo de cuánto crezca el resto del gasto.
+
+| Caso, Año 4 | Si el resto del gasto crece igual que la economía | Si crece solo con la inflación | Crecimiento real que cabe para no pasar de 7% | Crecimiento real que cabe para bajar 2 puntos |
+|---|---|---|---|---|
+| Solo entra el diésel. Se paga hasta los nodos (12,5) | 7,8% | 5,8% | 1,5% al año | Tiene que caer 0,4% al año |
+| Entra el diésel y la DIAN rinde la mitad. Se paga todo (16,7) | 7,7% | 5,7% | 1,6% al año | Tiene que caer 0,3% al año |
+| Entran el diésel, la DIAN completa y la reforma tributaria. Se paga todo | 7,0% | 5,1% | 2,5% al año, igual que la economía | 0,6% al año |
+
+*Cálculo propio, de orden de magnitud. Parte de un déficit de 7,5%, un gasto antes de intereses de 20,8% del PIB en 2030 (CARF), un crecimiento real de 2,5% anual y un PIB de $2.125 billones, el de 2027. "Todo" incluye el tope del Servicio voluntario, pero no la cobertura completa de la pobreza extrema ni la salud, que agregaría entre 0,5 y 0,8 puntos. Tampoco cuenta el alza de los intereses, que se explica abajo.*
+
+**El techo es creíble. Los 2 puntos son una aspiración.** Para no pasar de 7% basta con que el resto del gasto crezca 1,5% al año por encima de la inflación, aun si solo entra el diésel. Para bajar 2 puntos tendrían que rendir el diésel, la DIAN y la reforma tributaria, y además el resto del gasto tendría que quedarse casi quieto cuatro años. Pensiones, salud y transferencias a las regiones suben por ley, así que eso no ha sido lo normal. Al presentar el plan conviene prometer el techo e informar cada año cuánto se avanzó hacia los 2 puntos.
+
+**La regla fiscal.** Desde 2028 vuelve a aplicarse completa. La [Ley 2155 de 2021](https://leyes.co/se_expide_la_ley_de_inversion_social/60.htm) exige, con una deuda neta por encima de su límite de 71% del PIB, un superávit primario de al menos 1,8%: recaudar más de lo que se gasta antes de pagar intereses. Con los intereses de 5,8% que proyecta el CARF, un déficit de 5,5% deja un superávit de 0,3% y uno de 7%, un faltante de 1,2%. Para cumplir la regla faltan 1,5 puntos en el primer caso y 3 en el segundo. Ninguno de los dos cabe en la norma vigente, y por eso ambos necesitan una ley.
 
 El autor pone el empleo y el desarrollo por encima de la regla. La forma legal de hacerlo es cambiarla, no incumplirla. El plan lleva escrito un artículo de transición con cuatro partes:
 
-1. Una senda por ley de cuatro años, con fecha de cierre.
+1. Una senda de cuatro años medida contra el déficit recibido, con el techo de 7%, fecha de cierre y la espera en caso de recesión.
 2. Un margen que solo financia inversión y empleo, certificado cada año por el CARF.
-3. Una corrección en dos pasos si el margen no financia inversión y empleo: primero se reasigna a los programas que sí ejecutan y, si tampoco se logra, la meta baja a 5% por etapas.
+3. Una corrección en dos pasos si el margen no financia inversión y empleo: primero se reasigna a los programas que sí ejecutan y, si tampoco se logra, el techo baja medio punto por año.
 4. Las señales de freno de la sección siguiente.
 
 Si el Congreso no lo aprueba, se cumple la regla vigente, y entonces el orden de protección decide qué se aplaza. No hay tercera opción.
@@ -247,9 +271,18 @@ Si el Congreso no lo aprueba, se cumple la regla vigente, y entonces el orden de
 
 La decisión es legítima y tiene precio. Colombia emite la moneda en la que debe la mayor parte de su deuda y no va a quebrar como una familia. Paga de otras maneras.
 
-**Más deuda.** Si se parte de una deuda neta de 71% del PIB, la que Cibest proyecta para 2030, y la economía crece 6,5% al año en pesos corrientes, cumplir la senda la lleva a cerca de 79% en el Año 4. Con la meta anterior de 5% llegaba a 77%, y con un déficit que se queda en 7,5% llega a 83%. Para no crecer desde 71% tendría que haber un déficit de 4,3%, y para detenerla en 79%, uno de 4,8%. Con 6% la deuda todavía sube al terminar el gobierno, y el siguiente recibe ese ajuste pendiente.
+**Más deuda.** En los dos casos la deuda sube durante el gobierno. Cuánto, depende de con cuál se empiece:
 
-**Más intereses.** Pasar de la senda de 5% a la de 6% suma unos dos puntos del PIB de deuda en cuatro años, cerca de $45 billones de hoy. Al 13% que pagan los TES, son entre $5 y $6 billones más de intereses al año al final del período, tanto como los doce giros del adulto mayor. Aparte está el riesgo de que suba la tasa. Hacienda prevé colocar entre $120 y $151 billones de deuda interna en 2027. Por cada punto que suba la tasa, esa emisión cuesta entre $1,2 y $1,5 billones más cada año. Si el alza dura los cuatro años, ese costo se acumula hasta otros $5 o $6 billones al año.
+| Deuda neta en el Año 4 | Se logran los 2 puntos | Se queda en 7% |
+|---|---|---|
+| Si se recibe en 71% del PIB (Cibest, Corficolombiana) | 78% | 81% |
+| Si se recibe en 78% (CARF) | 83% | 86% |
+
+*Cálculo propio, con una economía que crece 6,5% al año en pesos corrientes.*
+
+Más importante es hacia dónde va. Un déficit que se queda para siempre en el mismo nivel termina llevando la deuda a un punto fijo. Con ese crecimiento de 6,5%, un déficit permanente de 7% la llevaría a cerca de 115% del PIB, uno de 6% a 98% y uno de 5% a 82%. Si la economía creciera 7%, serían 107%, 92% y 76%. Llegar ahí toma décadas, pero muestra que el 7% sirve como techo de un período y no como lugar para quedarse. Para que la deuda deje de subir desde 78% haría falta un déficit de 4,8%, y desde 71%, uno de 4,3%. Ese ajuste queda para el gobierno siguiente.
+
+**Más intereses.** Quedarse en 7% en vez de bajar los 2 puntos suma en cuatro años unos 3 puntos del PIB de deuda, cerca de $64 billones de hoy. Al 13% que pagan los TES, son unos $8 billones más de intereses al año al final del período, más que los doce giros del adulto mayor. Y aun si se logran los 2 puntos, los intereses pasarían de 5,8% a cerca de 6,5% del PIB, porque la deuda sigue subiendo. Ese medio punto largo no está en la tabla anterior y le quita espacio a todo lo demás. Aparte está el riesgo de que suba la tasa. Hacienda prevé colocar entre $120 y $151 billones de deuda interna en 2027. Por cada punto que suba la tasa, esa emisión cuesta entre $1,2 y $1,5 billones más cada año. Si el alza dura los cuatro años, ese costo se acumula hasta otros $5 o $6 billones al año.
 
 **Más inflación, si se va muy rápido.** La básica está en 5,9%, casi el doble de la meta. El diésel suma entre 0,3 y 0,7 puntos al año. Si a eso se agrega gasto donde ya faltan trabajadores o materiales, el Banco responde con tasas más altas, y el empleo que se quería crear se pierde en la construcción y la industria. La inflación golpea más al pobre, justo a quien reciben los giros.
 
@@ -264,11 +297,12 @@ Se publican cada trimestre y las certifica el CARF. Los umbrales son una propues
 | La inflación básica sube dos trimestres seguidos | Se congela en su nivel la canasta de empleo y no se abren tierras ni industrias nuevas. Se retrocede un peldaño en el crédito |
 | La inflación total pasa de 9% durante tres meses | Se detiene el alza del diésel. El faltante lo cubre el orden de protección, sin deuda adicional |
 | La tasa de los TES a diez años sube más de un punto en un trimestre y no ocurre lo mismo en países comparables | Se suspende todo compromiso nuevo que pase de un año |
-| Menos de la mitad del margen financió inversión y empleo | Lo no ejecutado pasa a programas de inversión y empleo que sí ejecutan. Si el año siguiente sigue por debajo de la mitad, la meta baja a 5%, como dice [Financiar el desarrollo](financiacion-del-desarrollo.md) |
+| Menos de la mitad del margen financió inversión y empleo | Lo no ejecutado pasa a programas de inversión y empleo que sí ejecutan. Si el año siguiente sigue por debajo de la mitad, el techo empieza a bajar medio punto por año, como dice [Financiar el desarrollo](financiacion-del-desarrollo.md) |
+| Hay recesión: dos trimestres seguidos de caída del PIB según el DANE | No se recorta para cumplir la senda. El techo espera hasta que la economía vuelva a crecer dos trimestres |
 | La DIAN no llega a la mitad de lo previsto al cerrar el piloto | Su aporte sale del cuadro. Catastro, tierras e industrias esperan |
 | El desempleo sube dos trimestres seguidos | El programa de trabajo crece, aunque haya que recortar otro gasto |
 
-**Cómo funciona la regla del margen.** La prioridad del autor es la inversión y el empleo, y por eso el primer remedio es mover la plata y no recortarla. Bajar de 6% a 5% vale cerca de $21 billones de hoy, y se propone hacerlo en dos años, medio punto cada uno, para no cortar obras a la mitad.
+**Cómo funciona la regla del margen.** El margen es la distancia entre el déficit de cada año y el que habría si se fuera bajando hacia los 2 puntos. En el caso central llega a 1,5 puntos en el Año 4, unos $32 billones de hoy. La prioridad del autor es la inversión y el empleo, y por eso el primer remedio es mover la plata y no recortarla. Si tampoco funciona, el techo baja medio punto por año, unos $11 billones cada vez, hasta encontrarse con la meta de los 2 puntos. Así no se cortan obras a la mitad.
 
 Reasignar tiene límites. Una parte de esos traslados puede necesitar al Congreso, cuando la plata pasa de una entidad a otra, y falta que un abogado confirme cuáles puede hacer el Gobierno solo. Un programa que ya ejecuta tampoco absorbe cualquier suma: recibe más solo si tiene proyectos listos e interventoría. Si no los hay, esa deuda no se emite. Gastar de afán para no perder el margen sería la peor manera de cumplir la regla.
 
@@ -284,7 +318,7 @@ Todo está en pesos y con la situación de 2026 y 2027. El primer gobierno que p
 |---|---|---|
 | Crecimiento 1 pp menor de lo proyectado | Menor recaudo estructural en Años 3-4 | El núcleo no depende del crecimiento alto; las olas siguientes se ralentizan vía el activador por resultado, el diseño ya es contracíclico |
 | El rating no se recupera a tiempo | El ahorro de intereses llega más tarde | El escenario base no presupuesta el ahorro de intereses como financiación de gasto nuevo; es alivio, no fuente |
-| La reforma tributaria no pasa | Sin los +$8-11 billones/año | No hay cobertura completa de la pobreza extrema y el 6% solo se cumple si el resto del gasto casi no crece. Los giros y los nodos siguen, con el puente de deuda |
+| La reforma tributaria no pasa | Sin los +$8-11 billones/año | No hay cobertura completa de la pobreza extrema y los 2 puntos de baja quedan fuera de alcance. Se sostiene el techo de 7%. Los giros y los nodos siguen, con el puente de deuda |
 | El diésel se detiene a mitad de camino | Cerca de $3 billones menos de ahorro neto en el Año 4 | Otra fuente en seis meses; entretanto se aplaza lo de abajo, nunca los giros |
 | El dividendo ético (empleo por reasignación) rinde menos de lo estimado | Menos empleo reasignado (60.000-97.000 es el rango completo) | El dividendo ético se mide en empleos, no en billones, y ningún compromiso duro del núcleo lo presupuesta como fuente fiscal: es *margen al alza* de cohesión social, no de caja, así que su faltante no descuadra ni el núcleo ni la senda de déficit |
 | Cae el precio o la demanda del petróleo antes de lo previsto | El fisco pierde de golpe una renta de la que hoy depende cerca del 41% de las exportaciones (combustibles e industrias extractivas, enero a octubre de 2026) (ver Frente XV) | No es un riesgo hipotético, es tendencial: se trata como certeza de calendario incierto, no como cisne negro. La hoja de ruta fiscal de la transición (Frente XV) reinvierte de forma trazable la renta fósil que aún entra en diversificación productiva, para que el hueco no aparezca de un día para otro cuando el precio caiga |
