@@ -111,10 +111,14 @@ Dos gastos van por otra cuenta. El catastro de esta tabla, a los $65.000 por hec
 | Predial adicional de Tierralta y Valencia | $700M | $5.000M |
 | Efecto del empleo formal en las cuentas de la salud | $800M (1.000 empleos) | $2.400M (3.000 empleos) |
 | **Ingreso adicional estimable** | **$1.500M** | **$7.400M** |
-| Costo mientras el nodo opera | $16.000M | $11.000M |
-| **Parte del costo que se cubre** | **Cerca de 10%** | **Cerca de 65%** |
+| Equipo, crédito y vía | $16.000M | $11.000M |
+| Inversión que completa el nodo en los dos municipios | $86.000M | $15.500M |
+| **Costo mientras el nodo opera** | **$102.000M** | **$26.500M** |
+| **Parte del costo que se cubre, como máximo** | **Cerca de 1,5%** | **Cerca de 28%** |
 
-*Cálculos propios, de orden de magnitud, ya con el predial nuevo cobrándose por completo.*
+*Cálculos propios, de orden de magnitud, ya con el predial nuevo cobrándose por completo. La inversión sale de la tabla de los tres nodos: por municipio, $345.000M según el Sur de Córdoba (escenario bajo) y $62.000M según La Macarena (escenario alto), repartidos en ocho años.*
+
+**Por qué cambió el porcentaje.** Este cuadro decía que un nodo cubría entre 10% y 65% de su costo. Comparaba el ingreso con el equipo, el crédito y un tramo de vía, y dejaba por fuera el agua, los colegios, los puestos de salud y la energía. Con esas obras adentro el porcentaje cae. El 28% es el caso más favorable, porque junta el ingreso alto con el costo de La Macarena. Con la inversión que se hizo en la misma zona del nodo, no pasa de 8% ni siquiera con el ingreso alto. Y todavía falta la operación de hospitales, colegios y justicia, para la que no se encontró una cifra: al sumarla, la parte cubierta sería menor.
 
 De dónde sale cada cifra:
 
@@ -124,17 +128,17 @@ De dónde sale cada cifra:
 
 **Empleo.** Un trabajador con el mínimo de 2027 aporta a salud cerca de $925.000 al año, y pasarlo del régimen subsidiado al contributivo sube en $131.000 lo que se le paga a su EPS ([proyecto de resolución para 2027](https://minsalud.gov.co/Normativa/proyactadm/Res_UPC_2027.pdf)). Quedan unos $0,8M por empleo. La pensión no se suma, porque es ahorro del trabajador. En salarios bajos la mayoría de las empresas está [exonerada de Sena, ICBF y salud](https://www.portafolio.co/economia/reforma-tributaria/de-cada-salario-que-supere-5-78-millones-las-empresas-pagaran-una-tarifa-del-23-sobre-ese-exceso-desde-508850).
 
-**Lo que falta.** No se estimó el IVA del mayor consumo, la renta de las empresas nuevas ni el ahorro en seguridad. Suman a favor, y no hay con qué ponerles cifra todavía.
+**Lo que falta del lado del ingreso.** No se estimó el IVA del mayor consumo, la renta de las empresas nuevas ni el ahorro en seguridad. Suman a favor, y no hay con qué ponerles cifra todavía.
 
 **El calendario tampoco ayuda.** Con el mapa listo en el Año 1 y el efecto fiscal aplazado un año, el cobro nuevo empieza hacia el Año 3. Donde rige el tope de inflación más ocho puntos, subir 37% toma unos cuatro años y duplicarse, nueve: el alza completa llegaría entre el Año 7 y el Año 12. En los predios que nunca tuvieron catastro ese tope no aplica y podría ser antes, salvo que se apruebe la protección que este plan pide para el pequeño.
 
-**Qué pasa después.** Al graduarse el nodo, el equipo se va y termina la inversión extraordinaria, mientras el ingreso nuevo queda. Ocho años de operación habrán costado entre $97.000M y $144.000M. En el mejor de los dos escenarios esa suma se recupera unos 13 años después de la graduación, hacia el Año 21. En el peor toma cerca de un siglo, que es otra forma de decir que no se recupera. Falta restar el mantenimiento de lo construido, que no está costeado.
+**Qué pasa después.** Al graduarse el nodo, el equipo se va y termina la inversión extraordinaria, mientras el ingreso nuevo queda. Con la inversión completa, ocho años habrán costado entre $220.000M y $830.000M. En el mejor de los dos escenarios esa suma tardaría unos 30 años en recuperarse después de la graduación. En el peor no se recupera. Falta restar el mantenimiento de lo construido, que no está costeado y aleja todavía más la fecha.
 
 **Graduarse y pagarse son cosas distintas.** El plazo de graduación de la Columna vertebral, entre los años 6 y 10, se sostiene con sus propias fases y no depende de esta cuenta. Un nodo que llegue a Fase 1 en el Año 3 necesita 12 meses de empleo sostenido y otros 24 con los indicadores en pie, así que se gradúa como pronto en el Año 6; si llega en el Año 4, en el 7. Hay una alerta: para pasar de fase, el predial debe cubrir más de la mitad del gasto municipal básico, y con el cobro aplazado esa condición puede ser la que más demore. Conviene revisarla con los datos de cada municipio.
 
 El nodo se justifica por lo que cambia en la vida de la gente y por lo poco que pesa en el presupuesto nacional. Presentarlo como una inversión que se devuelve sola sería prometer lo que estas cifras no muestran.
 
-**El límite de este costeo, sin rodeos.** Estas cifras son un modelo de orden de magnitud, no un presupuesto ejecutado ni una partida aprobada. Los rubros de vía y catastro se apoyan en comparaciones externas (costos típicos de proyectos similares en Colombia) y no en un estudio de ingeniería del nodo específico, que solo existiría tras la Fase 0. Tampoco incluyen los servicios que completan el nodo (agua, salud, colegios, justicia), que se pagan con otros presupuestos y no están sumados. El valor de este ejercicio es que cualquiera puede recalcularlo si tiene mejor información: cambiar el supuesto del salario, del costo por predio, del predial o de los empleos, y ver si la conclusión se sostiene.
+**El límite de este costeo, sin rodeos.** Estas cifras son un modelo de orden de magnitud, no un presupuesto ejecutado ni una partida aprobada. Los rubros de vía y catastro se apoyan en comparaciones externas (costos típicos de proyectos similares en Colombia) y no en un estudio de ingeniería del nodo específico, que solo existiría tras la Fase 0. La inversión en agua, colegios y puestos de salud se aproxima con lo gastado en otros municipios, y la operación de esos servicios y de la justicia, que se paga con otros presupuestos, no está sumada. El valor de este ejercicio es que cualquiera puede recalcularlo si tiene mejor información: cambiar el supuesto del salario, del costo por predio, del predial o de los empleos, y ver si la conclusión se sostiene.
 
 ## A cada compromiso, su fuente
 

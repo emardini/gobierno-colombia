@@ -303,3 +303,7 @@ El plan cambiaba al gerente de cada nodo cada año y medio, por miedo a que lo c
 Al buscar evidencia apareció la crítica más seria al modelo, y venía de Medellín. Allí se multiplicó la presencia del Estado en 40 sectores y en promedio no pasó nada. Donde el Estado era débil, que es donde irán los nodos, tampoco mejoró, y las entidades incumplieron el doble. El plan citaba el éxito de esa ciudad y callaba este experimento. Ahora lo cuenta, y saca de ahí dos reglas sencillas: prometer pocas cosas con fecha y terminar las obras paradas antes de abrir otras.
 
 La última decisión mira al día en que el equipo se va. Lo que sabe se va con él si nadie lo aprendió, así que cada cargo clave tiene desde el comienzo a alguien del territorio que lo va a heredar. Falta saber si los municipios pequeños podrán pagar esos cargos. El plan lo dice y pide acordarlo antes de empezar.
+
+## v1.71: La otra mitad del costo
+
+Al preparar la presentación apareció un porcentaje que ya no cuadraba. El plan decía que un nodo cubría entre 10% y 65% de su costo, y al mismo tiempo advertía que en ese costo faltaban el agua, los colegios y la salud. Cuando se calculó la inversión completa de los tres nodos, nadie volvió sobre esa división. Rehecha, la parte cubierta es mucho menor. La conclusión de fondo es la misma, y ahora pesa más: el nodo se justifica por lo que cambia en la vida de la gente, no porque devuelva la plata.
