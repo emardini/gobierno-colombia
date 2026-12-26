@@ -2,12 +2,32 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.69] El cuadro fiscal desde cero
+
+- **Diésel gradual**, por decisión del autor: $100 por galón al mes, con apoyo previo a transportadores. Ahorro neto cercano a $0,3 billones el Año 1 y $6 el Año 4. No se cuenta hasta que entre. El ritmo y la reserva de 20% para el apoyo son propuesta.
+- **Se retiran los $20 a $30 billones del escenario base** y los $3 a $5 de cargos directivos, que no tenían sustento.
+- **Cada compromiso lleva una fuente con nombre.** El piso social se paga con el diésel y, mientras entra, con deuda en pesos que baja cada año. El empleo, con deuda dentro del margen para inversión.
+- **Tres nodos completos y escalonados**, por decisión del autor: $0,1 a $0,4 billones al año, según lo invertido en La Macarena y en el Sur de Córdoba. Falta sumar la operación de salud, colegios y justicia.
+- **La salud entra al cuadro** como presión sin fuente, de $10 a $14 billones al año.
+- **La meta de déficit del Año 4 pasa de 5% a 6% del PIB**, por decisión del autor, con topes propuestos de 7%, 6,7% y 6,3% en los años anteriores. Se dice lo que exige, incluida una ley que ajuste la regla fiscal, y lo que cuesta: deuda cerca de 79% del PIB y entre $5 y $6 billones más de intereses al año que con 5%. Nuevas secciones sobre el costo de poner el empleo primero y las señales de freno.
+- **Metas propuestas para la pobreza extrema** monetaria y para la multidimensional, en Crecer y repartir. Fila 44 en Fundamentos.
+
+## [1.68] Corregir después de cuatro críticas
+
+- **Servicio Nacional de Vida voluntario**, por decisión del autor. Arranca sobre leyes vigentes (Ley 2272 de 2022 y Ley 1861 de 2017). La obligatoriedad sale del calendario y del presupuesto de este gobierno. El entrenamiento con armas deja de ser común a las tres modalidades y queda en la de defensa. Costo máximo del período: de $5,2 a $2,2 billones al año.
+- **Cuadro fiscal.** El espacio base pasa de $25-38 a $20-30 billones: sale el ahorro de intereses, que era circular. Tanto la DIAN como la eficiencia quedan por confirmar: el ajuste del diésel no pasó en el Congreso y la nómina ya la recorta la Ley 2646. Se advierte que el costeo del nodo no incluye agua, salud, colegios ni justicia. Se agregan la cuenta de varias fallas a la vez, la regla para distinguir recesión de mal recaudo y el orden de protección decidido por el autor: adulto mayor, pobreza extrema, formalización y empleo, primer nodo, catastro, tierras e industrias nuevas.
+- **El camino estrecho**, en Economía política de la transición: calendario electoral con la ley de garantías, artículos 341 y 348, tres batallas del primer año y lista de lo que se negocia. Reemplaza el apartado de cultura, que queda en un párrafo. Fila 43 en Fundamentos.
+- **Salida de los nodos**, aprobada por el autor: empleo adicional frente a municipios comparables, medición de los vecinos y retiro del equipo 12 meses antes de graduar. Gobernanza, Contribuir y Mapa dicen ahora que el modelo se cambia si falla esa prueba.
+- **Nodos, otros ajustes:** los municipios de Ola 1 son candidatos hasta recalcular con datos frescos, y hay una regla para el relevo de alcaldes. Se corrige quién opera la plataforma de trazabilidad.
+- **Alertas anticorrupción:** se congela solo el pago del contrato señalado, con plazos, sin tocar servicios esenciales. Despeja un auditor independiente, porque el control preventivo de la Contraloría no es vinculante (art. 267).
+
 ## [1.67] La Presentación se pone al día
 
 - **`presentacion.html` recoge lo aprobado en las versiones 1.58 a 1.66** sin sumar láminas: siguen siendo siete. Entra "Empleo primero, con las cuentas a la vista" (industria, financiación en pesos, redistribución y tierra) y sale "No es una lista de promesas, es un método", cuyo mensaje se resume en el cierre.
 - **Nodo:** pasa de cuatro piezas a las cinco de la Columna vertebral, y aclara que no se paga solo mientras opera.
 - **Olas:** la segunda queda lista, sin lanzar, al cierre del Año 4. El dibujo ahora se lee en el celular.
 - **Wílmer:** se aclara que es inventado, como ya decía la Columna vertebral, y se corrige la sección que se citaba como fuente.
+- **Cifras fiscales según las versiones 1.68 y 1.69**, que se fusionaron antes: déficit de 6% en el Año 4, deuda cerca de 79% del PIB, propuestas por cerca de 15 billones y ninguna plata nueva asegurada.
 - El conteo de "treinta y siete secciones" se retira, y el cierre enlaza al Resumen ejecutivo.
 
 ## [1.66] Resumen al día, plazos conciliados y costo real del nodo

@@ -283,3 +283,19 @@ La otra corrección duele más. El plan sostenía que un nodo se paga solo entre
 La presentación era anterior a todo lo decidido en diciembre, y su atraso no estaba en las cifras, porque casi no tenía. Estaba en lo que daba a entender: que el nodo tiene cuatro piezas, que la primera ola ya está en marcha, que Wílmer es una persona real. Lo último pesaba más de lo que parece en un plan que presume de no adornar.
 
 El autor venía de decir que el plan está muy grande, así que la regla fue no agregar láminas. El primer borrador traía seis propuestas nuevas y casi duplicaba el texto; quedaron cuatro. Para hacerles sitio salió la lámina del método. Se pierde algo con eso, porque era la que mejor contaba el carácter del plan, y por eso su idea central pasó al cierre.
+
+## v1.68: Tener razón no alcanza
+
+Llegaron cuatro críticas y casi todas apuntaban al hueco fiscal. Parte de ese reclamo pierde fuerza cuando se recuerda que el país emite su moneda y debe sobre todo en ella. Pero quedó en pie lo que no depende de ninguna teoría: el plan contaba como segura una plata de la DIAN que otra de sus secciones llamaba incierta, y sumaba un ahorro de intereses que solo llega si el déficit ya bajó. Tampoco era caja el ahorro del diésel, que el Congreso no aprobó. Se corrigió, y se hizo la cuenta de lo que pasa si todo falla junto. Alcanza para muy poco, y ahora está escrito qué se protege primero.
+
+La crítica que más dolió fue la de ingenuidad política, y el autor la aceptó. El camino es estrecho. La respuesta fue escoger tres batallas para el primer año, poner en el calendario unas elecciones regionales que el plan no mencionaba y decir en público qué se negocia. El autor fue más lejos: quiere que otros adopten el plan, algo mucho más grande que una persona.
+
+De ahí salieron dos renuncias. El Servicio Nacional de Vida será voluntario, aunque mezcle menos. Y el modelo de nodos, que era intocable, se cambia si falla la prueba que el mismo plan le pone.
+
+## v1.69: Ponerle nombre a la plata
+
+La auditoría de viabilidad preguntó de dónde salía la plata segura, y la respuesta fue que no había. Lo que el cuadro llamaba eficiencia era el diésel, que el Congreso no dejó tocar, y una nómina que otra ley ya recorta. El autor decidió reducir el diésel poco a poco. Con esa decisión se pudo rehacer la cuenta: cada compromiso tiene ahora una fuente con nombre, y mientras el diésel entra, el piso social se sostiene con una deuda que baja cada año.
+
+También decidió que los nodos son tres y no uno, porque son la manera de construir capacidad para ejecutar. Al sumarles la inversión que les faltaba resultaron más caros de lo escrito y todavía pequeños frente al resto. Lo que sí pesa es la salud, que no estaba en el cuadro.
+
+Quedó escrita una verdad difícil. El autor pone el empleo por encima de la regla fiscal, y ese camino es legítimo si se pide por ley. La meta de 5% exigía que saliera todo bien a la vez y que el resto del gasto casi no creciera. Ante esa cuenta, el autor la subió a 6%. El plan dice también lo que eso cuesta: más deuda, más intereses y un ajuste que queda para el gobierno siguiente.

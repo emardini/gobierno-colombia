@@ -66,7 +66,7 @@ El motor compara, cruza y marca patrones. Cada alerta es una bandera para que un
 
 ### Cómo cose las dos escalas
 
-Aquí está lo que hace a la herramienta el hilo de toda la estrategia. La misma alerta sirve en dos direcciones. Hacia abajo, en lo territorial: una alerta roja sin respuesta congela el siguiente desembolso del nodo y dispara la interventoría del Frente XIII, sin necesidad de esperar a un juez. Hacia arriba, en lo sistémico: si la misma empresa, o los mismos socios, o el mismo patrón aparecen en nueve departamentos, eso deja de ser un caso para convertirse en una red, y ahí entra la Unidad de Macrocorrupción a reconstruir el sistema completo. La herramienta detecta el caso pequeño y, al mismo tiempo, revela el patrón grande del que ese caso era apenas un nodo.
+Aquí está lo que hace a la herramienta el hilo de toda la estrategia. La misma alerta sirve en dos direcciones. Hacia abajo, en lo territorial: una alerta roja sin respuesta congela el siguiente pago del contrato señalado, con los plazos y las excepciones del [Mecanismo 4](frente-13-integridad-mecanismos.md), y dispara la interventoría del Frente XIII, sin necesidad de esperar a un juez. Hacia arriba, en lo sistémico: si la misma empresa, o los mismos socios, o el mismo patrón aparecen en nueve departamentos, eso deja de ser un caso para convertirse en una red, y ahí entra la Unidad de Macrocorrupción a reconstruir el sistema completo. La herramienta detecta el caso pequeño y, al mismo tiempo, revela el patrón grande del que ese caso era apenas un nodo.
 
 ### El mismo motor, otros dominios del gasto
 
