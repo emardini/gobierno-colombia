@@ -2,7 +2,7 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
-## [1.67] Corregir después de cuatro críticas
+## [1.68] Corregir después de cuatro críticas
 
 - **Servicio Nacional de Vida voluntario**, por decisión del autor. Arranca sobre leyes vigentes (Ley 2272 de 2022 y Ley 1861 de 2017). La obligatoriedad sale del calendario y del presupuesto de este gobierno. El entrenamiento con armas deja de ser común a las tres modalidades y queda en la de defensa. Costo máximo del período: de $5,2 a $2,2 billones al año.
 - **Cuadro fiscal.** El espacio base pasa de $25-38 a $20-30 billones: sale el ahorro de intereses, que era circular. Los $10-15 de la DIAN quedan por confirmar, así que lo firme son $10-15. Se agregan la cuenta de varias fallas a la vez, la regla para distinguir recesión de mal recaudo y el orden de protección decidido por el autor: adulto mayor, formalización y empleo, primer nodo, catastro, tierras e industrias nuevas.
