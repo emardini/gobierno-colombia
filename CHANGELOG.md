@@ -2,6 +2,19 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.70] Cómo se dirigen los nodos
+
+Cuatro cambios aprobados por el autor. Los parámetros marcados como propuesta quedan abiertos a su revisión.
+
+- **El Gerente dura una fase completa**, no 18 meses, y se le audita por sorteo. Propuesta: 60 días de empalme, concepto público si una fase pasa de cuatro años, sorteo semestral de contratos y obras a cargo del tercero que ya verifica los nodos.
+- **Terminar antes de empezar.** Ningún nodo abre obra nueva mientras tenga una inconclusa que se pueda terminar, con tres excepciones. Propuesta: 45 días para decidir sobre cada obra parada.
+- **Un aprendiz local por cada cargo clave**, en un puesto que siga existiendo, que lo asume antes del retiro del equipo.
+- **Prometer poco y cumplirlo.** Propuesta: entre tres y cinco entregas por nodo, con fecha, responsable y costo.
+- **El Frente VIII cuenta el experimento de Medellín que matiza el modelo**: más presencia del Estado no mejoró nada donde era débil.
+- **Corregida una cifra**: asignar puestos por desempeño logró cerca de tres cuartas partes del efecto del mejor bono, no "tanto como un bono".
+- **Costo de los aprendices**, estimado entre $1.400 y $3.600 millones al año para los tres nodos, con un salario supuesto. La auditoría por sorteo queda sin cifra porque no se halló referencia.
+- Dos indicadores nuevos en Medición y filas 45 a 47 en Fundamentos.
+
 ## [1.69] El cuadro fiscal desde cero
 
 - **Diésel gradual**, por decisión del autor: $100 por galón al mes, con apoyo previo a transportadores. Ahorro neto cercano a $0,3 billones el Año 1 y $6 el Año 4. No se cuenta hasta que entre. El ritmo y la reserva de 20% para el apoyo son propuesta.

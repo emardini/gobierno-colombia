@@ -22,6 +22,9 @@ Esta sección es nueva. Responde a la objeción de que el programa pretende hace
 | Mecanismo | Vía | Plazo | Nota de ajuste |
 |---|---|---|---|
 | Autoridad del Gerente de Nodo | Decreto (coordinación delegada) + Ley de Régimen de Nodos (autoridad estatutaria) | Día 1 / Año 1 | Reformulado: coordinación + condicionalidad presupuestal, no mando sobre entidades autónomas |
+| Auditoría por sorteo de contratos y obras del nodo | Contrato del tercero independiente + convenio con la Contraloría | Año 1 | El tercero verifica y publica; no sanciona. Lo irregular pasa a la Contraloría y a la Fiscalía |
+| Regla de terminar antes de empezar | Reglas de la fiducia y convenio con cada entidad dueña de la obra | Año 1 | La Ley 2020 de 2020 obliga a registrar las obras inconclusas y decidir sobre ellas, pero no fija prioridad. El nodo solo obliga sobre su propia plata |
+| Aprendices locales en cargos clave | Cargos de carrera de la alcaldía o de la entidad operadora; empleo temporal (Ley 909 de 2004, art. 21) mientras se proveen | Año 1 en adelante | El empleo temporal termina con su plazo. Crear cargos permanentes es decisión y gasto del municipio, y se acuerda antes de empezar |
 | Patrimonios autónomos fiduciarios | Decreto + contrato | Transición / 7-ago | Sin cambios, ya no requería ley |
 | Equipos de Ejecución / Comisionado de Destrabe | Decreto (libre nombramiento) | Día 1 | Sin cambios |
 | Condicionalidad presupuestal por nodo | Circular presupuestal | Año 1 | **Acotado**: aplica a las líneas de *inversión nacional* ejecutadas en el territorio; **no** al SGP ni a las regalías (transferencias de base constitucional, arts. 356-357 y SGR), que no se condicionan al concepto del Gerente por acto administrativo |
