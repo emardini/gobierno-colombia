@@ -36,7 +36,7 @@ Cuatro cambios aprobados por el autor. Los parámetros marcados como propuesta q
 
 ## [1.67] La Presentación se pone al día
 
-- **`presentacion.html` recoge lo aprobado en las versiones 1.58 a 1.66** sin sumar láminas: siguen siendo siete. Entra "Empleo primero, con las cuentas a la vista" (industria, financiación en pesos, redistribución y tierra) y sale "No es una lista de promesas, es un método", cuyo mensaje se resume en el cierre.
+- **`presentacion.html` recoge lo aprobado desde la versión 1.58.** Entra una lámina, "Empleo primero, con las cuentas a la vista" (industria, financiación en pesos, redistribución y tierra), y se conserva "No es una lista de promesas, es un método". Quedan ocho.
 - **Nodo:** pasa de cuatro piezas a las cinco de la Columna vertebral, y aclara que no se paga solo mientras opera.
 - **Olas:** la segunda queda lista, sin lanzar, al cierre del Año 4. El dibujo ahora se lee en el celular.
 - **Wílmer:** se aclara que es inventado, como ya decía la Columna vertebral, y se corrige la sección que se citaba como fuente.

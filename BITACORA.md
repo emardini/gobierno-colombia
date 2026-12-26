@@ -282,7 +282,7 @@ La otra corrección duele más. El plan sostenía que un nodo se paga solo entre
 
 La presentación era anterior a todo lo decidido en diciembre, y su atraso no estaba en las cifras, porque casi no tenía. Estaba en lo que daba a entender: que el nodo tiene cuatro piezas, que la primera ola ya está en marcha, que Wílmer es una persona real. Lo último pesaba más de lo que parece en un plan que presume de no adornar.
 
-El autor venía de decir que el plan está muy grande, así que la regla fue no agregar láminas. El primer borrador traía seis propuestas nuevas y casi duplicaba el texto; quedaron cuatro. Para hacerles sitio salió la lámina del método. Se pierde algo con eso, porque era la que mejor contaba el carácter del plan, y por eso su idea central pasó al cierre.
+El autor venía de decir que el plan está muy grande, así que la regla fue agregar lo menos posible. El primer borrador traía seis propuestas nuevas y casi duplicaba el texto; quedaron cuatro, en una sola lámina y más cortas. En un momento salió la lámina del método para hacerles sitio. Era la que mejor contaba el carácter del plan, y volvió.
 
 ## v1.68: Tener razón no alcanza
 
