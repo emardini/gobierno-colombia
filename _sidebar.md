@@ -61,6 +61,7 @@
 
 - **Anexo**
   - [A. Colombia Viva](/docs/anexos/anexo-a-colombia-viva.md)
+  - [B. Datos y prueba del índice de nodos](/docs/anexos/anexo-b-datos-indice-nodos.md)
 
 - **Proyecto**
   - [Cómo contribuir](/CONTRIBUTING.md)

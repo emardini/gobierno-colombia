@@ -25,7 +25,7 @@ Reencuadre: no "línea dura vs. negociación". La restricción que ata es **cont
 
 ## III.2 Seguridad concentrada con DIH en nodos Ola 1
 
-En los 3 nodos se aplica concentración de fuerza hasta "dominio del área": el grupo armado no opera abiertamente, ni recluta, ni extorsiona. Tropa + juez + médico + maestro entran juntos, en semanas. El éxito se mide en presencia estatal civil establecida y reclutamiento seco, no en bajas, lo que elimina el incentivo que generó los falsos positivos. Solo se aplica donde la tasa de homicidios ya desciende (salvo el nodo de aprendizaje (Columna Vertebral, 3.6), que se mantiene en Fase 0).
+En los 3 nodos se aplica concentración de fuerza hasta "dominio del área": el grupo armado no opera abiertamente, ni recluta, ni extorsiona. Tropa + juez + médico + maestro entran juntos, en semanas. El éxito se mide en presencia estatal civil establecida y reclutamiento seco, no en bajas, lo que elimina el incentivo que generó los falsos positivos. Solo se aplica en municipios que pasan el filtro de control armado, que mira quién manda y no solo cuántos homicidios hay (Columna Vertebral, 3.3.1). La excepción es el nodo de aprendizaje (3.6), que se mantiene en Fase 0.
 
 ## III.2b Donde el nodo no prende: contención y protección, ni victoria fingida ni abandono
 

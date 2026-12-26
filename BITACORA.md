@@ -319,3 +319,9 @@ En la misma versión cambió la regla del margen. El plan castigaba la mala ejec
 El frente de salud contaba a dónde quería llegar y no cómo. Prometía girar toda la plata directo a los hospitales, como si el problema fuera solo quién la toca en el camino. Al revisar las cifras apareció que el giro directo ya cubre casi todo y que la deuda siguió creciendo mientras avanzaba, porque se gasta más de lo que entra. También apareció un estudio sobre el cierre de SaludCoop, con más muertes donde se cortaron tratamientos. De ahí salió la regla de la transición: primero quién recibe al paciente, después qué pasa con la EPS.
 
 La otra sorpresa fue de plata. La ley fiscal que acaba de aprobarse trae casi lo que le falta a la salud, y al mismo tiempo se usa para mostrar un déficit menor. El plan escoge que se quede en la salud y dice cuánto cuesta escoger eso.
+
+## v1.73: Un pueblo tranquilo puede tener dueño
+
+El índice para escoger nodos premiaba a los municipios donde bajaban los homicidios. Sonaba razonable hasta que se hizo la prueba. El mejor de diez resultó ser Montelíbano, y la Defensoría dice que allí manda un grupo armado. La calma era del grupo, no del Estado. Tampoco servía agregar las denuncias de extorsión, porque donde da miedo denunciar casi no hay denuncias.
+
+Ahora la primera pregunta es quién manda, y ninguna otra virtud del municipio la compensa. La prueba también tocó los ejemplos del propio plan, que ya no pasan sin reparos. El autor aclaró que no hace falta escoger municipios mientras el plan no se vaya a ejecutar, así que quedan como ejemplos. Lo que se corrige es la forma de escoger.

@@ -14,7 +14,7 @@ Este archivo resume, de un vistazo, la frontera entre lo que se puede cambiar po
 
 ## 🔓 Ejecución: abierto a corrección con evidencia
 
-Todos los **catorce frentes**, las secciones **transversales** (viabilidad jurídica, cuadro fiscal, fundamentos de investigación), el **rendimiento compuesto**, la **secuencia de gobierno**, los **riesgos**, los **hitos** y el **Anexo A (Colombia Viva)**.
+Todos los **catorce frentes**, las secciones **transversales** (viabilidad jurídica, cuadro fiscal, fundamentos de investigación), el **rendimiento compuesto**, la **secuencia de gobierno**, los **riesgos**, los **hitos** y los **Anexos A (Colombia Viva) y B (datos del índice de nodos)**.
 
 Aquí entran: cifras, vías jurídicas, plazos, criterios de selección de nodos, umbrales, indicadores, costeos y el detalle de cada mecanismo. **Es donde el aporte externo vale más.**
 

@@ -82,7 +82,7 @@ El empleo en un nodo no apareció porque alguien lo decretó. Apareció porque, 
 
 | Fase | Nombre | Acciones concretas | Activador para siguiente fase |
 |---|---|---|---|
-| 0 | Preparación | Seguridad + presencia institucional + catastro y titulación del núcleo productivo + piso básico universal | Títulos del núcleo productivo de Fase 1 en firme (no el 80% del municipio); homicidios en descenso sostenido 6 meses |
+| 0 | Preparación | Seguridad + presencia institucional + catastro y titulación del núcleo productivo + piso básico universal | Títulos del núcleo productivo de Fase 1 en firme (no el 80% del municipio); homicidios en descenso sostenido 6 meses, sin señales de que la calma la imponga un grupo armado (3.3.1) |
 | 1 | Activación | Conectividad ancla + capacitación + garantías de crédito + ventanilla única + compras públicas como demanda ancla | >200 empleos formales netos en PILA, **adicionales** frente a municipios comparables; al menos 1 empresa ancla operando; sin aumento de la violencia en los municipios vecinos atribuible al nodo |
 | 2 | Consolidación | Inversión privada atraída, cooperativas formadas, medición de empleo persistente | Empleo formal adicional sostenido 12 meses; predial cubriendo >50% gasto municipal básico |
 | 3 | Graduación | Baja intensidad estatal; recursos reciclados al siguiente nodo | Indicadores Fase 2 sostenidos 24 meses, los **últimos 12 sin el equipo extraordinario**; siguiente nodo en Fase 0 activo |
@@ -97,17 +97,19 @@ El empleo en un nodo no apareció porque alguien lo decretó. Apareció porque, 
 
 El costo es que graduar será más difícil y puede tardar más que los 6 a 10 años previstos.
 
-## 3.2 Nodos Ola 1: Criterio técnico, no clientelista
+## 3.2 Nodos Ola 1: tres ejemplos, no una selección
 
-Tres nodos **candidatos con los datos de hoy**, que se vuelven a calcular con datos frescos antes de empezar (3.3.2). Si alguno ya no cumple, entra el siguiente de la lista. Se escogen por seguridad ya en tendencia descendente, potencial productivo real, capacidad institucional mínima y representación geográfica.
+Los municipios de un nodo se escogen solo cuando un gobierno vaya a ejecutar el plan, con los datos de ese momento y los criterios de la sección 3.3. Los tres que siguen son **ejemplos de trabajo**: muestran qué clase de economía puede mover un nodo y sirvieron para calcular costos. Aparecer aquí no le da ventaja a ninguno.
 
-| Nodo | Región | Vector principal | Por qué ahora |
-|---|---|---|---|
-| Montería + Tierralta/Valencia | Córdoba, Caribe | Agroindustria ganadera + solar + turismo Sinú | −63% homicidios 2025. En 2026 el departamento siguió bajando (64 casos de enero a julio, frente a 88), pero Montería subió levemente (34 a octubre, frente a 32). Informalidad de 58,2% en la ciudad de Montería (cuarto trimestre de 2025); en la zona rural se espera mayor, sin medición reciente hallada. Plan Córdoba 2052 con respaldo CAF. |
-| Florencia + norte de Caquetá | Caquetá, Amazonía | Cacao premium + ganadería sostenible | −46% homicidios 2025. En 2026 la alcaldía de Florencia reconoce dificultades con el homicidio (15 casos a abril), sin comparativo oficial hallado. Zona históricamente cocalera: si funciona aquí, el argumento de replicabilidad es imbatible. |
-| Valledupar + sur del Cesar | Cesar, Caribe | Café + cacao premium + energía solar | −14% homicidios de enero a comienzos de septiembre de 2025 (69 casos, frente a 80). En 2026 Valledupar iba en 105 muertes violentas al 4 de noviembre, frente a 112 en todo 2025: la baja no está asegurada. Parque solar La Loma operativo. Catastro más avanzado. |
+| Ejemplo | Región | Vector principal |
+|---|---|---|
+| Montería + Tierralta/Valencia | Córdoba, Caribe | Agroindustria ganadera + solar + turismo Sinú |
+| Florencia + norte de Caquetá | Caquetá, Amazonía | Cacao premium + ganadería sostenible |
+| Valledupar + sur del Cesar | Cesar, Caribe | Café + cacao premium + energía solar |
 
-> **Regla de oro:** la expansión la dispara el resultado, no el calendario. Los municipios no seleccionados como nodos plenos de Ola 1 (Catatumbo, Tumaco, Guaviare) no quedan en lista de espera indefinida: uno de ellos entra ya como nodo de aprendizaje limitado a Fase 0 (ver 3.6), y el resto tiene ola programada por resultado (ver 3.7).
+La versión anterior los justificaba con la caída de los homicidios. Con datos hasta noviembre de 2026 ese argumento no se sostiene, y con los criterios corregidos **ninguno de los tres pasa hoy sin reparos** (ver el [Anexo B](anexos/anexo-b-datos-indice-nodos.md)). La historia de Wílmer, en Tierralta, sigue siendo una ilustración de cómo encajan las piezas.
+
+> **Regla de oro:** la expansión la dispara el resultado, no el calendario. Las zonas más duras (Catatumbo, Tumaco o Guaviare, por ejemplo) no quedan en lista de espera indefinida: una de ellas entra desde la Ola 1 como nodo de aprendizaje limitado a Fase 0 (ver 3.6), y el resto tiene ola programada por resultado (ver 3.7).
 
 ## 3.3 Protocolo de selección de nodos: criterios permanentes, datos frescos
 
@@ -115,15 +117,50 @@ La crítica al modelo de nodos apunta a dos momentos: la selección (¿se eligie
 
 ### 3.3.1 El Índice de Priorización de Nodos (IPN)
 
-El IPN lo calcula el DANE con fuentes independientes del ejecutivo. Se publica 90 días antes de la decisión de cada ola. El ejecutivo elige entre los municipios del quintil superior del IPN; no puede salirse de él sin modificar públicamente la ponderación con justificación técnica aprobada por DNP y CNSC.
+El índice anterior sumaba todo en un solo puntaje, y la tendencia de homicidios pesaba 25%. Tenía una falla grave: podía premiar a un municipio tranquilo porque un grupo armado ya ganó y manda. La Defensoría lo explica en su [alerta electoral de 2025](https://alertasstg.blob.core.windows.net/alertas/013-25.pdf): donde un grupo domina hay menos enfrentamientos, y la violencia se vuelve más discreta, con amenazas que nadie denuncia y homicidios selectivos. Además, en una suma, un buen potencial productivo tapaba ese problema.
 
-| Criterio | Peso | Fuente | Qué mide realmente |
-|---|---|---|---|
-| Tendencia de seguridad (homicidios, tendencia a 18 meses) | 25% | Medicina Legal + Min. Defensa (verificación cruzada) | No el nivel, la tendencia. Caída sostenida 18 meses = probabilidad alta de consolidación. La ventana distingue tendencia de ruido. |
-| Necesidad multidimensional (IPM municipal) | 25% | DANE, Encuesta de Calidad de Vida | El nodo debe resolver necesidades reales, no ser rentable políticamente. Alto IPM = alta urgencia. |
-| Potencial productivo verificable | 25% | UPRA + ProColombia + DANE exportaciones | Cadenas con precio de mercado documentado (cacao, café premium, ganadería sostenible, turismo, energía). Exportaciones reales o contratos firmados, no proyecciones. |
-| Capacidad institucional mínima | 15% | IGAC + DAFP + Procuraduría + Min. Interior | No capacidad alta, mínima. Descarta municipios donde el equipo territorial llegaría a un vacío total. |
-| Representación geográfica estratégica | 10% | IGAC + SINCHI + IAvH | Evita que todas las olas vayan al mismo corredor. Máximo 2 nodos por región por ola. |
+Por eso el IPN tiene ahora dos pasos. Primero se mira quién manda, y eso no da puntos: abre o cierra la puerta. Después se ordena a los que pasan.
+
+**Paso 1. Quién manda en el municipio.** Se cruzan homicidios, desplazamiento, confinamiento, extorsión, reclutamiento, alertas de la Defensoría y libertad para hacer campaña. El Gobierno le pide además concepto a la Defensoría, que lo da con autonomía, y lo publica.
+
+| Resultado | Cuándo | Qué se hace |
+|---|---|---|
+| Verde | Ningún grupo controla ni disputa el casco urbano o el núcleo productivo | Puede ser nodo completo |
+| Amarillo | Hay presencia armada, sin dominio ni disputa abierta en esas zonas | Puede ser nodo, con el plan de seguridad costeado antes de anunciarlo y una Fase 0 más larga |
+| Rojo | La Defensoría describe control de un grupo o disputa abierta, y otra fuente lo respalda. También si coinciden dos de estas tres: riesgo extremo por violencia de la Misión de Observación Electoral (MOE), riesgo de victimización alto, u homicidios que suben más de 20% en 18 meses | No es nodo completo. Solo puede entrar como nodo de aprendizaje (3.6), con un plan para disputarle el control al grupo |
+| Por verificar | Faltan datos o se contradicen | No entra hasta tener una visita independiente |
+
+Dos reglas evitan leer mal los datos. **El silencio no cuenta a favor:** pocas denuncias de extorsión donde hay señales de control se leen como miedo, nunca como buena noticia. **Con pocos casos no hay tendencia:** si hubo menos de diez homicidios en 18 meses, se miran 36 meses y también los vecinos. Un municipio en rojo no queda abandonado: conserva el piso universal (3.5) y la protección de civiles del [Frente III](frentes/frente-03-seguridad.md).
+
+**Paso 2. A quién le sirve más el nodo.** Solo se puntúan los verdes y los amarillos.
+
+| Criterio | Peso | Cómo se mide |
+|---|---|---|
+| Necesidad | 40 | Pobreza multidimensional municipal (censo) y Sisbén IV, con la zona rural aparte de la cabecera |
+| Potencial productivo y de empleo | 40 | Aptitud del suelo (UPRA), compradores con contrato o ventas comprobadas, y empleos por peso invertido ([Industrias que emplean](transversal/industrias-que-emplean.md)). No cuentan las proyecciones |
+| Capacidad institucional | 20 | Desempeño fiscal y municipal (DNP) y obras inconclusas. El puntaje llega al máximo en la mitad de su categoría, para no premiar al que ya funciona bien |
+
+Son casi las proporciones de antes entre estos tres criterios. La seguridad pasó al paso 1 y la geografía quedó como regla: máximo dos nodos por región en cada ola.
+
+**Que no gane siempre el caso fácil.** Escoger solo municipios en verde daría buenos resultados y probaría poco, porque el problema que el plan quiere resolver está donde el Estado falta. Al menos uno de los tres nodos sale de los amarillos, además del nodo de aprendizaje en zona dura. Los resultados se publican al lado de la dificultad inicial de cada uno.
+
+**Que la capital no tape al resto.** En Montería, con unos [585.000 habitantes](https://telencuestas.com/censos-de-poblacion/colombia/2026/cordoba/monteria), 200 empleos formales se pierden entre los que aparecen y desaparecen cada mes. La capital puede prestar hospital, mercado y universidad, pero la necesidad y la seguridad se miden en los municipios que recibirán la inversión, y los 200 empleos se cuentan solo allí. Lo que pase en la capital se publica aparte.
+
+**Los vecinos.** Antes de escoger se fija la línea de base de los municipios que lo rodean y se pregunta hacia dónde se correría un grupo desplazado. Si un vecino está en rojo, el plan de seguridad y su costo lo incluyen desde el comienzo. Después se aplica la prueba de la sección 3.1.
+
+**Que nadie acomode el resultado.** Cuando la fórmula del Sisbén llegó a las autoridades locales, los puntajes empezaron a amontonarse justo debajo del corte, y más donde la elección de alcalde era reñida ([Camacho y Conover, 2011](https://econpapers.repec.org/RePEc:aea:aejpol:v:3:y:2011:i:2:p:41-65)). Esconder la fórmula permitiría algo peor, que el Gobierno la cambie sin que se note. Se publica, con estos seguros:
+
+- Fórmula y pesos quedan fijos antes de ver los datos. Un cambio solo vale para la ola siguiente, con concepto público del panel técnico.
+- Se usan datos con corte anterior al anuncio y, cuando se pueda, producidos por alguien distinto a la alcaldía. Los homicidios de la Policía se cruzan con Medicina Legal, y una parte de los datos se verifica por sorteo en terreno.
+- El DANE calcula el índice, y dos universidades lo repiten con los mismos datos y el código abierto.
+- Se recalcula moviendo cada peso diez puntos. Si un municipio solo entra con los pesos exactos, se dice.
+- El resultado se publica 30 días antes de decidir en la Ola 1 y 90 en las siguientes, para recibir objeciones.
+- El Gobierno escoge entre los **nueve primeros**. El quintil superior de antes dejaba más de 200 municipios para elegir a dedo. Las diferencias de menos de tres puntos en el corte se resuelven por sorteo público.
+- El color del paso 1 no se cambia por decisión política. Solo cambia con datos nuevos y publicados.
+
+**Qué datos faltan y qué mostró la prueba.** No se encontró una tabla por municipio que diga dónde manda un grupo armado, ni una publicación periódica del empleo formal municipal. Pedirlas a la Defensoría y al DANE es la primera tarea.
+
+El paso 1 se probó con diez municipios, solo como ejercicio. Con la regla anterior, la mejor nota de seguridad era de Montelíbano, con 67% menos homicidios, y la Defensoría lo describe bajo control del Clan del Golfo. Tierralta y Florencia quedan en rojo, Valledupar en amarillo y Montería por verificar. El paso 2 no se probó por falta de datos, y los umbrales son propuesta. Las fuentes, las cifras y los límites están en el [Anexo B](anexos/anexo-b-datos-indice-nodos.md).
 
 **Regla de exclusión automática:** un municipio bajo intervención judicial activa (alcalde suspendido, responsabilidad fiscal con embargo, o alerta naranja del Frente XIII sin resolución) no puede ser nodo, sea cual sea su puntaje. Es pública e inmodificable por decreto.
 
@@ -133,7 +170,7 @@ El IPN lo calcula el DANE con fuentes independientes del ejecutivo. Se publica 9
 
 | Ola | Cuándo se selecciona | Datos que se usan | Quién valida el IPN |
 |---|---|---|---|
-| Ola 1 | Transición (los cerca de 90 días antes de la posesión), con datos de los 18 meses previos | Los más recientes de DANE, Medicina Legal, UPRA e IGAC | DANE + panel técnico independiente (academia + CARF) |
+| Ola 1 | Cálculo preliminar con datos públicos durante la transición, porque un presidente electo todavía no puede darle encargos al DANE. El cálculo oficial sale después de la posesión y antes de arrancar el primer nodo | Los más recientes de las fuentes de 3.3.1; ventana de 18 meses hacia atrás | DANE + panel técnico independiente (academia + CARF) |
 | Ola 2 | Al completarse la Fase 1 del primer nodo de Ola 1 (≥200 empleos formales netos y adicionales en PILA). El activador es el resultado, no el calendario. | DANE más reciente al momento de activación; ventana de 18 meses hacia atrás | DANE + panel técnico + veeduría de Ola 1 |
 | Ola 3+ | Misma regla: se activa cuando el primer nodo de la ola anterior alcanza Fase 1. No hay Ola 3 sin Ola 2 verificada. | Siempre los datos más frescos a la fecha de decisión | Panel técnico permanente + tercero independiente con proceso público |
 
@@ -169,7 +206,7 @@ Alerta roja en los hitos de los primeros 14 días activa revisión del Equipo de
 |---|---|---|
 | Deterioro de seguridad en Fase 0 (antes del primer desembolso de obras) | Pausa técnica hasta 90 días. Si la tendencia no se recupera, el municipio alternativo de mayor IPN lo reemplaza. Los recursos en la fiducia esperan. | La selección fue correcta con los datos disponibles. El deterioro activa la sustitución prevista en la Ley de Régimen de Nodos. |
 | Deterioro en Fase 1 (obras iniciadas) | Plan de contingencia de seguridad del Frente III. No se abandona la inversión; se refuerza el equipo. Se pausa la expansión, no se revierte la Fase 0. | Una obra en construcción no se "desinvierte". Protegerla cuesta menos que abandonarla. |
-| El gobierno elige fuera del quintil superior | Posible con justificación técnica escrita, aprobada por DNP, publicada 30 días antes, auditada por el DANE. El nombre del director de DNP firmante va en el expediente. | El costo reputacional de firmar una excepción pública supera el beneficio político de un municipio amigo. Compatibilidad de incentivos. |
+| El gobierno elige fuera de los nueve primeros | Posible solo entre municipios en verde o amarillo, con justificación técnica escrita, aprobada por DNP, publicada 30 días antes, auditada por el DANE. El nombre del director de DNP firmante va en el expediente. | El costo reputacional de firmar una excepción pública supera el beneficio político de un municipio amigo. Compatibilidad de incentivos. |
 | Cambio de gobierno que quiere mover nodos | Puede seleccionar nuevos nodos con el mismo IPN. No puede cancelar nodos en Fase 1 o 2 sin costos contractuales, salvo por la vía de *caducidad por fracaso* (3.4.3). | Moverse es más barato que quedarse solo para nodos no empezados; una vez empezado, el costo de salida supera el beneficio político de cancelar, excepto cuando la evidencia justifica la salida. |
 
 ## 3.4 Blindaje de los nodos: difíciles de deshacer por capricho, no de corregir por evidencia
@@ -277,7 +314,7 @@ Hay una segunda razón, menos obvia, para que el piso sea universal y no focaliz
 
 ## 3.6 Nodo de aprendizaje difícil: un piloto de Fase 0 en zona dura (nuevo)
 
-Para responder a la crítica de que el modelo solo escoge casos ganables (nodos donde los homicidios ya bajan), la Ola 1 incluye **un nodo de aprendizaje** en una zona de conflicto activo, candidatos: Catatumbo, Tumaco o Guaviare, limitado a **Fase 0 únicamente**: seguridad, presencia institucional y catastro, sin la inversión productiva completa.
+Para responder a la crítica de que el modelo solo escoge casos ganables (nodos donde la seguridad ya mejora), la Ola 1 incluye **un nodo de aprendizaje** en una zona de conflicto activo, candidatos: Catatumbo, Tumaco o Guaviare, limitado a **Fase 0 únicamente**: seguridad, presencia institucional y catastro, sin la inversión productiva completa.
 
 | Elemento | Diseño |
 |---|---|
@@ -286,7 +323,7 @@ Para responder a la crítica de que el modelo solo escoge casos ganables (nodos 
 | Regla de avance | El nodo de aprendizaje **no** avanza a Fase 1 por presión política: solo si cumple el activador de seguridad como cualquier otro. Si no lo cumple, queda como aprendizaje documentado. |
 | Qué evita | Que el argumento de replicabilidad descanse solo en casos favorables. Si el modelo funciona aquí, el caso para zonas duras está probado; si no, se sabe qué ajustar antes de escalar. |
 
-**La escalera de dificultad progresiva.** Un solo nodo de aprendizaje aislado corre el riesgo de quedarse como experimento único: si el criterio de selección de cada ola sigue premiando la tendencia de seguridad ya descendente, el modelo puede escoger indefinidamente los casos más ganables y no tocar nunca los más duros, dejando para siempre sin Estado a los territorios que más lo necesitan. La corrección es que el nodo de aprendizaje no sea un experimento aislado sino el primer peldaño de una escalera deliberada: cada ola sucesiva incluye, junto a sus nodos más viables, un territorio un escalón más difícil que el anterior, informado por lo que el nodo de aprendizaje previo dejó documentado. No se salta de lo fácil a un territorio como el Catatumbo de un golpe; se sube en dificultad progresiva, un peldaño verificado a la vez, hasta que el modelo acumula suficiente experiencia real, no teórica, para intentar los casos más difíciles con una base de aprendizaje detrás y no como salto al vacío.
+**La escalera de dificultad progresiva.** Un solo nodo de aprendizaje aislado corre el riesgo de quedarse como experimento único: si cada ola escoge solo municipios sin problemas de control armado, el modelo puede escoger indefinidamente los casos más ganables y no tocar nunca los más duros, dejando para siempre sin Estado a los territorios que más lo necesitan. La corrección es que el nodo de aprendizaje no sea un experimento aislado sino el primer peldaño de una escalera deliberada: cada ola sucesiva incluye, junto a sus nodos más viables, un territorio un escalón más difícil que el anterior, informado por lo que el nodo de aprendizaje previo dejó documentado. No se salta de lo fácil a un territorio como el Catatumbo de un golpe; se sube en dificultad progresiva, un peldaño verificado a la vez, hasta que el modelo acumula suficiente experiencia real, no teórica, para intentar los casos más difíciles con una base de aprendizaje detrás y no como salto al vacío.
 
 ## 3.7 Plazo de revisión: que una Ola 1 estancada no congele a todos (nuevo)
 
