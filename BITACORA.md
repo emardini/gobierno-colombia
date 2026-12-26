@@ -277,3 +277,9 @@ También hubo que bajar una cifra propia. El escenario ampliado esperaba de los 
 El plan se contradecía en algo básico. La Columna vertebral prometía dejar lista la segunda ola sin lanzarla en cuatro años, y los hitos la lanzaban en el segundo. Mandó la promesa más pequeña, que es la tesis. Al corregirlo cayó un supuesto: se decía que la meta de 100.000 empleos necesitaba esa segunda ola, y al hacer la cuenta casi no pesaba. La meta depende de la industria y de la formalización, y ahora lo dice.
 
 La otra corrección duele más. El plan sostenía que un nodo se paga solo entre los años 6 y 10. Esa cifra descansaba en un predial inflado, no contaba al equipo que se queda en el territorio y suponía un cobro que el autor decidió aplazar. Rehecha la cuenta, el nodo no se paga mientras opera. Sigue siendo barato frente al presupuesto del país, y esa es la razón honesta para hacerlo, junto con lo que cambia en la vida de la gente.
+
+## v1.67: La puerta de entrada decía menos que la casa
+
+La presentación era anterior a todo lo decidido en diciembre, y su atraso no estaba en las cifras, porque casi no tenía. Estaba en lo que daba a entender: que el nodo tiene cuatro piezas, que la primera ola ya está en marcha, que Wílmer es una persona real. Lo último pesaba más de lo que parece en un plan que presume de no adornar.
+
+El autor venía de decir que el plan está muy grande, así que la regla fue no agregar láminas. El primer borrador traía seis propuestas nuevas y casi duplicaba el texto; quedaron cuatro. Para hacerles sitio salió la lámina del método. Se pierde algo con eso, porque era la que mejor contaba el carácter del plan, y por eso su idea central pasó al cierre.

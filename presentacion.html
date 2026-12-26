@@ -205,18 +205,21 @@
   }
 
   /* ---------- OLAS ---------- */
-  .olas-visual{
-    position:relative;
-    height:280px;
-    margin-top:20px;
+  .olas{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:28px;
   }
+  .ola{text-align:center;}
+  .ola svg{display:block;width:150px;height:150px;margin:0 auto 18px;}
   .ola-label{
-    position:absolute;
     font-family:'IBM Plex Mono', monospace;
-    font-size:0.72rem;
-    color:var(--ink-dim);
-    letter-spacing:0.06em;
+    font-weight:500;
+    font-size:0.85rem;
+    color:var(--ink);
+    letter-spacing:0.02em;
   }
+  .ola p{color:var(--ink-dim);font-weight:300;font-size:0.95rem;margin:8px 0 0;}
   .principio-line{
     margin-top:36px;
     padding:24px 28px;
@@ -242,7 +245,7 @@
     padding:30px 26px;
   }
   .metodo-item .eyebrow{color:var(--green);}
-  .metodo-item h4{
+  .metodo-item h3{
     font-family:'Fraunces', serif;
     font-size:1.2rem;
     margin-top:10px;
@@ -253,6 +256,16 @@
     font-weight:300;
     font-size:0.95rem;
     margin-top:10px;
+  }
+
+  .metodo-item .detalle{
+    display:inline-block;
+    margin:6px 18px 0 0;
+    padding:6px 0;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.78rem;
+    color:var(--gold);
+    text-underline-offset:4px;
   }
 
   /* ---------- CTA ---------- */
@@ -319,6 +332,9 @@
     .raices{grid-template-columns:1fr;}
     .wilmer{grid-template-columns:1fr;}
     .metodo-grid{grid-template-columns:1fr;}
+    .olas{grid-template-columns:1fr;}
+    .ola{display:grid;grid-template-columns:84px 1fr;gap:20px;align-items:center;text-align:left;}
+    .ola svg{width:84px;height:84px;margin:0;}
     .hero{padding:90px 0 70px;}
     section{padding:64px 0;}
     footer{flex-direction:column;}
@@ -365,7 +381,7 @@
       <div class="raiz-card reveal">
         <span class="num">RAÍZ 02</span>
         <h3>Donde está, es frágil</h3>
-        <p>Instituciones débiles o capturadas y un fisco que no aguanta. Sin eso resuelto, ninguna promesa se puede financiar de verdad ni sostener más de un gobierno.</p>
+        <p>Instituciones débiles o capturadas y un fisco que no aguanta: el déficit pasó de 6,4% del PIB en 2025 a más de 7% en 2026. Sin eso resuelto, ninguna promesa se puede financiar de verdad ni sostener más de un gobierno.</p>
       </div>
     </div>
   </div>
@@ -380,11 +396,13 @@
     </div>
     <div class="nodo-diagram reveal">
       <div class="capa"><span class="tag">Llega primero</span><h4>Seguridad</h4></div>
-      <div class="capa"><span class="tag">Al mismo tiempo</span><h4>Tierra y crédito</h4></div>
-      <div class="capa"><span class="tag">Sin esperar</span><h4>Servicios básicos</h4></div>
-      <div class="capa"><span class="tag">Se verifica con datos</span><h4>Empleo formal</h4></div>
+      <div class="capa"><span class="tag">Vías, crédito, mercado</span><h4>Economía</h4></div>
+      <div class="capa"><span class="tag">Agua, salud, escuela</span><h4>Servicios</h4></div>
+      <div class="capa"><span class="tag">Un Estado que responde</span><h4>Instituciones</h4></div>
+      <div class="capa"><span class="tag">Catastro y título</span><h4>Tierra</h4></div>
     </div>
-    <p class="nodo-caption reveal">Cuando las cuatro llegan juntas se empujan entre sí. La seguridad protege la inversión, la tierra da la garantía que hace posible el crédito, el crédito financia lo que la vía saca al mercado, y el empleo formal es la prueba de que el ciclo ya se sostiene solo. Por separado, cada una se muere sola.</p>
+    <p class="nodo-caption reveal">Cuando las cinco llegan juntas se empujan entre sí. La seguridad protege la inversión, el título de la tierra da la garantía que hace posible el crédito, el crédito financia lo que la vía saca al mercado, y el empleo formal es la prueba de que el municipio empieza a caminar solo. Por separado, cada una se muere sola.</p>
+    <p class="nodo-caption reveal">Un nodo no se paga solo mientras opera: lo que se puede estimar cubre entre 10% y 65% de su costo anual. Se justifica por lo que cambia en la vida de la gente.</p>
   </div>
 </section>
 
@@ -392,7 +410,7 @@
   <div class="wrap">
     <div class="section-head reveal">
       <p class="eyebrow">Una historia, no una estadística</p>
-      <h2>Lo que esto significa para alguien real</h2>
+      <h2>Lo que esto puede cambiar en una vida</h2>
     </div>
     <div class="wilmer reveal">
       <div class="wilmer-frame">
@@ -428,8 +446,8 @@
       </div>
       <div class="wilmer-text">
         <p class="wilmer-quote">Wílmer tiene veintidós años y dos hectáreas de cacao que un intermediario le compra húmedo, al precio que él quiera, porque no hay cómo bajarlo del pueblo por cuenta propia.</p>
-        <p>Cuando el nodo llega a su municipio, no llega una cosa: llega la vía, el catastro que por fin pone su finca a su nombre, el crédito para injertar la mata vieja, y una cooperativa que negocia el precio en vez de aceptarlo. Cada peso que entra empieza a dar vueltas adentro del pueblo.</p>
-        <p class="wilmer-cred">(basado en el caso de estudio del Frente II, Reforma Agraria)</p>
+        <p>Cuando el nodo llega a su municipio, no llega una cosa: llega la vía, el catastro, y con él un título que por fin pone la finca a su nombre, el crédito para injertar la mata vieja, y una cooperativa que negocia el precio en vez de aceptarlo. Cada peso que entra empieza a dar vueltas adentro del pueblo.</p>
+        <p class="wilmer-cred">(Wílmer es inventado; las piezas de su historia existen)</p>
       </div>
     </div>
   </div>
@@ -442,30 +460,46 @@
       <h2>Por resultado, no por calendario</h2>
       <p>No se abre un nodo nuevo porque "toca" ni porque se acerca una elección. Se abre cuando el anterior demuestra, con datos verificados por un tercero independiente, que funciona.</p>
     </div>
-    <div class="olas-visual reveal">
-      <svg viewBox="0 0 900 280" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-        <g fill="none" stroke="#3E8567" stroke-width="1.3">
-          <circle cx="150" cy="150" r="18"/>
-          <circle cx="150" cy="150" r="42" opacity="0.7"/>
-          <circle cx="150" cy="150" r="70" opacity="0.4"/>
-        </g>
-        <circle cx="150" cy="150" r="6" fill="#3E8567"/>
-        <text x="150" y="230" text-anchor="middle" fill="#F4F1E6" font-family="IBM Plex Mono" font-size="12">OLA 1: activa</text>
-
-        <g fill="none" stroke="#D6A544" stroke-width="1.3" opacity="0.55">
-          <circle cx="480" cy="120" r="16"/>
-          <circle cx="480" cy="120" r="36" opacity="0.6"/>
-        </g>
-        <circle cx="480" cy="120" r="5" fill="#D6A544" opacity="0.7"/>
-        <text x="480" y="185" text-anchor="middle" fill="#CFCBB8" font-family="IBM Plex Mono" font-size="12">OLA 2: espera el resultado</text>
-
-        <g fill="none" stroke="#CFCBB8" stroke-width="1" opacity="0.3">
-          <circle cx="760" cy="180" r="14"/>
-        </g>
-        <circle cx="760" cy="180" r="4" fill="#CFCBB8" opacity="0.4"/>
-        <text x="760" y="215" text-anchor="middle" fill="#CFCBB8" font-family="IBM Plex Mono" font-size="12" opacity="0.6">OLA 3: aún no</text>
-      </svg>
+    <div class="olas reveal">
+      <div class="ola">
+        <svg viewBox="0 0 150 150" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#3E8567" stroke-width="1.3">
+            <circle cx="75" cy="75" r="18"/>
+            <circle cx="75" cy="75" r="42" opacity="0.7"/>
+            <circle cx="75" cy="75" r="70" opacity="0.4"/>
+          </g>
+          <circle cx="75" cy="75" r="6" fill="#3E8567"/>
+        </svg>
+        <div>
+          <h3 class="ola-label">OLA 1: tres nodos</h3>
+          <p>En Córdoba, Caquetá y Cesar, más un nodo de aprendizaje en zona de conflicto.</p>
+        </div>
+      </div>
+      <div class="ola">
+        <svg viewBox="0 0 150 150" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#D6A544" stroke-width="1.3" opacity="0.7">
+            <circle cx="75" cy="75" r="16"/>
+            <circle cx="75" cy="75" r="36" opacity="0.6"/>
+          </g>
+          <circle cx="75" cy="75" r="5" fill="#D6A544" opacity="0.8"/>
+        </svg>
+        <div>
+          <h3 class="ola-label">OLA 2: lista, sin lanzar</h3>
+          <p>Al cierre del Año 4, con criterios y municipios candidatos ya publicados.</p>
+        </div>
+      </div>
+      <div class="ola">
+        <svg viewBox="0 0 150 150" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="75" cy="75" r="14" fill="none" stroke="#CFCBB8" stroke-width="1" opacity="0.5"/>
+          <circle cx="75" cy="75" r="4" fill="#CFCBB8" opacity="0.6"/>
+        </svg>
+        <div>
+          <h3 class="ola-label">OLA 3: aún no</h3>
+          <p>No hay tercera sin una segunda verificada.</p>
+        </div>
+      </div>
     </div>
+    <p class="nodo-caption reveal">A cuatro años se promete poco: tres nodos con el Estado completo, al menos uno con 200 empleos formales netos, y un piso de servicios en todo el país. Graduar un nodo toma entre 6 y 10 años, más de un gobierno.</p>
     <p class="principio-line reveal">Un gobierno que no ejecuta la Ola 1 no puede lanzar la Ola 2. El activador es el resultado, no el discurso.</p>
   </div>
 </section>
@@ -473,32 +507,39 @@
 <section>
   <div class="wrap">
     <div class="section-head reveal">
-      <p class="eyebrow">Lo que lo distingue</p>
-      <h2>No es una lista de promesas, es un método</h2>
-      <p>Cualquiera puede prometer. Lo raro es diseñar para que la promesa se cumpla aunque cambie el gobierno, aunque falte voluntad, aunque alguien quiera capturarla.</p>
+      <p class="eyebrow">Lo que propone</p>
+      <h2>Empleo primero, con las cuentas a la vista</h2>
+      <p>Cuatro apuestas que acompañan a los nodos.</p>
     </div>
     <div class="metodo-grid reveal">
       <div class="metodo-item">
         <p class="eyebrow">01</p>
-        <h4>Honesto con sus límites</h4>
-        <p>Dice dónde funciona y dónde no, qué puede fallar y qué pasa si falla. Ningún plan que se dice a sí mismo perfecto merece confianza.</p>
+        <h3>Industria que emplea</h3>
+        <p>La apuesta principal es transformar alimentos con máquinas hechas en Colombia. También producir más fertilizantes: de 12% a 22% de lo que el país usa, en diez años. Con 5 billones de pesos para empleo, la meta del primer año es de 42.000 a 88.000 puestos, incluidos los temporales.</p>
+        <a class="detalle" href="index.html#/docs/transversal/industrias-que-emplean">Industrias</a>
+        <a class="detalle" href="index.html#/docs/transversal/fertilizantes">Fertilizantes</a>
       </div>
       <div class="metodo-item">
         <p class="eyebrow">02</p>
-        <h4>Abierto y corregible</h4>
-        <p>Está escrito en público, versionado como un repositorio de software, con una bitácora que registra sus propios errores.</p>
+        <h3>Financiación en pesos</h3>
+        <p>Deuda en pesos por defecto, dólares solo con justificación. Emitir más, solo cuando la inflación ceda. El déficit baja despacio, hasta 5% del PIB en el Año 4, para cuidar el empleo; a cambio, la deuda no se estabiliza en esos cuatro años.</p>
+        <a class="detalle" href="index.html#/docs/transversal/financiacion-del-desarrollo">Financiación</a>
       </div>
       <div class="metodo-item">
         <p class="eyebrow">03</p>
-        <h4>Diseñado contra el capricho</h4>
-        <p>No depende de que el próximo gobernante sea bueno. Los mecanismos funcionan incluso si no lo es.</p>
+        <h3>Crecer y repartir</h3>
+        <p>Los doce giros de Colombia Mayor completos, una ayuda que no se pierde el día que alguien consigue contrato, y prioridad para los proyectos que dejen más en salarios. Los impuestos progresivos esperan mayoría en el Congreso.</p>
+        <a class="detalle" href="index.html#/docs/transversal/crecer-y-repartir">Redistribución</a>
       </div>
       <div class="metodo-item">
         <p class="eyebrow">04</p>
-        <h4>El método sobre el bando</h4>
-        <p>Toma las ideas buenas vengan de donde vengan, y no se casa con ninguna tribu para sostenerlas.</p>
+        <h3>Tierra sin conflicto</h3>
+        <p>La meta es llevar el catastro al día de 41% a 90% del territorio en cuatro años, sin cobrar el nuevo predial hasta que una norma proteja al pequeño propietario. La entrega empieza por la tierra que ya es pública, para unas 60.000 familias, y con reglas para que no vuelva a concentrarse.</p>
+        <a class="detalle" href="index.html#/docs/transversal/catastro-acelerado">Catastro</a>
+        <a class="detalle" href="index.html#/docs/transversal/redistribuir-tierra-sin-conflicto">Reforma agraria</a>
       </div>
     </div>
+    <p class="principio-line reveal">Empleo, ayudas, tierra y catastro cuestan cerca de 14 billones de pesos en un año inicial. El plan espera liberar entre 20 y 30, y de ahí también sale la baja del déficit. Si no alcanza, van primero los giros al adulto mayor.</p>
   </div>
 </section>
 
@@ -506,9 +547,10 @@
   <div class="wrap">
     <p class="eyebrow reveal">La invitación</p>
     <h2 class="reveal">No te pedimos que aplaudas. Te pedimos que le encuentres el error.</h2>
-    <p class="reveal">El documento completo tiene treinta y siete secciones, quince frentes y una bitácora de todo lo que se corrigió por el camino. Esta página es la puerta; el resto está adentro, abierto para quien quiera revisarlo con desconfianza.</p>
+    <p class="reveal">Ningún plan que se dice a sí mismo perfecto merece confianza. Este dice qué puede fallar, está escrito en público con una bitácora de sus propios errores, y sus reglas están pensadas para funcionar aunque el próximo gobernante no sea bueno.</p>
     <div class="cta-buttons reveal">
-      <a class="btn btn-primary" href="index.html">Leer el plan completo</a>
+      <a class="btn btn-primary" href="index.html#/docs/resumen-ejecutivo">Leer el resumen</a>
+      <a class="btn btn-secondary" href="index.html">Leer el plan completo</a>
       <a class="btn btn-secondary" href="https://github.com/emardini/gobierno-colombia" target="_blank" rel="noopener">Ver el repositorio</a>
     </div>
   </div>

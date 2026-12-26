@@ -2,6 +2,14 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.67] La Presentación se pone al día
+
+- **`presentacion.html` recoge lo aprobado en las versiones 1.58 a 1.66** sin sumar láminas: siguen siendo siete. Entra "Empleo primero, con las cuentas a la vista" (industria, financiación en pesos, redistribución y tierra) y sale "No es una lista de promesas, es un método", cuyo mensaje se resume en el cierre.
+- **Nodo:** pasa de cuatro piezas a las cinco de la Columna vertebral, y aclara que no se paga solo mientras opera.
+- **Olas:** la segunda queda lista, sin lanzar, al cierre del Año 4. El dibujo ahora se lee en el celular.
+- **Wílmer:** se aclara que es inventado, como ya decía la Columna vertebral, y se corrige la sección que se citaba como fuente.
+- El conteo de "treinta y siete secciones" se retira, y el cierre enlaza al Resumen ejecutivo.
+
 ## [1.66] Resumen al día, plazos conciliados y costo real del nodo
 
 - **Hitos ajustados a la Columna vertebral (3.11).** Sale "Ola 2 lanzada" del Año 2 y queda "Ola 2 lista, sin lanzarla" en el Año 4. "Nodos de Ola 1 en Fase 2" en el Año 3 pasa a "primer nodo en Fase 1, o diagnóstico publicado". Se alinean la Secuencia, un umbral de Riesgos y la fase del Año 2 del Frente XIV.
