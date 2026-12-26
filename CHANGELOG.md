@@ -2,6 +2,16 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.77] El déficit se mide contra lo que se recibe
+
+- **La meta fija de 6% sale**, por decisión del autor. Ahora son dos compromisos: intentar entregar el déficit 2 puntos del PIB por debajo del recibido, y no pasar de 7%.
+- **Caso central: se recibe 7,5%**, la proyección del CARF para 2030. Bajar 2 puntos pide cerca de $43 billones al año; quedarse en 7%, unos $11. El cuadro dice que el techo es creíble y los 2 puntos, una aspiración.
+- **Si se recibe más de 9%**, los 2 puntos no alcanzan para llegar a 7%: se compromete la baja y no el techo.
+- **Deuda en el Año 4:** entre 78% y 86% del PIB, según con cuál se empiece. Se agrega a dónde llevaría un déficit permanente de 7% (cerca de 115% del PIB si la economía crece 6,5% nominal).
+- **Regla del margen:** si falla la reasignación, el techo baja medio punto por año, en vez de pasar de 6% a 5%.
+- **Dos seguros, aprobados por el autor:** el CARF certifica el punto de partida, y en recesión no se recorta.
+- Ajustes en Financiar el desarrollo, Frente V, Industrias, Secuencia, Resumen ejecutivo y presentación.
+
 ## [1.76] Crédito para el negocio pequeño
 
 Los parámetros son propuesta y quedan abiertos a la revisión del autor.
