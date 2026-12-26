@@ -83,13 +83,23 @@ El empleo en un nodo no apareció porque alguien lo decretó. Apareció porque, 
 | Fase | Nombre | Acciones concretas | Activador para siguiente fase |
 |---|---|---|---|
 | 0 | Preparación | Seguridad + presencia institucional + catastro y titulación del núcleo productivo + piso básico universal | Títulos del núcleo productivo de Fase 1 en firme (no el 80% del municipio); homicidios en descenso sostenido 6 meses |
-| 1 | Activación | Conectividad ancla + capacitación + garantías de crédito + ventanilla única + compras públicas como demanda ancla | >200 empleos formales netos en PILA; al menos 1 empresa ancla operando |
-| 2 | Consolidación | Inversión privada atraída, cooperativas formadas, medición de empleo persistente | Empleo formal sostenido 12 meses; predial cubriendo >50% gasto municipal básico |
-| 3 | Graduación | Baja intensidad estatal; recursos reciclados al siguiente nodo | Indicadores Fase 2 sostenidos 24 meses; siguiente nodo en Fase 0 activo |
+| 1 | Activación | Conectividad ancla + capacitación + garantías de crédito + ventanilla única + compras públicas como demanda ancla | >200 empleos formales netos en PILA, **adicionales** frente a municipios comparables; al menos 1 empresa ancla operando; sin aumento de la violencia en los municipios vecinos atribuible al nodo |
+| 2 | Consolidación | Inversión privada atraída, cooperativas formadas, medición de empleo persistente | Empleo formal adicional sostenido 12 meses; predial cubriendo >50% gasto municipal básico |
+| 3 | Graduación | Baja intensidad estatal; recursos reciclados al siguiente nodo | Indicadores Fase 2 sostenidos 24 meses, los **últimos 12 sin el equipo extraordinario**; siguiente nodo en Fase 0 activo |
+
+**Tres pruebas para que el resultado sea creíble.**
+
+*Empleo adicional.* Contar todos los empleos formales del municipio le daría al nodo el crédito de lo que habría pasado sin él. El tercero independiente escoge, antes de empezar, municipios parecidos que no reciben nodo y publica la lista. Cuenta solo la diferencia. Con pocos nodos esa comparación es imprecisa, así que el dato va con su margen de error.
+
+*Vecinos.* La violencia que baja en el nodo puede haberse corrido. Homicidios, desplazamiento forzado, extorsión y reclutamiento se miden también en los municipios que lo rodean, y se publican juntos. Si suben en los vecinos más que en la región, el nodo no cambia de fase hasta entender por qué y responder allá.
+
+*Retiro.* El equipo extraordinario sale 12 meses antes de graduar, y vuelve solo si los indicadores caen. Un municipio que se sostiene únicamente con el equipo presente todavía no se graduó. Los servicios corrientes (jueces, médicos, maestros, policía) no se retiran.
+
+El costo es que graduar será más difícil y puede tardar más que los 6 a 10 años previstos.
 
 ## 3.2 Nodos Ola 1: Criterio técnico, no clientelista
 
-Tres nodos seleccionados por seguridad ya en tendencia descendente, potencial productivo real, capacidad institucional mínima y representación geográfica.
+Tres nodos **candidatos con los datos de hoy**, que se vuelven a calcular con datos frescos antes de empezar (3.3.2). Si alguno ya no cumple, entra el siguiente de la lista. Se escogen por seguridad ya en tendencia descendente, potencial productivo real, capacidad institucional mínima y representación geográfica.
 
 | Nodo | Región | Vector principal | Por qué ahora |
 |---|---|---|---|
@@ -123,8 +133,8 @@ El IPN lo calcula el DANE con fuentes independientes del ejecutivo. Se publica 9
 
 | Ola | Cuándo se selecciona | Datos que se usan | Quién valida el IPN |
 |---|---|---|---|
-| Ola 1 | Transición (may-jul 2026), con datos de los 18 meses previos | DANE Q1 2026 + Medicina Legal ene-jun 2026 + UPRA 2025 + IGAC 2025 | DANE + panel técnico independiente (academia + CARF) |
-| Ola 2 | Al completarse la Fase 1 del primer nodo de Ola 1 (≥200 empleos formales netos en PILA). El activador es el resultado, no el calendario. | DANE más reciente al momento de activación; ventana de 18 meses hacia atrás | DANE + panel técnico + veeduría de Ola 1 |
+| Ola 1 | Transición (los cerca de 90 días antes de la posesión), con datos de los 18 meses previos | Los más recientes de DANE, Medicina Legal, UPRA e IGAC | DANE + panel técnico independiente (academia + CARF) |
+| Ola 2 | Al completarse la Fase 1 del primer nodo de Ola 1 (≥200 empleos formales netos y adicionales en PILA). El activador es el resultado, no el calendario. | DANE más reciente al momento de activación; ventana de 18 meses hacia atrás | DANE + panel técnico + veeduría de Ola 1 |
 | Ola 3+ | Misma regla: se activa cuando el primer nodo de la ola anterior alcanza Fase 1. No hay Ola 3 sin Ola 2 verificada. | Siempre los datos más frescos a la fecha de decisión | Panel técnico permanente + tercero independiente con proceso público |
 
 > El activador por resultado encadena la promesa de expansión al resultado, no al discurso: el gobierno que no ejecuta Ola 1 no puede lanzar Ola 2.
@@ -173,6 +183,8 @@ El riesgo central del modelo es político, más que técnico. Un sucesor puede d
 | Concesiones de infraestructura (vías, energía) | 15-25 años (APP) | Liquidación con indemnización | Liquidar una APP cuesta más que mantenerla. *Solo se activan sobre nodos que pasaron la verificación de Fase 1*, no se blinda lo no probado. |
 | Contrato de desempeño del alcalde | Período del alcalde | DNP + Min. Interior | El alcalde tiene más que perder (recursos del nodo) que ganar abandonando. |
 
+**El relevo de alcaldes.** El contrato de desempeño dura lo que dura el alcalde, y ahí hay un hueco: las elecciones regionales caen en el segundo año del gobierno nacional. Por eso el pacto lo firman también la gobernación y, con su acuerdo, el concejo. Antes de la elección se les presenta a todos los candidatos con los datos a la vista. El alcalde nuevo tiene 100 días para renovarlo, y mientras decide siguen los contratos firmados y no se abren obras. Si no renueva, el nodo pasa a mantenimiento y la inversión nueva se va al siguiente municipio de la lista. No se puede obligar a un alcalde elegido, y eso el plan lo acepta.
+
 **Contrapeso a las concesiones largas.** Una concesión de 15 a 25 años sin revisión puede volverse, dentro de su propio plazo, tan extractiva como el monopolio que reemplaza: el operador grande, a diferencia de la EOC pequeña, hasta ahora no tenía ninguna disciplina de desempeño incorporada. La CRA ya tiene, para servicios públicos domiciliarios (Ley 142 de 1994), la facultad de revisión tarifaria periódica y de evaluación del concesionario; el Contrato de Habilitación de Nodo la incorpora de forma explícita cada 5 años, con la misma lógica de recompetencia del Mecanismo 5 que ya protege a la EOC pequeña (Frente XI, 11.2): si el concesionario incumple el estándar de servicio pactado en dos revisiones seguidas, el activo se abre a nueva licitación antes de que termine el plazo original. La disciplina competitiva que el diseño ya exige al operador comunitario pequeño se extiende ahora al concesionario grande, que tiene más renta potencial y, hasta ahora, menos vigilancia.
 
 **Capa 3: Coaliciones con interés económico directo.** Empresas ancla (su retorno depende del Contrato de Habilitación), trabajadores formales en PILA (≥200 en Fase 1; ≥1.000 en Fase 2), exportadores con acceso a infraestructura del nodo, bancos con cartera (Bancóldex, Banco Agrario, banca regional), alcaldes y sus sucesores, y medios/veedores con acceso a la plataforma de trazabilidad. Cada uno con razón propia para defender lo construido.
@@ -184,7 +196,7 @@ El riesgo central del modelo es político, más que técnico. Un sucesor puede d
 | **Ley de Régimen de Nodos** | Criterios técnicos (DANE), fases, indicadores, reglas de graduación **y de caducidad por fracaso**. Define la autoridad estatutaria del Gerente. | **Año 1** (adelantada) | Mayoría en Congreso para derogar; la coalición de beneficiarios la defiende. |
 | Inclusión en CONPES de largo plazo | Vigencias futuras comprometidas; el sucesor hereda la apropiación. | Año 1 | Revertirlo requiere nuevo CONPES con justificación técnica pública. |
 | Jurisdicción Agraria y Rural (ya creada: AL 03/2023 + Ley 2570/2026; el plan la implementa, no la crea) | Títulos inmodificables por decreto; mandato y presupuesto fijos. | Implementación Años 1-2 | Eliminarla requiere reforma constitucional. |
-| Plataforma de trazabilidad operada por el DANE | Datos públicos publicados por entidad independiente. | Año 1 | Intervenir publicaciones del DANE genera escándalo institucional. |
+| [Plataforma de trazabilidad](transversal/plataforma-trazabilidad.md) operada por un ente independiente del que ejecuta (Contraloría y Veeduría) | Datos públicos descargables; las cifras estadísticas las publica el DANE. | Año 1 | Intervenir a un órgano de control o al DANE genera escándalo institucional. |
 
 **Capa 5: Datos abiertos como seguro de doble vía.** La plataforma hace que el abandono sea visible y costoso en tiempo real. Cualquier ciudadano ve si los contratos se ejecutan; el sucesor que pause un nodo debe explicar públicamente por qué cayó el empleo y salió la inversión. *Y la misma plataforma sirve a la salida legítima:* el sucesor con evidencia de fracaso puede invocar el caducidad (3.4.3) apoyándose en esos datos. La transparencia eleva el precio del abandono arbitrario y, a la vez, legitima la corrección fundamentada.
 
@@ -273,6 +285,7 @@ El activador por resultado tiene un riesgo: si la Ola 1 se atasca, las olas sigu
 
 - A los **36 meses** sin que el primer nodo de Ola 1 alcance Fase 1, se dispara un **diagnóstico estructurado** del tercero independiente.
 - El diagnóstico distingue dos causas: **atraso de ejecución** (corregible: se activan los protocolos de destrabe del Frente VIII) o **falla de modelo** (repensar el diseño antes de insistir).
+- **Si el diagnóstico concluye falla de modelo, se cambia el modelo, no solo sus parámetros.** Lo mismo si el nodo prende pero la violencia se corre a los vecinos, o si el empleo se cae al retirar el equipo. La [gobernanza](../GOVERNANCE.md) reconoce esa prueba como razón suficiente.
 - No es expansión automática (no se premia el atraso) ni congelamiento indefinido (no se castiga a quienes esperan por un atraso que es de ejecución, no de concepto).
 
 ## 3.8 El nodo es ejecución de alta precisión: su mayor fortaleza y su mayor riesgo
@@ -329,7 +342,7 @@ Este plan es un ejercicio de lo que puede hacer un presidente y un partido que q
 
 La respuesta corta es: el núcleo entero. El diseño no descansa por accidente en instrumentos del Ejecutivo, lo hace por esta razón. La fiducia de nodo se crea por decreto y contrato, no por ley. El Gerente coordina por delegación presidencial (Art. 189) y condiciona el gasto por circular presupuestal. El catastro multipropósito ya es servicio público desde 2019, ejecutable por vía administrativa. La supervisión de la inversión nacional se apoya en el control excepcional de la Contraloría, que es reforma constitucional ya vigente, no ley por aprobar. El piso universal (giro directo en salud, ventanilla única, ancla fiscal) corre por decreto y gestión. Todo esto está detallado en [Viabilidad Jurídica](transversal/viabilidad-juridica.md); lo que importa aquí es la consecuencia: un gobierno en minoría puede montar los tres nodos de Ola 1 y el piso universal sin pedirle permiso a un Congreso que no controla.
 
-Lo que ese 30% sí cambia, y hay que decirlo sin adornos, son dos cosas. La primera es el blindaje: la Capa 4 (institucionalización en ley, 3.4.1) deja de ser garantía y se vuelve apuesta de coalición, porque la Ley de Régimen de Nodos puede no aprobarse nunca. Eso corre el peso de la irreversibilidad hacia las Capas 1 a 3, las que no dependen del Congreso: los títulos ya entregados, los contratos de las empresas comunitarias firmados a diez años, la fiducia con recursos comprometidos que solo el Congreso puede reasignar en sus primeros 24 meses. La velocidad del protocolo de 100 días no es solo eficiencia, es la carrera por convertir la autoridad de decreto en hechos que el sucesor no pueda deshacer con otro decreto. La segunda es que, con pocas alcaldías propias, los nodos van a estar casi todos en municipios gobernados por la oposición. Lejos de ser un obstáculo, es donde el diseño se sostiene: el nodo se ofrece por criterio técnico (el IPN), no por color político, y un alcalde de oposición tiene un incentivo propio para entrar, porque el nodo le trae inversión, empleo y obra a su municipio aunque él siga enfrentado al presidente en lo nacional. El vehículo para esa cooperación voluntaria ya existe y no requiere ley: el contrato plan (Leyes 1450 y 1454 de 2011), un acuerdo nación-territorio que gobiernos de distinto color han firmado antes. La coalición que el plan no tiene en el Congreso la construye municipio por municipio, con alcaldes que cooperan por conveniencia local, no por lealtad partidista.
+Lo que ese 30% sí cambia, y hay que decirlo sin adornos, son dos cosas. La primera es el blindaje: la Capa 4 (institucionalización en ley, 3.4.1) deja de ser garantía y se vuelve apuesta de coalición, porque la Ley de Régimen de Nodos puede no aprobarse nunca. Eso corre el peso de la irreversibilidad hacia las Capas 1 a 3, las que no dependen del Congreso: los títulos ya entregados, los contratos de las empresas comunitarias firmados a diez años, la fiducia con recursos comprometidos que solo el Congreso puede reasignar en sus primeros 24 meses. La velocidad del protocolo de 100 días no es solo eficiencia, es la carrera por convertir la autoridad de decreto en hechos que el sucesor no pueda deshacer con otro decreto. La segunda es que, con pocas alcaldías propias, los nodos van a estar casi todos en municipios gobernados por la oposición. Lejos de ser un obstáculo, es donde el diseño se sostiene: el nodo se ofrece por criterio técnico (el IPN), no por color político, y un alcalde de oposición tiene un incentivo propio para entrar, porque el nodo le trae inversión, empleo y obra a su municipio aunque él siga enfrentado al presidente en lo nacional. El vehículo para esa cooperación voluntaria ya existe y no requiere ley: el contrato plan (Leyes 1450 y 1454 de 2011), un acuerdo nación-territorio que gobiernos de distinto color han firmado antes. La coalición que el plan no tiene en el Congreso la construye municipio por municipio, con alcaldes que cooperan por conveniencia local, no por lealtad partidista. Qué batallas dar primero, qué se negocia y qué no, y cómo corre el calendario electoral está en [Economía política de la transición](transversal/economia-politica-transicion.md).
 
 > Es la misma lógica de todo el plan aplicada a su propia viabilidad política: no depender de la buena voluntad de un actor que no se controla (el Congreso), sino diseñar para que el núcleo funcione con lo que el Ejecutivo sí tiene, y para que cooperar convenga incluso a quien está en la orilla contraria.
 
@@ -350,7 +363,7 @@ Un nodo se gradúa entre el año 6 y el 10 (ver el costeo en [Cuadro Fiscal](tra
 | Entregable a 4 años | Por qué es verificable y no depende del Congreso |
 |---|---|
 | Los tres nodos de Ola 1 en Fase 0 completa: seguridad, presencia institucional y títulos del núcleo productivo | Es lo que el Ejecutivo controla directo; se mide con datos públicos (homicidios, predios titulados, presencia de juez y médico) |
-| Al menos el primer nodo en Fase 1: 200 empleos formales netos en PILA y una empresa ancla operando | PILA es dato duro y mensual; el empleo formal neto es el indicador que ningún discurso puede fingir |
+| Al menos el primer nodo en Fase 1: 200 empleos formales netos y adicionales en PILA y una empresa ancla operando | PILA es dato duro y mensual; el empleo formal neto es el indicador que ningún discurso puede fingir |
 | El piso universal entregado a todo el país, no solo a los nodos | Giro directo en salud, ventanilla única de formalización, ancla fiscal recuperada: todo por decreto y gestión, visible para el 80% urbano desde el año 1 |
 | Los tableros públicos a 100 días funcionando en cada nodo | La transparencia misma es el entregable: cualquier ciudadano ve el avance o el atraso en tiempo real |
 | El activador por resultado dejando lista la Ola 2 sin lanzarla | Demostrar que se sabe ejecutar, con los criterios y los municipios candidatos ya publicados, es en sí un resultado |

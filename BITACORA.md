@@ -277,3 +277,11 @@ También hubo que bajar una cifra propia. El escenario ampliado esperaba de los 
 El plan se contradecía en algo básico. La Columna vertebral prometía dejar lista la segunda ola sin lanzarla en cuatro años, y los hitos la lanzaban en el segundo. Mandó la promesa más pequeña, que es la tesis. Al corregirlo cayó un supuesto: se decía que la meta de 100.000 empleos necesitaba esa segunda ola, y al hacer la cuenta casi no pesaba. La meta depende de la industria y de la formalización, y ahora lo dice.
 
 La otra corrección duele más. El plan sostenía que un nodo se paga solo entre los años 6 y 10. Esa cifra descansaba en un predial inflado, no contaba al equipo que se queda en el territorio y suponía un cobro que el autor decidió aplazar. Rehecha la cuenta, el nodo no se paga mientras opera. Sigue siendo barato frente al presupuesto del país, y esa es la razón honesta para hacerlo, junto con lo que cambia en la vida de la gente.
+
+## v1.67: Tener razón no alcanza
+
+Llegaron cuatro críticas y casi todas apuntaban al hueco fiscal. Parte de ese reclamo pierde fuerza cuando se recuerda que el país emite su moneda y debe sobre todo en ella. Pero quedó en pie lo que no depende de ninguna teoría: el plan contaba como segura una plata de la DIAN que otra de sus secciones llamaba incierta, y sumaba un ahorro de intereses que solo llega si el déficit ya bajó. Se corrigió, y se hizo la cuenta de lo que pasa si todo falla junto. Alcanza para muy poco, y ahora está escrito qué se protege primero.
+
+La crítica que más dolió fue la de ingenuidad política, y el autor la aceptó. El camino es estrecho. La respuesta fue escoger tres batallas para el primer año, poner en el calendario unas elecciones regionales que el plan no mencionaba y decir en público qué se negocia. El autor fue más lejos: quiere que otros adopten el plan, algo mucho más grande que una persona.
+
+De ahí salieron dos renuncias. El Servicio Nacional de Vida será voluntario, aunque mezcle menos. Y el modelo de nodos, que era intocable, se cambia si falla la prueba que el mismo plan le pone.

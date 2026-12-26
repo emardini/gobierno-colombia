@@ -4,13 +4,13 @@
 
 El servicio militar ha sido históricamente clasista: sirven los pobres que no pueden pagar la libreta ni estudiar (la universidad exime). No ha producido cohesión, ha producido resentimiento de clase en uniforme. Este frente lo rediseña: el Servicio Nacional de Vida es una institución de cohesión social que resuelve simultáneamente defensa territorial, primer empleo juvenil, formación técnica certificada e integración nacional.
 
-> La pregunta no es "¿obligatorio o voluntario?". Es: ¿podemos diseñar una institución tan valiosa que no querer servir sea la excepción? Si el servicio da competencias reales, conecta clases y contribuye a algo que importa, la voluntariedad emerge del valor, y la universalidad garantiza que eso ocurra para todos.
+> **El Servicio es voluntario.** Arranca así y así sigue durante este plan de gobierno. Si da competencias reales, mezcla clases y contribuye a algo que importa, los jóvenes lo van a buscar. Volverlo obligatorio para todos es una decisión posterior, que tomaría el Congreso con los resultados a la vista.
 
 ## 14.1 Por qué el modelo actual falla
 
 | Falla | Consecuencia | Lo que corrige el nuevo modelo |
 |---|---|---|
-| Clasismo: sirven los pobres, los ricos evaden | Reproduce la jerarquía social en uniforme | Universalidad real sin exención por clase; modalidades de igual exigencia y estatus |
+| Clasismo: sirven los pobres, los ricos evaden | Reproduce la jerarquía social en uniforme | Un servicio que también atraiga a quien puede escoger; modalidades de igual exigencia y estatus |
 | Cero formación con valor de mercado | La libreta es un requisito, no un activo | Cada modalidad produce certificación SENA con valor laboral directo |
 | Mezcla social nula | El joven de Bogotá nunca conoce al del Caquetá | Asignación deliberadamente mixta por origen, clase y etnia |
 | Combate sin preparación ética | Origen histórico de los falsos positivos | 80 horas obligatorias de DIH y ética, con consecuencias para la carrera |
@@ -22,37 +22,39 @@ El servicio dura 12 meses; las tres modalidades tienen igual dedicación, exigen
 
 | Modalidad | Perfil | Formación certificada | Contribución | Destino laboral |
 |---|---|---|---|---|
-| A. Defensa Territorial | Todos, sin excepción de clase. Unidades mixtas | Piloto de drones (CIAC), comunicaciones encriptadas, paramédico de combate, mecánico, inteligencia ambiental. SENA + Min. Defensa | Componente del Estado que llega con la seguridad a los nodos | FFMM, CIAC, seguridad privada, emergencias, industria de defensa |
+| A. Defensa Territorial | Voluntarios de todas las clases. Unidades mixtas | Piloto de drones (CIAC), comunicaciones encriptadas, paramédico de combate, mecánico, inteligencia ambiental. SENA + Min. Defensa | Componente del Estado que llega con la seguridad a los nodos | FFMM, CIAC, seguridad privada, emergencias, industria de defensa |
 | B. Servicio Ambiental y Territorial | Preferencia (no exclusiva) por ciencias naturales, ingeniería, agronomía | Catastro multipropósito (IGAC), purificación de agua (CRA + SENA), reforestación, sistemas solares rurales | Brigadas de catastro Ola 1 y 2; construcción y operación inicial de sistemas de agua; reforestación de cuencas | EOC, IGAC, energía renovable, cooperativas, consultoras ambientales |
 | C. Servicio Comunitario en Salud y Educación | Preferencia (no exclusiva) por vocación de servicio | Auxiliar de enfermería, promotor de salud, educador de primera infancia, instructor deportivo y cultural | Refuerzo de puestos de salud, CDI/HCB, centros de cuidado, programas con jóvenes en riesgo | Hospitales, ICBF, centros de cuidado, educación, deporte y cultura |
 
-## 14.2b Defensa total: una base de capacidad para todas las modalidades
+## 14.2b Formación en defensa: base en la modalidad A, opción en las otras
 
-Todas las modalidades del Servicio, no solo la de defensa, incluyen una base común de entrenamiento en tiro real a nivel básico, táctica básica y defensa personal, con la objeción de conciencia como única salida para quien no quiera empuñar un arma. La idea tiene nombre y respaldo: es la doctrina de defensa total que sostienen Finlandia, Suiza, Singapur, Israel y, desde la guerra de Ucrania, buena parte de Europa. Una sociedad donde cada ciudadano tiene una base mínima de capacidad es, en sí misma, disuasión, y le deja al país una reserva entrenada que puede convocar. Además cierra una jerarquía implícita del propio Servicio: hoy la defensa es "la modalidad de las armas"; una base común vuelve real el principio de igual exigencia e igual estatus.
-
-El entrenamiento se parte en dos capas, y la distinción es lo que hace la idea a la vez ambiciosa y responsable.
+La versión anterior daba entrenamiento con armas a todo el que sirviera, con la objeción de conciencia como única salida. Con un servicio voluntario eso cambia. Las modalidades B y C pueden montarse sobre el servicio social para la paz, que la ley define como alternativa al servicio militar, y sería contradictorio imponer allí el tiro.
 
 | Capa | Qué incluye | Quién la recibe |
 |---|---|---|
-| **Base universal (todas las modalidades, con opción de objeción de conciencia)** | Manejo seguro del arma, tiro real a nivel básico, táctica básica, defensa personal y primeros auxilios bajo fuego. Es una base real de capacidad, no solo familiarización: todo el que sirve y no objeta sabe disparar y moverse con criterio | Todos los que sirven y no objetan, en las tres modalidades |
-| **Combate avanzado (solo modalidad A)** | Tiro sostenido y de precisión, táctica de unidad, empleo del arma como combatiente | Solo la modalidad de Defensa Territorial |
+| **Base común** | Defensa personal, primeros auxilios, seguridad y atención de desastres | Todos los que sirven |
+| **Base de defensa** | Manejo seguro del arma, tiro a nivel básico y táctica básica | Modalidad A; en B y C, solo quien la pida y si la norma lo permite |
+| **Combate avanzado** | Tiro sostenido y de precisión, táctica de unidad | Solo la modalidad A |
 
-**La objeción de conciencia es la única salida del componente de armas.** Lo predeterminado es que todo el que sirve aprende a disparar a nivel básico y táctica básica, sin importar la modalidad. Quien objeta por conciencia queda exento del componente de armas de fuego y táctica, y hace el resto (defensa personal, primeros auxilios, seguridad), sin penalización ni pérdida de estatus ni de beneficios. Esto no es un detalle: es lo que preserva intacta la defensa jurídica de todo el servicio universal. La Corte trata la objeción como derecho fundamental, y el plan sostiene la universalidad sobre el argumento de que existe una salida genuina para el que no quiere empuñar un arma. Que el entrenamiento con armas sea lo predeterminado para la enorme mayoría es defensible siempre que la puerta de la objeción esté abierta de verdad y no se castigue al que la usa; cerrar esa puerta sería lo que haría caer el argumento en corte.
+La idea de fondo se conserva: una sociedad con más gente preparada para una emergencia resiste mejor, como sostienen las doctrinas de defensa total de Finlandia o Singapur. Pero esos países la apoyan en el reclutamiento obligatorio, y un servicio voluntario dará una reserva más pequeña. La modalidad A alimenta la reserva profesional del Frente III (III.7).
 
-**Sobre el miedo a "entrenar futuros criminales", con honestidad.** La objeción obvia es que entrenar a más de cien mil jóvenes al año en un país inundado de armas ilegales crea una habilidad que los grupos armados quieren. La respuesta es la tesis central del plan aplicada aquí: el joven que se va a la delincuencia lo hace igual, y el grupo armado lo entrena de todos modos; negarle formación al joven del Servicio no le quita el arma al criminal, solo se la quita al que eligió el camino bueno. El Servicio es justamente la intervención que gana la competencia por ese muchacho, el mismo "secar el reclutamiento" del Frente III. Un joven con oportunidad, formación certificada y ethos es el menos propenso a volverse criminal, no el más, y el entrenamiento va empaquetado con todo eso, no suelto. El riesgo residual no desaparece (una minoría deserta, y ocurre), pero se maneja con barandas baratas que no contradicen la filosofía: selección, el propio ethos y las horas de DIH y ética (14.7) como filtro formativo, la trazabilidad de quién fue entrenado en la plataforma, y consecuencia real por el mal uso. Son barandas, no frenos: el entrenamiento no se niega, se acompaña.
+**El miedo a "entrenar futuros criminales".** Parte del riesgo es real: una minoría deserta. Se maneja con selección, con la formación en DIH y ética (14.7), con registro de quién fue entrenado y con consecuencias por el mal uso. Un joven con oficio certificado e ingreso tiene además menos razones para aceptar la oferta de un grupo armado, el mismo "secar el reclutamiento" del Frente III.
 
-**Lo que produce, además de capacidad individual.** La capa universal convierte a cada cohorte del Servicio en la base de una reserva nacional entrenada, que conecta con la fuerza profesional del Frente III (III.7): la modalidad de defensa alimenta la reserva profesional, y las otras dos aportan una ciudadanía con base de resiliencia y primeros auxilios útil en emergencias, desastres y seguridad cotidiana. Disuasión por profundidad, no solo por el pie de fuerza activo.
+## 14.3 Sobre qué normas arranca
 
-## 14.3 La universalidad real: cómo se garantiza (vía jurídica reformulada)
+Empezar como voluntario permite usar leyes que ya existen, sin esperar una reforma.
 
 | Regla | Concreción | Vía jurídica |
 |---|---|---|
-| Sin exención por título universitario | Quien estudia hace el servicio en un año académico o verano acumulado; las universidades reorganizan calendarios | **Ley ordinaria modificando la Ley 1861 de 2017**, *no* "obligación constitucional", que exigiría reforma y chocaría con la jurisprudencia de objeción de conciencia |
-| Objeción de conciencia | **Punto jurídicamente delicado (verificado).** La Corte Constitucional sostiene desde 2009 que la objeción de conciencia al servicio militar es un derecho fundamental y una *causal de exención*, cuya regulación exige **ley estatutaria** (no reglamento ni ley ordinaria). El diseño "canalizar a modalidad civil, no eximir" es defendible solo si el servicio alternativo es genuinamente civil y respeta la convicción del objetor: pero choca con la lectura de la Corte como eximente y debe litigarse. No puede presentarse como "compatible" sin esa salvedad | **Ley estatutaria** + confirmación constitucional |
-| Sin exención por capacidad económica | La libreta como producto de pago desaparece; el Estado provee transporte, alimentación, alojamiento y remuneración | Ley |
-| Remuneración digna como primer empleo | Salario mínimo completo + alimentación + alojamiento + equipamiento; PILA e historial laboral desde el Día 1 | Ley + presupuesto |
-| Asignación geográfica cruzada | Mín. 60% de cada unidad de regiones distintas a la del joven; algoritmo de heterogeneidad maximizada | Reglamento |
-| Modalidades equivalentes en estatus | Mismo punto de salida: certificación SENA, historial de servicio, mismos beneficios post-servicio | Reglamento |
+| Modalidades B y C | Se apoyan en el servicio social para la paz: doce meses, alternativa al servicio militar, con certificado equivalente a la libreta y válido como experiencia de primer empleo | **Ley 2272 de 2022** (arts. 10 y 11), ya vigente. Las modalidades, los cupos y el pago los fija el Gobierno por decreto (hoy el 1426 de 2025) |
+| Modalidad A | Ingreso voluntario al servicio militar, con unidades mixtas y certificación | Ley 1861 de 2017, reglamento y convenio con el SENA |
+| Remuneración digna | La meta es un salario mínimo completo, alimentación, alojamiento y equipo. Hoy el servicio social paga un auxilio de 80% de lo que recibe un soldado y no crea relación laboral; la diferencia exige cambiar el decreto y tener la partida. Los aportes a PILA requieren concepto jurídico | Decreto + presupuesto |
+| Asignación geográfica cruzada | Mín. 60% de cada unidad de regiones distintas a la del joven | Reglamento |
+| Modalidades equivalentes en estatus | Certificación SENA, historial de servicio y los mismos beneficios al terminar | Reglamento |
+
+**Lo que este cambio no arregla.** El servicio militar obligatorio de la Ley 1861 sigue vigente, con sus exenciones. Mientras el Congreso no lo modifique, el Servicio convive con él: ofrece una puerta mejor, no borra la desigual. Y un programa voluntario mezcla menos. El joven con más opciones es el que menos lo necesita, de modo que puede terminar, otra vez, con los mismos jóvenes de siempre. Por eso se publica cada año la composición por ingreso, región y tipo de colegio, y si ningún ajuste logra que se parezca al país, se dice.
+
+**Si algún día se propone la obligatoriedad.** Quitar la exención por título universitario cabe en ley ordinaria. La objeción de conciencia es otra cosa: la Corte Constitucional la trata desde 2009 como derecho fundamental y causal de exención, y regularla exige ley estatutaria. El diseño de llevar al objetor a una modalidad civil en vez de eximirlo es discutible y habría que litigarlo.
 
 ## 14.4 Los cuatro mecanismos de diseño
 
@@ -64,19 +66,17 @@ El entrenamiento se parte en dos capas, y la distinción es lo que hace la idea 
 
 **D. Credencial de Ciudadanía Activa.** Además de la certificación SENA: 5 puntos en concursos de la Alta Dirección Pública, puntaje adicional en becas del Icetex y acceso prioritario al crédito del Banco Agrario. Beneficios atados a la credencial (emitida por el SENA, entidad de carrera autónoma), no al gobierno que la otorgó.
 
-**Salvaguarda contra una ciudadanía de dos niveles.** Estos beneficios premian haber servido, pero no pueden convertirse en un castigo para quien no sirvió por objeción de conciencia o exención médica: el acceso ordinario al empleo público, al crédito y a las becas se mantiene intacto para todos, la credencial suma un plus acotado y nunca resta el derecho de base. Es coherente con el principio universalista del Frente XIII y con la regla de 14.10 de no organizar una sombra social contra el que no participó. Los 5 puntos en la Alta Dirección Pública, además, se acotan para no desplazar el mérito técnico que el propio plan exige en esos cargos.
+**Salvaguarda contra una ciudadanía de dos niveles.** Estos beneficios premian haber servido, pero no pueden convertirse en un castigo para quien no sirvió: el acceso ordinario al empleo público, al crédito y a las becas se mantiene intacto para todos, la credencial suma un plus acotado y nunca resta el derecho de base. Es coherente con el principio universalista del Frente XIII y con la regla de 14.10 de no organizar una sombra social contra el que no participó. Los 5 puntos en la Alta Dirección Pública, además, se acotan para no desplazar el mérito técnico que el propio plan exige en esos cargos.
 
-## 14.5 Secuencia de implementación: lanzamiento progresivo
+## 14.5 Secuencia: crecer sin obligar
 
 | Fase | Qué se lanza | Meta | Condición para avanzar |
 |---|---|---|---|
-| Transición + Año 1 | Servicio 100% voluntario; 3 modalidades; Pacto con 20 empresas; certificaciones SENA desde el Día 1 | 5.000-10.000 voluntarios | Satisfacción de egresados ≥75%; empleo formal a 6 meses ≥60%; y capacidad de entrega demostrada: se alojó, alimentó, entrenó (incluido el tiro real) y certificó a la cohorte sin degradar la calidad ni la seguridad |
-| Año 2 | Obligatorio en municipios de nodos activos (Ola 1; Ola 2 solo si ya se activó). La obligatoriedad empieza donde el servicio ya demostró valor | 30.000-50.000 | Cobertura de cupos ≥80%; cero reclamos de exención por clase; y la logística (alojamiento, instructores de armas, cupos SENA, PILA) escaló al nuevo tamaño sin cuello de botella verificado |
-| Año 3 | Obligatorio universal, con exenciones médicas y objeción de conciencia canalizada. Sin exención por título | 100.000-150.000/año | Si en el Año 2 hay lista de espera, la obligatoriedad no genera resistencia |
+| Transición + Año 1 | Voluntario; tres modalidades; Pacto con 20 empresas; certificaciones SENA desde el Día 1 | 5.000-10.000 | Satisfacción de egresados ≥75%; empleo formal a 6 meses ≥60%; cohorte alojada, formada y certificada sin degradar la calidad ni la seguridad |
+| Años 2 a 4 | Voluntario; los cupos nuevos van primero a los municipios de los nodos activos | Hasta 30.000-50.000 | Cupos llenos ≥80%; composición social publicada; logística sin cuello de botella verificado |
+| Después | Evaluación independiente y debate público sobre si debe ser obligatorio | Sin meta | Ley aprobada por el Congreso, fuente propia y capacidad demostrada |
 
-> **Regla anti-coerción:** si en el Año 2 la participación voluntaria supera el 80% de la meta, la universalidad obligatoria entra sin resistencia. Si no, la meta del Año 2 se recorre, pero no se abandona la universalidad: se revisa el valor del servicio, no la ambición.
-
-> **La compuerta mide entrega, no solo demanda (ajuste de capacidad).** El salto de 10.000 a 150.000 personas al año es de 15 veces, y el mayor riesgo no es que los jóvenes no quieran servir, es que el Estado no pueda alojarlos, entrenarlos en armas y certificarlos por SENA a esa escala sin bajar la calidad. Por eso las condiciones de avance de arriba no miden solo si hay demanda (satisfacción, cupos), sino si la capacidad de entrega escaló de verdad. No se pasa a 50.000 hasta demostrar que se pudo con los primeros, ni a 150.000 hasta demostrar que se pudo con los 50.000. La escala la manda la capacidad probada, no el calendario ni la meta política.
+Las condiciones miden dos cosas: si los jóvenes quieren entrar y si el Estado puede recibirlos. No se pasa a 50.000 hasta demostrar que se pudo con los primeros. Si los cupos no se llenan, se corrige lo que ofrece el Servicio, y la respuesta nunca es obligar para cumplir la meta.
 
 ## 14.6 Lo que produce: el triple resultado
 
@@ -92,7 +92,7 @@ El entrenamiento se parte en dos capas, y la distinción es lo que hace la idea 
 
 ## 14.8 Costo fiscal: con honestidad
 
-| Concepto | Año 1 | Año 2 | Año 3 | Nota |
+| Concepto | Año 1 | Años 2 a 4, con todos los cupos | Si algún día fuera obligatorio | Nota |
 |---|---|---|---|---|
 | Jóvenes | 5.000-10.000 | 30.000-50.000 | 100.000-150.000 | Progresivo |
 | Salario + prestaciones | $0,15-0,3 billones | $0,9-1,5 billones | $3-4,5 billones | 1 SMMLV + 30% |
@@ -101,9 +101,9 @@ El entrenamiento se parte en dos capas, y la distinción es lo que hace la idea 
 | **Costo bruto** | **$0,3-0,6 billones** | **$1,8-3 billones** | **$5,8-8,7 billones** | |
 | (−) Valor producido por brigadas (catastro, agua) | n/a | $0,5-0,8 billones | $2-3 billones | Ahorra contratistas externos |
 | (−) Subsidios familiares desplazados | n/a | $0,3-0,5 billones | $1-1,5 billones | El servicio reemplaza transferencias no contributivas |
-| **Costo neto presupuesto adicional** | **$0,3-0,6 billones** | **$1,0-2,2 billones** | **$2,8-5,2 billones** | ~0,1-0,3% del PIB en Año 3 |
+| **Costo neto presupuesto adicional** | **$0,3-0,6 billones** | **$1,0-2,2 billones** | **$2,8-5,2 billones** | Cerca de 0,05-0,1% del PIB con todos los cupos |
 
-> **Ajuste de honestidad fiscal:** la versión anterior afirmaba "sin presupuesto adicional neto" apoyándose en la optimización del Estado (dividendo ético). Esta versión reconoce un **costo neto real de ~0,1-0,3% del PIB en el Año 3** y lo ubica en el escenario fiscal: es financiable con los ahorros de eficiencia **si** se materializan, pero el programa no asume que se materializan. Las dos descargas (valor producido por brigadas y subsidios desplazados) son verificables y se mantienen como compensación; la optimización del Estado se trata como margen adicional, no como supuesto que cierra la cuenta.
+> **Lo que se presupuesta.** Solo las dos primeras columnas: entre $0,3 y $0,6 billones el primer año y hasta $2,2 billones al año después. La tercera queda como referencia de lo que costaría el servicio universal y no entra en las cuentas de este gobierno. Las dos descargas (trabajo de las brigadas y subsidios desplazados) hay que comprobarlas. En el orden de gasto del [Cuadro fiscal](../transversal/cuadro-fiscal.md) el Servicio crece después de lo protegido.
 
 ## 14.9 El servicio como puente con el resto del programa
 
@@ -118,14 +118,13 @@ El entrenamiento se parte en dos capas, y la distinción es lo que hace la idea 
 
 ## 14.10 Cómo se cultiva el prestigio del Servicio, sin fabricarlo
 
-El objetivo de largo plazo es que haber servido tenga, con el tiempo, un valor social que se reconozca solo, y que no haberlo hecho se sienta, sin que nadie lo señale, como haberse perdido algo. Ese reconocimiento no se decreta ni se fabrica: una sombra social organizada por el Estado (listas de quién no sirvió, exclusión de beneficios como castigo, campañas que estigmatizan al que no participó) no construye prestigio, sino coerción con otro nombre, y es exactamente el tipo de herramienta que el peor gobierno hereda para señalar a quien le convenga señalar. El plan se abstiene de eso de forma deliberada. Lo que sí hace, porque es legítimo y necesario, es promover con fuerza los ingredientes que, sostenidos durante años, producen ese reconocimiento por sí solos:
+El objetivo es que haber servido tenga, con el tiempo, un valor que se reconozca solo. Eso no se decreta. Las listas de quién no sirvió, los castigos y las campañas que estigmatizan al que no participó serían coerción con otro nombre, la herramienta que el peor gobierno hereda para señalar a quien le convenga. El plan se abstiene de forma deliberada, y con más razón en un servicio voluntario. Lo que sí promueve:
 
-- **Red de egresados con vida propia después del Servicio.** Un directorio, encuentros anuales y oportunidades que circulan solo ahí, para que el vínculo creado durante el año no se apague en la graduación. Lo que genera esa sensación de "me perdí de algo" es ver una comunidad activa a la que no se pertenece, más que el recuerdo de una experiencia pasada.
-- **Altavoz a la historia, sin escribirla.** El Estado no narra el testimonio del egresado, financia que se cuente: becas de producción audiovisual, apoyo a documentalistas y periodistas independientes, un archivo público sin filtro editorial del gobierno. Financiar que la historia se cuente no es lo mismo que decidir qué historia se cuenta.
-- **Insignias y credenciales que duran para siempre.** Un distintivo verificable en la plataforma, no solo durante el año de servicio sino para toda la vida civil. El estatus necesita un símbolo visible que se lleve puesto, o la experiencia se vuelve invisible en el día a día.
-- **Preferencia de mercado ganada, no impuesta.** Si empleadores y universidades ven, con datos reales de desempeño post-servicio, que los egresados llegan mejor formados, empiezan a preferirlos por su cuenta. El Estado acelera esto con ferias de empleo específicas y datos públicos de desempeño, pero quien decide preferirlos es el mercado, no el decreto.
-- **Aniversarios recurrentes**, no como acto oficial sino como excusa periódica para que cada cohorte se reencuentre y siga siendo visible.
+- **Red de egresados**, con directorio, encuentros anuales y oportunidades propias, para que el vínculo no se apague al terminar.
+- **Altavoz a la historia, sin escribirla:** becas para documentalistas y periodistas independientes y un archivo público sin filtro editorial del gobierno.
+- **Insignias y credenciales verificables para toda la vida.**
+- **Preferencia de mercado ganada:** ferias de empleo y datos públicos de desempeño, para que sean los empleadores quienes decidan.
 
-La regla que separa esto de lo que se descarta: si el mecanismo hace más visible o más fuerte lo bueno que ya existe, se promueve sin culpa. Si depende de nombrar, excluir o presionar a quien no participó, es la línea que no se cruza. El prestigio construido así tarda una generación, no un cuatrienio, y esa lentitud, lejos de ser una falla del diseño, es la prueba de que es honor y no control.
+La regla es simple. Lo que hace más visible algo bueno se promueve; lo que depende de nombrar, excluir o presionar a quien no participó no se hace. El prestigio construido así tarda una generación, no un cuatrienio.
 
 ---
