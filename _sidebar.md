@@ -46,6 +46,7 @@
   - [El catastro en el menor tiempo posible](/docs/transversal/catastro-acelerado.md)
   - [Descentralización y competencias](/docs/transversal/descentralizacion.md)
   - [Seguridad ciudadana urbana](/docs/transversal/seguridad-ciudadana.md)
+  - [Redistribuir la tierra por la ley y sin conflicto](/docs/transversal/redistribuir-tierra-sin-conflicto.md)
   - [La expansión: cómo el modelo cubre el país](/docs/transversal/expansion-y-cobertura.md)
 
 - **Cierre**
