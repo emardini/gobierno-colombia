@@ -73,9 +73,9 @@ Quien lleve tres años en el mismo peldaño sin avanzar pierde el apoyo. Se empi
 
 De cada $100 que gasta un visitante extranjero, unos $13 se van en importaciones (cálculo propio con la canasta de gasto del DANE). Emplea tanto como la vivienda, pero trae dólares. Se reparte entre varias regiones para no depender de una sola. Sus límites son serios, y se tratan con las medidas en el [Frente XII](../frentes/frente-12-ciudades-turismo.md): inseguridad, 73% de informalidad en hoteles y restaurantes, y una caída de visitantes en 2026.
 
-## Defensa: el tercer motor, más lento
+## Defensa: primero soberanía, después exportación
 
-Según la regla no iría primero: barcos y aviones importan $37 de cada $100 y emplean a pocos. Entra por lo que enseña y porque el Estado ya es su cliente. Crece en las fases 3 y 4, y no se cuenta para la meta de empleo. La base que existe y sus límites están en el [Frente X](../frentes/frente-10-industria.md).
+La defensa no entra por los dólares ni por los empleos. Barcos y aviones importan $37 de cada $100 y ocupan a pocos, y aun así un país que no puede reparar sus helicópteros ni fabricar su munición depende de que otro se los permita. Por eso no se le aplica la regla de los pocos dólares ni se cuenta para la meta de empleo. Se mide primero por lo que Colombia puede fabricar, reparar y mantener sin pedir permiso, y ese trabajo no espera a las fases 3 y 4. Exportar viene después, con lo que ya haya servido a la Fuerza Pública. La base que existe y sus límites están en el [Frente X](../frentes/frente-10-industria.md).
 
 ## Confección y vivienda: qué papel les queda
 

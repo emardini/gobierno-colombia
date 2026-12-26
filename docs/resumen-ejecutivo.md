@@ -70,7 +70,7 @@ Activar lo que el país ya pagó rinde más que anunciar obra nueva. Prioriza ci
 
 ### [X. Industria avanzada](frentes/frente-10-industria.md)
 
-La capa de valor agregado sobre cadenas que otros frentes activan. Cinco apuestas con ventaja real (naval y fluvial, ingredientes farmacéuticos, antidrones, minerales de transición, bioeconomía), con el Estado como primer cliente y transferencia de tecnología obligatoria. El apoyo vence y se devuelve si no hay empleo formal y productividad medidos por terceros. La defensa es el tercer motor industrial del plan, después de la agroindustria y el turismo: enseña tecnología, pero importa mucho y emplea a pocos.
+La capa de valor agregado sobre cadenas que otros frentes activan. Cinco apuestas con ventaja real (naval y fluvial, ingredientes farmacéuticos, antidrones, minerales de transición, bioeconomía), con el Estado como primer cliente y transferencia de tecnología obligatoria. El apoyo vence y se devuelve si no hay empleo formal y productividad medidos por terceros. La defensa es el tercer motor industrial del plan. Es ante todo un asunto de soberanía, poder fabricar, reparar y mantener lo que usa la Fuerza Pública, y después de exportación. No se juzga por los dólares ni por los empleos que deje al comienzo.
 
 ### [XI. Servicios básicos](frentes/frente-11-servicios-basicos.md)
 
