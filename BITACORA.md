@@ -365,3 +365,9 @@ La Visión prometía exportar US$2.000 millones al año en defensa, y al hacer l
 Un lector dijo que el plan no mencionaba el Consejo de Nodo ni la recompetencia. Los dos estaban. Al probar con un lector automático, la página completa se cortó antes de terminar la Columna vertebral, con cerca de 12% del texto leído. Quien opina así no miente: critica el plan que alcanzó a ver.
 
 La salida no fue escribir más, sino armar una versión corta con pedazos del mismo plan, para que no envejezca por su cuenta, y poner al final de cada archivo una línea que permite saber si llegó entero. La tabla de preguntas tiene su propio riesgo, el de sonar a que todo está resuelto. Por eso termina con las tres críticas que siguen en pie: falta la coalición, falta la plata asegurada y falta probarlo.
+
+## v1.82: Juntarse para tener voz
+
+El autor recordó algo que el plan daba por sentado: también se trata de que la gente se asocie, porque es más fácil prestarle a una cooperativa y dialogar con quien tiene fuerza para negociar. La idea estaba regada en varias secciones y ninguna decía qué se gana.
+
+La evidencia le dio la razón a medias. Un préstamo grande sale más barato que cuarenta pequeños. Pagar bien es otra cosa: hay grupos que pagan mejor que los individuos y cooperativas con la mitad de los préstamos en mora. Además, cuando la plata llega antes que el trabajo en común, el grupo se arma para recibirla. De ahí salió el orden que propone el plan: primero un negocio juntos, después el crédito, y siempre la puerta abierta para el que quiera seguir solo.

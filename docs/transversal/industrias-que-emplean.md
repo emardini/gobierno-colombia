@@ -54,7 +54,7 @@ Reponer una máquina dañada no espera a la fase 3. Lo que espera es el crédito
 
 ## Agroindustria: el primer motor, y las máquinas que pide
 
-El insumo de los alimentos suele ser la cosecha de un campesino colombiano, así que lo que la fábrica compra también es empleo nacional: en carnes, más de cuatro de cada cinco empleos de la cadena están fuera de la planta. El plan ya tiene ejemplos de nodo que calzan: cacao en Florencia, cacao y café en Valledupar, carne y lácteos en Montería.
+El insumo de los alimentos suele ser la cosecha de un campesino colombiano, así que lo que la fábrica compra también es empleo nacional: en carnes, más de cuatro de cada cinco empleos de la cadena están fuera de la planta. El plan ya tiene ejemplos de nodo que calzan: cacao en Florencia, cacao y café en Valledupar, carne y lácteos en Montería. La planta puede comprarle a una organización de productores en vez de tratar finca por finca, y esa organización negocia mejor el precio ([Frente I](../frentes/frente-01-empleo.md), I.4).
 
 Sus puntos débiles son conocidos. Cerca de 70% de lo que importa la agricultura son químicos, sobre todo abonos y plaguicidas. Sin vía ni energía firme la cosecha se pierde ([Frente IX](../frentes/frente-09-infraestructura.md)). Y vender afuera depende de la sanidad y del rastreo: desde el 30 de diciembre de 2026 Europa exige a las empresas grandes y medianas probar que el café, el cacao y la palma no vienen de tierra deforestada, y en Colombia eso cuesta unos $588.000 al año por caficultor, que hoy asumen casi por completo los exportadores. El clima y el precio tampoco se controlan: entre enero y agosto de 2026 las exportaciones de aguacate Hass cayeron 19,4% en toneladas, y las de cacao en grano 64,5% en valor hasta octubre.
 
