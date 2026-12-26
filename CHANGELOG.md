@@ -42,6 +42,15 @@ Cuatro cambios aprobados por el autor. Los parámetros marcados como propuesta q
 - **Nodos, otros ajustes:** los municipios de Ola 1 son candidatos hasta recalcular con datos frescos, y hay una regla para el relevo de alcaldes. Se corrige quién opera la plataforma de trazabilidad.
 - **Alertas anticorrupción:** se congela solo el pago del contrato señalado, con plazos, sin tocar servicios esenciales. Despeja un auditor independiente, porque el control preventivo de la Contraloría no es vinculante (art. 267).
 
+## [1.67] La Presentación se pone al día
+
+- **`presentacion.html` recoge lo aprobado desde la versión 1.58.** Entra una lámina, "Empleo primero, con las cuentas a la vista" (industria, financiación en pesos, redistribución y tierra), y se conserva "No es una lista de promesas, es un método". Quedan ocho.
+- **Nodo:** pasa de cuatro piezas a las cinco de la Columna vertebral, y aclara que no se paga solo mientras opera.
+- **Olas:** la segunda queda lista, sin lanzar, al cierre del Año 4. El dibujo ahora se lee en el celular.
+- **Wílmer:** se aclara que es inventado, como ya decía la Columna vertebral, y se corrige la sección que se citaba como fuente.
+- **Cifras fiscales según las versiones 1.68 y 1.69**, que se fusionaron antes: déficit de 6% en el Año 4, deuda cerca de 79% del PIB, propuestas por cerca de 15 billones y ninguna plata nueva asegurada.
+- El conteo de "treinta y siete secciones" se retira, y el cierre enlaza al Resumen ejecutivo.
+
 ## [1.66] Resumen al día, plazos conciliados y costo real del nodo
 
 - **Hitos ajustados a la Columna vertebral (3.11).** Sale "Ola 2 lanzada" del Año 2 y queda "Ola 2 lista, sin lanzarla" en el Año 4. "Nodos de Ola 1 en Fase 2" en el Año 3 pasa a "primer nodo en Fase 1, o diagnóstico publicado". Se alinean la Secuencia, un umbral de Riesgos y la fase del Año 2 del Frente XIV.

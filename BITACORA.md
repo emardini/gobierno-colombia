@@ -278,6 +278,12 @@ El plan se contradecía en algo básico. La Columna vertebral prometía dejar li
 
 La otra corrección duele más. El plan sostenía que un nodo se paga solo entre los años 6 y 10. Esa cifra descansaba en un predial inflado, no contaba al equipo que se queda en el territorio y suponía un cobro que el autor decidió aplazar. Rehecha la cuenta, el nodo no se paga mientras opera. Sigue siendo barato frente al presupuesto del país, y esa es la razón honesta para hacerlo, junto con lo que cambia en la vida de la gente.
 
+## v1.67: La puerta de entrada decía menos que la casa
+
+La presentación era anterior a todo lo decidido en diciembre, y su atraso no estaba en las cifras, porque casi no tenía. Estaba en lo que daba a entender: que el nodo tiene cuatro piezas, que la primera ola ya está en marcha, que Wílmer es una persona real. Lo último pesaba más de lo que parece en un plan que presume de no adornar.
+
+El autor venía de decir que el plan está muy grande, así que la regla fue agregar lo menos posible. El primer borrador traía seis propuestas nuevas y casi duplicaba el texto; quedaron cuatro, en una sola lámina y más cortas. En un momento salió la lámina del método para hacerles sitio. Era la que mejor contaba el carácter del plan, y volvió.
+
 ## v1.68: Tener razón no alcanza
 
 Llegaron cuatro críticas y casi todas apuntaban al hueco fiscal. Parte de ese reclamo pierde fuerza cuando se recuerda que el país emite su moneda y debe sobre todo en ella. Pero quedó en pie lo que no depende de ninguna teoría: el plan contaba como segura una plata de la DIAN que otra de sus secciones llamaba incierta, y sumaba un ahorro de intereses que solo llega si el déficit ya bajó. Tampoco era caja el ahorro del diésel, que el Congreso no aprobó. Se corrigió, y se hizo la cuenta de lo que pasa si todo falla junto. Alcanza para muy poco, y ahora está escrito qué se protege primero.
