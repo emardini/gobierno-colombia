@@ -244,7 +244,23 @@ Puesto ante la senda de déficit que los datos nuevos contradecían, el autor el
 
 La primera pasada dejó una lista de cifras sin comprobar. Al buscarlas, varias resistieron y otras no. La más incómoda fue la de la tierra: el plan decía que el 1% posee el 65% de la tierra fértil, y el estudio del IGAC da 45% de la tierra rural. Sigue siendo una concentración enorme y la tesis no depende de los veinte puntos de diferencia, pero citar la cifra más alta sin fuente le regala un argumento a quien no quiere discutir el fondo. En graduación universitaria el error iba al revés: el 43% que el plan daba por propio coincide con el promedio de la OCDE, y Colombia está en 16%.
 
-## v1.61: Cuánto se puede hacer con pesos propios
+## v1.61: Primero el mapa, después el cobro
+
+El autor pidió el catastro en el menor tiempo posible. La tentación era responder con más tecnología, pero los pilotos decían otra cosa: lo lento fue averiguar de quién era cada predio, y lo que lo hundió fue cobrar antes de proteger. La misma semana una ley suspendió el ajuste de los avalúos atrasados, y con eso cayó una frase confiada del plan, que un avalúo actualizado ya no se desactualiza. El autor escogió aplazar el cobro para ganar velocidad. Los municipios esperan más por su dinero, y el mapa deja de cargar con una pelea que no era suya.
+
+## v1.62: La industria que contrata a quien busca trabajo
+
+El Frente X tenía astilleros, medicamentos y antidrones, y ninguna respuesta para la persona bachiller que lleva meses buscando empleo. El autor pidió una industria que la pusiera a trabajar, con máquinas que se pudieran hacer aquí. Al revisar los datos, ninguna cumplió todo. Los alimentos se acercaron más, porque la materia prima es de aquí y varias de sus máquinas también. La confección emplea a más gente, pero deja poco para pagar buenos salarios. La cuenta trajo una lección incómoda: aun creciendo 20%, las dos juntas emplearían al 2% de los desocupados. De ahí salió la canasta pública, que el autor quiso empezar con $5 billones para no poner en riesgo los giros a los adultos mayores. También salió la decisión de no llamar empleo de calidad a un puesto que dura un año.
+
+Al leer la propuesta, el autor echó de menos los fertilizantes y recordó que Colombia había sido dueña de una parte de Monómeros. No cabían por empleo, y entraron por otra razón: no se puede depender por completo de otros países para sembrar. Al contar nutrientes en vez de sacos apareció que Colombia sí produce nitrógeno, en Cartagena, y que recuperar Monómeros devolvería una planta pero no la materia prima. También quedó claro que exportar mezclas deja pocos dólares cuando casi todo lo que llevan se compró afuera.
+
+## v1.63: Repartir la tierra que ya es de todos
+
+El autor pidió una reforma agraria legal y sin conflicto. Al revisar las cifras apareció algo que la discusión pública suele saltarse: el Estado dice tener cerca de un millón de hectáreas sin entregar, y pagó 537 predios de los que solo tres estaban a su nombre. Antes de pelear por más tierra había que saber repartir la propia. De ahí el orden nuevo, que deja la compra para el final.
+
+La otra decisión fue sobre la puerta de salida. El plan prohibía vender la parcela durante diez años, por miedo a que volviera a los de siempre. El autor respondió que siempre hay que dejar salida, pero sin quedar como antes. La regla que resultó es sencilla de decir: el que se va recibe lo suyo, y no escoge a quién le queda la tierra. Hacerlo completo exige una ley, porque la norma actual solo permite vender por fuerza mayor.
+
+## v1.64: Cuánto se puede hacer con pesos propios
 
 El autor hizo una pregunta que muchos se hacen y pocos responden bien: si la deuda está en pesos y el Estado emite los pesos, por qué no usarlos. La respuesta fue cambiando con la conversación. Empezó en un no prudente y terminó en una escalera que dice cuánto cabe hoy, cuánto si la inflación cede y cuánto en una emergencia. El autor recordó dos cosas que el primer borrador pesaba mal, que Colombia debe poco en moneda extranjera y que hay máquinas paradas, y los datos le dieron la razón en ambas.
 

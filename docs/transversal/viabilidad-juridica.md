@@ -34,7 +34,7 @@ Esta sección es nueva. Responde a la objeción de que el programa pretende hace
 | Objeción de conciencia al servicio | **Ley estatutaria** (no ordinaria) | Años 1-2 | **Corregido**: la Corte la trata como derecho fundamental y *causal de exención*, cuya regulación exige ley estatutaria; el diseño "canalizar, no eximir" es constitucionalmente discutible y debe litigarse/confirmarse |
 | Unidad de Macrocorrupción con presupuesto protegido | Ley ordinaria (reforma Ley 938/2004) o resolución del Fiscal General | Año 1 | **Ajustado**: en su versión de unidad delegada *sin* autonomía, cabe en ley ordinaria o acto del Fiscal; solo si se insiste en independencia con período fijo escala a ley estatutaria |
 | Lenguaje claro | Ley + reglamento (consecuencia en evaluación, no nulidad) | Año 1 | Reformulado: sin nulidad por incomprensibilidad |
-| Jurisdicción Agraria y Rural | **Ya creada**: Acto Legislativo 03/2023 (constitucional) + Ley Estatutaria 2570/2026 (estructura). Falta ley ordinaria de competencias/procedimiento (en trámite) + implementación y financiación | En curso | **Actualizado**: el programa no la crea, la implementa, financia y conecta a los nodos; empuja la ley ordinaria pendiente |
+| Jurisdicción Agraria y Rural | **Ya creada**: Acto Legislativo 03/2023 (constitucional) + Ley Estatutaria 2570/2026 (estructura). Falta ley ordinaria de competencias/procedimiento (hundida en junio de 2026, radicada de nuevo en julio) + implementación y financiación | En curso | **Actualizado**: el programa no la crea, la implementa, financia y conecta a los nodos; empuja la ley ordinaria pendiente |
 | Reforma Ley 80 | Ley ordinaria | Años 1-2 | Sin cambios |
 | Financiación pública de campañas / CNE | Ley estatutaria / reforma | Años 1-2 | Sin cambios |
 
