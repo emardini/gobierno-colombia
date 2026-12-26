@@ -2,13 +2,33 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
-## [1.79] Versión para revisores, PDF y texto
+## [1.81] Versión para revisores, PDF y texto
 
 - **Versión para revisores.** Tesis, cuentas, ruta política, riesgos, preguntas frecuentes e índice de todo el plan, en página web, PDF y texto. Se arma con apartados de `docs/`, según `scripts/plantilla-revisores.md`, y se regenera con cada publicación.
 - **Preguntas de revisores.** Sección nueva que dice dónde responde el plan a las críticas frecuentes y qué sigue abierto. No trae cifras. Esta parte, como el Resumen ejecutivo, se actualiza a mano.
 - **Plan completo en PDF y en texto**, además de la página única. Cada archivo dice su versión, su fecha y su tamaño, y termina con "FIN DEL DOCUMENTO" para saber si llegó entero.
 - **`llms.txt`:** índice para asistentes de IA, con la dirección, el tamaño y el tema de cada sección.
 - **Comprobación en cada pull request.** Si un cambio deja sin destino un apartado o un enlace de la versión para revisores, avisa antes de fusionar.
+
+## [1.80] La defensa, primero soberanía
+
+- **Cambio al núcleo, aprobado por el autor.** La Visión 2042 deja la meta de exportar US$2.000 millones al año en defensa. Pone primero la soberanía: al menos 70% del valor agregado en el país en mantenimiento, munición y armamento ligero, por separado, y ningún insumo crítico con un solo proveedor extranjero. Después, exportar US$100 millones.
+- **El 70% es un piso.** El autor preguntó qué pasa si ya se cumple: no se baja de ahí y el esfuerzo pasa a los insumos críticos.
+- **La cuenta queda en el Frente X**, con sus límites: la línea de base de soberanía no está publicada y se mide en el Año 1.
+- Indicador nuevo en Medición.
+
+## [1.78] Tres motores industriales, ordenados por los dólares que gastan
+
+Los tres motores y empezar por industrias que gastan poco afuera son decisión del autor. Umbrales, señales y peldaños son propuesta y quedan abiertos a su revisión.
+
+- **Tres motores: agroindustria, turismo y defensa**, con la maquinaria del campo como puente. Se reescribe la primera mitad de Industrias que emplean.
+- **Orden con datos.** Contenido importado directo e indirecto, y empleo por billón producido, calculados con las matrices insumo-producto de 2019 y 2021 y la matriz de trabajo del DANE.
+- **Qué cambia del orden anterior.** Los alimentos siguen adelante, pero no todos: primero café, panela, carnes y lácteos. La confección pasa el filtro y queda como apoyo. La vivienda importa casi lo mismo que la confección y no trae dólares: se queda por lo social. La defensa importa mucho y emplea poco; por decisión del autor es primero soberanía y luego exportación, así que no se le aplica esta regla.
+- **Cuatro fases**, con la 1 y la 2 a la vez y una señal para pasar a importar máquinas en grande. Escalera de cuatro peldaños: reparar, ensamblar, diseñar y exportar.
+- **Divisas netas** como indicador en Medición. No son condición de la ayuda, por las reglas de la OMC. El Frente X deja de atar el apoyo a exportar y lo ata a empleo y productividad.
+- **Turismo repartido por regiones** en pocas rutas (Frente XII, 12.5). Corregido: decía que el empleo turístico es formal, y 73% es informal en hoteles y restaurantes.
+- **La defensa se mide primero por soberanía** (Industrias y Frente X), y sale del indicador de divisas netas. El Frente X gana sus límites, con cifras de COTECMAR, CIAC e Indumil.
+- Se recortan repeticiones en Financiar el desarrollo, que remite a Industrias.
 
 ## [1.77] El déficit se mide contra lo que se recibe
 
