@@ -2,12 +2,45 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
-## [1.62] Crecer y repartir
+## [1.65] Crecer y repartir
 
 - **Nueva sección transversal, [Crecer y repartir](docs/transversal/crecer-y-repartir.md)**, a pedido del autor: crecimiento equitativo, redistribución eficaz y que gran parte del valor se quede con los trabajadores. Reúne cuatro mecanismos (piso de ingresos, puente a la formalidad, porción laboral e impuestos progresivos), con su vía jurídica, su costo y su límite.
 - **Ingresos progresivos del escenario ampliado: de $15-20 a $8-11 billones al año**, como techo y sin dividendos, en el Cuadro Fiscal, el Frente V, el Anexo Fiscal y el Resumen. El plan no mostraba de dónde salía la cifra anterior.
 - **Orden de gasto del primer año**, por decisión del autor: el empleo directo empieza con $5 billones y no con $10, para proteger primero los giros al adulto mayor y la formalización.
-- El Frente V cuantifica cuánto redistribuye hoy el Estado (cerca de 6% del Gini, con datos de 2021). Medición suma la porción laboral. Fundamentos suma la fila 29.
+- El Frente V cuantifica cuánto redistribuye hoy el Estado (cerca de 6% del Gini, con datos de 2021). Medición suma la porción laboral. Fundamentos suma la fila 41.
+- **La suma de costos queda en un solo lugar**, el Cuadro Fiscal, y las secciones nuevas de esta serie se enlazan entre sí.
+
+## [1.64] Financiar el desarrollo: empleo primero
+
+- **Nueva sección transversal, [Empleo primero: financiar el desarrollo sin disparar la inflación](docs/transversal/financiacion-del-desarrollo.md)**, a pedido del autor. Toma la teoría monetaria moderna como diagnóstico y como guía de cuánta emisión cabe según la inflación, y no la cuenta como ingreso.
+- **Contenido:** programa de trabajo en los nodos (25.000 puestos al inicio), sustitución selectiva de importaciones, cambio voluntario de TES por inversión de largo plazo, reglas para que el capital se quede y reparta con los trabajadores, y qué hacer si el Banco de la República no acompaña.
+- **Cuadro Fiscal:** nueva tabla que suma una sola vez las cinco propuestas en curso. La canasta de empleo arranca con $5 billones, por decisión del autor.
+- **Cuadro Fiscal, año de equilibrio del nodo:** queda marcado por recalcular, porque el aumento de "más de cinco veces" en el predial parece referirse a avalúos y no a recaudo.
+- **Pesos por defecto, dólares con justificación**, por decisión del autor: nuevo criterio de financiación, aplicado al agua, el Tren del Caribe y el Fondo de Tierras (Anexo Fiscal, Frentes II y XI). El texto muestra cuánto más cuesta y qué debe seguir en dólares.
+- **Frente X:** se advierte que atar ayudas públicas a la exportación puede chocar con el acuerdo de subvenciones de la OMC.
+- Cinco filas nuevas en Fundamentos de investigación (36 a 40) y enlaces desde los Frentes I, V, X, XIII y XV.
+
+## [1.63] Redistribuir la tierra por la ley y sin conflicto
+
+- **Sección nueva:** [Redistribuir la tierra por la ley y sin conflicto](docs/transversal/redistribuir-tierra-sin-conflicto.md). Ordena la reforma (primero lo que ya es público, luego los baldíos ante los jueces, al final una compra pequeña por subasta), con ocho mecanismos, costo, vía jurídica y límites.
+- **Salida de la parcela, por decisión del autor.** El Frente II prohibía vender durante 10 años. Ahora la familia puede salir por medio del Fondo de Tierras, con comprador tomado de la fila, pago gradual del suelo y tope permanente por beneficiario final. La preferencia del Fondo pasa de precio catastral a precio de avalúo.
+- **Correcciones en el Frente II:** la extinción por inexplotación tiene fase judicial (C-294 de 2024); la ley ordinaria agraria se hundió y volvió a radicarse; el beneficio tributario al vendedor ya existe en parte (DIAN, agosto de 2026); la tierra adjudicada es inembargable siete años (Decreto Ley 902 de 2017), así que no sirve de garantía desde el primer día.
+- Hallazgos 32 a 35 en Fundamentos de investigación; ajustes en Viabilidad jurídica y Resumen.
+
+## [1.62] Industrias que emplean
+
+- **Nueva sección transversal, [Industrias que emplean](docs/transversal/industrias-que-emplean.md).** Compara industrias por empleo, valor agregado, maquinaria nacional e insumo, con la Encuesta Anual Manufacturera de 2025. Propone alimentos con maquinaria colombiana como apuesta principal, confección con condiciones y mejoramiento de vivienda como complemento.
+- **Canasta pública de empleo de $5 billones el primer año**, monto decidido por el autor, con meta de 42.000 a 88.000 empleos (cálculo propio) y cuatro condiciones para subir a $10 billones. El Cuadro Fiscal no se toca aquí: la suma con otros usos queda pendiente.
+- **Empleo de calidad definido con cuatro condiciones**; el empleo temporal de obra y el garantizado se cuentan aparte, y no sirven para activar la fase siguiente de un nodo.
+- **Nueva sección transversal, [Fertilizantes](docs/transversal/fertilizantes.md).** Industria estratégica, no de empleo: opciones para nitrógeno, fósforo y potasio, meta de pasar de 12% a 22% de producción nacional en diez años (cálculo propio), reserva rotativa, recomendación sobre Monómeros y potencial de exportación. La reserva queda sin fuente asignada en el Cuadro Fiscal.
+- Frente X (10.4) y Frente I enlazan la primera sección, y Frente X también la segunda; Fundamentos suma las filas 30 y 31.
+
+## [1.61] El catastro en el menor tiempo posible
+
+- **Nueva sección transversal**, a pedido del autor: [El catastro en el menor tiempo posible](docs/transversal/catastro-acelerado.md). Borrador de mapa nacional en 12 meses, 90% del territorio verificado en cuatro años y el resto en seis. Costo estimado de $4,4 a $6 billones, cuenta propia de orden de magnitud, pagado casi todo en pesos (TES y crédito a municipios), sin un segundo crédito externo.
+- **El cobro del nuevo predial se aplaza**, por decisión del autor, para que el mapa avance más rápido y el pequeño propietario quede protegido antes.
+- **Frente II corregido.** El paso 1 pasa de "Años 1-8" a la ruta acelerada. El "recaudo por más de cinco" parece ser suma de avalúos. La frase "el avalúo no se des-actualiza" se retira por la suspensión que ordenó la Ley 2646 de 2026. Se precisa qué predios no cubre el tope de la Ley 1995 de 2019.
+- Fila 29 en Fundamentos de investigación. Las fuentes están en la sección nueva.
 
 ## [1.60] Segunda parte del barrido: las cifras que faltaban
 

@@ -70,6 +70,8 @@ Aquí el plan se aparta por igual de dos posiciones cómodas. Ni el extractivism
 
 La posición honesta pasa por cómo se financia el Estado mientras se construye la nueva matriz, no por la disyuntiva simplista de "petróleo sí o petróleo no". Eso exige una hoja de ruta fiscal explícita y no un anuncio: cada peso de renta fósil que todavía entre se reinvierte, de manera trazable, en la transición y en la diversificación productiva que este plan ya propone (industria, agroforestería, turismo, servicios), para que el día en que el fósil valga menos, el país ya tenga de qué vivir. Y se decide sobre nuevos contratos con criterio técnico y no de consigna, diciéndole al país la verdad sobre las reservas y el abastecimiento en lugar de esconderla detrás del eslogan del bando de turno.
 
+Cómo reemplazar también los dólares que hoy trae el petróleo se trata en [Financiar el desarrollo](../transversal/financiacion-del-desarrollo.md).
+
 ### La parte que este plan ayuda a causar, y por eso debe responder
 
 Hay que decir algo que suele quedar implícito: la caída de la renta fósil no es solo un choque externo que le llega al país desde el mercado mundial. Este plan, al desincentivar la expansión extractiva y no abrir nuevas fronteras de petróleo y carbón, contribuye a causarla. Y lo que uno ayuda a causar, lo responde. Tratar la crisis fiscal que viene como un accidente del que aprovecharse para forzar reformas sería deshonesto y peligroso: deshonesto porque uno ayudó a provocarla, y peligroso porque las crisis no se controlan una vez sueltas. El plan descarta de forma explícita esa doctrina del shock.

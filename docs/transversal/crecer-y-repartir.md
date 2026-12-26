@@ -60,7 +60,7 @@ El plan adopta entonces una medida que hoy casi nadie publica, la **porción lab
 
 **El salario es lo que decide.** En México, las plantas que exportaron más pagaron mejor a trabajadores parecidos, según datos que siguen a cada empresa y a cada empleado. No ocurre solo ni en todas partes, y por eso se pide desde la convocatoria. El umbral no puede ser igual para todos: la confección ya destina cerca de 38% de su valor a pagar apenas el mínimo, mientras una planta de alimentos tiene mucho más margen. Se compara a cada proyecto con el promedio de su propio sector y se sube desde ahí.
 
-**La participación ayuda, y se queda corta por sí sola.** Francia obliga a repartir parte de la utilidad extraordinaria. Nimier-David, Sraer y Thesmar (2023) estudiaron qué pasó al extender la regla a empresas de 50 a 100 empleados: los trabajadores ganaron 1,8 puntos más del valor agregado, sobre todo los de menor calificación; la inversión no cayó y la productividad tampoco subió. Lo pagaron los accionistas (77%) y el fisco (23%). El plan la toma en versión contractual, para todo proyecto que reciba apoyo público. Es la cláusula de retorno simétrico del [Frente XIII](../frentes/frente-13-integridad-mecanismos.md) con destino definido: la mitad de la franja va a los trabajadores, por partes iguales, y la otra mitad a reinversión en el municipio. Se calcula sobre ventas por encima de la proyección, porque la utilidad declarada es más fácil de maquillar. La proporción es una propuesta inicial.
+**La participación ayuda, y se queda corta por sí sola.** Francia obliga a repartir parte de la utilidad extraordinaria. Nimier-David, Sraer y Thesmar (2023) estudiaron qué pasó al extender la regla a empresas de 50 a 100 empleados: los trabajadores ganaron 1,8 puntos más del valor agregado, sobre todo los de menor calificación; la inversión no cayó y la productividad tampoco subió. Lo pagaron los accionistas (77%) y el fisco (23%). El plan la toma en versión contractual, para todo proyecto que reciba apoyo público. Es la cláusula de retorno simétrico del [Frente XIII](../frentes/frente-13-integridad-mecanismos.md) con destino definido: la mitad de la franja va a los trabajadores, por partes iguales, y la otra mitad a reinversión en el municipio. Se calcula sobre ventas por encima de la proyección, porque la utilidad declarada es más fácil de maquillar. La proporción es una propuesta inicial. El tamaño de la franja, la subasta de apoyos y las reglas para que el capital se quede están en [Financiar el desarrollo](financiacion-del-desarrollo.md).
 
 **Las acciones usan una ley dormida.** La norma vigente permite repartir en acciones hasta 10% de la utilidad sin que esa parte pague renta en cabeza del empleador, y libera de impuesto al trabajador durante cinco años si las conserva. Aplica a quienes ganan hasta 200 UVT mensuales, unos $11 millones. La revisión de estudios de IZA encuentra una relación positiva y pequeña con el desempeño de la empresa y mayor estabilidad del empleo, sin poder probar que una cause la otra. El riesgo es que el trabajador pierda empleo y ahorro el mismo día si la empresa quiebra, así que las acciones se suman al salario y no reemplazan ni la pensión ni las cesantías.
 
@@ -68,7 +68,7 @@ El plan adopta entonces una medida que hoy casi nadie publica, la **porción lab
 
 **El límite es la competencia.** Quien presta o invierte compara con otros países, y si el reparto se exige sin mirar la productividad, la planta se va a otra parte. La salida es ofrecer lo que baja costos sin bajar salarios (vía, energía, formación, crédito largo) y pedir a cambio una porción laboral que se conoce antes de firmar.
 
-**La definición de empleo de calidad es una sola en todo el plan:** contrato directo con cotización completa, al menos doce meses, salario por encima del promedio del sector en la región y formación certificada. El puente anterior produce empleo formal, que es menos exigente, y se reporta aparte.
+**La definición de empleo de calidad es una sola en todo el plan** (la explica [Industrias que emplean](industrias-que-emplean.md)): contrato directo con cotización completa, al menos doce meses, salario por encima del promedio del sector en la región y formación certificada. El puente anterior produce empleo formal, que es menos exigente, y se reporta aparte.
 
 **Falta una condición en el régimen de grandes inversiones.** La Ley 2646 de 2026 les ofrece una tarifa de renta de 20% durante 16 años, frente a la general de 35%, y exige inversión mínima y 30% de compras nacionales. En los resúmenes consultados no aparece un número de empleos exigible. Un reglamento puede pedir que se reporten; volverlos requisito para conservar la tarifa necesita ley, y no debe aplicarse a quien ya firmó.
 
@@ -95,25 +95,15 @@ Sobre el patrimonio, la experiencia propia es útil. Londoño-Vélez y Ávila-Ma
 
 ## Lo que ya está en el plan y también redistribuye
 
-La tierra es el activo peor repartido, y su ruta (catastro, titulación con paquete completo, predial progresivo con el pequeño exento) está en el [Frente II](../frentes/frente-02-reforma-agraria.md). La salud y la educación están en los [Frentes VI](../frentes/frente-06-salud.md) y [VII](../frentes/frente-07-educacion.md). Aquí se agrega solo un criterio: en igualdad de condiciones, la inversión nueva en calidad va primero al colegio y al hospital donde está el 40% más pobre.
+La tierra es el activo peor repartido, y su ruta (catastro, titulación con paquete completo, predial progresivo con el pequeño exento) está en el [Frente II](../frentes/frente-02-reforma-agraria.md), con el detalle en [Redistribuir la tierra](redistribuir-tierra-sin-conflicto.md) y [Catastro](catastro-acelerado.md). La salud y la educación están en los [Frentes VI](../frentes/frente-06-salud.md) y [VII](../frentes/frente-07-educacion.md). Aquí se agrega solo un criterio: en igualdad de condiciones, la inversión nueva en calidad va primero al colegio y al hospital donde está el 40% más pobre.
 
 En pensiones, el Ministerio de Hacienda afirmó en 2021 que 74% de los subsidios iba a los dos quintiles más altos. La Ley 2381 busca corregir parte de eso y entra a regir el 1 de abril de 2027, con nueve disposiciones devueltas a la Cámara. La Corte ha revisado hasta ahora el trámite, no el contenido. El plan la implementa si se sostiene y no crea ningún subsidio pensional nuevo por encima del piso.
 
 ## La cuenta de empleo y redistribución
 
-El empleo directo y la redistribución gastan contra el mismo espacio fiscal, el del [Cuadro fiscal](cuadro-fiscal.md). Puestos juntos, en un año inicial:
+El empleo directo y la redistribución gastan contra el mismo espacio fiscal. Lo propio de esta sección suma $7,1 billones en un año inicial: $5,7 para completar los doce giros de Colombia Mayor, si el faltante se confirma, $1,0 para la primera etapa contra la pobreza extrema y $0,4 para el puente a la formalidad. La canasta de [Industrias que emplean](industrias-que-emplean.md) agrega $5 billones. Con la tierra y el catastro, el total se acerca a $14 billones, y la suma completa está en el [Cuadro fiscal](cuadro-fiscal.md).
 
-| Uso | Billones al año |
-|---|---|
-| Completar los doce giros de Colombia Mayor, si el faltante se confirma | 5,7 |
-| Primera etapa contra la pobreza extrema | 1,0 |
-| Puente a la formalidad, en régimen | 0,4 |
-| Canasta de empleo (obra, cuidado, vivienda y capital de banca de desarrollo; incluye el programa de empleo en los nodos), monto de arranque | 5,0 |
-| **Subtotal de empleo y redistribución** | **12,1** |
-
-*No incluye la tierra ni el catastro, que suman cerca de $2 billones más y se cuentan con el resto en el [Cuadro fiscal](cuadro-fiscal.md).*
-
-El escenario base deja entre $20 y $30 billones si no se cuenta el ahorro de intereses. De ahí también salen los nodos, el Servicio Nacional de Vida ($2,8 a $5,2 billones) y el ajuste para llegar al déficit de 5%. Por eso la canasta de empleo arranca con $5 billones y no con los $10 de su versión completa, que llevaría este subtotal a $17,1 y pondría en riesgo los giros si el espacio resulta ser el más bajo. Aun así, en ese extremo queda poco margen para el ajuste. El orden es:
+El escenario base deja entre $20 y $30 billones si no se cuenta el ahorro de intereses. De ahí también salen los nodos, el Servicio Nacional de Vida ($2,8 a $5,2 billones) y el ajuste para llegar al déficit de 5%. Por eso la canasta de empleo arranca con $5 billones y no con los $10 de su versión completa, que llevaría el total a unos $19 y pondría en riesgo los giros si el espacio resulta ser el más bajo. Aun así, en ese extremo queda poco margen para el ajuste. El orden es:
 
 1. Los doce giros del adulto mayor. Interrumpirlos golpea a quien no puede trabajar.
 2. El puente a la formalidad, por barato y porque se evalúa rápido.

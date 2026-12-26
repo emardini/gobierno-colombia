@@ -31,7 +31,7 @@ La ESEPGUA en La Guajira: de 1% a 30% de cobertura rural en Uribia en un año; l
 
 | Municipio / Región | Estado heredado | Inversión | Acción | Empleo permanente |
 |---|---|---|---|---|
-| Buenaventura | $274.719M en vigencias futuras 2026-2029; 11 proyectos; crisis activa (carros tanque abril 2026); del crédito de la CAF por US$76 millones se había desembolsado 3,8% a septiembre de 2026 | $274.719M + operación | Ejecutar 100% (histórico 22%); EOC; viaducto Río Dagua prioridad Año 1 | 150-250 |
+| Buenaventura | $274.719M en vigencias futuras 2026-2029; 11 proyectos; crisis activa (carros tanque abril 2026); del crédito de la CAF por US$76 millones se había desembolsado 3,8% a septiembre de 2026 (el plan pide convertir a pesos cada desembolso) | $274.719M + operación | Ejecutar 100% (histórico 22%); EOC; viaducto Río Dagua prioridad Año 1 | 150-250 |
 | Tumaco | Acueducto cerca del 80% (mayo de 2026, según la alcaldía), Banco Mundial + Fondo PAZcífico | ~$92 mil millones + operación | Terminar el 20% restante en Año 1; entregar con O&M; conectar con seguridad del nodo | 80-120 |
 | La Guajira (Uribia, Manaure, Maicao, Riohacha) | 136 obras Plan Wüin Ülees; solución estructural de $2,3 billones, prevista para jul-2026 y sin adjudicación pública encontrada a dic-2026; 4 desalinizadoras | $2,3 billones + O&M | Adjudicar en primeros 90 días; replicar ESEPGUA; 500.000 beneficiarios | 600-1.000 |
 | Quibdó + Condoto | CONPES 4165 de 2025: 42 proyectos nacionales por $1,14 billones (2026-2028), con Quibdó y Condoto incluidos; 23 en obra y 13,1% de los recursos girados o en trámite de giro (informe de los 100 días, 2026); ESP de Quibdó en quiebra | Parte del CONPES de $1,14 billones | Rescatar/reemplazar la ESP con EOC; captación pluvial rural | 100-180 |

@@ -38,7 +38,7 @@ El empleo no es un frente aparte, es un resultado con dos motores: la productivi
 
 ### [II. Reforma agraria](frentes/frente-02-reforma-agraria.md)
 
-Titular tres millones de hectáreas en cuatro años, siempre con paquete habilitador (crédito, asistencia, mercado y vía) y nunca el título solo. Dos carriles según quién controle el territorio: el nodo lleva el Estado completo a la frontera violenta antes de tocar la tierra, y un motor georgista municipal (impuesto progresivo al suelo ocioso) vuelve ruinoso retener latifundio improductivo donde ya hay control y catastro. Se apoya en herramientas que ya son ley.
+Titular tres millones de hectáreas en cuatro años, siempre con paquete habilitador (crédito, asistencia, mercado y vía) y nunca el título solo. Dos carriles según quién controle el territorio: el nodo lleva el Estado completo a la frontera violenta antes de tocar la tierra, y un motor georgista municipal (impuesto progresivo al suelo ocioso) vuelve ruinoso retener latifundio improductivo donde ya hay control y catastro. Se apoya en herramientas que ya son ley. La redistribución empieza por la tierra que ya es pública, y quien recibe una parcela puede salir sin que vuelva a concentrarse ([detalle](transversal/redistribuir-tierra-sin-conflicto.md)).
 
 ### [III. Seguridad, soberanía e inteligencia](frentes/frente-03-seguridad.md)
 
@@ -100,7 +100,7 @@ El núcleo cabe en el escenario base (25 a 38 billones al año por evasión, efi
 
 ### [Crecer y repartir](transversal/crecer-y-repartir.md)
 
-La pobreza bajó en 2025 sobre todo por el trabajo, y los impuestos y las transferencias corrigen poco. El plan propone un piso que se pague los doce meses (Colombia Mayor completo y, por etapas, la pobreza extrema), un puente para que formalizarse no cueste la ayuda, y prioridad en el apoyo público para los proyectos que dejen mayor parte de su valor en salarios. La reforma tributaria progresiva queda redactada a la espera de mayoría. El primer año cuesta unos 12 billones, incluidos 5 para empleo directo, y en el extremo bajo del espacio fiscal deja poco margen para el ajuste.
+La pobreza bajó en 2025 sobre todo por el trabajo, y los impuestos y las transferencias corrigen poco. El plan propone un piso que se pague los doce meses (Colombia Mayor completo y, por etapas, la pobreza extrema), un puente para que formalizarse no cueste la ayuda, y prioridad en el apoyo público para los proyectos que dejen mayor parte de su valor en salarios. La reforma tributaria progresiva queda redactada a la espera de mayoría. El primer año cuesta unos 7 billones. Con el empleo directo, la tierra y el catastro, las propuestas nuevas suman cerca de 14, y en el extremo bajo del espacio fiscal deja poco margen para el ajuste.
 
 ### [Viabilidad jurídica: qué se puede sin Congreso](transversal/viabilidad-juridica.md)
 

@@ -51,10 +51,20 @@ En lugar de un frente paralelo a los demás, es la capa de valor agregado que el
 
 ## 10.3 El mecanismo que convierte la intención en sistema
 
+El crédito, las garantías y la inversión extranjera que sostienen este mecanismo se detallan en [Financiar el desarrollo](../transversal/financiacion-del-desarrollo.md). Hay un punto por resolver con concepto jurídico: el acuerdo de subvenciones de la OMC prohíbe las ayudas atadas a exportar, y el apoyo descrito abajo se condiciona a exportación verificada. Mientras se aclara, la exportación sirve para medir el resultado, y la condición para recibir ayuda pública es la productividad medida por un tercero.
+
 - **Compras públicas estratégicas como primer cliente:** salud compra APIs nacionales, Defensa compra antidrones colombianos, la FAC usa MRO nacional. Sin gasto adicional, redirige compras existentes.
 - **Transferencia tecnológica obligatoria** en todo contrato de importación de tecnología estratégica.
 - **Concentración de recursos escasos:** dos o tres clústeres con ventaja real, no financiar todo un poco. Esa valentía distingue una política industrial de un catálogo.
 - **Disciplina por desempeño externo (el principio que separa a Corea de la sustitución de importaciones fallida).** La nueva economía de la política industrial (Juhász, Lane y Rodrik, 2024) muestra que la política industrial funciona cuando el apoyo es *condicional, temporal y atado a una métrica externa difícil de falsificar*, y fracasa cuando es permanente, multiplica objetivos y se captura. El empuje coreano de industria pesada funcionó porque ató el apoyo a **exportaciones**: una métrica que un comprador extranjero debe pagar. Por eso, el escalamiento del apoyo a COTECMAR, los APIs y los antidrones se condiciona a **ingreso por exportación verificado por terceros** (o, en su defecto, a productividad medida por un evaluador independiente), no a producción ni a empleo, que son falsificables. El apoyo tiene cláusula de reversión y vencimiento: quien no alcanza el umbral de exportación pierde el beneficio. La compra pública doméstica es la rampa de entrada; la exportación es la prueba de que la apuesta funciona.
+
+## 10.4 Las industrias que emplean
+
+Las cinco apuestas anteriores construyen tecnología, y ninguna va a contratar en masa a una persona bachiller sin experiencia. Esa tarea les corresponde a otras industrias, que tienen su sección propia, [Industrias que emplean](../transversal/industrias-que-emplean.md): transformar alimentos con maquinaria hecha en Colombia como apuesta principal, la confección con condiciones, y el mejoramiento de vivienda como motor rápido. Una canasta pública de empleo, que arranca con $5 billones, las acompaña.
+
+La disciplina de 10.3 se adapta a ellas sin abandonarla. El apoyo exige dos llaves: empleo formal neto verificado en PILA, el mismo registro que usa el [Frente I](frente-01-empleo.md), y al tercer año ventas externas o un precio cercano al internacional. La exportación sigue siendo la prueba final; la PILA evita que se llegue a ella con empleo informal.
+
+Los fertilizantes son un caso aparte. Emplean a poca gente y entran como industria estratégica, porque de ellos depende la comida. Sus metas se miden en nutrientes producidos aquí y en meses de reserva, no en puestos ni en exportaciones. Van en [Fertilizantes](../transversal/fertilizantes.md).
 
 ## La plataforma de trazabilidad: un ejemplo de "primer cliente"
 

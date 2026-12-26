@@ -18,6 +18,7 @@ En este plan el empleo no es un frente aparte, es un resultado, y tiene dos moto
 | Tierra, titulación y catastro | Frente II |
 | Bienes públicos del territorio (vía, riego, energía, conectividad) | El nodo (Columna Vertebral) |
 | Industria avanzada y MRO exportador | Frente X |
+| Industrias intensivas en empleo (alimentos, confección, vivienda) y canasta pública de empleo | [Industrias que emplean](../transversal/industrias-que-emplean.md) |
 
 ## I.1 Las palancas propias de la periferia (operativas)
 
@@ -45,3 +46,5 @@ Servicios digitales (formales por naturaleza), turismo (alto multiplicador, bajo
 El nodo no apuesta solo al autoempleo y las cooperativas. El seguimiento a diez años de programas de gran empuje muestra que el canal por el que los efectos *persisten* tiene menos que ver con el negocio propio y más con que los hogares se diversifican hacia empleo asalariado más productivo, con frecuencia vía movilidad geográfica hacia polos de mayor demanda. Implicación de diseño: cada nodo construye explícitamente el puente al empleo asalariado formal (intermediación laboral, certificación SENA portable entre regiones, vínculo con las empresas ancla y con los polos urbanos del Frente XII) y *no penaliza* la migración del trabajador formado. Un joven del Caquetá que se forma en el nodo y consigue empleo formal en Medellín es un éxito del programa, no una fuga: su PILA sigue contando y su remesa fortalece el nodo de origen.
 
 Para que ese paso no le cueste a la familia la ayuda que recibe, y para que la empresa pequeña pueda asumir los primeros meses de cotización, el puente a la formalidad se detalla en [Crecer y repartir](../transversal/crecer-y-repartir.md).
+
+Para el adulto desocupado que necesita ingreso mientras llega ese empleo, el plan prueba un programa de trabajo en los nodos que empieza con 25.000 puestos. Su costo y sus límites están en [Financiar el desarrollo](../transversal/financiacion-del-desarrollo.md).
