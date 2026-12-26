@@ -2,6 +2,16 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.64] Financiar el desarrollo: empleo primero
+
+- **Nueva sección transversal, [Empleo primero: financiar el desarrollo sin disparar la inflación](docs/transversal/financiacion-del-desarrollo.md)**, a pedido del autor. Toma la teoría monetaria moderna como diagnóstico y como guía de cuánta emisión cabe según la inflación, y no la cuenta como ingreso.
+- **Contenido:** programa de trabajo en los nodos (25.000 puestos al inicio), sustitución selectiva de importaciones, cambio voluntario de TES por inversión de largo plazo, reglas para que el capital se quede y reparta con los trabajadores, y qué hacer si el Banco de la República no acompaña.
+- **Cuadro Fiscal:** nueva tabla que suma una sola vez las cinco propuestas en curso. La canasta de empleo arranca con $5 billones, por decisión del autor.
+- **Cuadro Fiscal, año de equilibrio del nodo:** queda marcado por recalcular, porque el aumento de "más de cinco veces" en el predial parece referirse a avalúos y no a recaudo.
+- **Pesos por defecto, dólares con justificación**, por decisión del autor: nuevo criterio de financiación, aplicado al agua, el Tren del Caribe y el Fondo de Tierras (Anexo Fiscal, Frentes II y XI). El texto muestra cuánto más cuesta y qué debe seguir en dólares.
+- **Frente X:** se advierte que atar ayudas públicas a la exportación puede chocar con el acuerdo de subvenciones de la OMC.
+- Cinco filas nuevas en Fundamentos de investigación (36 a 40) y enlaces desde los Frentes I, V, X, XIII y XV.
+
 ## [1.63] Redistribuir la tierra por la ley y sin conflicto
 
 - **Sección nueva:** [Redistribuir la tierra por la ley y sin conflicto](docs/transversal/redistribuir-tierra-sin-conflicto.md). Ordena la reforma (primero lo que ya es público, luego los baldíos ante los jueces, al final una compra pequeña por subasta), con ocho mecanismos, costo, vía jurídica y límites.

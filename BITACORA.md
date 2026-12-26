@@ -259,3 +259,9 @@ Al leer la propuesta, el autor echó de menos los fertilizantes y recordó que C
 El autor pidió una reforma agraria legal y sin conflicto. Al revisar las cifras apareció algo que la discusión pública suele saltarse: el Estado dice tener cerca de un millón de hectáreas sin entregar, y pagó 537 predios de los que solo tres estaban a su nombre. Antes de pelear por más tierra había que saber repartir la propia. De ahí el orden nuevo, que deja la compra para el final.
 
 La otra decisión fue sobre la puerta de salida. El plan prohibía vender la parcela durante diez años, por miedo a que volviera a los de siempre. El autor respondió que siempre hay que dejar salida, pero sin quedar como antes. La regla que resultó es sencilla de decir: el que se va recibe lo suyo, y no escoge a quién le queda la tierra. Hacerlo completo exige una ley, porque la norma actual solo permite vender por fuerza mayor.
+
+## v1.64: Cuánto se puede hacer con pesos propios
+
+El autor hizo una pregunta que muchos se hacen y pocos responden bien: si la deuda está en pesos y el Estado emite los pesos, por qué no usarlos. La respuesta fue cambiando con la conversación. Empezó en un no prudente y terminó en una escalera que dice cuánto cabe hoy, cuánto si la inflación cede y cuánto en una emergencia. El autor recordó dos cosas que el primer borrador pesaba mal, que Colombia debe poco en moneda extranjera y que hay máquinas paradas, y los datos le dieron la razón en ambas.
+
+También advirtió que el Banco de la República podía oponerse. De ahí salió una regla sana para cualquier plan: ninguna promesa de empleo público ni de obra depende del permiso de una entidad que el Gobierno no controla. Quedó escrito lo que incomoda, que ni el peldaño más alto en tiempos normales cubre el déficit.

@@ -51,6 +51,8 @@ En lugar de un frente paralelo a los demás, es la capa de valor agregado que el
 
 ## 10.3 El mecanismo que convierte la intención en sistema
 
+El crédito, las garantías y la inversión extranjera que sostienen este mecanismo se detallan en [Financiar el desarrollo](../transversal/financiacion-del-desarrollo.md). Hay un punto por resolver con concepto jurídico: el acuerdo de subvenciones de la OMC prohíbe las ayudas atadas a exportar, y el apoyo descrito abajo se condiciona a exportación verificada. Mientras se aclara, la exportación sirve para medir el resultado, y la condición para recibir ayuda pública es la productividad medida por un tercero.
+
 - **Compras públicas estratégicas como primer cliente:** salud compra APIs nacionales, Defensa compra antidrones colombianos, la FAC usa MRO nacional. Sin gasto adicional, redirige compras existentes.
 - **Transferencia tecnológica obligatoria** en todo contrato de importación de tecnología estratégica.
 - **Concentración de recursos escasos:** dos o tres clústeres con ventaja real, no financiar todo un poco. Esa valentía distingue una política industrial de un catálogo.

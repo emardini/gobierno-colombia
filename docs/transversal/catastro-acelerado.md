@@ -148,7 +148,7 @@ El problema es de tiempos. Esa línea se paga en cuatro años con uno de gracia,
 
 Financiar en pesos quita el riesgo del dólar, pero no sale gratis. Los TES pagaban más de 13% a comienzos de octubre de 2026, de modo que cada billón emitido cuesta unos $130.000 millones de intereses al año, y toda esta deuda cuenta en el déficit. Tampoco es emisión del Banco de la República: son préstamos de ahorradores.
 
-Este gasto no está sumado todavía en el [Cuadro fiscal](cuadro-fiscal.md) y compite con los demás usos del mismo espacio. Si no cabe todo, la versión mínima es el borrador nacional más las prioridades 1 a 3. Las brigadas del [Servicio Nacional de Vida](../frentes/frente-14-servicio-nacional.md) ponen parte del trabajo de campo y su costo no se suma otra vez.
+El primer año de este gasto ya está sumado en el [Cuadro fiscal](cuadro-fiscal.md) y compite con los demás usos del mismo espacio. Si no cabe todo, la versión mínima es el borrador nacional más las prioridades 1 a 3. Las brigadas del [Servicio Nacional de Vida](../frentes/frente-14-servicio-nacional.md) ponen parte del trabajo de campo y su costo no se suma otra vez.
 
 ## Qué se puede hacer y por qué vía
 
