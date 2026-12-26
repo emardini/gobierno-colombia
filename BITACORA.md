@@ -280,7 +280,7 @@ La otra corrección duele más. El plan sostenía que un nodo se paga solo entre
 
 ## v1.68: Tener razón no alcanza
 
-Llegaron cuatro críticas y casi todas apuntaban al hueco fiscal. Parte de ese reclamo pierde fuerza cuando se recuerda que el país emite su moneda y debe sobre todo en ella. Pero quedó en pie lo que no depende de ninguna teoría: el plan contaba como segura una plata de la DIAN que otra de sus secciones llamaba incierta, y sumaba un ahorro de intereses que solo llega si el déficit ya bajó. Se corrigió, y se hizo la cuenta de lo que pasa si todo falla junto. Alcanza para muy poco, y ahora está escrito qué se protege primero.
+Llegaron cuatro críticas y casi todas apuntaban al hueco fiscal. Parte de ese reclamo pierde fuerza cuando se recuerda que el país emite su moneda y debe sobre todo en ella. Pero quedó en pie lo que no depende de ninguna teoría: el plan contaba como segura una plata de la DIAN que otra de sus secciones llamaba incierta, y sumaba un ahorro de intereses que solo llega si el déficit ya bajó. Tampoco era caja el ahorro del diésel, que el Congreso no aprobó. Se corrigió, y se hizo la cuenta de lo que pasa si todo falla junto. Alcanza para muy poco, y ahora está escrito qué se protege primero.
 
 La crítica que más dolió fue la de ingenuidad política, y el autor la aceptó. El camino es estrecho. La respuesta fue escoger tres batallas para el primer año, poner en el calendario unas elecciones regionales que el plan no mencionaba y decir en público qué se negocia. El autor fue más lejos: quiere que otros adopten el plan, algo mucho más grande que una persona.
 

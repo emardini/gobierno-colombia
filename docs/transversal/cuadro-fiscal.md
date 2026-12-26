@@ -17,10 +17,12 @@ Vive solo de lo que el Ejecutivo controla más directamente. Demuestra que el n�
 | Palanca | Mecanismo | Estimación anual | Control |
 |---|---|---|---|
 | Reducción de evasión | Cruce DIAN-PILA-catastro; cobro corto; DIAN técnica | +$10-15 billones, **por confirmar** con el piloto del [Frente V](../frentes/frente-05-fiscal.md) | Ejecutivo + administración tributaria |
-| Eficiencia del gasto | Subsidios regresivos (FEPC), nóminas, lo recuperado por anticorrupción | −$10-15 billones | Ejecutivo |
-| **Espacio fiscal del escenario base** | | **$20-30 billones/año si todo rinde; $10-15 mientras la DIAN no pruebe su parte** | |
+| Eficiencia del gasto | Subsidios regresivos (FEPC), nóminas, lo recuperado por anticorrupción | −$10-15 billones, **por confirmar** medida por medida | Ejecutivo, con alto costo político |
+| **Espacio fiscal del escenario base** | | **$20-30 billones/año si todo rinde; $10-15 si solo rinde una de las dos palancas; nada está asegurado hoy** | |
 
-**Dos correcciones a la versión anterior, que hablaba de $25-38 billones.** El ahorro de intereses ($5-8 billones) sale de la suma: depende de que primero baje el déficit, y contarlo para bajar el déficit era un razonamiento circular. Si llega, es alivio. Y el recaudo adicional de la DIAN deja de tratarse como seguro. La entidad sumó más de 10.000 empleados, hasta pasar de 21.900, y el recaudo siguió cerca de 14,5% del PIB ([El Colombiano, mayo de 2026](https://www.elcolombiano.com/negocios/dian-sumo-10000-empleos-y-no-mejoro-recaudo-KL36974619)). Más gente, por sí sola, no trajo más recaudo. Hasta que el piloto muestre plata nueva, ningún gasto permanente se apoya en ella.
+**Tres correcciones a la versión anterior, que hablaba de $25-38 billones.** El ahorro de intereses ($5-8 billones) sale de la suma: depende de que primero baje el déficit, y contarlo para bajar el déficit era un razonamiento circular. Si llega, es alivio. El recaudo adicional de la DIAN deja de tratarse como seguro. La entidad sumó más de 10.000 empleados, hasta pasar de 21.900, y el recaudo siguió cerca de 14,5% del PIB ([El Colombiano, mayo de 2026](https://www.elcolombiano.com/negocios/dian-sumo-10000-empleos-y-no-mejoro-recaudo-KL36974619)). Más gente, por sí sola, no trajo más recaudo. Hasta que el piloto muestre plata nueva, ningún gasto permanente se apoya en ella.
+
+La eficiencia del gasto tampoco es caja segura. Su pieza más grande es el diésel, y en diciembre de 2026 el presidente pidió [sacar ese ajuste](https://cambiocolombia.com/economia/articulo/2026/12/subsidio-diesel-deficit-fepc-ley-de-rescate) de la Ley de Rescate y [las plenarias lo quitaron](https://www.semana.com/economia/macroeconomia/articulo/ley-de-rescate-fiscal-que-cambio-en-el-congreso-y-cuales-son-los-puntos-que-deberan-definirse-en-la-conciliacion/202600/); falta confirmar el texto final. La nómina ya la recorta esa misma ley, así que ese ahorro no se puede contar otra vez. Cada medida entra a la cuenta cuando tenga norma, responsable y cifra comprobada. Los giros al adulto mayor y la formalización necesitan una fuente con nombre propio antes de anunciarse.
 
 Con este espacio se financian: los 3 nodos de Ola 1, los Equipos Territoriales, el piso universal, el estándar mínimo de calidad y el costo neto del Servicio Nacional de Vida, que es voluntario. **Ningún compromiso duro del núcleo se construye sobre el dividendo ético ni sobre la reforma tributaria.**
 
@@ -92,7 +94,7 @@ De dónde sale cada cifra:
 
 El nodo se justifica por lo que cambia en la vida de la gente y por lo poco que pesa en el presupuesto nacional. Presentarlo como una inversión que se devuelve sola sería prometer lo que estas cifras no muestran.
 
-**El límite de este costeo, sin rodeos.** Estas cifras son un modelo de orden de magnitud, no un presupuesto ejecutado ni una partida aprobada. Los rubros de vía y catastro se apoyan en comparaciones externas (costos típicos de proyectos similares en Colombia) y no en un estudio de ingeniería del nodo específico, que solo existiría tras la Fase 0. El valor de este ejercicio no es la precisión de cada cifra, es demostrar que el orden de magnitud del costo de un nodo es manejable frente al espacio fiscal, y que cualquiera puede recalcularlo si tiene mejor información: cambiar el supuesto del salario, del costo por predio, del predial o de los empleos, y ver si la conclusión se sostiene.
+**El límite de este costeo, sin rodeos.** Estas cifras son un modelo de orden de magnitud, no un presupuesto ejecutado ni una partida aprobada. Los rubros de vía y catastro se apoyan en comparaciones externas (costos típicos de proyectos similares en Colombia) y no en un estudio de ingeniería del nodo específico, que solo existiría tras la Fase 0. Tampoco incluyen los servicios que completan el nodo (agua, salud, colegios, justicia), que se pagan con otros presupuestos y no están sumados. El valor de este ejercicio es que cualquiera puede recalcularlo si tiene mejor información: cambiar el supuesto del salario, del costo por predio, del predial o de los empleos, y ver si la conclusión se sostiene.
 
 ## Senda de déficit reconciliada
 
@@ -123,7 +125,7 @@ Cinco propuestas gastan contra el mismo espacio del escenario base. Esta tabla l
 | [Catastro](catastro-acelerado.md), primer año | 0,7 a 0,9 |
 | **Total** | **cerca de 14** |
 
-De los $20 a $30 billones del escenario base salen también el Servicio Nacional de Vida ($0,3 a $0,6 billones el primer año, hasta $2,2 después), los nodos y el ajuste del déficit. En el extremo bajo casi no queda nada para el ajuste, y sin el recaudo de la DIAN no cabe todo.
+De los $20 a $30 billones del escenario base salen también el Servicio Nacional de Vida ($0,3 a $0,6 billones el primer año, hasta $2,2 después), los nodos y el ajuste del déficit. En el extremo bajo casi no queda nada para el ajuste, y con una sola palanca no cabe todo.
 
 **Qué se protege si falta plata.** Este es el orden, por decisión del autor:
 
@@ -133,7 +135,7 @@ De los $20 a $30 billones del escenario base salen también el Servicio Nacional
 4. El catastro.
 5. La compra y redistribución de tierras y las industrias nuevas.
 
-El primer nodo cuesta tan poco, entre $0,02 y $0,03 billones el primer año, que cabe en cualquier escenario. El orden decide de verdad entre los otros. Quedan dos partidas sin puesto asignado, la primera etapa contra la pobreza extrema ($1,0 billones) y el Servicio voluntario; mientras se define, esperan a que lo protegido esté pagado.
+El primer nodo pesa poco en esta cuenta, entre $0,02 y $0,03 billones el primer año, pero ese costeo no incluye agua, salud, colegios ni justicia. Mientras no se costee completo, no se puede afirmar que quepa en cualquier escenario. Quedan dos partidas sin puesto asignado, la primera etapa contra la pobreza extrema ($1,0 billones) y el Servicio voluntario; mientras se define, esperan a que lo protegido esté pagado.
 
 Aparte quedan $1,4 billones de compras de tierra anteriores sin pagar, por el monto que pase la auditoría. Tampoco está en la tabla la reserva rotativa de fertilizantes, que inmovilizaría entre $0,19 y $0,37 billones en producto (30 o 60 días de consumo, sin fletes ni bodega): es capital que rota y todavía no tiene fuente.
 
@@ -146,7 +148,7 @@ Las compras de TES por el Banco de la República y el crédito con garantía pú
 | Crecimiento 1 pp menor de lo proyectado | Menor recaudo estructural en Años 3-4 | El núcleo no depende del crecimiento alto; las olas siguientes se ralentizan vía el activador por resultado, el diseño ya es contracíclico |
 | El rating no se recupera a tiempo | El ahorro de intereses llega más tarde | El escenario base no presupuesta el ahorro de intereses como financiación de gasto nuevo; es alivio, no fuente |
 | La reforma tributaria no pasa | Sin los +$8-11 billones/año | Se opera en escenario base; las olas se espacian, pero el núcleo se cumple |
-| Los ahorros de eficiencia del gasto rinden la mitad | $5-7,5 billones/año menos | Afecta el espacio firme: se aplica el orden de protección y las olas siguientes se espacian |
+| Los ahorros de eficiencia del gasto rinden la mitad | $5-7,5 billones/año menos | Se aplica el orden de protección y las olas siguientes se espacian |
 | El dividendo ético (empleo por reasignación) rinde menos de lo estimado | Menos empleo reasignado (60.000-97.000 es el rango completo) | El dividendo ético se mide en empleos, no en billones, y ningún compromiso duro del núcleo lo presupuesta como fuente fiscal: es *margen al alza* de cohesión social, no de caja, así que su faltante no descuadra ni el núcleo ni la senda de déficit |
 | Cae el precio o la demanda del petróleo antes de lo previsto | El fisco pierde de golpe una renta de la que hoy depende cerca del 41% de las exportaciones (combustibles e industrias extractivas, enero a octubre de 2026) (ver Frente XV) | No es un riesgo hipotético, es tendencial: se trata como certeza de calendario incierto, no como cisne negro. La hoja de ruta fiscal de la transición (Frente XV) reinvierte de forma trazable la renta fósil que aún entra en diversificación productiva, para que el hueco no aparezca de un día para otro cuando el precio caiga |
 | Un desastre climático mayor (inundación, sequía prolongada) golpea el gasto y el recaudo a la vez | Gasto de emergencia no presupuestado y caída simultánea de recaudo en la zona afectada | El fondo de contingencia de desastres se dimensiona como compromiso duro, no como discrecional de coyuntura, y el criterio de nodo prioriza la reconstrucción sobre municipios ya mapeados por riesgo climático, para no empezar de cero cada vez |
@@ -157,9 +159,10 @@ Las compras de TES por el Banco de la República y el crédito con garantía pú
 |---|---|---|
 | Todo rinde | 20 a 30 | Las propuestas nuevas (cerca de 14) y entre 6 y 16 para bajar el déficit |
 | La DIAN no aporta nada durante el piloto | 10 a 15 | Giros, puente, primer nodo y la canasta de empleo, completa en el extremo alto y a tres cuartas partes en el bajo. El catastro y la tierra entran solo cerca del extremo alto. Casi nada para el déficit |
-| La DIAN rinde la mitad, los ahorros se retrasan dos años y la economía crece un punto menos | 2 a 4,5 | El primer nodo y una parte de los giros. Ni siquiera los giros completos (5,7) |
+| La DIAN rinde la mitad, los ahorros se retrasan dos años y la economía crece un punto menos | 2 a 4,5 | Una parte de los giros, que completos valen 5,7 |
+| Ninguna de las dos palancas rinde | 0 | Nada nuevo, salvo que se recorte otro gasto o suba el déficit |
 
-El último renglón suma $5 a $7,5 billones de la DIAN, cero de eficiencia, y resta cerca de $3 billones, que es lo que deja de recaudarse con un punto menos de PIB y un recaudo de 14,5%.
+El tercer renglón suma $5 a $7,5 billones de la DIAN, cero de eficiencia, y resta cerca de $3 billones, que es lo que deja de recaudarse con un punto menos de PIB y un recaudo de 14,5%.
 
 **Qué se hace depende de por qué falta la plata.** Hay dos faltantes distintos, y confundirlos sale caro.
 

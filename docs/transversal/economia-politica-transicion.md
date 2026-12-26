@@ -68,9 +68,10 @@ Tener un buen plan no da los votos para aplicarlo. Este necesita que otros lo ad
 | 2027 a 2029 | Quién adopta el plan, qué parte y con qué equipo |
 | Marzo a mayo de 2030 | Congreso y Presidencia |
 | Agosto de 2030 a mediados de 2031 | Plan de desarrollo, plan de inversiones y primer presupuesto propio |
-| Octubre de 2031 | Elecciones regionales, a mitad del segundo año |
+| Finales de junio de 2031 | Se cierra la firma de convenios con alcaldías y gobernaciones por la ley de garantías |
+| Octubre de 2031 | Elecciones regionales, a comienzos del segundo año |
 
-La última fecha pesa mucho. Los alcaldes que firmen el nodo en agosto de 2030 tendrán menos de 17 meses por delante. Lo que no esté andando y tenga vecinos que lo defiendan antes de octubre de 2031 llega débil a la conversación con el alcalde siguiente (ver el relevo en la [Columna vertebral](../05-columna-vertebral.md), 3.4.1).
+Las dos últimas fechas pesan mucho. La [Ley 996 de 2005](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=22239) (art. 38) prohíbe a alcaldes y gobernadores celebrar convenios interadministrativos para ejecutar recursos públicos en los cuatro meses anteriores a las elecciones. Los pactos de nodo tienen entonces unos diez meses para firmarse, no catorce. Los alcaldes que firmen el nodo en agosto de 2030 tendrán menos de 17 meses por delante. Lo que no esté andando y tenga vecinos que lo defiendan antes de octubre de 2031 llega débil a la conversación con el alcalde siguiente (ver el relevo en la [Columna vertebral](../05-columna-vertebral.md), 3.4.1).
 
 **El piso de la negociación.** La Constitución le da al gobierno dos respaldos. Si el Congreso no aprueba el plan de inversiones en tres meses, puede ponerlo en vigencia por decreto con fuerza de ley ([art. 341](https://www.constitucioncolombia.com/titulo-12/capitulo-2/articulo-341)). Si no expide el presupuesto, rige el proyecto que el gobierno presentó a tiempo ([art. 348](https://www.constitucioncolombia.com/titulo-12/capitulo-3)). El presupuesto de 2025 salió así. Sirven para no quedar paralizado y para negociar sin comprar votos. No crean impuestos, la Corte los interpreta de forma restrictiva (C-1403 de 2000) y usarlos cuesta relaciones con el Congreso. Su alcance necesita concepto jurídico.
 

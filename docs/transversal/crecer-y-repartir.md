@@ -103,14 +103,14 @@ En pensiones, el Ministerio de Hacienda afirmó en 2021 que 74% de los subsidios
 
 El empleo directo y la redistribución gastan contra el mismo espacio fiscal. Lo propio de esta sección suma $7,1 billones en un año inicial: $5,7 para completar los doce giros de Colombia Mayor, si el faltante se confirma, $1,0 para la primera etapa contra la pobreza extrema y $0,4 para el puente a la formalidad. La canasta de [Industrias que emplean](industrias-que-emplean.md) agrega $5 billones. Con la tierra y el catastro, el total se acerca a $14 billones, y la suma completa está en el [Cuadro fiscal](cuadro-fiscal.md).
 
-El escenario base deja entre $20 y $30 billones si todo rinde, y la mitad mientras la DIAN no pruebe su parte. De ahí también salen los nodos, el Servicio Nacional de Vida ($0,3 a $0,6 billones el primer año) y el ajuste para llegar al déficit de 5%. Por eso la canasta de empleo arranca con $5 billones y no con los $10 de su versión completa, que llevaría el total a unos $19 y pondría en riesgo los giros si el espacio resulta ser el más bajo. Aun así, en ese extremo queda poco margen para el ajuste. El orden, dentro de esta cuenta, es (el de todo el plan está en el [Cuadro fiscal](cuadro-fiscal.md)):
+El escenario base deja entre $20 y $30 billones si todo rinde, y la mitad si solo rinde una de sus dos palancas. De ahí también salen los nodos, el Servicio Nacional de Vida ($0,3 a $0,6 billones el primer año) y el ajuste para llegar al déficit de 5%. Por eso la canasta de empleo arranca con $5 billones y no con los $10 de su versión completa, que llevaría el total a unos $19 y pondría en riesgo los giros si el espacio resulta ser el más bajo. Aun así, en ese extremo queda poco margen para el ajuste. El orden, dentro de esta cuenta, es (el de todo el plan está en el [Cuadro fiscal](cuadro-fiscal.md)):
 
 1. Los doce giros del adulto mayor. Interrumpirlos golpea a quien no puede trabajar.
 2. El puente a la formalidad, por barato y porque se evalúa rápido.
 3. La canasta de empleo, con $5 billones el primer año. Sube hacia $10 a medida que se compruebe el espacio y que las obras contratadas se ejecuten.
 4. La ampliación del piso contra la pobreza extrema, empezando por los niños.
 
-La primera fuente es el subsidio al diésel, que en 2026 cuesta unos $13,1 billones, más que un año entero de Colombia Mayor. Ya está contado dentro de la eficiencia del gasto del cuadro fiscal, así que no es plata adicional: es la decisión de a quién se le da. Desmontarlo encarece el transporte de alimentos y enfrenta a los camioneros, de modo que va por pasos anunciados y con el piso ya pagado.
+La primera fuente posible es el subsidio al diésel, cuyo ajuste no pasó en el Congreso en diciembre de 2026. Es un gasto que en 2026 cuesta unos $13,1 billones, más que un año entero de Colombia Mayor. Ya está contado dentro de la eficiencia del gasto del cuadro fiscal, así que no es plata adicional: es la decisión de a quién se le da. Desmontarlo encarece el transporte de alimentos y enfrenta a los camioneros, de modo que va por pasos anunciados y con el piso ya pagado.
 
 ## Qué se puede hacer y por qué vía
 
