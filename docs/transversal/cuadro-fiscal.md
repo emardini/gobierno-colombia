@@ -130,7 +130,7 @@ De los $20 a $30 billones del escenario base salen también el Servicio Nacional
 **Qué se protege si falta plata.** Este es el orden, por decisión del autor:
 
 1. Los giros al adulto mayor.
-2. La primera etapa contra la pobreza extrema, monetaria y multidimensional. No hay democracia que se sostenga sobre gente que no tiene con qué comer.
+2. La primera etapa contra la pobreza extrema. No hay democracia que se sostenga sobre gente que no tiene con qué comer. Este dinero ataca la pobreza monetaria; la multidimensional (agua, vivienda, escuela, salud) depende de los frentes que prestan esos servicios.
 3. La formalización (el puente) y la canasta de empleo.
 4. El primer nodo.
 5. El catastro.
