@@ -337,3 +337,9 @@ Poner cada causa frente a quien la atiende mostró también lo que falta. El pla
 Se había descrito al trabajador por cuenta propia como alguien que gana menos del mínimo. El autor corrigió: puede que gane menos o que gane más. Con eso cambió la pregunta. Ya no era cómo ayudar al que gana poco, era cómo cobrarle a alguien que no sabe cuánto va a ganar.
 
 Al revisar la norma apareció que el país acababa de moverse. Desde septiembre se puede cotizar por semanas, pero contando días, y la vendedora que trabaja todo el mes para reunir medio mínimo queda igual. También apareció un antecedente que obliga a la modestia: el monotributo de 2017 atrajo a 84 comerciantes. Por eso la propuesta arranca pequeña, sorteada y con una regla para detenerla.
+
+## v1.77: Empezar por lo que no gasta dólares
+
+El autor trajo un modelo de desarrollo en cuatro fases y se quedó con una idea: empezar por las industrias que necesitan poco de afuera. Después la completó con tres motores, agroindustria, turismo y defensa, y con una esperanza concreta, que el campo termine enseñando a fabricar máquinas.
+
+Los datos del DANE le dieron la razón en lo principal e incomodaron en los detalles. El café, la panela y el turismo gastan pocos dólares y emplean mucho. La vivienda, que se creía nacional, gasta casi tantos como la confección. Y la defensa importa mucho y emplea a poca gente, de modo que entra por lo que enseña y no por los puestos que crea. También cambió el orden de las fases: la obra pública importa desde el primer día, así que ganar dólares no puede esperar a que termine.

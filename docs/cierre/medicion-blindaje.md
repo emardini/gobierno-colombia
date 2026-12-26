@@ -16,7 +16,7 @@
 | % cargos directivos críticos por concurso | Despolitización | Total de cargos en carrera | CNSC + DAFP | Semestral |
 | Homicidios en nodos Ola 1, junto a extorsión, confinamiento y reclutamiento | Seguridad real; los homicidios solos pueden bajar porque un grupo ya manda | Operaciones o bajas | Min. Defensa + Medicina Legal + Unidad para las Víctimas + Defensoría | Trimestral |
 | Índice de confianza territorial | Legitimidad percibida de la fuerza pública; se publica junto a los homicidios y el reclutamiento, nunca solo | Aprobación del gobierno de turno | DANE + academia independiente | Trimestral |
-| Exportaciones de defensa (COTECMAR + CIAC) | Escalamiento industrial | Contratos no ejecutados | ProColombia + Min. Defensa | Anual |
+| Divisas netas de agroindustria, turismo y defensa | Dólares que quedan después de pagar lo importado | Exportaciones brutas o contratos no ejecutados | DANE + Banco de la República | Anual |
 | % egresados del Servicio con empleo formal a 6 meses | Que el servicio produce valor | Número de jóvenes que prestaron servicio | DANE + SENA + PILA | Anual |
 | % plantas de tratamiento operando | Sostenibilidad real | Plantas construidas | Contraloría + Superservicios | Semestral |
 | Personas con acceso real a agua (no nominal) | Resultado del Frente XI | Municipios con proyecto | DANE + CRA | Anual |

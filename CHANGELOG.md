@@ -2,6 +2,19 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.77] Tres motores industriales, ordenados por los dólares que gastan
+
+Los tres motores y empezar por industrias que gastan poco afuera son decisión del autor. Umbrales, señales y peldaños son propuesta y quedan abiertos a su revisión.
+
+- **Tres motores: agroindustria, turismo y defensa**, con la maquinaria del campo como puente. Se reescribe la primera mitad de Industrias que emplean.
+- **Orden con datos.** Contenido importado directo e indirecto, y empleo por billón producido, calculados con las matrices insumo-producto de 2019 y 2021 y la matriz de trabajo del DANE.
+- **Qué cambia del orden anterior.** Los alimentos siguen adelante, pero no todos: primero café, panela, carnes y lácteos. La confección pasa el filtro y queda como apoyo. La vivienda importa casi lo mismo que la confección y no trae dólares: se queda por lo social. La defensa importa mucho y emplea poco, así que crece después.
+- **Cuatro fases**, con la 1 y la 2 a la vez y una señal para pasar a importar máquinas en grande. Escalera de cuatro peldaños: reparar, ensamblar, diseñar y exportar.
+- **Divisas netas** como indicador en Medición. No son condición de la ayuda, por las reglas de la OMC. El Frente X deja de atar el apoyo a exportar y lo ata a empleo y productividad.
+- **Turismo repartido por regiones** en pocas rutas (Frente XII, 12.5). Corregido: decía que el empleo turístico es formal, y 73% es informal en hoteles y restaurantes.
+- **Límites de la defensa** en el Frente X, con cifras de COTECMAR, CIAC e Indumil.
+- Se recortan repeticiones en Financiar el desarrollo, que remite a Industrias.
+
 ## [1.75] Un aporte que sube y baja con el ingreso
 
 Los parámetros son propuesta y quedan abiertos a la revisión del autor.

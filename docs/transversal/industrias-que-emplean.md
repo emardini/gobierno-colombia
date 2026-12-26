@@ -2,9 +2,7 @@
 
 # Industrias que emplean: qué producir, con qué máquinas y para quién
 
-El [Frente X](../frentes/frente-10-industria.md) apuesta por astilleros, medicamentos, antidrones, minerales y biotecnología. Son apuestas de tecnología y están bien donde están, pero ninguna va a contratar en masa a un bachiller sin experiencia. Falta la industria que sí lo haga. Esta sección la escoge con tres preguntas: a cuánta gente emplea, si sus máquinas se pueden hacer en Colombia y, cuando toca importar, si el valor que se agrega aquí lo justifica.
-
-La respuesta es una apuesta principal y otra de choque. La principal es **transformar alimentos con maquinaria hecha en Colombia**, porque es la que más se acerca a cumplir las tres. La de choque es **la confección**, que falla en las máquinas y depende de insumos importados, pero emplea casi el doble de personas por cada peso de valor y duplica lo que compra. Ninguna de las dos alcanza sola para el tamaño del desempleo, y más abajo se dice qué falta.
+El desarrollo industrial de este plan se apoya en tres motores: **agroindustria, turismo y defensa**. La agroindustria y el turismo van primero, porque gastan pocos dólares y emplean a mucha gente. Las máquinas que pide la agroindustria son el puente hacia la industria propia, y comparten oficios con la defensa: soldadura, mecanizado, motores y electrónica. La meta es repararlas, luego fabricarlas y algún día exportarlas.
 
 ## A quién hay que emplear
 
@@ -12,58 +10,94 @@ En octubre de 2026 el desempleo fue de 8,4%, unos 2,2 millones de personas (cál
 
 El problema tampoco está repartido por igual. Entre agosto y octubre Quibdó tuvo 23,2% de desempleo, Cartagena 13,8%, Montería 10,8% y Barranquilla 10,3%, frente a 7,4% en Bogotá y Medellín. A eso se suma que el 54,5% de los ocupados es informal (agosto a octubre de 2026). Emplear bien a quien ya trabaja mal es parte de la misma tarea.
 
-## Qué dicen los datos de cada industria
+## La regla: empezar por lo que gasta pocos dólares
 
-La Encuesta Anual Manufacturera de 2025 permite comparar. La segunda columna dice cuánto valor nuevo se crea por cada $100 gastados en insumos, energía y servicios, sean nacionales o importados. La tercera, cuántas personas ocupa la industria por cada billón de pesos (un millón de millones) de valor agregado.
+El Estado puede conseguir pesos, pero los dólares para comprar máquinas hay que ganarlos. Por eso se empieza por lo que ya se produce con recursos propios. Gastar poco afuera no basta, porque una actividad puede no importar nada y aun así pagar mal y no crecer nunca. Se piden tres cosas a la vez: que importe menos de $25 por cada $100 que produce, que emplee más que el promedio y que pueda vender afuera o enseñar un oficio más complejo.
 
-| Industria | Valor agregado por cada $100 de insumos | Personas por cada billón de valor agregado | ¿Máquinas hechas aquí? | ¿Insumo nacional? |
-|---|---|---|---|---|
-| Confección | $102 | 9.900 | No, en lo esencial | En parte: la mitad de las telas |
-| Alimentos | $48 | 3.600 a 5.300, según el grupo | Sí en café, cacao, palma y secado; poco en carnes | Sí, salvo trigo, maíz y soya |
-| Plásticos | $76 | 7.300 | En parte | Mixto |
-| Muebles | $113 | Sin dato | En parte (por verificar) | Sí, con madera plantada |
-| Maquinaria y equipo | $117 | Sin dato | Es la que las hace | Acero, en parte importado |
-| Farmacéutica | $201 | 4.000 | No | No: cerca de 80% de los ingredientes se importa |
-| Vehículos | $35 | Sin dato | No | No |
-| Promedio industrial | $50 | 4.700 | | |
+| Actividad | Importado por cada $100 producidos | Empleos por cada billón producido | ¿Vende afuera o enseña? |
+|---|---|---|---|
+| Azúcar y panela | $7 a $8 | 17.700 | Sí |
+| Cultivos distintos del café | $9 a $11 | 23.600 | Sí |
+| Restaurantes / alojamiento | $9 a $10 / $7 a $11 | 20.000 / 20.100 | Sí, con el visitante extranjero |
+| Café, cultivo / procesado | $11 a $13 / $13 a $16 | 27.600 / 24.900 | Sí |
+| Carnes / lácteos | $13 a $15 / $14 a $17 | 16.500 / 15.200 | Sí, si cumplen la sanidad |
+| Muebles | $13 a $14 | 24.900 | Sí |
+| Confección | $18 a $24 | 28.100 | Sí |
+| Edificación | $17 a $23 | 20.900 | No |
+| Chocolate / frutas y otros procesados | $22 a $24 / $20 a $23 | 14.200 / 11.100 | Sí |
+| Aceites / molinería y concentrados | $26 a $28 / $33 a $40 | 12.700 / 10.600 | En parte |
+| Maquinaria | $27 a $30 | 14.400 | Enseña |
+| Químicos, incluidos los abonos | $31 a $36 | 7.100 | En parte |
+| Barcos, aviones y vehículos | $37 | 10.700 | Enseña |
+| **Promedio de la economía** | **$11 a $13** | **14.400** | |
 
-*Cálculos propios con el coeficiente técnico, el personal y la participación en el valor agregado que publica el DANE (datos provisionales). Las dos últimas columnas combinan fuentes sectoriales y criterio propio. "Sin dato" significa que el boletín no publica el valor agregado de ese grupo.*
+*Cálculos propios con las matrices insumo-producto (2019 y 2021) y la matriz de trabajo (2021) del DANE. Suman lo que importa la actividad y lo que importan sus proveedores. Los empleos son de toda la cadena, en trabajos de tiempo completo, formales e informales, por billón de pesos de 2021; dentro de cada grupo se repartieron según el ingreso laboral. Son promedios de lo que ya existe y no metas. Faltan las máquinas importadas, las utilidades que salen y las comisiones de plataformas.*
 
-La tabla enseña que valor y empleo no van juntos. La farmacéutica agrega el doble de lo que compra y ocupa a poca gente. El ensamble de vehículos cumple mal el criterio del valor: de cada $135 que salen de la planta, $100 se compraron. Un país que busca empleo puede importar tela para confeccionar; importar carros desarmados le rinde bastante menos.
+La tabla confirma la apuesta por los alimentos, pero no por todos. **Van primero café, panela, carnes y lácteos.** Chocolate y frutas quedan en el límite y entran por el campo que jalonan. Los concentrados, que se hacen con maíz y soya importados, quedan fuera de la primera etapa. En los aceites el dato mezcla palma nacional con soya importada, así que la palma se mide aparte antes de decidir.
 
-## La apuesta principal: alimentos, y las máquinas que los procesan
+También corrige dos ideas. La confección compra afuera 46% de sus hilos y telas, y aun así importa en total casi lo mismo que construir vivienda, porque el resto de su costo es trabajo y servicios del país. Y la vivienda, que parecía hecha con materiales nacionales, trae de afuera buena parte del acero y de los equipos. Emplear a mucha gente por peso tiene su reverso: cada persona suele producir y ganar poco.
 
-Los alimentos agregan menos por cada peso de insumo que la confección. La diferencia es que aquí el insumo suele ser la cosecha de un campesino colombiano, así que lo que la fábrica compra también es empleo nacional. Cinco grupos de alimentos (carnes, lácteos, aceites, molinería y otros) ocupan ya a unas 156.000 personas en los establecimientos que mide el DANE.
+**Las divisas netas serán el indicador de cada industria apoyada:** lo que exporta, más lo que reemplaza a precio competitivo, menos lo que importan ella y sus proveedores, sus máquinas y las utilidades que salen. Sirven para escoger sectores y rendir cuentas. No son condición para recibir ayuda, porque la OMC prohíbe atarla a exportar o a usar insumos nacionales. La ayuda se ata al empleo.
 
-Lo que la vuelve la mejor candidata son las máquinas. En San Gil se fabrican secadoras, trilladoras, tostadoras y equipos para transformar cacao. En Santander, Penagos, con más de cien años de historia, fabrica equipos para café, opera también en Brasil y exporta. Entre Santander y Bogotá hay al menos tres empresas que construyen plantas o equipos para extraer aceite de palma, y en Cali se hacen hornos deshidratadores y llenadoras. Es una industria pequeña que ya existe y conoce su oficio. Cada planta de alimentos que compre su equipo aquí genera trabajo dos veces, en la planta y en el taller.
+## Cuatro fases, y las dos primeras juntas
 
-El límite también está documentado. Un estudio comercial de 2023 describe la producción local de maquinaria para alimentos como escasa frente a la demanda. En equipos para carne, Colombia importó US$21,9 millones en 2025 y exportó US$1,6 millones. La fabricación de maquinaria perdió 3,1% de su personal ese año. Por eso conviene empezar por lo que ya se sabe hacer (secar, trillar, tostar, moler, despulpar, extraer) y seguir importando frío, empaque de alta velocidad y control electrónico. Obligar a comprar una máquina nacional peor o más cara dañaría a la industria de alimentos para favorecer a la otra.
+Construir vías y acueductos consume importaciones desde el primer día: cerca de $22 por cada $100 de obra. Si los dólares llegaran después, subirían el dólar y los precios. Por eso las fases 1 y 2 arrancan a la vez.
 
-La prioridad son las cadenas con materia prima propia: café tostado y soluble, cacao y chocolate, aceite de palma y derivados, pulpas y frutas deshidratadas, lácteos, yuca y panela. Los concentrados para animales quedan fuera de la primera etapa mientras dependan de maíz y soya importados. El cacao pide cautela: exportó US$413 millones en 2025, pero entre enero y octubre de 2026 las ventas de grano cayeron 64,5% en valor. Es un argumento para vender chocolate, y también un aviso de que el precio no lo decide Colombia.
+| Fase | Qué se hace | Cuándo se pasa a la siguiente (propuesta) |
+|---|---|---|
+| 1. Activar | Obra, cuidado y vivienda de la canasta de empleo; capacidad del Estado en los nodos | Va en paralelo con la 2 |
+| 2. Ganar dólares | Agroindustria y turismo; confección y muebles con lo que ya está instalado | Las divisas netas de agroindustria y turismo suben dos años seguidos y ese aumento cubre las máquinas que se van a importar; la inflación básica lleva dos trimestres bajando |
+| 3. Importar para aprender | Máquinas para ampliar las cadenas que funcionaron, con formación, repuestos y mantenimiento en el país | Producto por producto, según la escalera de abajo |
+| 4. Fabricar y exportar | Diseño propio, primero para el campo y después para otros mercados | No tiene fecha; difícilmente cabe en un solo gobierno |
 
-Esta apuesta encaja con los ejemplos de nodo de la primera ola: cacao en Florencia, cacao y café en Valledupar, carne y lácteos en Montería. También ayuda contra la inflación, porque secar y almacenar bien evita que una cosecha se pierda.
+Reponer una máquina dañada no espera a la fase 3. Lo que espera es el crédito público para ampliar en grande. Si la señal no se cumple, se siguen ganando dólares y no se abre la compra. El freno por inflación es el mismo de [Financiar el desarrollo](financiacion-del-desarrollo.md).
 
-## La apuesta de choque: confección
+## Agroindustria: el primer motor, y las máquinas que pide
 
-Si el criterio fuera solo cuántos empleos se crean por peso de valor, ganaría la confección. En el conjunto de la moda, 72% de los empleos son de mujeres, el oficio se aprende en meses y las empresas ya existen. En agosto de 2026 la producción cayó 15,4% frente a un año atrás, después de crecer 10,9% en 2025 (en pesos corrientes). Hay entonces máquinas quietas, y volver a encenderlas es más rápido que montar una planta.
+El insumo de los alimentos suele ser la cosecha de un campesino colombiano, así que lo que la fábrica compra también es empleo nacional: en carnes, más de cuatro de cada cinco empleos de la cadena están fuera de la planta. El plan ya tiene ejemplos de nodo que calzan: cacao en Florencia, cacao y café en Valledupar, carne y lácteos en Montería.
 
-Es el caso que admite importar materiales, porque el valor se duplica. Pero no da igual de dónde vengan. El recargo de 12,5% que Estados Unidos cobra desde julio desaparecería con el acuerdo anunciado en diciembre, todavía sin firmar, y solo para la prenda que cumpla la regla de origen del TLC: en general, el hilo debe ser colombiano o estadounidense. Hoy China provee 61,9% de los insumos importados del sector y casi 90% de los hilados que se consumen vienen de afuera. **Una camiseta de hilo chino hecha en Medellín da empleo, y aun así puede quedarse sin arancel cero.** La salida es separar dos líneas: insumo de cualquier origen para el mercado interno y para países sin esa exigencia, e hilo colombiano o estadounidense para lo que va a Estados Unidos.
+Sus puntos débiles son conocidos. Cerca de 70% de lo que importa la agricultura son químicos, sobre todo abonos y plaguicidas. Sin vía ni energía firme la cosecha se pierde ([Frente IX](../frentes/frente-09-infraestructura.md)). Y vender afuera depende de la sanidad y del rastreo: desde el 30 de diciembre de 2026 Europa exige a las empresas grandes y medianas probar que el café, el cacao y la palma no vienen de tierra deforestada, y en Colombia eso cuesta unos $588.000 al año por caficultor, que hoy asumen casi por completo los exportadores. El clima y el precio tampoco se controlan: entre enero y agosto de 2026 las exportaciones de aguacate Hass cayeron 19,4% en toneladas, y las de cacao en grano 64,5% en valor hasta octubre.
 
-Tiene además un techo. Cada trabajador de la confección produce unos $101 millones de valor al año, menos de la mitad del promedio industrial ($213 millones), y de ahí salen los salarios. Compite con Asia por precio después de un alza del salario mínimo de 23,7% en 2026 y con otra de 10,1% para 2027. El arancel de 40% a las prendas de países sin acuerdo ya está en el máximo que permite la OMC, de modo que por esa vía no queda más protección que dar. Sirve como puerta de entrada al empleo formal, sobre todo en ropa técnica, uniformes, ropa interior y series cortas con diseño, donde el precio pesa menos. No sirve como destino final del país.
+**La escalera de las máquinas.** Colombia importó cerca de 70% de la maquinaria que usó en 2021, de modo que hay mercado que ganar. En San Gil se fabrican secadoras, trilladoras y tostadoras. Penagos, en Santander, exporta equipos para café. Hay al menos tres fabricantes de equipos para palma entre Santander y Bogotá, y en Cali se hacen hornos deshidratadores. Se sube por peldaños, y cada uno se prueba antes de pasar al siguiente:
 
-La mayor oportunidad puede estar en formalizar. El DANE cuenta 63.600 personas en los establecimientos de confección que encuesta, mientras una columna reciente estima 406.000 empleos en toda la actividad. Las fuentes no son comparables con exactitud, pero la distancia sugiere que la mayoría trabaja en talleres pequeños, muchos de ellos satélites de una marca.
+| Peldaño | Prueba para subir (propuesta) |
+|---|---|
+| Reparar y hacer repuestos | El repuesto pasa un ensayo de desempeño |
+| Ensamblar y adaptar | El equipo trabaja una cosecha completa y lo compra un cliente distinto del Estado |
+| Diseñar | Compite con el importado con una diferencia de precio de hasta 15% |
+| Exportar | Vende afuera y presta servicio allá |
+
+Quien lleve tres años en el mismo peldaño sin avanzar pierde el apoyo. Se empieza por secar, trillar, tostar, moler y despulpar, y se siguen importando el frío, el empaque de alta velocidad y el control electrónico. Nadie estará obligado a comprar una máquina nacional peor o más cara. Argentina muestra hasta dónde se llega y cuánto cuesta: tiene 1.202 empresas de maquinaria agrícola, exportó unos US$126 millones en 2022 y todavía importa más de lo que vende, con mucha dependencia de componentes extranjeros.
+
+## Turismo: el segundo motor
+
+De cada $100 que gasta un visitante extranjero, unos $13 se van en importaciones (cálculo propio con la canasta de gasto del DANE). Emplea tanto como la vivienda, pero trae dólares. Se reparte entre varias regiones para no depender de una sola. Sus límites son serios, y se tratan con las medidas en el [Frente XII](../frentes/frente-12-ciudades-turismo.md): inseguridad, 73% de informalidad en hoteles y restaurantes, y una caída de visitantes en 2026.
+
+## Defensa: el tercer motor, más lento
+
+Según la regla no iría primero: barcos y aviones importan $37 de cada $100 y emplean a pocos. Entra por lo que enseña y porque el Estado ya es su cliente. Crece en las fases 3 y 4, y no se cuenta para la meta de empleo. La base que existe y sus límites están en el [Frente X](../frentes/frente-10-industria.md).
+
+## Confección y vivienda: qué papel les queda
+
+**La confección pasa las tres pruebas, aunque por poco en importaciones, y es la que más emplea.** Queda en la fase 2 como apoyo de efecto rápido. En la moda, 72% de los empleos son de mujeres, el oficio se aprende en meses y hay máquinas quietas: en agosto de 2026 la producción cayó 15,4% frente a un año atrás.
+
+Conviene separar dos líneas: insumo de cualquier origen para el mercado interno, e hilo colombiano o estadounidense para lo que va a Estados Unidos. El arancel cero anunciado en diciembre, todavía sin firmar, solo cobijaría la prenda que cumpla esa regla de origen. **Una camiseta de hilo chino hecha en Medellín da empleo, y aun así puede quedarse sin arancel cero.**
+
+Tiene un techo. Cada trabajador produce unos $101 millones de valor al año, menos de la mitad del promedio industrial ($213 millones), y compite con Asia por precio después de un alza del salario mínimo de 23,7% en 2026 y otra de 10,1% para 2027. Sirve como puerta de entrada al empleo formal, sobre todo en ropa técnica, uniformes y series cortas. La mayor oportunidad puede estar en formalizar: el DANE cuenta 63.600 personas en los establecimientos que encuesta, mientras una columna reciente estima 406.000 empleos en toda la actividad.
+
+**La vivienda emplea, pero gasta dólares y no los trae.** Se queda en la fase 1 por lo que resuelve en los hogares, con un tamaño que la fase 2 pueda pagar.
 
 ## La industria estratégica: fertilizantes
 
-Los fertilizantes no pasan la prueba del empleo. Monómeros, una de las empresas más conocidas, tiene unos 600 trabajadores directos, y casi toda la materia prima se importa. Entran por otra puerta: sin abono no hay cosecha, y sin cosecha no hay apuesta de alimentos. Se tratan como una industria estratégica, que se mide por seguridad de abastecimiento y no por puestos creados.
+Los fertilizantes no pasan la regla: importan mucho y emplean a pocos. Entran por otra puerta, porque son el principal gasto en dólares del campo y sin abono no hay cosecha. Se miden por seguridad de abastecimiento y también por los dólares que ahorran.
 
-El país produce hoy hasta 12% de los nutrientes que usa (cálculo propio). La meta es llegar a 22% en diez años, con mejor uso del abono, el amoniaco de Cartagena, roca fosfórica sin cadmio excesivo, una reserva y al menos dos países proveedores por nutriente. El potasio se seguirá importando. Las opciones, el caso de Monómeros y lo que se puede exportar están en [Fertilizantes](fertilizantes.md).
+El país produce hoy hasta 12% de los nutrientes que usa (cálculo propio) y la meta es llegar a 22% en diez años. El potasio se seguirá importando. Las opciones, el caso de Monómeros y lo que se puede exportar están en [Fertilizantes](fertilizantes.md).
 
 ## La cuenta que hay que mirar de frente
 
-Toda la industria que mide el DANE ocupa a 735.000 personas, la tercera parte de los desempleados del país. Si el empleo en confección y en esos cinco grupos de alimentos creciera 20%, una meta exigente, serían unos 44.000 puestos directos: 2% de los desocupados. Faltaría sumar el campo, el transporte y los talleres de maquinaria, que esta cuenta no incluye porque no se encontró un multiplicador reciente y confiable.
+Toda la industria que mide el DANE ocupa a 735.000 personas, la tercera parte de los desempleados del país. Si el empleo en confección y en cinco grupos de alimentos (carnes, lácteos, aceites, molinería y otros, con unas 156.000 personas) creciera 20%, una meta exigente, serían unos 44.000 puestos directos: 2% de los desocupados. El campo, el transporte y el turismo van aparte, porque los empleos por billón de la tabla son promedios y no dicen cuántos se crearían.
 
-Ninguna industria resuelve sola el desempleo. Rodrik y Sandhu (2024) advierten que la manufactura moderna genera poco empleo en los países en desarrollo y que es improbable que absorba el crecimiento de la fuerza laboral. El plan necesita entonces un tercer motor, de efecto rápido, que no es una fábrica: **mejorar vivienda**. Cerca de 4,8 millones de hogares viven con alguna carencia habitacional, la edificación cayó 7,5% en 2025 y la construcción ocupa a 1,5 millones de personas. Reparar techos, pisos, baños y cocinas usa mucha mano de obra y materiales que, a falta de verificar su origen, parecen en buena parte nacionales. También le abre mercado a la carpintería y a los muebles, que agregan $113 por cada $100 comprados. Córdoba, donde está uno de los nodos, tiene 35.700 hectáreas de madera plantada. Su límite es que consume presupuesto y no trae dólares, y por eso acompaña a las otras dos sin reemplazarlas.
+Ninguna industria resuelve sola el desempleo. Rodrik y Sandhu (2024) advierten que la manufactura moderna genera poco empleo en los países en desarrollo y que es improbable que absorba el crecimiento de la fuerza laboral. El plan necesita entonces un complemento de efecto rápido, que no es una fábrica: **mejorar vivienda**. Cerca de 4,8 millones de hogares viven con alguna carencia habitacional, la edificación cayó 7,5% en 2025 y la construcción ocupa a 1,5 millones de personas. Reparar techos, pisos, baños y cocinas usa mucha mano de obra. También le abre mercado a la carpintería y a los muebles, que agregan $113 por cada $100 comprados. Córdoba, donde está uno de los nodos, tiene 35.700 hectáreas de madera plantada.
 
 ## Cómo subir la escala: cuántos empleos da cada peso
 
@@ -125,8 +159,6 @@ La subida no llega por calendario. Se propone revisar la canasta cada año y aum
 
 Si falla la ejecución, más dinero solo agranda el problema, así que se corrige antes de ampliar. Si el espacio fiscal se encoge, se recorta en este orden: obra contratada, vivienda, cuadrillas. El cuidado y el empleo garantizado se protegen al final, porque son los que más gente sostienen por peso. Hay una excepción: si el desempleo sube dos trimestres seguidos, el empleo garantizado crece aunque falten las otras condiciones, moviendo plata de otro gasto.
 
-La versión de $20 billones, cerca de 1% del PIB, queda como referencia lejana y fuera de este cuatrienio salvo que sobre capacidad en toda la economía. Subir de 4% a 6% la meta final de déficit no la financia: solo hace que el ajuste sea menor.
-
 ### El empleo garantizado, la propuesta laboral de la TMM
 
 La teoría monetaria moderna tiene una propuesta para esto, y es quizá su aporte más útil al plan. El Estado ofrece un puesto a salario fijo a quien lo busque y no lo encuentre. Cuando la economía se enfría entra más gente, y cuando se calienta la gente pasa al sector privado. El gasto sube y baja solo, y va a contratar a quien está desocupado, en vez de empujar todos los precios a la vez.
@@ -158,49 +190,45 @@ De ahí sale una regla de honestidad: **los puestos puente se cuentan aparte.** 
 
 **La confección entra con condiciones.** La marca ya responde solidariamente por salarios y prestaciones de sus contratistas cuando hacen labores propias de su negocio (artículo 44 de la Ley 2466 de 2025). El apoyo público exigirá que lo cumpla y que publique la lista de sus talleres. En la industria no todo está mal: el DANE registra 60,4% de personal permanente, 23,8% temporal directo y 13,2% por agencias. Mejorar condiciones tampoco tiene que arruinar a la fábrica. En Vietnam, dentro del programa Better Work de la OIT, el incumplimiento del salario mínimo bajó de 15% a 3% en cinco años, y las fábricas con mejores condiciones resultaron hasta 8% más rentables, aunque eso último es una asociación y no una prueba de causa.
 
-**Para que la inversión se quede**, el apoyo se entrega por tramos y se devuelve si la empresa se va:
+**Para que la inversión se quede**, el apoyo se entrega por tramos: al instalar, al completar doce meses de empleo en PILA y a los treinta y seis. Quien cierre, se traslade o reduzca el empleo antes de cinco años devuelve la proporción que faltaba, descontadas las caídas generales del sector. La máquina financiada respalda el crédito y no sale del municipio sin pagar. La planta tampoco puede exigir exclusividad a los productores, para no volverse el nuevo intermediario. El retorno compartido está en el [Frente XIII](../frentes/frente-13-integridad-mecanismos.md).
 
-| Condición | Cómo opera |
-|---|---|
-| Desembolso por resultado | Una parte al instalar, otra al completar doce meses de empleo en PILA y la última a los treinta y seis |
-| Devolución | Quien cierre, traslade la planta o reduzca el empleo antes de cinco años devuelve el apoyo en proporción al tiempo que faltaba; las caídas generales del sector se descuentan |
-| La máquina como garantía | El equipo financiado respalda el crédito y no sale del municipio sin pagar |
-| Retorno compartido | La franja pactada desde la firma se reinvierte en el territorio (Frente XIII) |
-| Más de un comprador | Sin exclusividad con los productores, para que la planta no se vuelva el nuevo intermediario ([Frente XIII](../frentes/frente-13-integridad-mecanismos.md)) |
-
-Lo que más arraiga una planta es que le convenga estar ahí: proveedores cercanos, trabajadores formados, vía y energía. Rodrik (2022) propone por eso servicios a la medida de la empresa, como formación y asistencia técnica, a cambio de compromisos de empleo revisables, antes que rebajas de impuestos. El plazo de cinco años y los tramos son una propuesta inicial, y hay que cuidar que la exigencia no espante a la empresa pequeña ni deje por fuera a la región más pobre.
+Lo que más arraiga una planta es que le convenga estar ahí: proveedores cercanos, trabajadores formados, vía y energía. Rodrik (2022) propone por eso formación y asistencia técnica a la medida, a cambio de compromisos de empleo revisables, antes que rebajas de impuestos. Los plazos son una propuesta inicial, y hay que cuidar que no espanten a la empresa pequeña ni a la región más pobre.
 
 ## Cómo se pone en marcha
 
+Además de la canasta y del piloto de empleo garantizado, que se pagan con el presupuesto anual:
+
 | Medida | En concreto | Vía | Plazo |
 |---|---|---|---|
-| Canasta de empleo directo | Mantenimiento vial, restauración, cuidado y mejoramiento de vivienda, con pago por obra verificada y afiliación en PILA | Presupuesto anual; reasignación primero | $5 billones en el Año 1; sube si se cumplen las cuatro condiciones |
-| Piloto de empleo garantizado | 25.000 puestos en los nodos; después, Quibdó y Cartagena | Presupuesto anual; vía jurídica por confirmar | Años 1 y 2 |
 | Encender lo que está quieto | Capital de trabajo de Bancóldex para plantas con capacidad libre y pedidos firmados | Ejecución | Meses 1 a 6 |
 | Crédito para máquina nacional | Plazo más largo si el equipo se fabrica en Colombia y cumple una prueba de desempeño; sin obligación de comprarlo | Ejecución (Bancóldex, Finagro) | Año 1 |
 | Catálogo y banco de pruebas | Lista pública de fabricantes y equipos, con ensayos del SENA y universidades | Ejecución | Año 1 |
-| Compra pública | Aplicar el puntaje de 10% a 20% para bienes nacionales (Ley 816 de 2003) en uniformes, dotaciones y alimentación escolar | Pliegos, ya vigente | Año 1 |
+| Compra pública | Aplicar el puntaje de 10% a 20% para bienes nacionales (Ley 816 de 2003) en uniformes, dotaciones y alimentación escolar, y en la comida y la ropa de la Fuerza Pública | Pliegos, ya vigente | Año 1 |
 | Formación contratada | Cursos cortos del SENA con vacante comprometida, cuidado infantil y horarios compatibles | Ejecución | Año 1 |
 | Dos líneas de origen | Asistencia para certificar hilo y tela antes de que entre en vigor el arancel cero | Ejecución (MinComercio, ProColombia) | Año 1 |
 | Talleres satélite formales | La marca que recibe apoyo responde por la afiliación de sus talleres, verificada en PILA | Contrato de apoyo | Años 1 y 2 |
 
-El Frente X ata el apoyo a la exportación verificada, porque producción y empleo son fáciles de inflar. Aquí se propone una regla de dos llaves: empleo formal neto medido en PILA, como en el [Frente I](../frentes/frente-01-empleo.md), y al tercer año ventas externas o precio cercano al internacional. Los umbrales de calidad se exigen de entrada a la empresa mediana y grande, y por etapas a la pequeña. Quien no cumpla, pierde el apoyo.
+El apoyo exige dos llaves: empleo formal neto medido en PILA, como en el [Frente I](../frentes/frente-01-empleo.md), y al tercer año calidad y precio cercanos a los internacionales, medidos por un tercero. La exportación se publica como resultado y no como requisito. Los umbrales de calidad se exigen de entrada a la empresa mediana y grande, y por etapas a la pequeña. Quien no cumpla, pierde el apoyo.
 
 ## La honestidad de siempre
 
 Un empleo de fábrica no es bueno por definición. En un experimento en Etiopía, Blattman y Dercon encontraron que la mayoría de los contratados renunció en pocos meses, sin mejora de ingresos al cabo de un año y con más problemas de salud. Colombia no es Etiopía, pero la advertencia vale: si el puesto es malo, la gente se va. Por eso se medirá cuántos siguen contratados a los doce meses, además de cuántos entraron.
 
-La parte más débil de esta propuesta es la maquinaria. Se comprobó que hay fabricantes y qué ofrecen, casi siempre por sus propios catálogos. No se encontró cuánto del mercado atienden, a qué precio ni con qué calidad. Antes de fijar metas hay que hacer ese censo, y sería el primer encargo del Año 1. Tampoco se verificó el contenido importado de cada grupo industrial, dato que está en los anexos del DANE y puede cambiar el orden de la tabla.
+La parte más débil de esta propuesta es la maquinaria. Se comprobó que hay fabricantes y qué ofrecen, casi siempre por sus propios catálogos. No se encontró cuánto del mercado atienden, a qué precio ni con qué calidad. Antes de fijar metas hay que hacer ese censo, y sería el primer encargo del Año 1. El orden de las industrias también tiene límites: sale de promedios de 2019 y 2021, agrupa productos muy distintos y no dice cuánto importaría la próxima planta. La ficha de cada proyecto tendrá que medirlo.
 
 ## Fuentes
 
 Empleo: [boletín de mercado laboral del DANE, octubre de 2026](https://www.dane.gov.co/files/operaciones/GEIH/bol-GEIH-oct2026.pdf); [desempleo por sexo y ciudad](https://www.elespectador.com/economia/subio-el-desempleo-en-octubre-el-agro-el-sector-que-mas-ocupados-perdio/); [Montería](https://carlosospino.substack.com/p/mercado-laboral-colombiano-octubre); [nivel educativo de los desocupados](https://www.portafolio.co/economia/la-educacion-media-concentra-el-37-1-de-la-fuerza-laboral-del-pais-pero-tambien-el-mayor-desempleo-502755).
 
-Industria: [Encuesta Anual Manufacturera 2025, DANE](https://www.dane.gov.co/files/operaciones/EAM/bol-EAM-2025.pdf); [producción de agosto de 2026](https://www.pymenoticias.com/post/produccion-industrial-cae-agosto-dane-confeccion-textiles); [exportaciones de octubre de 2026, Analdex](https://analdex.org/2026/12/09/informe-mensual-de-exportaciones-colombianas-octubre-de-2026/); [cacao en 2025](https://www.portafolio.co/economia/agro/made-in-colombia-cacao-fino-y-productos-con-valor-agregado-impulsan-exportaciones-colombianas-a-estados-unidos-497622).
+Industria: [Encuesta Anual Manufacturera 2025, DANE](https://www.dane.gov.co/files/operaciones/EAM/bol-EAM-2025.pdf); [producción de agosto de 2026](https://www.pymenoticias.com/post/produccion-industrial-cae-agosto-dane-confeccion-textiles); [exportaciones de octubre de 2026, Analdex](https://analdex.org/2026/12/09/informe-mensual-de-exportaciones-colombianas-octubre-de-2026/).
 
-Maquinaria: [Sica, San Gil](https://sicamaquinaria.com/maquinaria-agroindustrial/); [Penagos](https://www.agronegocios.co/agricultura/tenemos-varias-patentes-en-curso-y-nuestro-volumen-de-exportaciones-crecera-mas-3990251); [fabricantes de plantas de palma, Fedepalma](https://publicaciones.fedepalma.org/index.php/palmas/article/download/13947/13723/17242); [Comaq, Cali](https://comaq.co/maquinaria/fabricacion-nacional/); [mercado de maquinaria para alimentos, 2023](https://institutofomentomurcia.es/documents/20147/275736/El+Mercado+de+maquinaria+de+procesado+alimentacion+2023+%28Becario+INFO%2C+Colombia%29.pdf/eecc73a5-450b-9810-9690-0b8929c6250c); [equipos para carne, 2025](https://tradeanalytics.app/datos/subpartida/843850).
+Contenido importado y empleo por actividad, DANE: [matriz insumo-producto 2021](https://www.dane.gov.co/files/operaciones/MIP/anex-MIP-2021.xlsx) y [2019](https://www.dane.gov.co/files/operaciones/MIP/anex-MIP-2019.xlsx); [matriz de trabajo](https://www.dane.gov.co/files/operaciones/MT/anex-MT-2025p.xlsx); [gasto de los visitantes, Cuenta Satélite de Turismo 2025](https://www.dane.gov.co/files/operaciones/CST/bol-CST-2025.pdf).
 
-Confección: [acuerdo con Estados Unidos y regla de origen](https://www.modaes.com/entorno/colombia-pacta-con-eeuu-el-regreso-del-arancel-cero-para-el-textil-y-la-confeccion); [contenido y estado del acuerdo](https://www.elheraldo.co/economia/2026/12/17/abc-del-acuerdo-de-comercio-reciproco-entre-colombia-y-estados-unidos-que-productos-tendran-cero-arancel-y-que-cambia/); [empleo femenino e insumos, Sistema Moda 2026](https://acimedellin.org/wp-content/uploads/2026/05/Sistema-Moda-2026-es_compressed.pdf); [hilados y empleo en confecciones](https://www.lasillavacia.com/red-de-expertos/red-rural/con-temu-y-shein-colombia-debe-reconstruir-su-industria-textil/); [origen de las telas, GIZ](https://www.giz.de/en/downloads/giz-2024-es-Textil-Estudio-Resultados-l%C3%ADnea-base-Colombia.pdf); [arancel de 40%](https://www.portafolio.co/negocios/comercio/aranceles-y-medidas-comerciales-para-la-industria-textil-buscan-mas-productividad-competitividad-y-salvar-empleos-487309).
+Agroindustria: [aguacate Hass en 2026](https://mascolombia.com/aguacate-hass-exportaciones/); [costo de cumplir la norma europea](https://acuerdocafebosqueyclima.com/wp-content/uploads/2026/09/Estudio_costos_Cumplimiento_palma_cacao_cafe_Colombia.pdf) y [sus fechas](https://meridianintermediaries.com/insights/eudr-30-december-no-further-delay).
+
+Maquinaria: [Sica, San Gil](https://sicamaquinaria.com/maquinaria-agroindustrial/); [Penagos](https://www.agronegocios.co/agricultura/tenemos-varias-patentes-en-curso-y-nuestro-volumen-de-exportaciones-crecera-mas-3990251); [fabricantes de plantas de palma, Fedepalma](https://publicaciones.fedepalma.org/index.php/palmas/article/download/13947/13723/17242); [Comaq, Cali](https://comaq.co/maquinaria/fabricacion-nacional/); [maquinaria agrícola en Argentina, CFI](https://cfi.org.ar/assets/docs/MaquinariaagricolaInformeREGIONCENTRO.pdf).
+
+Confección: [acuerdo con Estados Unidos y regla de origen](https://www.modaes.com/entorno/colombia-pacta-con-eeuu-el-regreso-del-arancel-cero-para-el-textil-y-la-confeccion); [contenido y estado del acuerdo](https://www.elheraldo.co/economia/2026/12/17/abc-del-acuerdo-de-comercio-reciproco-entre-colombia-y-estados-unidos-que-productos-tendran-cero-arancel-y-que-cambia/); [empleo femenino e insumos, Sistema Moda 2026](https://acimedellin.org/wp-content/uploads/2026/05/Sistema-Moda-2026-es_compressed.pdf); [hilados y empleo en confecciones](https://www.lasillavacia.com/red-de-expertos/red-rural/con-temu-y-shein-colombia-debe-reconstruir-su-industria-textil/).
 
 Vivienda, madera y compras: [déficit habitacional 2025](https://vivienda.com.co/colombia-registra-menor-deficit-habitacional-2025/); [caída de la edificación y salario mínimo](https://vivienda.com.co/sector-edificaciones-colombia-2-anos-contraccion/); [plantaciones en el Caribe, Fedemaderas](https://fedemaderas.org.co/wp-content/uploads/2025/04/Caracterizacion-seccional-Caribe.pdf); [puntaje a bienes nacionales, Colombia Compra](https://relatoria.colombiacompra.gov.co/conceptos/c-1281-de-2026/).
 

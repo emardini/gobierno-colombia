@@ -70,7 +70,7 @@ Activar lo que el país ya pagó rinde más que anunciar obra nueva. Prioriza ci
 
 ### [X. Industria avanzada](frentes/frente-10-industria.md)
 
-La capa de valor agregado sobre cadenas que otros frentes activan. Cinco apuestas con ventaja real (naval y fluvial, ingredientes farmacéuticos, antidrones, minerales de transición, bioeconomía), con el Estado como primer cliente y transferencia de tecnología obligatoria. El apoyo vence y se devuelve si no hay resultado, medido por terceros con exportaciones o productividad, disciplina tomada del modelo coreano. Falta un concepto jurídico, porque las reglas de la OMC prohíben atar ayudas a la exportación. Estas apuestas crean tecnología más que empleo, y por eso el plan suma otras dos secciones, sobre industrias que emplean y fertilizantes.
+La capa de valor agregado sobre cadenas que otros frentes activan. Cinco apuestas con ventaja real (naval y fluvial, ingredientes farmacéuticos, antidrones, minerales de transición, bioeconomía), con el Estado como primer cliente y transferencia de tecnología obligatoria. El apoyo vence y se devuelve si no hay empleo formal y productividad medidos por terceros. La defensa es el tercer motor industrial del plan, después de la agroindustria y el turismo: enseña tecnología, pero importa mucho y emplea a pocos.
 
 ### [XI. Servicios básicos](frentes/frente-11-servicios-basicos.md)
 
@@ -104,7 +104,7 @@ Colombia emite su moneda y debe en ella 78% de su deuda pública, así que no qu
 
 ### [Industrias que emplean](transversal/industrias-que-emplean.md)
 
-La apuesta principal es transformar alimentos con maquinaria hecha en Colombia, porque la materia prima es del campo propio y varias de esas máquinas ya se fabrican aquí. La acompañan la confección, con condiciones laborales, y el mejoramiento de vivienda. Con 5 billones, la meta del primer año es de 42.000 a 88.000 empleos, y sube solo si se ejecuta, si los puestos aparecen en PILA, si hay espacio fiscal y si la inflación cede. Los puestos temporales se cuentan aparte y no se presentan como empleo de calidad. Ninguna industria resuelve sola el desempleo: aun creciendo 20%, estas emplearían al 2% de los desocupados.
+Los motores son agroindustria, turismo y defensa. Primero van las industrias que gastan pocos dólares y emplean mucho: café, panela, carnes, lácteos y turismo, con la confección como apoyo. La obra pública y la generación de dólares arrancan juntas. Las máquinas se importan en grande cuando esos dólares alcancen, y se aprende a repararlas, ensamblarlas, diseñarlas y exportarlas. Con 5 billones, la meta del primer año es de 42.000 a 88.000 empleos, y sube solo si se ejecuta, si los puestos aparecen en PILA, si hay espacio fiscal y si la inflación cede. Los puestos temporales se cuentan aparte y no se presentan como empleo de calidad. Ninguna industria resuelve sola el desempleo: aun creciendo 20%, estas emplearían al 2% de los desocupados.
 
 ### [Fertilizantes](transversal/fertilizantes.md)
 
