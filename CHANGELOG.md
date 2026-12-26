@@ -2,6 +2,15 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.81] Versión para revisores, PDF y texto
+
+- **Versión para revisores.** Tesis, cuentas, ruta política, riesgos, preguntas frecuentes e índice de todo el plan, en página web, PDF y texto. Se arma con apartados de `docs/`, según `scripts/plantilla-revisores.md`, y se regenera con cada publicación.
+- **Preguntas de revisores.** Sección nueva que dice dónde responde el plan a las críticas frecuentes y qué sigue abierto. No trae cifras. Esta parte, como el Resumen ejecutivo, se actualiza a mano.
+- **Resumen ejecutivo al día** con las versiones 1.67 a 1.80: tres nodos escalonados, Consejo de Nodo, seguros de la meta de déficit, soberanía en defensa, turismo por rutas y meta de pobreza extrema. Se recortó texto para que no creciera.
+- **Plan completo en PDF y en texto**, además de la página única. Cada archivo dice su versión, su fecha y su tamaño, y termina con "FIN DEL DOCUMENTO" para saber si llegó entero.
+- **`llms.txt`:** índice para asistentes de IA, con la dirección, el tamaño y el tema de cada sección.
+- **Comprobación en cada pull request.** Si un cambio deja sin destino un apartado o un enlace de la versión para revisores, avisa antes de fusionar.
+
 ## [1.80] La defensa, primero soberanía
 
 - **Cambio al núcleo, aprobado por el autor.** La Visión 2042 deja la meta de exportar US$2.000 millones al año en defensa. Pone primero la soberanía: al menos 70% del valor agregado en el país en mantenimiento, munición y armamento ligero, por separado, y ningún insumo crítico con un solo proveedor extranjero. Después, exportar US$100 millones.

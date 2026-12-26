@@ -24,7 +24,7 @@ jobs:
           python-version: '3.12'
       - name: Instalar dependencias
         run: pip install markdown
-      - name: Generar plan-completo.md y completo.html
+      - name: Generar plan completo, versión para revisores, PDF e índice
         run: python3 scripts/build-completo.py
       - name: Configurar Pages
         uses: actions/configure-pages@v5

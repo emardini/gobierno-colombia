@@ -24,7 +24,9 @@ Esa tesis es el **núcleo** del proyecto y no se cambia por propuesta. Todo lo d
 
 ## Cómo leerlo
 
-El plan está partido en archivos por sección dentro de `docs/`, que son la fuente de verdad. En la web puedes leerlo de dos formas: como [sitio navegable](https://emardini.github.io/gobierno-colombia/#/), con barra lateral y buscador, o como [una sola página con todo el contenido](https://emardini.github.io/gobierno-colombia/completo.html), pensada para leer de corrido o guardar en PDF.
+El plan está partido en archivos por sección dentro de `docs/`, que son la fuente de verdad. En la web puedes leerlo de dos formas: como [sitio navegable](https://emardini.github.io/gobierno-colombia/#/), con barra lateral y buscador, o como [una sola página con todo el contenido](https://emardini.github.io/gobierno-colombia/completo.html), pensada para leer de corrido.
+
+Si vas a revisarlo o a pedirle una opinión a alguien, empieza por la [versión para revisores](https://emardini.github.io/gobierno-colombia/version-revisores.html) ([PDF](https://emardini.github.io/gobierno-colombia/version-revisores.pdf)): reúne la tesis, las cuentas, la ruta política y los riesgos, con enlace a cada detalle. Las [preguntas de revisores](docs/preguntas-de-revisores.md) dicen dónde responde el plan a las críticas más frecuentes.
 
 ### Fundamentos (núcleo)
 1. [Visión Colombia 2042](docs/01-vision-2042.md), el horizonte de generación
@@ -97,7 +99,7 @@ Los análisis jurídicos y fiscales son **análisis de política, no conceptos v
 
 ## Todo el contenido junto
 
-No hay paso de compilación: los archivos de `docs/` son la fuente de verdad y el sitio los arma solo. Si quieres el plan entero en un único lugar, abre [la página de plan completo](https://emardini.github.io/gobierno-colombia/completo.html), que reúne todas las secciones en una sola página leyendo los mismos archivos fuente, sin versionar nada generado. Desde ahí, la opción "Guardar como PDF" del navegador produce una copia en PDF si la necesitas.
+No hay paso de compilación: los archivos de `docs/` son la fuente de verdad y el sitio los arma solo. Si quieres el plan entero en un único lugar, abre [la página de plan completo](https://emardini.github.io/gobierno-colombia/completo.html), que reúne todas las secciones en una sola página leyendo los mismos archivos fuente, sin versionar nada generado. También está [en PDF](https://emardini.github.io/gobierno-colombia/plan-completo.pdf) y [en texto](https://emardini.github.io/gobierno-colombia/plan-completo.txt). Para un asistente de inteligencia artificial sirve más el [índice de direcciones](https://emardini.github.io/gobierno-colombia/llms.txt), porque muchos cortan los documentos largos y ahí cada sección se abre por separado. Todos estos archivos se regeneran solos con cada cambio publicado, y cada uno dice su versión y su fecha.
 
 ## Ver el plan como sitio web
 

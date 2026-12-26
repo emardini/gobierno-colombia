@@ -359,3 +359,9 @@ Los datos del DANE le dieron la razón en lo principal e incomodaron en los deta
 ## v1.80: La meta que nadie había dividido
 
 La Visión prometía exportar US$2.000 millones al año en defensa, y al hacer la cuenta salió que hoy se exporta cerca de la centésima parte. El autor aclaró para qué quiere esa industria: primero soberanía, después exportación. La meta se cambió en ese orden. Falta un dato: no se encontró publicado qué parte de lo que usa la Fuerza Pública se hace aquí. El autor preguntó entonces qué pasaría si ya fuera el 70%. La meta habría quedado vacía, así que ese número pasó a ser un piso y se agregó lo que de verdad duele: qué deja de funcionar si un proveedor extranjero corta el suministro.
+
+## v1.81: Las críticas a lo que sí estaba escrito
+
+Un lector dijo que el plan no mencionaba el Consejo de Nodo ni la recompetencia. Los dos estaban. Al probar con un lector automático, la página completa se cortó antes de terminar la Columna vertebral, con cerca de 12% del texto leído. Quien opina así no miente: critica el plan que alcanzó a ver.
+
+La salida no fue escribir más, sino armar una versión corta con pedazos del mismo plan, para que no envejezca por su cuenta, y poner al final de cada archivo una línea que permite saber si llegó entero. La tabla de preguntas tiene su propio riesgo, el de sonar a que todo está resuelto. Por eso termina con las tres críticas que siguen en pie: falta la coalición, falta la plata asegurada y falta probarlo.
