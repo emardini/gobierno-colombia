@@ -13,7 +13,7 @@ Este frente se ocupa de la arquitectura institucional que convierte los valores 
 | Techo salarial del sector público | El salario del presidente fija el techo; ningún funcionario de libre nombramiento del ejecutivo nacional puede ganar más | Señal + ahorro redirigido a técnicos escasos del Frente VIII | Decreto Día 1 |
 | Reducción 30% de representación, protocolo y publicidad | Vehículos al mínimo; clase económica sin excepción; publicidad solo para derechos y servicios; cero parafernalia | entre $800 mil millones y $1,5 billones al año liberados; no recorta servicios, recorta aparato | Decreto Año 1 |
 | Declaración patrimonial ampliada y pública | Patrimonio al inicio y al final del cargo, en datos abiertos; el conflicto se detecta por comparación pública | Disuasión preventiva + base para extinción de dominio | Año 1 |
-| Campaña 100% con recursos públicos trazables | Lo que se practica en campaña se practica en gobierno | Coherencia entre discurso y práctica | Ley Año 1 |
+| Campaña sin deudas ocultas | Cada aporte publicado en días, nada en efectivo, y acuerdos con partidos a la vista ([Economía política](../transversal/economia-politica-transicion.md)) | Lo que se practica en campaña se practica en gobierno | Desde la campaña, sin ley |
 
 ## 13.2 Optimización del Estado: liberar recursos para empleo real
 

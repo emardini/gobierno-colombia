@@ -377,3 +377,9 @@ La evidencia le dio la razón a medias. Un préstamo grande sale más barato que
 El autor pidió poner al día todo lo que depende del plan. El contenido había cambiado muchas veces en pocos días y varios documentos seguían contando el plan anterior. La figura de Wílmer graduaba el nodo en tres años, cuando el texto dice que toma entre seis y diez. El índice de la portada omitía ocho secciones.
 
 Lo que se genera solo estaba bien; lo atrasado era lo que se escribe a mano. Por eso cada documento manual dice ahora con qué versión está al día, y la comprobación avisa cuando se queda atrás. Una máquina puede comparar cifras e índices. Que una frase siga siendo cierta todavía hay que leerlo.
+
+## v1.85: Lo más protegido colgaba de lo más frágil
+
+El autor volvió sobre lo que más le preocupa: que un cambio de gobierno acabe con todo. Al revisar medida por medida apareció una contradicción. Los giros al adulto mayor eran lo primero en el orden de protección y dependían del diésel, que un gobierno con mayoría acababa de retirar en cuestión de días. Se invirtió el orden: primero el giro, y el diésel para pagar menos deuda.
+
+También hubo que bajar el tono. El plan hablaba de irreversibilidad, y Familias en Acción, con ley y cuatro presidencias, se acabó con un decreto. Y prometía firmar y nombrar en la transición cosas que un presidente electo no puede hacer. El autor agregó la causa que faltaba: hay grupos que viven del estado actual de las cosas, y los gobernantes les deben la elección. La respuesta incomoda, porque el plan podría caer en lo mismo si compra votos con cargos.

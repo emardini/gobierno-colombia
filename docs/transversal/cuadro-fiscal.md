@@ -4,7 +4,7 @@
 
 Responde a la crítica de que el financiamiento descansaba en leyes que el propio programa duda conseguir y en ahorros burocráticos que rara vez se materializan a la escala proyectada. La solución es construir dos escenarios, ponerle a cada compromiso una fuente con nombre y decir qué queda sin pagar cuando esa fuente falla.
 
-Lo esencial cabe en cuatro frases. Hoy no hay plata nueva asegurada. El subsidio al diésel, reducido poco a poco, puede pagar hacia el Año 4 casi todo el piso social, y mientras tanto hay que cubrir la diferencia con deuda en pesos, cada año menor. Los tres nodos cuestan más de lo que decía este cuadro, pero son una parte pequeña de la cuenta. Y el déficit deja de tener una cifra fija: el plan intenta entregarlo 2 puntos del PIB por debajo del que reciba, y se compromete a no pasar de 7%. Lo primero es muy difícil y lo segundo se puede cumplir.
+Lo esencial cabe en cuatro frases. Hoy no hay plata nueva asegurada. Los giros al adulto mayor van primero en el presupuesto y no dependen de ningún ahorro nuevo: lo que falte se cubre con deuda en pesos, que baja a medida que rinda el diésel. Los tres nodos cuestan más de lo que decía este cuadro, pero son una parte pequeña de la cuenta. Y el déficit deja de tener una cifra fija: el plan intenta entregarlo 2 puntos del PIB por debajo del que reciba, y se compromete a no pasar de 7%. Lo primero es muy difícil y lo segundo se puede cumplir.
 
 ## Punto de partida
 
@@ -148,10 +148,10 @@ Esta tabla junta las propuestas para un año inicial, sin contar dos veces lo qu
 
 | Orden | Compromiso | Billones al año | Fuente con nombre | ¿Está asegurada? |
 |---|---|---|---|---|
-| 1 | Doce giros completos de Colombia Mayor ([Crecer y repartir](crecer-y-repartir.md)), si se confirma el faltante de 2027 | 5,7 | Diésel; mientras entra, deuda en pesos que baja cada año | No |
+| 1 | Doce giros completos de Colombia Mayor ([Crecer y repartir](crecer-y-repartir.md)), si se confirma el faltante de 2027 | 5,7 | Primera línea del presupuesto desde enero; lo que falte, deuda en pesos hasta que un ingreso permanente la reemplace | No |
 | 2 | Pobreza extrema, primera etapa (misma sección) | 1,0 | La misma | No |
 | | Pobreza extrema, cobertura completa hacia el Año 4 | 6,8 más | Reforma tributaria progresiva | No; pide ley |
-| 3 | Puente a la formalidad, en régimen. El Año 1 incluye el piloto para quien trabaja por su cuenta (0,1) | 0,4 | Diésel, después de los giros | No |
+| 3 | Puente a la formalidad, en régimen. El Año 1 incluye el piloto para quien trabaja por su cuenta (0,1) | 0,4 | La misma, después de los giros | No |
 | 3 | Canasta de empleo ([Industrias que emplean](industrias-que-emplean.md)): cuidado 1,5; 25.000 puestos en los nodos 1,2; vivienda 1,0; vías y restauración 0,8; banca de desarrollo y garantías 0,5 | 5,0 | Deuda en pesos, dentro del margen del déficit reservado a inversión y empleo | Depende de la regla fiscal |
 | 4 | Salud: lo que falte para la tarifa a costo real y los hospitales únicos (cuenta aparte, más abajo) | 0 a 5, fuera del total | Ley 2646, si se suma al aporte de la Nación; el resto, recaudo adicional de la DIAN | No |
 | 5 | Tres nodos completos | 0,1 a 0,4 | Presupuesto de inversión y regalías para la paz ganadas con proyectos | Una parte |
@@ -166,7 +166,7 @@ La pobreza extrema va de segunda porque no hay democracia que se sostenga sobre 
 
 No toda la plata del adulto mayor es gasto nuevo. En 2026 se asignaron $4,6 billones y en noviembre el Congreso [agregó $1,1](https://www.infobae.com/colombia/2026/11/26/colombia-mayor-gobierno-preve-pagar-el-subsidio-a-28-millones-de-adultos-mayores-antes-de-navidad/). Una parte se paga todos los años, tarde y por adición. Ponerla desde enero la vuelve visible, y la cifra de este cuadro usa el faltante completo por prudencia.
 
-**El puente de deuda, año por año.** Los giros, la pobreza extrema y la formalización suman $7,1 billones permanentes. El diésel los va cubriendo así:
+**El puente de deuda, año por año.** Los giros, la pobreza extrema y la formalización suman $7,1 billones permanentes. No esperan al diésel. Lo que este ahorre reemplaza deuda, así:
 
 | Billones | Año 1 | Año 2 | Año 3 | Año 4 |
 |---|---|---|---|---|
@@ -174,11 +174,11 @@ No toda la plata del adulto mayor es gasto nuevo. En 2026 se asignaron $4,6 bill
 | Diésel neto | 0,3 | 2,0 | 3,9 | 5,8 |
 | **Se cubre con deuda en pesos** | **6,8** | **5,1** | **3,2** | **1,3** |
 
-Son unos $16 billones acumulados en cuatro años, cerca de 0,8% del PIB. Si el diésel se detiene, la deuda no lo reemplaza de forma indefinida: el gobierno tiene seis meses para presentar otra fuente, y entretanto se aplazan los compromisos de abajo, nunca los giros. El recaudo que la DIAN pruebe se usa primero para cerrar este puente.
+Son unos $16 billones acumulados en cuatro años, cerca de 0,8% del PIB. Sin diésel ni otro ingreso serían $28,4 billones, cerca de 1,4%. No es un caso raro: en diciembre de 2026 un gobierno con mayoría en el Congreso [retiró esa alza](https://www.portafolio.co/economia/gobierno/gobierno-saca-de-la-ley-de-rescate-el-alza-del-diesel-en-18-meses-y-deja-sin-fecha-el-cierre-de-la-brecha-del-fepc-508000) ante el rechazo de los transportadores. Por eso, si el diésel se frena, el gobierno tiene seis meses para presentar otra fuente permanente. Entretanto se aplaza lo de abajo, empezando por el último puesto de la tabla, y nunca los giros. Separarlos no crea plata, solo decide de antemano quién espera. El recaudo que la DIAN pruebe se usa primero para cerrar este puente.
 
 El crédito para la microempresa urbana usa $0,14 a $0,20 de los $0,5 billones de banca de desarrollo y garantías, y entre la mitad y dos terceras partes no vuelven. Extenderlo costaría entre $0,7 y $1,0 billones al año, sin fuente ([Frente XII](../frentes/frente-12-ciudades-turismo.md), 12.3 G).
 
-El primer presupuesto exige cuidado. El proyecto para 2031 lo presenta en julio de 2030 el gobierno saliente. El nuevo tiene hasta octubre para negociar en el Congreso que los doce giros queden completos desde enero.
+El primer presupuesto exige cuidado. El proyecto para 2031 lo presenta en julio de 2030 el gobierno saliente. Las comisiones económicas pueden devolverlo antes del 15 de agosto, y el gobierno nuevo presenta entonces el suyo antes del 30, con los doce giros completos ([Decreto 111 de 1996](https://www.unidadvictimas.gov.co/wp-content/uploads/Documentos/decretos/DECRETO_111_1996.pdf), art. 56). Si no lo devuelven, los giros se piden en el primer debate, porque a falta de ley rige el proyecto con esos cambios (art. 59).
 
 **Lo que está por fuera de la tabla.** Quedan $1,4 billones de compras de tierra anteriores sin pagar, por el monto que pase la auditoría, y la reserva rotativa de fertilizantes, que inmovilizaría entre $0,19 y $0,37 billones en producto. Las compras de TES por el Banco de la República y el crédito con garantía pública no aparecen porque no son ingreso ([Financiar el desarrollo](financiacion-del-desarrollo.md)). La salud tampoco está sumada y tiene cuenta propia, en la sección siguiente.
 

@@ -2,6 +2,18 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.85] Primero el giro, después el diésel
+
+Sale del [examen de viabilidad](https://claude.ai/artifact/S1kDRM12Evap5GnHWkheSW). Todo es ejecución o parámetros de secciones mixtas; el núcleo no cambia.
+
+- **Giros separados del diésel.** Van primero en el presupuesto; el diésel reemplaza deuda. Si se frena, se aplaza lo de abajo.
+- **Corregido, presupuesto:** el del saliente se puede devolver antes del 15 de agosto y, a falta de ley, rige el proyecto con los cambios del primer debate.
+- **Corregido, transición:** son unas siete semanas y un presidente electo no nombra, firma ni licita. Orden de 180 días en la Secuencia; sale la tabla de transición de los Hitos.
+- **Corregido, blindaje:** no hay certeza de que la fiducia proteja la plata 24 meses. Las "seis capas de irreversibilidad" pasan a "seis razones por las que costaría deshacerlo". La ley de nodos espera resultados y empieza como artículo del Plan de Desarrollo.
+- **Corregido, campañas:** la inhabilidad para el financiador que contrata ya existe. Sale la promesa de campañas pagadas por el Estado en el Año 1.
+- **Nuevo en Economía política:** deuda electoral, prueba de rentas y reglas para organizaciones apoyadas, sobre las del Frente I (I.4). Fila 55 de Fundamentos.
+- Resumen, preguntas de revisores y presentación al día.
+
 ## [1.84] Los documentos que dependen del plan, al día
 
 - **Presentación:** la industria empieza por agroindustria y turismo, los nodos se escogen con el índice y entran uno cada tres meses, y se nombra el crédito para el negocio pequeño, solo o asociado. Enlaza la versión para revisores.
