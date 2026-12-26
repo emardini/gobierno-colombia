@@ -2,6 +2,12 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.59] Nueva senda de déficit: 5% del PIB en el Año 4
+
+- **La meta de déficit del Año 4 pasa de 4% a 5% del PIB**, por decisión del autor, que pone el empleo por encima de la velocidad del ajuste. La senda queda en 7%, 6,3%, 5,6% y 5% (antes 6%, 5,5%, 4,7% y 4%). La brecha por cerrar es de $44 a $56 billones.
+- **Consecuencia que el plan ahora declara:** la meta de "deuda estabilizada" sale del cuatrienio. Con deuda de 65% del PIB, un déficit de 5% solo la estabiliza con un crecimiento nominal cercano a 8% anual (cuenta propia).
+- Se actualizaron el Cuadro Fiscal, el Frente V, la Secuencia de Gobierno y el Resumen.
+
 ## [1.58] Barrido de cifras con corte a diciembre de 2026
 
 - **Se revisaron las cifras del plan que cambian con el tiempo y se actualizaron en 22 archivos**, a pedido del autor, antes de integrar la sección de financiación del desarrollo. Ninguna meta se modificó: solo datos observados y las cuentas que se derivan de ellos.

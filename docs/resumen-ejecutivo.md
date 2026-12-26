@@ -50,7 +50,7 @@ La corrupción es un sistema que captura instituciones, no delitos sueltos. El i
 
 ### [V. Sostenibilidad fiscal](frentes/frente-05-fiscal.md)
 
-Déficit del 4% del PIB o menos en el año 4 y deuda estabilizada, con un escenario base que no requiere Congreso: menos evasión (una unidad de la DIAN pagada por desempeño aporta de 10 a 15 billones al año), menos gasto ineficiente y una prima de riesgo más baja por credibilidad. La reforma tributaria progresiva queda armada para la ventana de urgencia que traerá la caída de la renta fósil, no como acelerador opcional.
+Déficit del 5% del PIB o menos en el año 4, un ajuste más lento para proteger el empleo, a cambio de que la deuda no se estabilice dentro del cuatrienio. Se apoya en un escenario base que no requiere Congreso: menos evasión (una unidad de la DIAN pagada por desempeño aporta de 10 a 15 billones al año), menos gasto ineficiente y una prima de riesgo más baja por credibilidad. La reforma tributaria progresiva queda armada para la ventana de urgencia que traerá la caída de la renta fósil, no como acelerador opcional.
 
 ### [VI. Salud](frentes/frente-06-salud.md)
 
@@ -96,7 +96,7 @@ El bosque cae donde el Estado está ausente, así que titular tierra y llevar ec
 
 ### [Cuadro fiscal de dos escenarios](transversal/cuadro-fiscal.md)
 
-El núcleo cabe en el escenario base (25 a 38 billones al año por evasión, eficiencia del gasto y ahorro de intereses), sin depender de la reforma tributaria, que suma 15 a 20 billones y solo acelera (cifra por recalcular, porque la Ley 2646 de 2026 eliminó el impuesto al patrimonio). La brecha hasta la meta de déficit creció: hoy va de 64 a 76 billones, y el escenario base no la cierra solo. El costeo del nodo Montería-Tierralta muestra que los tres nodos de Ola 1 cuestan una fracción mínima del espacio fiscal (0,1 a 0,4%), con equilibrio entre los años 6 y 10. La regla que cierra todo: no financiar compromisos duros con fuentes blandas.
+El núcleo cabe en el escenario base (25 a 38 billones al año por evasión, eficiencia del gasto y ahorro de intereses), sin depender de la reforma tributaria, que suma 15 a 20 billones y solo acelera (cifra por recalcular, porque la Ley 2646 de 2026 eliminó el impuesto al patrimonio). La brecha hasta la meta de déficit creció: hoy va de 44 a 56 billones para bajar a 5%, y el escenario base no la cierra solo. El costeo del nodo Montería-Tierralta muestra que los tres nodos de Ola 1 cuestan una fracción mínima del espacio fiscal (0,1 a 0,4%), con equilibrio entre los años 6 y 10. La regla que cierra todo: no financiar compromisos duros con fuentes blandas.
 
 ### [Viabilidad jurídica: qué se puede sin Congreso](transversal/viabilidad-juridica.md)
 

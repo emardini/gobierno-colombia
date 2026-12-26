@@ -2,7 +2,7 @@
 
 # Frente V: Sostenibilidad Fiscal
 
-**Meta:** déficit ≤4% PIB en Año 4; deuda estabilizada; encaminar la vuelta al grado de inversión (hoy solo Moody's lo conserva, con perspectiva negativa desde diciembre de 2026; S&P y Fitch están por debajo). El punto de partida es un déficit de 7,2% a 7,8% del PIB en 2026, más alto que el 6,4% de 2025. *(La senda intermedia y los dos escenarios se desarrollan en la sección "Cuadro Fiscal de Dos Escenarios".)*
+**Meta:** déficit ≤5% PIB en Año 4, con el empleo como prioridad; frenar el ritmo al que crece la deuda, cuya estabilización queda para después del cuatrienio; encaminar la vuelta al grado de inversión (hoy solo Moody's lo conserva, con perspectiva negativa desde diciembre de 2026; S&P y Fitch están por debajo). El punto de partida es un déficit de 7,2% a 7,8% del PIB en 2026, más alto que el 6,4% de 2025. *(La senda intermedia y los dos escenarios se desarrollan en la sección "Cuadro Fiscal de Dos Escenarios".)*
 
 | Fuente | Medida | Estimación | Plazo | Escenario |
 |---|---|---|---|---|
