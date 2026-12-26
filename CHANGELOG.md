@@ -2,6 +2,12 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.80] La defensa, primero soberanía
+
+- **Cambio al núcleo, pendiente de aprobación del autor.** La Visión 2042 deja la meta de exportar US$2.000 millones al año en defensa. Pone primero una de soberanía, 70% del mantenimiento, la munición y el armamento ligero hechos en el país, y después una de exportación, US$100 millones.
+- **La cuenta queda en el Frente X**, con sus límites: la línea de base de soberanía no está publicada y se mide en el Año 1.
+- Indicador nuevo en Medición.
+
 ## [1.78] Tres motores industriales, ordenados por los dólares que gastan
 
 Los tres motores y empezar por industrias que gastan poco afuera son decisión del autor. Umbrales, señales y peldaños son propuesta y quedan abiertos a su revisión.

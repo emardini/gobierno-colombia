@@ -355,3 +355,7 @@ Al hacer la cuenta apareció algo que no era evidente. Bajar 2 puntos exige más
 El autor trajo un modelo de desarrollo en cuatro fases y se quedó con una idea: empezar por las industrias que necesitan poco de afuera. Después la completó con tres motores, agroindustria, turismo y defensa, y con una esperanza concreta, que el campo termine enseñando a fabricar máquinas.
 
 Los datos del DANE le dieron la razón en lo principal e incomodaron en los detalles. El café, la panela y el turismo gastan pocos dólares y emplean mucho. La vivienda, que se creía nacional, gasta casi tantos como la confección. Y la defensa importa mucho y emplea a poca gente, y ahí el autor puso el criterio: la defensa es un tema de soberanía y luego de exportación, de modo que no se juzga por los dólares ni por los puestos que crea. También cambió el orden de las fases: la obra pública importa desde el primer día, así que ganar dólares no puede esperar a que termine.
+
+## v1.80: La meta que nadie había dividido
+
+La Visión prometía exportar US$2.000 millones al año en defensa, y al hacer la cuenta salió que hoy se exporta cerca de la centésima parte. El autor aclaró para qué quiere esa industria: primero soberanía, después exportación. La meta se cambió en ese orden. Falta un dato, y se dice: nadie publica qué parte de lo que usa la Fuerza Pública se hace aquí.
