@@ -8,3 +8,7 @@
 # (se publican vía GitHub Actions, no se versionan)
 /plan-completo.md
 /completo.html
+/plan-completo.txt
+/plan-completo.pdf
+/version-revisores.*
+/llms.txt

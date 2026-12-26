@@ -11,20 +11,21 @@ All contributor-facing docs, commit messages, and prose are in Spanish; match th
 ## Source of truth and generated artifacts
 
 - **`docs/**/*.md` are the source of truth.** Everything else derives from them.
-- Two consolidated artifacts are **generated, never edited by hand, and gitignored**: `plan-completo.md` (single-file Markdown) and `completo.html` (single-page static HTML). Do not commit them; they carry a "No editar a mano" banner and are rebuilt by CI.
+- These artifacts are **generated, never edited by hand, and gitignored**: `completo.html` (single-page static HTML), `plan-completo.md`/`.txt`/`.pdf` (whole plan), `version-revisores.html`/`.md`/`.pdf` (short reviewer version) and `llms.txt` (per-section index for AI readers). Do not commit them; they carry a "No editar a mano" banner and are rebuilt by CI.
 - `_sidebar.md` defines both the navigation order of the live site **and** the section order the build script uses. Adding a new `docs/` section means adding it to `_sidebar.md` — otherwise it appears in neither the site nor the consolidated files.
+- The reviewer version is assembled from excerpts of `docs/` listed in `scripts/plantilla-revisores.md`, matched by the start of their heading. Renaming a cited heading makes the build fail: update the template in the same change. Never write figures in the template. `docs/preguntas-de-revisores.md` is handwritten and carries no figures; update it when the section that answers a question moves.
 - `docs/resumen-ejecutivo.md` is a curated executive summary (max ~20 pages). Unlike the two consolidated artifacts, it **is versioned**. It is regenerated **on demand** (by re-reading the current sections and re-synthesizing), not auto-built by CI, so it can drift; refresh it after large content changes.
 
 ## Build & publish
 
 ```bash
 pip install markdown                    # only dependency; requirements.txt is intentionally empty
-python3 scripts/build-completo.py       # regenerates plan-completo.md + completo.html locally
+python3 scripts/build-completo.py       # regenerates every consolidated file locally (PDFs need Chrome/Chromium; set CHROME if not found)
 ```
 
 The script (`scripts/build-completo.py`) parses `_sidebar.md`, skips the `Proyecto` group (`EXCLUDE_GROUPS`), reads each linked `.md`, strips its layer banner (the leading `> **…**` line), rewrites links so the consolidated files have no broken references (internal `.md` links → anchors, everything pointing outside the doc → plain text), and exits non-zero if any linked file is missing.
 
-Publishing is automatic: `.github/workflows/pages.yml` runs the script and deploys to GitHub Pages on every push to **`master`** (note: the branch is `master`, not `main`). There is no other build/test/lint step.
+Publishing is automatic: `.github/workflows/pages.yml` runs the script and deploys to GitHub Pages on every push to **`master`** (note: the branch is `master`, not `main`). `.github/workflows/comprobar.yml` runs the same script on every pull request without publishing. There is no other build/test/lint step.
 
 The live navigable site is served by **Docsify** loaded from CDN in `index.html` — it renders the `.md` files directly in the browser with no compilation. `.nojekyll` is required so Pages serves `_sidebar.md` (leading-underscore files) and the raw `.md` untouched.
 

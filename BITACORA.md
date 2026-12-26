@@ -343,3 +343,9 @@ Al revisar la norma apareció que el país acababa de moverse. Desde septiembre 
 El plan decía que nadie le prestaba a la microempresa urbana. Al revisar, 2,6 millones de personas ya tenían microcrédito y había un programa público para eso. El problema era otro: prestar $3 millones da casi el mismo trabajo que prestar $30, y ese trabajo se cobra en la tasa.
 
 La primera versión bajaba la tasa a entre 35% y 45% para el más pequeño. El autor la devolvió: seguía siendo muy caro, y nadie debía pagar más de 25% hasta $30 millones. La cuenta mostró que se puede si el Estado paga el costo de conocer al cliente, y que por debajo de $1,5 millones solo funciona con un cupo que se use varias veces. Para las máquinas más caras pidió dejar abiertas todas las salidas. También hubo que aceptar dos cosas: que casi la mitad de quienes no piden crédito le tiene miedo a la deuda, y que a algunos les sirve más otra ayuda que un préstamo.
+
+## v1.79: Las críticas a lo que sí estaba escrito
+
+Un lector dijo que el plan no mencionaba el Consejo de Nodo ni la recompetencia. Los dos estaban. Al probar con un lector automático, la página completa se cortó antes de terminar la Columna vertebral, con cerca de 12% del texto leído. Quien opina así no miente: critica el plan que alcanzó a ver.
+
+La salida no fue escribir más, sino armar una versión corta con pedazos del mismo plan, para que no envejezca por su cuenta, y poner al final de cada archivo una línea que permite saber si llegó entero. La tabla de preguntas tiene su propio riesgo, el de sonar a que todo está resuelto. Por eso termina con las tres críticas que siguen en pie: falta la coalición, falta la plata asegurada y falta probarlo.

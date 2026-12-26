@@ -1,0 +1,22 @@
+name: Comprobar que el plan se genera
+
+# Corre en cada pull request, sin publicar. Avisa antes de fusionar si un cambio
+# dejó sin destino un enlace o un apartado que usa la versión para revisores.
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Instalar dependencias
+        run: pip install markdown
+      - name: Generar los archivos del plan
+        run: python3 scripts/build-completo.py

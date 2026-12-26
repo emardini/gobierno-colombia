@@ -2,6 +2,14 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.79] Versión para revisores, PDF y texto
+
+- **Versión para revisores.** Tesis, cuentas, ruta política, riesgos, preguntas frecuentes e índice de todo el plan, en página web, PDF y texto. Se arma con apartados de `docs/`, según `scripts/plantilla-revisores.md`, y se regenera con cada publicación.
+- **Preguntas de revisores.** Sección nueva que dice dónde responde el plan a las críticas frecuentes y qué sigue abierto. No trae cifras. Esta parte, como el Resumen ejecutivo, se actualiza a mano.
+- **Plan completo en PDF y en texto**, además de la página única. Cada archivo dice su versión, su fecha y su tamaño, y termina con "FIN DEL DOCUMENTO" para saber si llegó entero.
+- **`llms.txt`:** índice para asistentes de IA, con la dirección, el tamaño y el tema de cada sección.
+- **Comprobación en cada pull request.** Si un cambio deja sin destino un apartado o un enlace de la versión para revisores, avisa antes de fusionar.
+
 ## [1.76] Crédito para el negocio pequeño
 
 Los parámetros son propuesta y quedan abiertos a la revisión del autor.
