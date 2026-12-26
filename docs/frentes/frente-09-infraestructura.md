@@ -8,9 +8,9 @@
 
 | Prioridad | Proyecto | Impacto | Costo fiscal | Plazo |
 |---|---|---|---|---|
-| #1 | Dragado de Buenaventura (canal 12.5m → 14-15m) | Recupera carga perdida a Ecuador; activa 63% de capacidad sin usar | ~$500-800 mil M | 12 meses |
+| #1 | Dragado de Buenaventura (canal 12.5m → 14-15m) | Recupera carga perdida a Ecuador; activa 63% de capacidad sin usar | ~$500-800 mil M (estimación del plan). La iniciativa privada en trámite, más ambiciosa (hasta 16-16,5m, con mantenimiento y operación), vale ~$1,18 billones | 12 meses de obra, una vez resueltas las consultas previas y la licencia ambiental, hoy pendientes |
 | #2 | APP Río Magdalena + Canal del Dique (desbloquear lo adjudicado) | −50.4% costos logísticos Bogotá-Caribe; 80% del PIB en la cuenca | APP privado, sin presupuesto nuevo | 18-24 meses |
-| #3 | Ferrocarril La Dorada-Chiriguaná + Tren del Caribe ($7 billones, listo para licitar) | Multimodal completo; 13.7M ton/año; 4.5M habitantes | $7 billones (Tren Caribe); La Dorada ya adjudicado | Licitar Año 1-2 |
+| #3 | Ferrocarril La Dorada-Chiriguaná + Tren del Caribe (~$5,7 billones, en estudios de factibilidad) | Multimodal completo; 13.7M ton/año; 4.5M habitantes | ~$5,7 billones (Tren del Caribe, estimación preliminar); La Dorada ya adjudicado | Factibilidad ordenada en noviembre de 2026, con plazo de 12 meses; la licitación depende de su resultado |
 | #4 | Red de transmisión eléctrica para renovables | −20-30% tarifas industriales; habilita nodos agroindustriales | Cargo a tarifa regulada; sin presupuesto | 12-18 meses |
 | #5 | Completar 4G + destrabar 6 proyectos 5G en construcción | 30% reducción tiempos; 20% costos operativos | Contratos ya firmados; solo supervisión | Inmediato |
 
@@ -25,7 +25,7 @@
 
 ## 9.3 Que lo construido no se abandone: mantenimiento y operación
 
-El principio del frente, activar lo que ya se pagó, queda a medias si el país sigue haciendo lo que hace: construir y no mantener. Es la misma enfermedad que el Frente XI diagnostica en el agua (el 39% de las plantas no funciona porque el contrato de obra no incluía el de operación), y en las vías es igual de grave: de la red terciaria, que es el 69% de las carreteras del país y la que conecta al campesino con el mercado, solo cerca del 6% está en buen estado según el INVÍAS. La aritmética es implacable: cada peso en mantenimiento evita varios en reconstrucción (el Banco Mundial y la CAF citan un factor de 3 a 4), porque el deterioro del pavimento es exponencial. No mantener no es ahorrar, es aplazar un gasto mayor.
+El principio del frente, activar lo que ya se pagó, queda a medias si el país sigue haciendo lo que hace: construir y no mantener. Es la misma enfermedad que el Frente XI diagnostica en el agua (el 39% de las plantas no funciona porque el contrato de obra no incluía el de operación), y en las vías es igual de grave: de la red terciaria, que es el 69% de las carreteras del país y la que conecta al campesino con el mercado, solo cerca del 10% está en buen estado según el INVÍAS (dato de 2022, el más reciente hallado). La aritmética es implacable: cada peso en mantenimiento evita varios en reconstrucción (el Banco Mundial y la CAF citan un factor de 3 a 4), porque el deterioro del pavimento es exponencial. No mantener no es ahorrar, es aplazar un gasto mayor.
 
 | Medida | Diseño | Por qué funciona |
 |---|---|---|

@@ -101,9 +101,9 @@ El entrenamiento se parte en dos capas, y la distinción es lo que hace la idea 
 | **Costo bruto** | **$0,3-0,6 billones** | **$1,8-3 billones** | **$5,8-8,7 billones** | |
 | (−) Valor producido por brigadas (catastro, agua) | n/a | $0,5-0,8 billones | $2-3 billones | Ahorra contratistas externos |
 | (−) Subsidios familiares desplazados | n/a | $0,3-0,5 billones | $1-1,5 billones | El servicio reemplaza transferencias no contributivas |
-| **Costo neto presupuesto adicional** | **$0,3-0,6 billones** | **$1,0-2,2 billones** | **$2,8-5,2 billones** | ~0.2-0.4% del PIB en Año 3 |
+| **Costo neto presupuesto adicional** | **$0,3-0,6 billones** | **$1,0-2,2 billones** | **$2,8-5,2 billones** | ~0,1-0,3% del PIB en Año 3 |
 
-> **Ajuste de honestidad fiscal:** la versión anterior afirmaba "sin presupuesto adicional neto" apoyándose en la optimización del Estado (dividendo ético). Esta versión reconoce un **costo neto real de ~0.2-0.4% del PIB en el Año 3** y lo ubica en el escenario fiscal: es financiable con los ahorros de eficiencia **si** se materializan, pero el programa no asume que se materializan. Las dos descargas (valor producido por brigadas y subsidios desplazados) son verificables y se mantienen como compensación; la optimización del Estado se trata como margen adicional, no como supuesto que cierra la cuenta.
+> **Ajuste de honestidad fiscal:** la versión anterior afirmaba "sin presupuesto adicional neto" apoyándose en la optimización del Estado (dividendo ético). Esta versión reconoce un **costo neto real de ~0,1-0,3% del PIB en el Año 3** y lo ubica en el escenario fiscal: es financiable con los ahorros de eficiencia **si** se materializan, pero el programa no asume que se materializan. Las dos descargas (valor producido por brigadas y subsidios desplazados) son verificables y se mantienen como compensación; la optimización del Estado se trata como margen adicional, no como supuesto que cierra la cuenta.
 
 ## 14.9 El servicio como puente con el resto del programa
 

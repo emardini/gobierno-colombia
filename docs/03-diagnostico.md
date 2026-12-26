@@ -6,8 +6,8 @@ Casi todas las crisis grandes de Colombia cuelgan de dos raíces. Atacar síntom
 
 | Raíz | Qué produce | Cifra de referencia |
 |---|---|---|
-| El Estado no controla ni sirve buena parte de su territorio | Inseguridad, economías ilegales, pobreza rural, informalidad, brecha centro-periferia | ~54% informalidad nacional, ~83% rural; desocupación 8% Bucaramanga vs 25% Quibdó; 1% posee ~65% tierra fértil; 27.000 combatientes armados en 2026 |
-| Instituciones débiles o capturadas y fisco frágil | Corrupción, servicios que fallan, imposibilidad de financiar nada sosteniblemente | Deuda salud ~$33 billones pese a 99% cobertura; déficit del GNC en 6,4% del PIB al cierre de 2025; deuda neta cerca del 60% y subiendo; calificación partida (Fitch BB, S&P BB-, solo Moody's conserva el grado de inversión) |
+| El Estado no controla ni sirve buena parte de su territorio | Inseguridad, economías ilegales, pobreza rural, informalidad, brecha centro-periferia | 54,5% informalidad nacional, 82,4% rural; desocupación 7,4% en Bogotá y Medellín vs 23,2% en Quibdó (agosto a octubre de 2026); el 1% de los mayores propietarios tiene el 45% de la tierra rural (IGAC, 2025); 28.800 integrantes de grupos armados a julio de 2026 |
+| Instituciones débiles o capturadas y fisco frágil | Corrupción, servicios que fallan, imposibilidad de financiar nada sosteniblemente | Pasivos de las EPS por $40,3 billones y $27,8 billones adeudados a 232 hospitales y clínicas (junio de 2026), pese a 98% de cobertura; déficit del GNC en 6,4% del PIB en 2025 y entre 7,2% y 7,8% en 2026; deuda neta cerca del 60% y subiendo; calificación partida (Fitch BB, S&P BB-, solo Moody's conserva el grado de inversión, con perspectiva negativa) |
 
 > Atacar raíces, no síntomas. El resto del programa es eso.
 

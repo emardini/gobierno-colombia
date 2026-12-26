@@ -12,11 +12,11 @@ El método para atacarlas es el nodo: en vez de repartir pedazos de Estado por t
 
 ### [Visión 2042](01-vision-2042.md)
 
-No es una promesa de campaña sino una brújula que da coherencia a 16 años de decisiones. Fija metas de generación frente al presente de 2026: PIB por habitante de al menos 17.000 dólares (hoy cerca de 6.500), pobreza por debajo del 10%, Gini de 0,42 o menos y control del 98% del territorio. Reconoce que la continuidad estratégica entre gobiernos de distinto signo, como en Corea del Sur, Estonia o Singapur, es la condición para llegar.
+No es una promesa de campaña sino una brújula que da coherencia a 16 años de decisiones. Fija metas de generación frente al presente de 2026: PIB por habitante de al menos 17.000 dólares (cerca de 8.600 en 2025), pobreza por debajo del 10%, Gini de 0,42 o menos y control del 98% del territorio. Reconoce que la continuidad estratégica entre gobiernos de distinto signo, como en Corea del Sur, Estonia o Singapur, es la condición para llegar.
 
 ### [Diagnóstico: dos raíces](03-diagnostico.md)
 
-La primera raíz, el Estado ausente, produce inseguridad, economías ilegales e informalidad (cerca del 54% nacional y 83% rural, con unos 27.000 combatientes armados en 2026). La segunda, instituciones débiles y fisco frágil, se ve en una deuda en salud de unos 33 billones, un déficit del Gobierno Nacional Central del 6,4% del PIB al cierre de 2025 y una calificación crediticia partida. Todo el programa se define como atacar estas dos raíces.
+La primera raíz, el Estado ausente, produce inseguridad, economías ilegales e informalidad (54,5% nacional y 82,4% rural, con unos 28.800 integrantes de grupos armados en 2026). La segunda, instituciones débiles y fisco frágil, se ve en pasivos de las EPS por 40,3 billones, un déficit del Gobierno Nacional Central que pasó de 6,4% del PIB en 2025 a entre 7,2% y 7,8% en 2026, y una calificación crediticia partida. Todo el programa se define como atacar estas dos raíces.
 
 ### [El modelo de país: la brújula](02-modelo-de-pais.md)
 
@@ -50,11 +50,11 @@ La corrupción es un sistema que captura instituciones, no delitos sueltos. El i
 
 ### [V. Sostenibilidad fiscal](frentes/frente-05-fiscal.md)
 
-Déficit del 4% del PIB o menos en el año 4 y deuda estabilizada, con un escenario base que no requiere Congreso: menos evasión (una unidad de la DIAN pagada por desempeño aporta de 10 a 15 billones al año), menos gasto ineficiente y una prima de riesgo más baja por credibilidad. La reforma tributaria progresiva queda armada para la ventana de urgencia que traerá la caída de la renta fósil, no como acelerador opcional.
+Déficit del 5% del PIB o menos en el año 4, un ajuste más lento para proteger el empleo, a cambio de que la deuda no se estabilice dentro del cuatrienio. Se apoya en un escenario base que no requiere Congreso: menos evasión (una unidad de la DIAN pagada por desempeño aporta de 10 a 15 billones al año), menos gasto ineficiente y una prima de riesgo más baja por credibilidad. La reforma tributaria progresiva queda armada para la ventana de urgencia que traerá la caída de la renta fósil, no como acelerador opcional.
 
 ### [VI. Salud](frentes/frente-06-salud.md)
 
-Cobertura de papel con caja rota: la deuda a hospitales va de 14 a más de 40 billones. Postura correctiva, no refundacional: giro directo de la ADRES al prestador, auditoría independiente de la deuda y separación de las funciones de pagar, prestar y auditar, sin reforma legislativa. En el territorio, atención primaria resolutiva con médico permanente y telemedicina, y ataque al cuello de botella del talento humano.
+Cobertura de papel con caja rota: a 232 hospitales y clínicas les deben 27,8 billones, y los pasivos totales de las EPS suman 40,3 billones. Postura correctiva, no refundacional: giro directo de la ADRES al prestador, auditoría independiente de la deuda y separación de las funciones de pagar, prestar y auditar, sin reforma legislativa. En el territorio, atención primaria resolutiva con médico permanente y telemedicina, y ataque al cuello de botella del talento humano.
 
 ### [VII. Educación](frentes/frente-07-educacion.md)
 
@@ -86,7 +86,7 @@ La arquitectura que convierte los valores en práctica verificable. Austeridad r
 
 ### [XIV. Servicio Nacional de Vida](frentes/frente-14-servicio-nacional.md)
 
-Rediseña el servicio militar, históricamente clasista, como institución de cohesión: doce meses en tres modalidades de igual exigencia y estatus (defensa, ambiental, comunitaria), todas con certificación del SENA y salario mínimo completo. La implementación es progresiva: arranca voluntaria y solo escala si la capacidad de entrega se demuestra. Reconoce un costo neto cercano al 0,2 a 0,4% del PIB, financiable con ahorros de eficiencia si se materializan.
+Rediseña el servicio militar, históricamente clasista, como institución de cohesión: doce meses en tres modalidades de igual exigencia y estatus (defensa, ambiental, comunitaria), todas con certificación del SENA y salario mínimo completo. La implementación es progresiva: arranca voluntaria y solo escala si la capacidad de entrega se demuestra. Reconoce un costo neto cercano al 0,1 a 0,3% del PIB, financiable con ahorros de eficiencia si se materializan.
 
 ### [XV. Medio ambiente, agua y recursos naturales](frentes/frente-15-medio-ambiente.md)
 
@@ -96,7 +96,7 @@ El bosque cae donde el Estado está ausente, así que titular tierra y llevar ec
 
 ### [Cuadro fiscal de dos escenarios](transversal/cuadro-fiscal.md)
 
-El núcleo cabe en el escenario base (25 a 38 billones al año por evasión, eficiencia del gasto y ahorro de intereses), sin depender de la reforma tributaria, que suma 15 a 20 billones y solo acelera. El costeo del nodo Montería-Tierralta muestra que los tres nodos de Ola 1 cuestan una fracción mínima del espacio fiscal (0,1 a 0,3%), con equilibrio entre los años 6 y 10. La regla que cierra todo: no financiar compromisos duros con fuentes blandas.
+El núcleo cabe en el escenario base (25 a 38 billones al año por evasión, eficiencia del gasto y ahorro de intereses), sin depender de la reforma tributaria, que suma 15 a 20 billones y solo acelera (cifra por recalcular, porque la Ley 2646 de 2026 eliminó el impuesto al patrimonio). La brecha hasta la meta de déficit creció: hoy va de 44 a 56 billones para bajar a 5%, y el escenario base no la cierra solo. El costeo del nodo Montería-Tierralta muestra que los tres nodos de Ola 1 cuestan una fracción mínima del espacio fiscal (0,1 a 0,4%), con equilibrio entre los años 6 y 10. La regla que cierra todo: no financiar compromisos duros con fuentes blandas.
 
 ### [Viabilidad jurídica: qué se puede sin Congreso](transversal/viabilidad-juridica.md)
 
@@ -112,7 +112,7 @@ El delito cotidiano que vive el 80% (atraco, extorsión, gota a gota, microtráf
 
 ### [Descentralización y competencias](transversal/descentralizacion.md)
 
-La reforma que sube el Sistema General de Participaciones al 39,5% dejó pendiente la ley que define quién hace qué. Más plata sin capacidad no cierra brechas y en instituciones débiles hasta las amplía. Tres arreglos: definir competencias antes de girar, descentralización diferencial según capacidad, y transferencias de igualación por prioridad inversa, no por concurso.
+La reforma que sube el Sistema General de Participaciones al 39,5% dejó pendiente la ley que define quién hace qué, y sin ella no entra en vigencia. Más plata sin capacidad no cierra brechas y en instituciones débiles hasta las amplía. Tres arreglos: definir competencias antes de girar, descentralización diferencial según capacidad, y transferencias de igualación por prioridad inversa, no por concurso.
 
 ### [Desmantelamiento de economías ilegales](transversal/desmantelamiento-economias-ilegales.md)
 
