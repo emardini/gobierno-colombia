@@ -143,6 +143,8 @@ El IPN lo calcula el DANE con fuentes independientes del ejecutivo. Se publica 9
 
 Fijada la lista del IPN y elegidos los nodos, la velocidad es la única protección contra el deterioro de condiciones.
 
+Los tres nodos no arrancan el mismo día. Entra uno cada tres meses, con los tres en marcha dentro del primer año, y los 100 días de la tabla se cuentan desde el arranque de cada uno. Así ninguno empieza con el equipo a medias y el primero le ahorra errores al segundo. Los convenios con las alcaldías de los tres quedan firmados antes de finales de junio de 2031, porque la ley de garantías cierra esa puerta cuatro meses antes de las elecciones regionales.
+
 | Día | Acción | Responsable | Entregable verificable | Alerta si no ocurre |
 |---|---|---|---|---|
 | 1-7 | Constitución del patrimonio autónomo fiduciario + contrato de desempeño con el alcalde | MinHacienda + DNP + alcaldía | Escritura de la fiducia registrada en notaría | Rojo |

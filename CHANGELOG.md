@@ -2,6 +2,16 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.69] El cuadro fiscal desde cero
+
+- **Diésel gradual**, por decisión del autor: $100 por galón al mes, con apoyo previo a transportadores. Ahorro neto cercano a $0,3 billones el Año 1 y $6 el Año 4. No se cuenta hasta que entre. El ritmo y la reserva de 20% para el apoyo son propuesta.
+- **Se retiran los $20 a $30 billones del escenario base** y los $3 a $5 de cargos directivos, que no tenían sustento.
+- **Cada compromiso lleva una fuente con nombre.** El piso social se paga con el diésel y, mientras entra, con deuda en pesos que baja cada año. El empleo, con deuda dentro del margen para inversión.
+- **Tres nodos completos y escalonados**, por decisión del autor: $0,1 a $0,4 billones al año, según lo invertido en La Macarena y en el Sur de Córdoba. Falta sumar la operación de salud, colegios y justicia.
+- **La salud entra al cuadro** como presión sin fuente, de $10 a $14 billones al año.
+- **La meta de 5% se conserva y se dice lo que exige**, incluida una ley que ajuste la regla fiscal. Nuevas secciones sobre el costo de poner el empleo primero y las señales de freno.
+- **Metas propuestas para la pobreza extrema** monetaria y para la multidimensional, en Crecer y repartir. Fila 44 en Fundamentos.
+
 ## [1.68] Corregir después de cuatro críticas
 
 - **Servicio Nacional de Vida voluntario**, por decisión del autor. Arranca sobre leyes vigentes (Ley 2272 de 2022 y Ley 1861 de 2017). La obligatoriedad sale del calendario y del presupuesto de este gobierno. El entrenamiento con armas deja de ser común a las tres modalidades y queda en la de defensa. Costo máximo del período: de $5,2 a $2,2 billones al año.
