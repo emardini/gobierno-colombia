@@ -2,7 +2,7 @@
 
 # Cuadro Fiscal de Dos Escenarios
 
-Esta sección es nueva. Responde a la crítica de que el financiamiento descansaba en leyes que el propio programa duda conseguir y en ahorros burocráticos que rara vez se materializan a la escala proyectada. La solución es construir dos escenarios y demostrar que el **núcleo del programa cabe en el escenario base**.
+Responde a la crítica de que el financiamiento descansaba en leyes que el propio programa duda conseguir y en ahorros burocráticos que rara vez se materializan a la escala proyectada. La solución es construir dos escenarios y demostrar que el **núcleo del programa cabe en el escenario base**.
 
 ## Punto de partida
 
@@ -16,12 +16,15 @@ Vive solo de lo que el Ejecutivo controla más directamente. Demuestra que el n�
 
 | Palanca | Mecanismo | Estimación anual | Control |
 |---|---|---|---|
-| Reducción de evasión | Cruce DIAN-PILA-catastro; cobro corto; DIAN técnica | +$10-15 billones | Ejecutivo + administración tributaria |
-| Eficiencia del gasto | Subsidios regresivos (FEPC), nóminas, lo recuperado por anticorrupción | −$10-15 billones | Ejecutivo |
-| Ahorro de intereses | Recuperar el ancla fiscal baja la prima de riesgo | −$5-8 billones | Mercado, vía credibilidad |
-| **Espacio fiscal del escenario base** | | **~$25-38 billones/año** potencial | |
+| Reducción de evasión | Cruce DIAN-PILA-catastro; cobro corto; DIAN técnica | +$10-15 billones, **por confirmar** con el piloto del [Frente V](../frentes/frente-05-fiscal.md) | Ejecutivo + administración tributaria |
+| Eficiencia del gasto | Subsidios regresivos (FEPC), nóminas, lo recuperado por anticorrupción | −$10-15 billones, **por confirmar** medida por medida | Ejecutivo, con alto costo político |
+| **Espacio fiscal del escenario base** | | **$20-30 billones/año si todo rinde; $10-15 si solo rinde una de las dos palancas; nada está asegurado hoy** | |
 
-Con este espacio se financian: los 3 nodos de Ola 1, los Equipos Territoriales, el piso universal, el estándar mínimo de calidad y el costo neto del Servicio Nacional de Vida en su fase temprana. **Ningún compromiso duro del núcleo se construye sobre el dividendo ético ni sobre la reforma tributaria.**
+**Tres correcciones a la versión anterior, que hablaba de $25-38 billones.** El ahorro de intereses ($5-8 billones) sale de la suma: depende de que primero baje el déficit, y contarlo para bajar el déficit era un razonamiento circular. Si llega, es alivio. El recaudo adicional de la DIAN deja de tratarse como seguro. La entidad sumó más de 10.000 empleados, hasta pasar de 21.900, y el recaudo siguió cerca de 14,5% del PIB ([El Colombiano, mayo de 2026](https://www.elcolombiano.com/negocios/dian-sumo-10000-empleos-y-no-mejoro-recaudo-KL36974619)). Más gente, por sí sola, no trajo más recaudo. Hasta que el piloto muestre plata nueva, ningún gasto permanente se apoya en ella.
+
+La eficiencia del gasto tampoco es caja segura. Su pieza más grande es el diésel, y en diciembre de 2026 el presidente pidió [sacar ese ajuste](https://cambiocolombia.com/economia/articulo/2026/12/subsidio-diesel-deficit-fepc-ley-de-rescate) de la Ley de Rescate y [las plenarias lo quitaron](https://www.semana.com/economia/macroeconomia/articulo/ley-de-rescate-fiscal-que-cambio-en-el-congreso-y-cuales-son-los-puntos-que-deberan-definirse-en-la-conciliacion/202600/); falta confirmar el texto final. La nómina ya la recorta esa misma ley, así que ese ahorro no se puede contar otra vez. Cada medida entra a la cuenta cuando tenga norma, responsable y cifra comprobada. Los giros al adulto mayor y la formalización necesitan una fuente con nombre propio antes de anunciarse.
+
+Con este espacio se financian: los 3 nodos de Ola 1, los Equipos Territoriales, el piso universal, el estándar mínimo de calidad y el costo neto del Servicio Nacional de Vida, que es voluntario. **Ningún compromiso duro del núcleo se construye sobre el dividendo ético ni sobre la reforma tributaria.**
 
 ## Escenario ampliado: si la reforma tributaria pasa
 
@@ -31,7 +34,7 @@ Con este espacio se financian: los 3 nodos de Ola 1, los Equipos Territoriales, 
 
 **De dónde sale la cifra.** Este cuadro esperaba entre $15 y $20 billones, sin mostrar de dónde salían. La nueva estimación suma entre una cuarta y una tercera parte de los beneficios de renta de las personas naturales, que costaron $28,3 billones en 2024, y los $1,3 billones que recaudaba el impuesto al patrimonio. Es un techo: la Ley 2646 ya bajó algunos topes y los contribuyentes se acomodan. Para una tarifa mayor a los dividendos no se encontró estimación.
 
-El escenario ampliado **acelera las olas** y adelanta la universalidad del Servicio, no habilita el núcleo, lo expande.
+El escenario ampliado **acelera las olas**: no habilita el núcleo, lo expande.
 
 Una precisión que evita malentender ese "acelera, no habilita": el escenario ampliado es opcional para el núcleo, pero no para la desigualdad. Es la reconstrucción del contrato fiscal (progresividad, cierre de exenciones al capital, tributación directa) que la restricción del Congreso hoy impide y que la caída de la renta fósil vuelve, con el tiempo, obligatoria y no opcional (ver [Frente V](../frentes/frente-05-fiscal.md) y [Frente XV](../frentes/frente-15-medio-ambiente.md)). Se deja el instrumento listo desde ya para moverlo cuando concurran la mayoría y la urgencia.
 
@@ -57,7 +60,7 @@ Hasta aquí el cuadro fiscal solo tenía ingresos y espacio; le faltaba la contr
 | Brigada del Servicio Nacional de Vida (catastro y agua) | Costo ya contabilizado en el Frente XIV, no se duplica aquí | El Servicio aporta mano de obra, no gasto adicional del nodo |
 | **Subtotal Fase 1** | **~$6.000-11.000M/año** | |
 
-**Costo total anualizado del nodo.** El primer año cuesta entre $19.000M y $31.000M, con el catastro incluido. Después, mientras el nodo opera, entre $11.000M y $16.000M al año: los $6.000-11.000M de la Fase 1 más los $5.200M del equipo territorial, que sigue ahí hasta la graduación. La versión anterior dejaba ese equipo por fuera de los años siguientes y el costo parecía menor. Para los tres nodos de Ola 1, con escala comparable, son $60.000-90.000M el primer año y $34.000-49.000M en los demás. Sigue siendo del orden de 0,1 a 0,4% del espacio del escenario base ($25-38 billones al año). **El problema fiscal del programa no está en el costo de los nodos, está en que el escenario base no alcanza a cerrar, además, la senda de déficit que el plan se fija** (ver la reconciliación más abajo).
+**Costo total anualizado del nodo.** El primer año cuesta entre $19.000M y $31.000M, con el catastro incluido. Después, mientras el nodo opera, entre $11.000M y $16.000M al año: los $6.000-11.000M de la Fase 1 más los $5.200M del equipo territorial, que sigue ahí hasta la graduación. La versión anterior dejaba ese equipo por fuera de los años siguientes y el costo parecía menor. Para los tres nodos de Ola 1, con escala comparable, son $60.000-90.000M el primer año y $34.000-49.000M en los demás. Sigue siendo del orden de 0,1 a 0,5% del espacio del escenario base ($20-30 billones al año). **El problema fiscal del programa no está en el costo de los nodos, está en que el escenario base no alcanza a cerrar, además, la senda de déficit que el plan se fija** (ver la reconciliación más abajo).
 
 Dos gastos van por otra cuenta. El catastro de esta tabla, a los $65.000 por hectárea que usa la [sección de catastro](catastro-acelerado.md), alcanza para entre 120.000 y 230.000 hectáreas: es el núcleo productivo, y el resto de los tres municipios se paga con el programa nacional. Los 25.000 puestos de empleo garantizado que irían a los nodos cuestan $1,2 billones al año, mucho más que los nodos mismos, y están sumados en la canasta de empleo.
 
@@ -91,20 +94,20 @@ De dónde sale cada cifra:
 
 El nodo se justifica por lo que cambia en la vida de la gente y por lo poco que pesa en el presupuesto nacional. Presentarlo como una inversión que se devuelve sola sería prometer lo que estas cifras no muestran.
 
-**El límite de este costeo, sin rodeos.** Estas cifras son un modelo de orden de magnitud, no un presupuesto ejecutado ni una partida aprobada. Los rubros de vía y catastro se apoyan en comparaciones externas (costos típicos de proyectos similares en Colombia) y no en un estudio de ingeniería del nodo específico, que solo existiría tras la Fase 0. El valor de este ejercicio no es la precisión de cada cifra, es demostrar que el orden de magnitud del costo de un nodo es manejable frente al espacio fiscal, y que cualquiera puede recalcularlo si tiene mejor información: cambiar el supuesto del salario, del costo por predio, del predial o de los empleos, y ver si la conclusión se sostiene.
+**El límite de este costeo, sin rodeos.** Estas cifras son un modelo de orden de magnitud, no un presupuesto ejecutado ni una partida aprobada. Los rubros de vía y catastro se apoyan en comparaciones externas (costos típicos de proyectos similares en Colombia) y no en un estudio de ingeniería del nodo específico, que solo existiría tras la Fase 0. Tampoco incluyen los servicios que completan el nodo (agua, salud, colegios, justicia), que se pagan con otros presupuestos y no están sumados. El valor de este ejercicio es que cualquiera puede recalcularlo si tiene mejor información: cambiar el supuesto del salario, del costo por predio, del predial o de los empleos, y ver si la conclusión se sostiene.
 
 ## Senda de déficit reconciliada
 
-La versión anterior tenía dos cifras inconsistentes (≤4% en el Frente V y ≤5.5% en la tabla de secuencia). Después hubo una senda única que bajaba a 4% en el Año 4. Con los datos de diciembre de 2026 y la prioridad puesta en el empleo, la senda vigente es esta:
+La senda bajaba antes a 4% en el Año 4. Con los datos de diciembre de 2026 y la prioridad puesta en el empleo, la vigente es esta:
 
 | Momento | Meta de déficit | Cómo |
 |---|---|---|
 | Año 1 | ≤7% PIB | Ancla fiscal + freno al gasto improductivo |
-| Año 2 | ≤6,3% PIB | Evasión + eficiencia rinden; intereses empiezan a bajar |
+| Año 2 | ≤6,3% PIB | Eficiencia rinde; la evasión, si el piloto la confirma |
 | Año 3 | ≤5,6% PIB | Crecimiento de los nodos + (si pasó) reforma tributaria |
 | Año 4 | ≤5% PIB | Recaudo estructural por crecimiento; primeros pasos de vuelta hacia el grado de inversión (hoy solo Moody's lo conserva, con perspectiva negativa; S&P y Fitch están dos o tres escalones por debajo) |
 
-**La aritmética completa, sin maquillaje.** Con un PIB nominal de unos $2.012 billones en 2026, bajar el déficit desde donde está hoy (7,2% según el Gobierno, 7,8% según el CARF) hasta 5% equivale a un ajuste de entre 2,2 y 2,8 puntos, es decir, entre $44 y $56 billones. Llegar a 4%, la meta anterior, pediría entre $64 y $76 billones. La versión anterior de este cuadro hablaba de $45 billones para llegar a 4% porque partía de un déficit de 6,5% y de un PIB de $1.800 billones; el hueco creció. El espacio del escenario base ($25-38 billones/año) cubre entre el 45% y el 85% de esa brecha, y hay que decirlo con la misma franqueza con que se dice el resto del cuadro: el escenario base no es el ajuste fiscal completo, es la parte que el Ejecutivo controla sin el Congreso. El resto del cierre viene de tres fuentes que este cuadro no cuenta como "espacio nuevo" porque no son palancas discrecionales sino la mecánica misma de la senda: el crecimiento nominal de la economía (que sube el denominador y baja el déficit como proporción sin que nadie tenga que "conseguir" ese dinero), la recomposición del gasto ya presupuestado hacia lo que menos pesa en el corto plazo, y el hecho de que la meta de déficit de cada año se mide sobre un PIB que también creció. El Año 1 (≤7%) sigue pidiendo algo más que la inercia, porque el Grupo Cibest proyecta 7,3% para 2027 aun con la ley aprobada. Si el crecimiento decepciona, la senda se retrasa, no se abandona, y la prueba de resistencia ya lo reconoce.
+**La aritmética completa, sin maquillaje.** Con un PIB nominal de unos $2.012 billones en 2026, bajar el déficit desde donde está hoy (7,2% según el Gobierno, 7,8% según el CARF) hasta 5% equivale a un ajuste de entre 2,2 y 2,8 puntos, es decir, entre $44 y $56 billones. Llegar a 4%, la meta anterior, pediría entre $64 y $76 billones. El espacio del escenario base ($20-30 billones/año) equivale a entre el 36% y el 68% de esa brecha, y eso antes de financiar las propuestas nuevas, que lo usan primero. El escenario base no es el ajuste fiscal completo, es la parte que el Ejecutivo controla sin el Congreso. El resto del cierre viene de tres fuentes que no son seguras y por eso no se cuentan aquí: el crecimiento nominal de la economía, la recomposición del gasto ya presupuestado y, si llega, el ahorro de intereses. El Año 1 (≤7%) sigue pidiendo algo más que la inercia, porque el Grupo Cibest proyecta 7,3% para 2027 aun con la ley aprobada. Si el crecimiento decepciona, la senda se retrasa, no se abandona, y la prueba de resistencia ya lo reconoce.
 
 **Por qué 5% y no 4%, y lo que cuesta.** El plan prefiere un ajuste más lento a uno que frene el empleo. El margen que se gana, cerca de un punto del PIB en el Año 4 (unos $20 billones de hoy), no es plata disponible: es recorte que se deja de hacer, y se justifica solo si protege inversión y trabajo formal, no gasto corriente. El costo es que la deuda deja de estabilizarse dentro del cuatrienio. Con una deuda neta de 65% del PIB, un déficit de 5% solo la frena si la economía crece cerca de 8% anual en pesos corrientes, sumando crecimiento real e inflación, y para 2027 el Gobierno programó 5,6%. Con ese ritmo, lo que la estabiliza es un déficit de unos 3,5%. Por eso 5% es una estación y no un destino: el siguiente gobierno tendría que seguir bajando, y entretanto se pagan más intereses y se aleja la recuperación del grado de inversión.
 
@@ -122,7 +125,20 @@ Cinco propuestas gastan contra el mismo espacio del escenario base. Esta tabla l
 | [Catastro](catastro-acelerado.md), primer año | 0,7 a 0,9 |
 | **Total** | **cerca de 14** |
 
-Sin contar el ahorro de intereses, que este cuadro no usa para financiar gasto nuevo, el escenario base deja entre $20 y $30 billones. De ahí salen también el Servicio Nacional de Vida ($2,8 a $5,2 billones), los nodos y el ajuste del déficit. En el extremo bajo casi no queda nada para el ajuste, y en ese caso no cabe todo. El orden de entrada es: los giros al adulto mayor, el puente a la formalidad, la canasta de empleo y después lo demás. Aparte quedan $1,4 billones de compras de tierra anteriores sin pagar, por el monto que pase la auditoría. Tampoco está en la tabla la reserva rotativa de fertilizantes, que inmovilizaría entre $0,19 y $0,37 billones en producto (30 o 60 días de consumo, sin fletes ni bodega): es capital que rota y todavía no tiene fuente.
+De los $20 a $30 billones del escenario base salen también el Servicio Nacional de Vida ($0,3 a $0,6 billones el primer año, hasta $2,2 después), los nodos y el ajuste del déficit. En el extremo bajo casi no queda nada para el ajuste, y con una sola palanca no cabe todo.
+
+**Qué se protege si falta plata.** Este es el orden, por decisión del autor:
+
+1. Los giros al adulto mayor.
+2. La primera etapa contra la pobreza extrema. No hay democracia que se sostenga sobre gente que no tiene con qué comer. Este dinero ataca la pobreza monetaria; la multidimensional (agua, vivienda, escuela, salud) depende de los frentes que prestan esos servicios.
+3. La formalización (el puente) y la canasta de empleo.
+4. El primer nodo.
+5. El catastro.
+6. La compra y redistribución de tierras y las industrias nuevas.
+
+El primer nodo pesa poco en esta cuenta, entre $0,02 y $0,03 billones el primer año, pero ese costeo no incluye agua, salud, colegios ni justicia. Mientras no se costee completo, no se puede afirmar que quepa en cualquier escenario. El Servicio voluntario no tiene puesto asignado y espera a que lo protegido esté pagado.
+
+Aparte quedan $1,4 billones de compras de tierra anteriores sin pagar, por el monto que pase la auditoría. Tampoco está en la tabla la reserva rotativa de fertilizantes, que inmovilizaría entre $0,19 y $0,37 billones en producto (30 o 60 días de consumo, sin fletes ni bodega): es capital que rota y todavía no tiene fuente.
 
 Las compras de TES por el Banco de la República y el crédito con garantía pública no aparecen porque no son ingreso ([Financiar el desarrollo](financiacion-del-desarrollo.md)). La provisión de esas garantías sí está dentro de la canasta de empleo.
 
@@ -133,10 +149,27 @@ Las compras de TES por el Banco de la República y el crédito con garantía pú
 | Crecimiento 1 pp menor de lo proyectado | Menor recaudo estructural en Años 3-4 | El núcleo no depende del crecimiento alto; las olas siguientes se ralentizan vía el activador por resultado, el diseño ya es contracíclico |
 | El rating no se recupera a tiempo | El ahorro de intereses llega más tarde | El escenario base no presupuesta el ahorro de intereses como financiación de gasto nuevo; es alivio, no fuente |
 | La reforma tributaria no pasa | Sin los +$8-11 billones/año | Se opera en escenario base; las olas se espacian, pero el núcleo se cumple |
-| Los ahorros de eficiencia del gasto rinden la mitad | $5-7,5 billones/año menos (mitad de los $10-15 billones de esa línea) | Esta línea sí es parte del espacio fiscal duro, y su faltante sí afecta la senda: por eso el rango de espacio fiscal se presenta como $25-38 billones y no como un número único, y las olas siguientes se espacian con el activador por resultado si el recaudo real cae hacia el extremo bajo del rango |
+| Los ahorros de eficiencia del gasto rinden la mitad | $5-7,5 billones/año menos | Se aplica el orden de protección y las olas siguientes se espacian |
 | El dividendo ético (empleo por reasignación) rinde menos de lo estimado | Menos empleo reasignado (60.000-97.000 es el rango completo) | El dividendo ético se mide en empleos, no en billones, y ningún compromiso duro del núcleo lo presupuesta como fuente fiscal: es *margen al alza* de cohesión social, no de caja, así que su faltante no descuadra ni el núcleo ni la senda de déficit |
 | Cae el precio o la demanda del petróleo antes de lo previsto | El fisco pierde de golpe una renta de la que hoy depende cerca del 41% de las exportaciones (combustibles e industrias extractivas, enero a octubre de 2026) (ver Frente XV) | No es un riesgo hipotético, es tendencial: se trata como certeza de calendario incierto, no como cisne negro. La hoja de ruta fiscal de la transición (Frente XV) reinvierte de forma trazable la renta fósil que aún entra en diversificación productiva, para que el hueco no aparezca de un día para otro cuando el precio caiga |
 | Un desastre climático mayor (inundación, sequía prolongada) golpea el gasto y el recaudo a la vez | Gasto de emergencia no presupuestado y caída simultánea de recaudo en la zona afectada | El fondo de contingencia de desastres se dimensiona como compromiso duro, no como discrecional de coyuntura, y el criterio de nodo prioriza la reconstrucción sobre municipios ya mapeados por riesgo climático, para no empezar de cero cada vez |
+
+**Si varias cosas fallan a la vez.** La tabla mira cada golpe por separado, y en la vida real llegan juntos. Esta es la cuenta combinada, en billones al año. Son cálculos propios, de orden de magnitud.
+
+| Caso | Espacio | Qué alcanza |
+|---|---|---|
+| Todo rinde | 20 a 30 | Las propuestas nuevas (cerca de 14) y entre 6 y 16 para bajar el déficit |
+| La DIAN no aporta nada durante el piloto | 10 a 15 | Giros, pobreza extrema, puente, primer nodo y la canasta de empleo, completa en el extremo alto y a poco más de la mitad en el bajo. El catastro y la tierra entran solo cerca del extremo alto. Casi nada para el déficit |
+| La DIAN rinde la mitad, los ahorros se retrasan dos años y la economía crece un punto menos | 2 a 4,5 | Una parte de los giros, que completos valen 5,7 |
+| Ninguna de las dos palancas rinde | 0 | Nada nuevo, salvo que se recorte otro gasto o suba el déficit |
+
+El tercer renglón suma $5 a $7,5 billones de la DIAN, cero de eficiencia, y resta cerca de $3 billones, que es lo que deja de recaudarse con un punto menos de PIB y un recaudo de 14,5%.
+
+**Qué se hace depende de por qué falta la plata.** Hay dos faltantes distintos, y confundirlos sale caro.
+
+El primero viene de una recesión. Si la economía cae y la inflación básica está cediendo, recortar agrava el problema: se deja subir el déficit en pesos y crece el programa de trabajo, dentro de los límites de [Financiar el desarrollo](financiacion-del-desarrollo.md). Colombia emite su moneda y puede hacerlo sin quebrar. Tiene un costo, porque los mercados cobrarían más por la deuda y la regla fiscal es una ley que hay que cumplir, con su cláusula de escape o con una reforma.
+
+El segundo viene de que la DIAN no recaudó, con la economía andando normal. Ahí hay poca capacidad ociosa que activar, y tapar el hueco con emisión presionaría los precios. Se aplaza gasto siguiendo el orden de arriba, o se busca otro ingreso. La teoría monetaria moderna responde a la primera pregunta. La segunda sigue siendo de recaudo.
 
 **Un riesgo que este cuadro debe nombrar: el nuevo SGP.** La reforma que sube el Sistema General de Participaciones al 39,5% de los ingresos corrientes (Acto Legislativo 03 de 2024) tenía prevista su rampa desde 2027, pero no arranca hasta que el Congreso apruebe la ley de competencias, que a diciembre de 2026 sigue sin aprobarse. Cuando arranque añadirá una presión fiscal grande: Hacienda la calculó en $3 billones el primer año, $15 billones el segundo y $47 billones en 2035 ([Descentralización](descentralizacion.md)). Este cuadro no la ignora: el plan apoya que esa rampa sea gradual, atada a capacidad y condicionada a la regla fiscal, y trata su costo como parte del ajuste, no como plata aparte. Si el recaudo del escenario base cae hacia el extremo bajo y la rampa del SGP presiona al tiempo, la respuesta es la misma del resto del cuadro: espaciar las olas con el activador por resultado, sin financiar lo permanente con fuentes inciertas.
 

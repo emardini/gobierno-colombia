@@ -11,7 +11,7 @@ El núcleo es la tesis del proyecto. Es de autor y no se vota. Si no lo comparte
 El núcleo lo forman:
 
 - **El diagnóstico de las dos raíces** (el Estado ausente del territorio; las instituciones débiles o capturadas y el fisco frágil).
-- **El modelo de nodos**: concentrar y secuenciar el Estado, expandir por olas que dispara el resultado y no el calendario.
+- **El modelo de nodos**: concentrar y secuenciar el Estado, expandir por olas que dispara el resultado y no el calendario. Se cambia si falla la prueba que el propio plan define (ver [GOVERNANCE.md](GOVERNANCE.md)).
 - **Los principios rectores**: honestidad fiscal, raíces y no síntomas, contrapesos antes que confianza, reversibilidad por evidencia, y la carga nunca sobre los más pobres.
 - **La filosofía de diseño de mecanismos**: diseñar para el peor caso, para que el plan funcione aun bajo intento de captura.
 

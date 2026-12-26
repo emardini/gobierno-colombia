@@ -17,6 +17,7 @@ Este documento es distinto: es un **plan de autor**, con una tesis propia y un p
 
 - Las propuestas sobre **ejecución** (cifras, vías jurídicas, plazos, parámetros, redacción) se evalúan por su mérito y su evidencia. Si mejoran el plan, se integran.
 - Las propuestas que tocan el **núcleo** (la tesis de las dos raíces, el modelo de nodos, los principios) no se integran por defecto. Se conversan, pero el sesgo es a preservar la tesis. Cambiar el núcleo no es corregir el plan: es escribir otro.
+- **La excepción es la evidencia que el propio plan pidió.** El modelo de nodos se cambia si falla la prueba definida en la [Columna vertebral](docs/05-columna-vertebral.md) (3.7): un diagnóstico independiente de falla de modelo, violencia que se corre a los municipios vecinos o empleo que se cae al retirar el equipo. Esa evidencia obliga a revisar la tesis, no solo sus parámetros, y el resultado se publica. Una opinión en contra, por numerosa que sea, no activa esta regla.
 
 La frontera exacta entre núcleo y ejecución está en [CONTRIBUTING.md](CONTRIBUTING.md), y cada archivo lleva un banner que indica su capa.
 
@@ -30,7 +31,7 @@ Un documento político abierto atrae intentos de captura por grupos organizados 
 
 - **El filtro no es la mayoría, es el criterio del autor a la vista de todos.** No se gana integrando un cambio por acumular votos.
 - **Evidencia obligatoria.** Las propuestas sin argumento ni fuente no avanzan.
-- **El núcleo es inmodificable por propuesta.** El intento de vaciar la tesis por volumen de PRs no tiene efecto.
+- **El núcleo no se modifica por propuesta, solo por la prueba de evidencia descrita arriba.** El intento de vaciar la tesis por volumen de PRs no tiene efecto.
 - **Código de conducta.** El [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) protege la conversación.
 
 ## Bifurcación (fork) como derecho

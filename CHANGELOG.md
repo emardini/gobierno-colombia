@@ -2,6 +2,15 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.68] Corregir después de cuatro críticas
+
+- **Servicio Nacional de Vida voluntario**, por decisión del autor. Arranca sobre leyes vigentes (Ley 2272 de 2022 y Ley 1861 de 2017). La obligatoriedad sale del calendario y del presupuesto de este gobierno. El entrenamiento con armas deja de ser común a las tres modalidades y queda en la de defensa. Costo máximo del período: de $5,2 a $2,2 billones al año.
+- **Cuadro fiscal.** El espacio base pasa de $25-38 a $20-30 billones: sale el ahorro de intereses, que era circular. Tanto la DIAN como la eficiencia quedan por confirmar: el ajuste del diésel no pasó en el Congreso y la nómina ya la recorta la Ley 2646. Se advierte que el costeo del nodo no incluye agua, salud, colegios ni justicia. Se agregan la cuenta de varias fallas a la vez, la regla para distinguir recesión de mal recaudo y el orden de protección decidido por el autor: adulto mayor, pobreza extrema, formalización y empleo, primer nodo, catastro, tierras e industrias nuevas.
+- **El camino estrecho**, en Economía política de la transición: calendario electoral con la ley de garantías, artículos 341 y 348, tres batallas del primer año y lista de lo que se negocia. Reemplaza el apartado de cultura, que queda en un párrafo. Fila 43 en Fundamentos.
+- **Salida de los nodos**, aprobada por el autor: empleo adicional frente a municipios comparables, medición de los vecinos y retiro del equipo 12 meses antes de graduar. Gobernanza, Contribuir y Mapa dicen ahora que el modelo se cambia si falla esa prueba.
+- **Nodos, otros ajustes:** los municipios de Ola 1 son candidatos hasta recalcular con datos frescos, y hay una regla para el relevo de alcaldes. Se corrige quién opera la plataforma de trazabilidad.
+- **Alertas anticorrupción:** se congela solo el pago del contrato señalado, con plazos, sin tocar servicios esenciales. Despeja un auditor independiente, porque el control preventivo de la Contraloría no es vinculante (art. 267).
+
 ## [1.66] Resumen al día, plazos conciliados y costo real del nodo
 
 - **Hitos ajustados a la Columna vertebral (3.11).** Sale "Ola 2 lanzada" del Año 2 y queda "Ola 2 lista, sin lanzarla" en el Año 4. "Nodos de Ola 1 en Fase 2" en el Año 3 pasa a "primer nodo en Fase 1, o diagnóstico publicado". Se alinean la Secuencia, un umbral de Riesgos y la fase del Año 2 del Frente XIV.

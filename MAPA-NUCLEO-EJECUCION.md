@@ -22,7 +22,7 @@ Aquí entran: cifras, vías jurídicas, plazos, criterios de selección de nodos
 
 | Sección | Núcleo (fijo) | Ejecución (abierto) |
 |---|---|---|
-| [Columna vertebral](docs/05-columna-vertebral.md) | El modelo de nodos y las olas por resultado | Fases, criterios del IPN, umbrales, blindaje, *sunset* |
+| [Columna vertebral](docs/05-columna-vertebral.md) | El modelo de nodos y las olas por resultado, salvo que falle su propia prueba (3.7) | Fases, criterios del IPN, umbrales, blindaje, *sunset* |
 | [Frente V, Fiscal](docs/frentes/frente-05-fiscal.md) | La honestidad fiscal como principio | Las cifras, fuentes y senda de déficit |
 | [Frente XIII, Mecanismos](docs/frentes/frente-13-integridad-mecanismos.md) | La filosofía de diseño de mecanismos | Cada mecanismo concreto y sus parámetros |
 | [Cuadro fiscal](docs/transversal/cuadro-fiscal.md) | Que lo duro se financie con lo seguro | Los números de cada escenario |
