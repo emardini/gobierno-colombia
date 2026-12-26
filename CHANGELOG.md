@@ -6,7 +6,7 @@ Todas las decisiones relevantes sobre el plan se registran aquí. El formato sig
 
 - **Cambio al núcleo, por decisión del autor.** Siguen siendo dos raíces. La segunda se precisa: un Estado que no cumple sus reglas, y reglas que castigan al que produce, contrata y se formaliza.
 - **La baja productividad queda como síntoma**, con sus cinco causas, la raíz de cada una y el frente que la atiende.
-- **Dos huecos declarados:** ningún frente cambia la cotización del independiente sobre un mínimo completo, ni hay crédito pensado para la microempresa urbana.
+- **Dos huecos declarados:** ningún frente adapta la cotización del independiente a un ingreso que sube y baja, ni hay crédito pensado para la microempresa urbana.
 - El Frente XII ya no dice que su módulo de productividad queda por fuera de las dos raíces: ataca la segunda en las ciudades.
 - Mismo texto en Resumen ejecutivo, README, CONTRIBUTING y presentación. Fila 51 en Fundamentos.
 

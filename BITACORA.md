@@ -330,4 +330,4 @@ Ahora la primera pregunta es quién manda, y ninguna otra virtud del municipio l
 
 Se propuso sumar la baja productividad como tercera raíz. El autor la devolvió con una frase: la baja productividad es solo un síntoma. Al buscar sus causas, casi todas llevaron a reglas del Estado que hacen razonable quedarse pequeño e informal. La segunda raíz hablaba de corrupción y de falta de plata, y no de eso, así que se amplió. Siguen siendo dos.
 
-Poner cada causa frente a quien la atiende mostró también lo que falta. El plan ayuda al que consigue contrato y todavía no le responde al que trabaja por su cuenta y gana menos del mínimo.
+Poner cada causa frente a quien la atiende mostró también lo que falta. El plan ayuda al que consigue contrato y todavía no le responde al que trabaja por su cuenta, que un mes gana menos del mínimo y al otro gana más. Ese matiz lo puso el autor.
