@@ -149,7 +149,7 @@ Los tres nodos no arrancan el mismo día. Entra uno cada tres meses, con los tre
 
 **Terminar antes de empezar.** Ningún nodo abre obra nueva mientras tenga una inconclusa que se pueda terminar. En los primeros 45 días se revisa cada obra parada del municipio y se decide si se termina, se cierra o se demuele, con concepto técnico, jurídico y financiero. La [Ley 2020 de 2020](https://relatoria.colombiacompra.gov.co/normativa/ley-2020-de-2020) ya obliga a registrar las obras inconclusas y a decidir qué hacer con ellas, pero no pone plazo ni da prioridad a terminarlas. El nodo agrega las dos cosas. En Ghana, donde cerca de un tercio de las obras locales nunca se acaba, el fondo que exigía terminar antes de empezar completó 78,5% de sus proyectos en tres años, frente a 64% del fondo que no lo exigía ([Williams, 2016](https://thedocs.worldbank.org/en/doc/105341466186382250-0050022016/original/MartinWilliamsUnfinishedDevelopmentProjects160531.pdf)).
 
-Hay tres excepciones: las emergencias, el agua potable y la salud que no dan espera, y las obras atadas a un pleito que el nodo no puede resolver. Muchas obras paradas no son del nodo, y terminarlas exige un convenio con su dueño.
+Hay tres excepciones: las emergencias, el agua potable y la salud que no dan espera, y las obras atadas a un pleito que el nodo no puede resolver. Muchas obras paradas no son del nodo, y terminarlas exige un convenio con su dueño. Los que se firmen con alcaldías y gobernaciones tienen el mismo límite que los demás convenios del nodo, finales de junio de 2031, por la ley de garantías.
 
 | Día | Acción | Responsable | Entregable verificable | Alerta si no ocurre |
 |---|---|---|---|---|

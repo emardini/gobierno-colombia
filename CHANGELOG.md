@@ -12,6 +12,7 @@ Cuatro cambios aprobados por el autor. Los parámetros marcados como propuesta q
 - **Prometer poco y cumplirlo.** Propuesta: entre tres y cinco entregas por nodo, con fecha, responsable y costo.
 - **El Frente VIII cuenta el experimento de Medellín que matiza el modelo**: más presencia del Estado no mejoró nada donde era débil.
 - **Corregida una cifra**: asignar puestos por desempeño logró cerca de tres cuartas partes del efecto del mejor bono, no "tanto como un bono".
+- **Costo de los aprendices**, estimado entre $1.400 y $3.600 millones al año para los tres nodos, con un salario supuesto. La auditoría por sorteo queda sin cifra porque no se halló referencia.
 - Dos indicadores nuevos en Medición y filas 45 a 47 en Fundamentos.
 
 ## [1.69] El cuadro fiscal desde cero
