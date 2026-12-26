@@ -337,3 +337,9 @@ Poner cada causa frente a quien la atiende mostró también lo que falta. El pla
 Se había descrito al trabajador por cuenta propia como alguien que gana menos del mínimo. El autor corrigió: puede que gane menos o que gane más. Con eso cambió la pregunta. Ya no era cómo ayudar al que gana poco, era cómo cobrarle a alguien que no sabe cuánto va a ganar.
 
 Al revisar la norma apareció que el país acababa de moverse. Desde septiembre se puede cotizar por semanas, pero contando días, y la vendedora que trabaja todo el mes para reunir medio mínimo queda igual. También apareció un antecedente que obliga a la modestia: el monotributo de 2017 atrajo a 84 comerciantes. Por eso la propuesta arranca pequeña, sorteada y con una regla para detenerla.
+
+## v1.77: Recibimos esto, entregamos esto
+
+La meta de déficit había pasado de 4% a 5% y de 5% a 6%, y cada vez se discutía el número sin saber desde dónde se arrancaba. El autor propuso otra cosa: medirse contra lo que se reciba, tratar de bajarlo 2 puntos y no pasar de 7%. Es más honesto, porque nadie sabe qué déficit habrá en 2030. El comité de la regla fiscal habla de 7,5% y Hacienda, de mucho menos.
+
+Al hacer la cuenta apareció algo que no era evidente. Bajar 2 puntos exige más que la meta de 6% que se estaba dejando. Lo que sí se vuelve posible es el techo. Por eso el plan promete lo segundo e informa cada año cuánto avanzó en lo primero. También quedó escrito el límite: un país puede vivir unos años con 7%, pero no quedarse ahí.

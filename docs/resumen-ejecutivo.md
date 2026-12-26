@@ -50,7 +50,7 @@ La corrupción es un sistema que captura instituciones, no delitos sueltos. El i
 
 ### [V. Sostenibilidad fiscal](frentes/frente-05-fiscal.md)
 
-Déficit del 6% del PIB o menos en el año 4, un ajuste más lento para proteger el empleo, a cambio de que la deuda siga subiendo durante el cuatrienio, hasta cerca de 79% del PIB. Esa meta es exigente: si rinden el diésel, la DIAN (de 10 a 15 billones al año, por confirmar con un piloto) y la reforma tributaria, el resto del gasto puede crecer apenas 1,5% al año sobre la inflación; si solo entra el diésel, casi nada. También pide una ley que ajuste por cuatro años la regla fiscal, con el margen reservado a inversión y empleo. La reforma tributaria progresiva queda armada para la ventana de urgencia que traerá la caída de la renta fósil.
+La meta de déficit se mide contra lo que se reciba: intentar bajarlo 2 puntos del PIB y no pasar de 7%. El ajuste es lento para proteger el empleo, a cambio de que la deuda siga subiendo durante el cuatrienio, hasta entre 78% y 86% del PIB según con cuál se empiece. El techo se puede cumplir si el resto del gasto crece 1,5% al año sobre la inflación. Los 2 puntos son una aspiración: piden que rindan el diésel, la DIAN (de 10 a 15 billones al año, por confirmar con un piloto) y la reforma tributaria, y que lo demás casi no crezca. Si se recibe más de 9%, se compromete la baja y no el techo. También pide una ley que ajuste por cuatro años la regla fiscal, con el margen reservado a inversión y empleo. La reforma tributaria progresiva queda armada para la ventana de urgencia que traerá la caída de la renta fósil.
 
 ### [VI. Salud](frentes/frente-06-salud.md)
 
