@@ -41,6 +41,7 @@
   - [Política exterior: interés nacional, autonomía y principios](/docs/transversal/politica-exterior.md)
   - [La dimensión deliberativa: legitimidad, participación y reconciliación](/docs/transversal/dimension-deliberativa.md)
   - [Economía política de la transición: coalición, cultura y legitimidad](/docs/transversal/economia-politica-transicion.md)
+  - [El catastro en el menor tiempo posible](/docs/transversal/catastro-acelerado.md)
   - [Descentralización y competencias](/docs/transversal/descentralizacion.md)
   - [Seguridad ciudadana urbana](/docs/transversal/seguridad-ciudadana.md)
   - [La expansión: cómo el modelo cubre el país](/docs/transversal/expansion-y-cobertura.md)

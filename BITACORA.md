@@ -243,3 +243,7 @@ Puesto ante la senda de déficit que los datos nuevos contradecían, el autor el
 ## v1.60: Lo que se repite sin fuente
 
 La primera pasada dejó una lista de cifras sin comprobar. Al buscarlas, varias resistieron y otras no. La más incómoda fue la de la tierra: el plan decía que el 1% posee el 65% de la tierra fértil, y el estudio del IGAC da 45% de la tierra rural. Sigue siendo una concentración enorme y la tesis no depende de los veinte puntos de diferencia, pero citar la cifra más alta sin fuente le regala un argumento a quien no quiere discutir el fondo. En graduación universitaria el error iba al revés: el 43% que el plan daba por propio coincide con el promedio de la OCDE, y Colombia está en 16%.
+
+## v1.61: Primero el mapa, después el cobro
+
+El autor pidió el catastro en el menor tiempo posible. La tentación era responder con más tecnología, pero los pilotos decían otra cosa: lo lento fue averiguar de quién era cada predio, y lo que lo hundió fue cobrar antes de proteger. La misma semana una ley suspendió el ajuste de los avalúos atrasados, y con eso cayó una frase confiada del plan, que un avalúo actualizado ya no se desactualiza. El autor escogió aplazar el cobro para ganar velocidad. Los municipios esperan más por su dinero, y el mapa deja de cargar con una pelea que no era suya.
