@@ -212,7 +212,7 @@ El autor pone el empleo y el desarrollo por encima de la regla. La forma legal d
 
 1. Una senda por ley de cuatro años, con fecha de cierre.
 2. Un margen que solo financia inversión y empleo, certificado cada año por el CARF.
-3. Regreso automático a la regla ordinaria si ese margen se usa en otra cosa.
+3. Una corrección en dos pasos si el margen no financia inversión y empleo: primero se reasigna a los programas que sí ejecutan y, si tampoco se logra, la meta baja a 5% por etapas.
 4. Las señales de freno de la sección siguiente.
 
 Si el Congreso no lo aprueba, se cumple la regla vigente, y entonces el orden de protección decide qué se aplaza. No hay tercera opción.
@@ -238,11 +238,15 @@ Se publican cada trimestre y las certifica el CARF. Los umbrales son una propues
 | La inflación básica sube dos trimestres seguidos | Se congela en su nivel la canasta de empleo y no se abren tierras ni industrias nuevas. Se retrocede un peldaño en el crédito |
 | La inflación total pasa de 9% durante tres meses | Se detiene el alza del diésel. El faltante lo cubre el orden de protección, sin deuda adicional |
 | La tasa de los TES a diez años sube más de un punto en un trimestre y no ocurre lo mismo en países comparables | Se suspende todo compromiso nuevo que pase de un año |
-| Menos de la mitad del margen financió inversión y empleo | El margen se pierde y la meta vuelve a 4%, como dice [Financiar el desarrollo](financiacion-del-desarrollo.md). Con la meta en 6% esa vuelta vale dos puntos, unos $42 billones, y no cabe en un año: la ley de transición debe fijar por etapas cómo se hace |
+| Menos de la mitad del margen financió inversión y empleo | Lo no ejecutado pasa a programas de inversión y empleo que sí ejecutan. Si el año siguiente sigue por debajo de la mitad, la meta baja a 5%, como dice [Financiar el desarrollo](financiacion-del-desarrollo.md) |
 | La DIAN no llega a la mitad de lo previsto al cerrar el piloto | Su aporte sale del cuadro. Catastro, tierras e industrias esperan |
 | El desempleo sube dos trimestres seguidos | El programa de trabajo crece, aunque haya que recortar otro gasto |
 
-Los giros al adulto mayor no se frenan con ninguna. Si dos señales chocan, por ejemplo más inflación y más desempleo al tiempo, el programa de trabajo crece quitándole plata a otra partida y no agregando gasto.
+**Cómo funciona la regla del margen.** La prioridad del autor es la inversión y el empleo, y por eso el primer remedio es mover la plata y no recortarla. Bajar de 6% a 5% vale cerca de $21 billones de hoy, y se propone hacerlo en dos años, medio punto cada uno, para no cortar obras a la mitad.
+
+Reasignar tiene límites. Una parte de esos traslados puede necesitar al Congreso, cuando la plata pasa de una entidad a otra, y falta que un abogado confirme cuáles puede hacer el Gobierno solo. Un programa que ya ejecuta tampoco absorbe cualquier suma: recibe más solo si tiene proyectos listos e interventoría. Si no los hay, esa deuda no se emite. Gastar de afán para no perder el margen sería la peor manera de cumplir la regla.
+
+Los giros al adulto mayor no se frenan con ninguna señal. Si dos señales chocan, por ejemplo más inflación y más desempleo al tiempo, el programa de trabajo crece quitándole plata a otra partida y no agregando gasto.
 
 ## Antes de usar estas cifras
 

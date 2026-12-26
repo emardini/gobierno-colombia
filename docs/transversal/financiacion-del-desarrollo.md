@@ -32,7 +32,9 @@ También hay evidencia que modera el argumento cambiario, y corresponde ponerla.
 
 ## El empleo es el objetivo, el déficit es una restricción
 
-El [Cuadro fiscal](cuadro-fiscal.md) lleva el déficit a 6% del PIB en el Año 4, dos puntos por encima de la primera meta del plan, que era 4%. Esos dos puntos, unos $42 billones de hoy, son recorte que se deja de hacer y no caja nueva. Tiene un costo que se acepta con los ojos abiertos: la deuda no se estabiliza dentro del cuatrienio. Solo se justifica si protege inversión y trabajo, y por eso va con una condición verificable: cada año el Gobierno publica cuánto del déficit financió inversión y empleo, y si esa parte cae, el margen se pierde y la meta vuelve a 4%.
+El [Cuadro fiscal](cuadro-fiscal.md) lleva el déficit a 6% del PIB en el Año 4, dos puntos por encima de la primera meta del plan, que era 4%. Esos dos puntos, unos $42 billones de hoy, son recorte que se deja de hacer y no caja nueva. Tiene un costo que se acepta con los ojos abiertos: la deuda no se estabiliza dentro del cuatrienio. Solo se justifica si protege inversión y trabajo, y por eso va con una condición verificable: cada año el Gobierno publica cuánto del déficit financió inversión y empleo.
+
+**Si el margen no llega a donde debía, primero se corrige el destino y después el tamaño.** La plata que un programa no ejecuta pasa a otro de inversión o empleo que sí esté ejecutando. Solo si al año siguiente menos de la mitad del margen financia inversión y empleo, la meta baja de 6% a 5%, por etapas. Antes la regla era volver a 4%. Eso habría obligado a recortar unos $42 billones por una falla de ejecución, y el autor prefiere que esa plata termine en trabajo.
 
 La urgencia se ve en las cifras. En octubre había 2,2 millones de personas desocupadas, 325.000 ocupados menos que un año antes y 54,3% de informalidad. Mientras tanto la inversión pública de 2027 se proyectó en $87 billones, 4,1% del PIB, su menor participación desde 2020. Se está ajustando por donde más duele.
 

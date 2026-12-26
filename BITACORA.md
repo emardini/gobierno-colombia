@@ -305,3 +305,5 @@ La última decisión mira al día en que el equipo se va. Lo que sabe se va con 
 ## v1.71: La otra mitad del costo
 
 Al preparar la presentación apareció un porcentaje que ya no cuadraba. El plan decía que un nodo cubría entre 10% y 65% de su costo, y al mismo tiempo advertía que en ese costo faltaban el agua, los colegios y la salud. Cuando se calculó la inversión completa de los tres nodos, nadie volvió sobre esa división. Rehecha, la parte cubierta es mucho menor. La conclusión de fondo es la misma, y ahora pesa más: el nodo se justifica por lo que cambia en la vida de la gente, no porque devuelva la plata.
+
+En la misma versión cambió la regla del margen. El plan castigaba la mala ejecución volviendo a un déficit de 4%, es decir, recortando la inversión que quería proteger. El autor recordó que su prioridad es la inversión y el empleo. Ahora la plata que un programa no usa pasa primero a otro que sí puede usarla, y la meta baja a 5% solo si eso también falla.
