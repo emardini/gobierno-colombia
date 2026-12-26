@@ -10,7 +10,7 @@ En lugar de un frente paralelo a los demás, es la capa de valor agregado que el
 |---|---|---|
 | COTECMAR (Cartagena) | Astillero público; diseño naval propio; ingresos operacionales de unos $484 mil millones en 2025; exportó patrulleras a Honduras y lanchas a Brasil | Estrategia de exportación regional deliberada |
 | CIAC (aeronáutica) | Certificación FAA y Airbus D&S; repara C-130; construye drones y aviones de entrenamiento | Política comercial de centro MRO regional |
-| Industria farmacéutica | 3er mercado de AL; produce 80% de las unidades del sistema; 34.3% de solicitudes de patentes son farma + biotech | Integración vertical: 80% de APIs se importan. La cadena está rota en el eslabón más valioso |
+| Industria farmacéutica | 3er mercado de AL; produce 54,5% de las unidades que compra el sistema de salud, pero apenas 13,1% del valor (2025); 34.3% de solicitudes de patentes son farma + biotech | Integración vertical: 80% de APIs se importan. La cadena está rota en el eslabón más valioso |
 | Indumil | Armamento, explosivos, municiones; pistola Córdova 9mm | Transferencia tecnológica en cada compra de defensa |
 | Ecosistema biotech Bogotá | U. Andes, IDCBIS, DreamBio, CellRep; alianza Harvard Data Science | El sistema de salud como primer cliente cautivo |
 
@@ -24,7 +24,7 @@ En lugar de un frente paralelo a los demás, es la capa de valor agregado que el
 | Centro MRO aeronáutico | Zona franca de mantenimiento en Bogotá o Medellín; aprovechar certificación FAA | Min. Comercio + CIAC + ProColombia | Años 1-2 |
 | Transferencia tecnológica en defensa | 20% de compensación industrial (offset) mínima; 10 ingenieros formados por contrato; manufactura local progresiva | Min. Defensa | Año 1 |
 
-**B. APIs farmacéuticos.** Colombia produce 80% de las unidades pero importa 80% de los ingredientes. El cierre lo da el poder de compra del pagador único de salud como primer cliente cautivo.
+**B. APIs farmacéuticos.** Colombia produce algo más de la mitad de las unidades que compra el sistema de salud (54,5% en 2025), pero solo el 13,1% del valor, e importa cerca del 80% de los ingredientes. El cierre lo da el poder de compra del pagador único de salud como primer cliente cautivo.
 
 | Medida | Concreción | Responsable | Plazo |
 |---|---|---|---|

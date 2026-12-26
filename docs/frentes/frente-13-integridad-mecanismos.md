@@ -87,7 +87,7 @@ La mayoría de los programas fracasan porque asumen que los actores cooperan de 
 
 > **Principio rector:** diseña para el peor caso, no para el promedio. Cada mecanismo debe funcionar incluso cuando algunos actores intentan capturarlo.
 
-Los datos 2025-2026: Colombia cayó al puesto 99 del IPC; la Contraloría tiene 4.698 procesos de responsabilidad fiscal por $21.56 billones; en regalías, 862 procesos por más de $2 billones; la Fiscalía desarticuló una red que direccionó 101 contratos de regalías por $496.000 millones en nueve departamentos, varios coinciden con los nodos prioritarios.
+Los datos 2025-2026: Colombia cayó al puesto 99 del IPC; la Contraloría abrió 5.315 procesos de responsabilidad fiscal por $21,72 billones en cuatro años (balance de agosto de 2026); en regalías, auditó 2.028 proyectos entre 2022 y 2026 y encontró posibles daños por $4,5 billones; la Fiscalía desarticuló una red que direccionó 101 contratos de regalías por $496.000 millones en nueve departamentos, varios coinciden con los nodos prioritarios.
 
 | Modalidad | Cómo opera | Magnitud | Dónde golpea al programa |
 |---|---|---|---|

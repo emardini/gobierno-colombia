@@ -93,9 +93,9 @@ Tres nodos seleccionados por seguridad ya en tendencia descendente, potencial pr
 
 | Nodo | Región | Vector principal | Por qué ahora |
 |---|---|---|---|
-| Montería + Tierralta/Valencia | Córdoba, Caribe | Agroindustria ganadera + solar + turismo Sinú | −63% homicidios 2025. En 2026 el departamento siguió bajando (64 casos de enero a julio, frente a 88), pero Montería subió levemente (34 a octubre, frente a 32). Informalidad 91.2%. Plan Córdoba 2052 con respaldo CAF. |
+| Montería + Tierralta/Valencia | Córdoba, Caribe | Agroindustria ganadera + solar + turismo Sinú | −63% homicidios 2025. En 2026 el departamento siguió bajando (64 casos de enero a julio, frente a 88), pero Montería subió levemente (34 a octubre, frente a 32). Informalidad de 58,2% en la ciudad de Montería (cuarto trimestre de 2025); en la zona rural se espera mayor, sin medición reciente hallada. Plan Córdoba 2052 con respaldo CAF. |
 | Florencia + norte de Caquetá | Caquetá, Amazonía | Cacao premium + ganadería sostenible | −46% homicidios 2025. En 2026 la alcaldía de Florencia reconoce dificultades con el homicidio (15 casos a abril), sin comparativo oficial hallado. Zona históricamente cocalera: si funciona aquí, el argumento de replicabilidad es imbatible. |
-| Valledupar + sur del Cesar | Cesar, Caribe | Café + cacao premium + energía solar | −14% homicidios 2025. En 2026 Valledupar iba en 105 muertes violentas al 4 de noviembre, frente a 112 en todo 2025: la baja no está asegurada. Parque solar La Loma operativo. Catastro más avanzado. |
+| Valledupar + sur del Cesar | Cesar, Caribe | Café + cacao premium + energía solar | −14% homicidios de enero a comienzos de septiembre de 2025 (69 casos, frente a 80). En 2026 Valledupar iba en 105 muertes violentas al 4 de noviembre, frente a 112 en todo 2025: la baja no está asegurada. Parque solar La Loma operativo. Catastro más avanzado. |
 
 > **Regla de oro:** la expansión la dispara el resultado, no el calendario. Los municipios no seleccionados como nodos plenos de Ola 1 (Catatumbo, Tumaco, Guaviare) no quedan en lista de espera indefinida: uno de ellos entra ya como nodo de aprendizaje limitado a Fase 0 (ver 3.6), y el resto tiene ola programada por resultado (ver 3.7).
 

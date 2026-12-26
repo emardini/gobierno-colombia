@@ -239,3 +239,7 @@ También aparecieron errores de concepto que la fecha no explica, como llamar in
 ## v1.59: El empleo primero, con la cuenta a la vista
 
 Puesto ante la senda de déficit que los datos nuevos contradecían, el autor eligió: le interesa más aumentar el empleo que resolver el déficit. La meta del Año 4 pasó de 4% a 5% del PIB. Es una decisión legítima y tiene un precio, así que el plan lo escribe: a ese nivel la deuda sigue creciendo, y estabilizarla queda como tarea del gobierno siguiente. Quedó dicho también para qué sirve el margen, porque un ajuste más lento que termine en gasto corriente tendría el costo sin el beneficio.
+
+## v1.60: Lo que se repite sin fuente
+
+La primera pasada dejó una lista de cifras sin comprobar. Al buscarlas, varias resistieron y otras no. La más incómoda fue la de la tierra: el plan decía que el 1% posee el 65% de la tierra fértil, y el estudio del IGAC da 45% de la tierra rural. Sigue siendo una concentración enorme y la tesis no depende de los veinte puntos de diferencia, pero citar la cifra más alta sin fuente le regala un argumento a quien no quiere discutir el fondo. En graduación universitaria el error iba al revés: el 43% que el plan daba por propio coincide con el promedio de la OCDE, y Colombia está en 16%.

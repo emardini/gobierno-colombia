@@ -25,7 +25,7 @@
 
 ## 9.3 Que lo construido no se abandone: mantenimiento y operación
 
-El principio del frente, activar lo que ya se pagó, queda a medias si el país sigue haciendo lo que hace: construir y no mantener. Es la misma enfermedad que el Frente XI diagnostica en el agua (el 39% de las plantas no funciona porque el contrato de obra no incluía el de operación), y en las vías es igual de grave: de la red terciaria, que es el 69% de las carreteras del país y la que conecta al campesino con el mercado, solo cerca del 6% está en buen estado según el INVÍAS. La aritmética es implacable: cada peso en mantenimiento evita varios en reconstrucción (el Banco Mundial y la CAF citan un factor de 3 a 4), porque el deterioro del pavimento es exponencial. No mantener no es ahorrar, es aplazar un gasto mayor.
+El principio del frente, activar lo que ya se pagó, queda a medias si el país sigue haciendo lo que hace: construir y no mantener. Es la misma enfermedad que el Frente XI diagnostica en el agua (el 39% de las plantas no funciona porque el contrato de obra no incluía el de operación), y en las vías es igual de grave: de la red terciaria, que es el 69% de las carreteras del país y la que conecta al campesino con el mercado, solo cerca del 10% está en buen estado según el INVÍAS (dato de 2022, el más reciente hallado). La aritmética es implacable: cada peso en mantenimiento evita varios en reconstrucción (el Banco Mundial y la CAF citan un factor de 3 a 4), porque el deterioro del pavimento es exponencial. No mantener no es ahorrar, es aplazar un gasto mayor.
 
 | Medida | Diseño | Por qué funciona |
 |---|---|---|
