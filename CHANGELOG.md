@@ -8,7 +8,7 @@ Todas las decisiones relevantes sobre el plan se registran aquí. El formato sig
 - **El índice tiene ahora dos pasos.** Primero un filtro sobre quién manda en el municipio, que no se compensa con otros puntos. Después un puntaje de necesidad (40), potencial productivo y de empleo (40) y capacidad (20).
 - **Reglas propuestas:** el silencio no cuenta a favor, al menos un nodo sale de los amarillos, los 200 empleos se cuentan fuera de la capital y los vecinos entran en la línea de base.
 - **Menos margen para elegir a dedo:** nueve finalistas en vez del quintil superior, que eran más de 200 municipios. Los pesos se fijan antes de ver los datos. Sale la CNSC de la aprobación de pesos, porque administra la carrera administrativa.
-- **Ejercicio con diez municipios.** El índice anterior le daba la mejor nota de seguridad a Montelíbano, que la Defensoría describe bajo control de un grupo. Ninguno de los tres ejemplos del plan pasa hoy sin reparos.
+- **Ejercicio con diez municipios**, con sus fuentes en el nuevo Anexo B. El índice anterior le daba la mejor nota de seguridad a Montelíbano, que la Defensoría describe bajo control de un grupo. Ninguno de los tres ejemplos del plan pasa hoy sin reparos.
 - **Corregidas dos afirmaciones.** La Encuesta de Calidad de Vida no mide pobreza por municipio. Las caídas de homicidios de 63% en Montería y 46% en Florencia no corresponden al año completo 2025: fueron 40% y 9% según los datos abiertos de Mindefensa.
 - El paso de Fase 0 a Fase 1 exige también que no haya señales de control armado. Filas 48 y 49 en Fundamentos.
 - **El cálculo oficial de la Ola 1 pasa a después de la posesión**, y las fiducias quedan estructuradas, no constituidas, en la transición: un presidente electo no puede darle encargos al DANE.

@@ -74,6 +74,7 @@ El plan está partido en archivos por sección dentro de `docs/`, que son la fue
 
 ### Anexo
 - [A, Colombia Viva](docs/anexos/anexo-a-colombia-viva.md) *(fuera del núcleo: idea a explorar)*
+- [B, Datos y prueba del índice de nodos](docs/anexos/anexo-b-datos-indice-nodos.md)
 
 ---
 
