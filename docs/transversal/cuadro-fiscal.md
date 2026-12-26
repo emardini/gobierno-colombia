@@ -151,7 +151,7 @@ Esta tabla junta las propuestas para un año inicial, sin contar dos veces lo qu
 | | Pobreza extrema, cobertura completa hacia el Año 4 | 6,8 más | Reforma tributaria progresiva | No; pide ley |
 | 3 | Puente a la formalidad, en régimen | 0,4 | Diésel, después de los giros | No |
 | 3 | Canasta de empleo ([Industrias que emplean](industrias-que-emplean.md)): cuidado 1,5; 25.000 puestos en los nodos 1,2; vivienda 1,0; vías y restauración 0,8; banca de desarrollo y garantías 0,5 | 5,0 | Deuda en pesos, dentro del margen del déficit reservado a inversión y empleo | Depende de la regla fiscal |
-| 4 | Salud: lo que falte para la tarifa a costo real y los hospitales únicos ([cuenta aparte](#la-salud-la-línea-que-faltaba)) | 0 a 5, fuera del total | Ley 2646, si se suma al aporte de la Nación; el resto, recaudo adicional de la DIAN | No |
+| 4 | Salud: lo que falte para la tarifa a costo real y los hospitales únicos (cuenta aparte, más abajo) | 0 a 5, fuera del total | Ley 2646, si se suma al aporte de la Nación; el resto, recaudo adicional de la DIAN | No |
 | 5 | Tres nodos completos | 0,1 a 0,4 | Presupuesto de inversión y regalías para la paz ganadas con proyectos | Una parte |
 | 6 | [Catastro](catastro-acelerado.md), primer año | 0,7 a 0,9 | Recaudo adicional de la DIAN o crédito en pesos | No |
 | 7 | [Redistribución de tierra](redistribuir-tierra-sin-conflicto.md) e industrias nuevas | 1,2 | Recaudo adicional de la DIAN | No |
