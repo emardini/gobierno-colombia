@@ -271,3 +271,9 @@ También advirtió que el Banco de la República podía oponerse. De ahí salió
 El autor pidió crecimiento equitativo, y después lo precisó: que gran parte del dinero se quede con los trabajadores. Al buscar cómo, aparecieron dos sorpresas. La primera, que el gran reductor de la pobreza en 2025 fue el trabajo y no la ayuda, lo que le da la razón a un plan que pone el empleo adelante. La segunda, que repartir utilidades, la idea que más entusiasma, mueve poco: donde se midió, menos de dos puntos del valor. Lo que decide es el salario, y por eso el plan prefiere preguntar desde la convocatoria cuánto de lo producido llegará a quien lo produce.
 
 También hubo que bajar una cifra propia. El escenario ampliado esperaba de los impuestos progresivos entre $15 y $20 billones sin mostrar la cuenta. Con lo verificable salen entre $8 y $11. Y al sumar todo, no cabía: el autor escogió empezar el empleo con la mitad de lo previsto antes que arriesgar el giro de quien ya no puede trabajar.
+
+## v1.66: Lo que un nodo no devuelve
+
+El plan se contradecía en algo básico. La Columna vertebral prometía dejar lista la segunda ola sin lanzarla en cuatro años, y los hitos la lanzaban en el segundo. Mandó la promesa más pequeña, que es la tesis. Al corregirlo cayó un supuesto: se decía que la meta de 100.000 empleos necesitaba esa segunda ola, y al hacer la cuenta casi no pesaba. La meta depende de la industria y de la formalización, y ahora lo dice.
+
+La otra corrección duele más. El plan sostenía que un nodo se paga solo entre los años 6 y 10. Esa cifra descansaba en un predial inflado, no contaba al equipo que se queda en el territorio y suponía un cobro que el autor decidió aplazar. Rehecha la cuenta, el nodo no se paga mientras opera. Sigue siendo barato frente al presupuesto del país, y esa es la razón honesta para hacerlo, junto con lo que cambia en la vida de la gente.
