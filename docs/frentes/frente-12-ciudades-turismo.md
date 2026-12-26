@@ -6,13 +6,13 @@ El 80% de la población vive en ciudades y las ciudades generan el recaudo que f
 
 > El empleo y la productividad urbana viven en este frente (el módulo de I.3 en adelante); el empleo de la periferia vive en el nodo y en el Frente I. El mapa completo de dónde vive cada pieza del empleo está en el Frente I, sección I.0.
 
-> En 2025 el turismo generó $11.166 millones de dólares en divisas, superando por primera vez al carbón y al café juntos. El problema es de distribución, no de volumen: el 92% de las reservas se concentra en Bogotá, Medellín y Cartagena.
+> En 2025 el turismo generó $11.166 millones de dólares en divisas, superando por primera vez al carbón y al café juntos. Entre enero y septiembre de 2026 sumó $9.046 millones, 6,1% más que un año antes, y el gremio de agencias (Anato) espera cerrar en unos $12.000 millones, aunque con menos visitantes extranjeros. El problema es de distribución, no de volumen: el 92% de las reservas se concentra en Bogotá, Medellín y Cartagena.
 
 ## 12.1 Lo que el programa ya da a las ciudades
 
 | Frente | Beneficio directo para las ciudades |
 |---|---|
-| V (Fiscal) | Recuperar el grado de inversión baja la prima de riesgo y las tasas de crédito urbanas. Con 1 de cada 3 pesos del presupuesto en intereses, bajar ese costo es el mayor "subsidio" posible a la economía urbana. |
+| V (Fiscal) | Recuperar el grado de inversión baja la prima de riesgo y las tasas de crédito urbanas. Con casi 1 de cada 4 pesos del presupuesto en servicio de la deuda, bajar ese costo es el mayor "subsidio" posible a la economía urbana. |
 | VIII (Estado) | La ADP y la digitalización reducen tiempos de contratación, apertura de empresas y resolución de disputas. |
 | IX (Infraestructura) | Las 4G/5G, el dragado de Buenaventura y la red de transmisión reducen costos logísticos e industriales urbanos. |
 | X (Industria avanzada) | El centro MRO, los APIs y la industria antidron son empleos de alta calificación en Bogotá, Medellín y Cartagena. |
@@ -33,7 +33,7 @@ El 80% de la población vive en ciudades y las ciudades generan el recaudo que f
 
 Este módulo responde a una incoherencia del propio plan: el principio rector "activar lo que ya se pagó" se aplicaba solo a la infraestructura (terminar el puerto, dragar el río), no al tejido productivo. Aplicado a las empresas y los trabajadores que ya existen, ese mismo principio dice: **subir la productividad del stock productivo actual rinde más que crear empleo nuevo en la periferia.** Es la pieza que faltaba para que el plan sirva a la *competitividad nacional*, no solo a la justicia territorial.
 
-> **Por qué es necesario (diagnóstico 2025-2026):** Colombia logró el desempleo más bajo del siglo mientras la productividad por trabajador *cayó* ~3,1% (2022-2025) y la PTF apenas creció ~0,9%. El empleo crece en servicios de baja productividad; la transformación estructural se redujo a la mitad en una década. El país demuestra que crear empleo formal y subir la productividad **no son lo mismo**. Este módulo ataca lo segundo, donde vive el 80% urbano y el grueso de las firmas formales.
+> **Por qué es necesario (diagnóstico 2025-2026):** Colombia logró el desempleo más bajo del siglo mientras la productividad por trabajador *cayó* ~3,1% (2022-2025) y la PTF apenas creció ~0,9%. En 2026 empeoró: a septiembre la PTF aportó 0,15 puntos y la productividad por persona ocupada cayó 0,98%. El empleo crece en servicios de baja productividad; la transformación estructural se redujo a la mitad en una década. El país demuestra que crear empleo formal y subir la productividad **no son lo mismo**. Este módulo ataca lo segundo, donde vive el 80% urbano y el grueso de las firmas formales.
 
 **Distinción honesta:** los nodos persiguen seguridad, equidad y control territorial (las dos raíces). Este módulo persigue productividad y competitividad. Son objetivos distintos que viven en lugares distintos; el módulo corre **en paralelo** a los nodos, no los reemplaza.
 
@@ -108,7 +108,7 @@ Concentrar esfuerzo en las firmas urbanas que ya existen puede afianzar a los in
 
 ## 12.4 El turismo: estrategia de alto impacto dentro del presupuesto
 
-La estrategia consiste en redirigir lo que ya se gasta y eliminar fricciones, no en gastar más. **El diagnóstico:** $11.166M USD en 2025 (+9,4% sostenido); 92% concentrado en tres destinos saturados; las divisas crecen pero los ingresos de agencias caen 1,5% y el empleo del sector 3,7%, las plataformas externas capturan el valor.
+La estrategia consiste en redirigir lo que ya se gasta y eliminar fricciones, no en gastar más. **El diagnóstico:** $11.166M USD en 2025 (+9,4%) y unos $12.000M USD esperados en 2026 (cerca de +5%); 92% concentrado en tres destinos saturados; las divisas crecen pero los ingresos de agencias caen 1,5% y el empleo del sector 3,7%, las plataformas externas capturan el valor.
 
 | Instrumento | Concreción | Costo fiscal | Impacto | Plazo |
 |---|---|---|---|---|

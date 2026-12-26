@@ -12,7 +12,7 @@ De 684 plantas evaluadas por la Contraloría, solo el 39% funciona. El problema 
 
 ## 11.2 El modelo que funciona: Empresa Operadora Comunitaria certificada
 
-La ESEPGUA en La Guajira: de 1% a 30% de cobertura rural en Uribia en un año; muertes por desnutrición infantil de 404 (2023) a 240 (2025), −40% vinculado al agua; 21 jóvenes del SENA; 60% del equipo mujeres; 15 veedurías activas. El principio: la comunidad que usa el agua, opera y cuida la planta.
+La ESEPGUA en La Guajira: de 1% a 30% de cobertura rural en Uribia en un año; las muertes de menores de cinco años por desnutrición aguda en el departamento bajaron de 31 en 2025 a 24 en 2026 (mismo periodo, dato preliminar del Instituto Nacional de Salud), sin que se pueda atribuir esa baja solo al agua; 21 jóvenes del SENA; 60% del equipo mujeres; 15 veedurías activas. El principio: la comunidad que usa el agua, opera y cuida la planta.
 
 | Componente | Descripción | Qué cambia |
 |---|---|---|
@@ -32,8 +32,8 @@ La ESEPGUA en La Guajira: de 1% a 30% de cobertura rural en Uribia en un año; m
 | Municipio / Región | Estado heredado | Inversión | Acción | Empleo permanente |
 |---|---|---|---|---|
 | Buenaventura | $274.719M en vigencias futuras 2026-2029; 11 proyectos; crisis activa (carros tanque abril 2026) | $274.719M + operación | Ejecutar 100% (histórico 22%); EOC; viaducto Río Dagua prioridad Año 1 | 150-250 |
-| Tumaco | Acueducto al 62% (sept. 2025), Banco Mundial + Fondo PAZcífico | ~$80 mil millones + operación | Terminar el 38% en Año 1; entregar con O&M; conectar con seguridad del nodo | 80-120 |
-| La Guajira (Uribia, Manaure, Maicao, Riohacha) | 136 obras Plan Wüin Ülees; solución estructural $2,3 billones lista jul-2026; 4 desalinizadoras | $2,3 billones + O&M | Adjudicar en primeros 90 días; replicar ESEPGUA; 500.000 beneficiarios | 600-1.000 |
+| Tumaco | Acueducto cerca del 80% (mayo de 2026, según la alcaldía), Banco Mundial + Fondo PAZcífico | ~$92 mil millones + operación | Terminar el 20% restante en Año 1; entregar con O&M; conectar con seguridad del nodo | 80-120 |
+| La Guajira (Uribia, Manaure, Maicao, Riohacha) | 136 obras Plan Wüin Ülees; solución estructural de $2,3 billones, prevista para jul-2026 y sin adjudicación pública encontrada a dic-2026; 4 desalinizadoras | $2,3 billones + O&M | Adjudicar en primeros 90 días; replicar ESEPGUA; 500.000 beneficiarios | 600-1.000 |
 | Quibdó + Condoto | CONPES 4165 de 2025: 42 proyectos nacionales por $1,14 billones (2026-2028), con Quibdó y Condoto incluidos; ESP de Quibdó en quiebra | Parte del CONPES de $1,14 billones | Rescatar/reemplazar la ESP con EOC; captación pluvial rural | 100-180 |
 | Litoral Pacífico remoto | Sin infraestructura convencional posible; población dispersa | $50-80 mil millones | Captación pluvial + biosand + UV solar; 5.000-10.000 personas | 200-400 (parcial) |
 | Sur de Bolívar + Montes de María | No en CONPES; cobertura rural <40%; zona de paz consolidable | $120-200 mil millones | 3 municipios en expansión Año 2; sinergia con Tren del Caribe y nodo Córdoba | 120-200 |

@@ -8,7 +8,7 @@ En lugar de un frente paralelo a los demás, es la capa de valor agregado que el
 
 | Activo | Capacidad real | Lo que falta |
 |---|---|---|
-| COTECMAR (Cartagena) | Astillero público; diseño naval propio; ingresos USD 108M; exportó patrulleras a Honduras y lanchas a Brasil | Estrategia de exportación regional deliberada |
+| COTECMAR (Cartagena) | Astillero público; diseño naval propio; ingresos operacionales de unos $484 mil millones en 2025; exportó patrulleras a Honduras y lanchas a Brasil | Estrategia de exportación regional deliberada |
 | CIAC (aeronáutica) | Certificación FAA y Airbus D&S; repara C-130; construye drones y aviones de entrenamiento | Política comercial de centro MRO regional |
 | Industria farmacéutica | 3er mercado de AL; produce 80% de las unidades del sistema; 34.3% de solicitudes de patentes son farma + biotech | Integración vertical: 80% de APIs se importan. La cadena está rota en el eslabón más valioso |
 | Indumil | Armamento, explosivos, municiones; pistola Córdova 9mm | Transferencia tecnológica en cada compra de defensa |
@@ -36,7 +36,7 @@ En lugar de un frente paralelo a los demás, es la capa de valor agregado que el
 
 | Medida | Concreción | Responsable | Plazo |
 |---|---|---|---|
-| Programa nacional antidron | $1 billón Fase 1 aprobado: 40% a CIAC + privados colombianos certificados; 60% compra externa con transferencia obligatoria | Min. Defensa + CIAC | Año 1 |
+| Programa nacional antidron | La Fase 1, proyectada en $1 billón, se redujo a $800.000 millones y el proceso se cerró sin adjudicar en agosto de 2026; hay que reabrirlo con esta regla: 40% a CIAC + privados colombianos certificados; 60% compra externa con transferencia obligatoria | Min. Defensa + CIAC | Año 1 |
 | Mercado regional | Patentar soluciones; ProColombia abre mercado con Ecuador, Perú, México, Brasil | Min. Defensa + ProColombia | Años 2-4 |
 
 **D. Procesamiento de minerales de transición (níquel, cobre y estratégicos).** Colombia exporta el níquel crudo de Cerro Matoso, y el valor está en los cátodos para baterías de vehículo eléctrico, la cadena que Corea y Japón diversifican fuera de China. La misma lógica aplica al cobre a medida que entren en producción los yacimientos que hoy se licencian (El Alacrán y los que sigan, ver [Frente XV](frente-15-medio-ambiente.md)): no exportar el concentrado crudo, sino procesar y encadenar valor en el país. Con una salvedad de secuencia que no se puede saltar: esto solo es política industrial donde el mineral es legal y el territorio es gobernable. El níquel y el cobre califican; el coltán y las tierras raras no, porque hoy son economía ilegal en zonas que el Estado no controla, así que su eslabón industrial no existe hasta que existan primero la soberanía y la cuantificación de reservas (Frente XV). No se construye una planta sobre un mineral que hoy financia a un grupo armado.

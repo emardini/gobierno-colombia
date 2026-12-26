@@ -11,7 +11,7 @@ Las victorias tempranas no tienen que ser las más grandes, tienen que ser las m
 | 40 concursos directivos abiertos | Los 40 cargos más críticos con la CNSC; nombramientos consumados el 7-ago | Técnicos del Estado y sociedad civil |
 | 3 patrimonios fiduciarios constituidos | Montería, Florencia, Valledupar; firmados el 7-ago | El Año 1 no se pierde organizándose |
 | Licitación dragado Buenaventura abierta | Proceso de 12 meses; abierto en transición = canal listo en Año 2 | Exportadores, sindicato portuario, comunidades |
-| Adjudicación $2,3 billones La Guajira en 90 días | Estructuración lista jul-2026; meta 500.000 beneficiarios | El hito más simbólico del período |
+| Adjudicación $2,3 billones La Guajira en 90 días | Estructuración prevista para jul-2026, sin adjudicación pública encontrada a dic-2026; meta 500.000 beneficiarios | El hito más simbólico del período |
 | APP Río Magdalena desbloqueada | El contrato ya existe; solo destrabar | Exportadores e industria de toda la cuenca |
 
 ## Año 1: Ordenar la casa y activar lo heredado
@@ -22,8 +22,8 @@ Las victorias tempranas no tienen que ser las más grandes, tienen que ser las m
 | 3 Equipos Territoriales en terreno | Tropa + juez + médico + maestro en semanas; Montería, Florencia, Valledupar |
 | Canal del Dique: obras iniciadas | APP adjudicada; beneficia el 80% del PIB de la cuenca |
 | 4G + 5G: todos activos | Contratos ya firmados; solo supervisión |
-| Tumaco: acueducto terminado | El 38% restante + entrega con O&M; conectado con seguridad del nodo |
-| Tren del Caribe: licitación lanzada | $7 billones; lanzarlo en Año 1 permite adjudicación en Año 2 |
+| Tumaco: acueducto terminado | El 20% restante (avance cercano al 80% en mayo de 2026) + entrega con O&M; conectado con seguridad del nodo |
+| Tren del Caribe: licitación lanzada | ~$5,7 billones. *En revisión:* a diciembre de 2026 apenas empieza la factibilidad (12 meses), así que licitar en el Año 1 supone que esos estudios cierren a tiempo |
 | **Ley de Régimen de Nodos radicada** | Da piso estatutario a la autoridad del Gerente y consagra el caducidad por fracaso |
 
 ## Años 2-4: Resultados que blindan la continuidad

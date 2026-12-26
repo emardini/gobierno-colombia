@@ -6,7 +6,7 @@ El plan dice que el nodo se expande por resultado, pero no había explicado cóm
 
 ## El motor: la capacidad se compone, no solo se suma
 
-El cuello de botella de la expansión no es la plata. Tres nodos de Ola 1 cuestan entre 0,1 y 0,3% del espacio fiscal del escenario base, y aunque se multipliquen por diez siguen siendo una fracción pequeña. Lo que limita cuántos nodos gradúa un gobierno son los gerentes formados, el Cuerpo de Ejecutores y la coordinación que funcione. Escalar, entonces, es hacer crecer esa capacidad, y la pregunta de fondo es si la capacidad se compone o solo se suma.
+El cuello de botella de la expansión no es la plata. Tres nodos de Ola 1 cuestan entre 0,1 y 0,4% del espacio fiscal del escenario base, y aunque se multipliquen por diez siguen siendo una fracción pequeña. Lo que limita cuántos nodos gradúa un gobierno son los gerentes formados, el Cuerpo de Ejecutores y la coordinación que funcione. Escalar, entonces, es hacer crecer esa capacidad, y la pregunta de fondo es si la capacidad se compone o solo se suma.
 
 Se puede componer si el nodo graduado se trata no como un punto final, sino como una escuela. Un nodo que se gradúa produce el insumo escaso: gente que ya lo hizo y ahora puede liderar el siguiente, más un manual probado y una plataforma de datos madura. Si la reproducción de capacidad se vuelve un producto explícito y financiado de cada nodo, formar al que forma, tres siembran seis o nueve, y esos siembran dieciocho o veintisiete. Se le suma el efecto demostración, porque cada nodo graduado es prueba política que baja la resistencia y ensancha la coalición, y la codificación, porque los protocolos maduran y el esfuerzo por nodo baja. Eso es crecimiento más que lineal.
 
@@ -16,7 +16,7 @@ Pero no es duplicación gratis, y conviene decir los frenos. Los postes largos n
 
 Aquí lo primero es no confundir la unidad. El nodo no es la única herramienta: el piso universal cubre todo el país en paralelo, y el Frente XII atiende al 80% que vive en ciudades. Los nodos son para la periferia abandonada, así que cobertura significativa no son los 1.103 municipios del país.
 
-El universo objetivo ya existe y ya está medido: los Programas de Desarrollo con Enfoque Territorial, 170 municipios agrupados en 16 subregiones, el 36% del territorio nacional y cerca de 7 millones de personas, con una pobreza multidimensional del 45%, casi el doble del promedio. Esa es la Colombia prioritaria, y no hay que inventarla.
+El universo objetivo ya existe y ya está medido: los Programas de Desarrollo con Enfoque Territorial, 170 municipios agrupados en 16 subregiones, el 36% del territorio nacional y cerca de 7 millones de personas, con una pobreza multidimensional de 21,2% en 2025, más del doble del promedio nacional (9,9%). Esa es la Colombia prioritaria, y no hay que inventarla.
 
 Si un nodo es un municipio, cubrirla son del orden de 150 a 170 nodos, un esfuerzo de varias generaciones más allá de 2042. Si un nodo es un clúster subregional, una cabecera que sirve de eje a sus municipios satélites, entonces las 16 subregiones se vuelven la unidad natural y la cobertura significativa baja a unos 15 a 30 nodos subregionales, alcanzable duplicando entre 2042 y 2050. Esa es la lectura más honesta y más potente. En cualquier caso, la cobertura se mide por población y territorio alcanzados, no por número bruto de nodos: la meta son esos 7 millones de personas y ese 36% del territorio que son el problema real.
 

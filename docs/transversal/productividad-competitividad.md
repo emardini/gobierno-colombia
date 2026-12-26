@@ -4,13 +4,13 @@
 
 Esta es la sección que ata al resto. El plan persigue empleo, seguridad y equidad, pero el ingreso por persona de un país en el largo plazo lo decide una sola cosa: cuánto valor produce cada trabajador. Y ahí Colombia tiene un problema que no puede seguir ignorando.
 
-> **El problema, sin rodeos.** En 2025 el país logró el desempleo más bajo del siglo, pero la productividad por trabajador cayó cerca de 3,1% entre 2022 y 2025 y la productividad total de los factores apenas creció 0,9%. El empleo nuevo se concentra en servicios de baja productividad y el paso de trabajadores hacia sectores más productivos se redujo a la mitad en una década. Crear empleo formal y subir la productividad no son lo mismo, y el país lleva años demostrándolo. Sin productividad no hay competitividad, y sin competitividad el empleo que se crea es frágil.
+> **El problema, sin rodeos.** En 2025 el país logró el desempleo más bajo del siglo, pero la productividad por trabajador cayó cerca de 3,1% entre 2022 y 2025 y la productividad total de los factores apenas creció 0,9%. En 2026 el panorama no mejoró: entre enero y septiembre la productividad total de los factores aportó 0,15 puntos al crecimiento y la productividad por persona ocupada cayó 0,98%, aunque por hora trabajada subió 2,24% porque se trabajaron menos horas. El empleo nuevo se concentra en servicios de baja productividad y el paso de trabajadores hacia sectores más productivos se redujo a la mitad en una década. Crear empleo formal y subir la productividad no son lo mismo, y el país lleva años demostrándolo. Sin productividad no hay competitividad, y sin competitividad el empleo que se crea es frágil.
 
 ## El objetivo nacional, con metas duras
 
 | Meta | Punto de partida (2025-2026) | Meta Año 4 | Quién la mide |
 |---|---|---|---|
-| Productividad total de los factores (PTF) | ~0,9% anual | ≥1,5% anual sostenido | DANE + DNP, panel independiente |
+| Productividad total de los factores (PTF) | ~0,9% en 2025; 0,15 puntos a septiembre de 2026 | ≥1,5% anual sostenido | DANE + DNP, panel independiente |
 | Productividad laboral por trabajador | Cayendo (~-3,1% acumulado) | Crecimiento positivo ≥2% anual | DANE |
 | Inversión productiva (formación bruta de capital fijo) | Contribución del capital por trabajador negativa | Recuperar la contribución del capital a positiva; subir la inversión 2-3 puntos del PIB | DANE + Banco de la República |
 | Exportaciones no minero-energéticas | Base 2025 | +30% real en el período | DANE + ProColombia |
