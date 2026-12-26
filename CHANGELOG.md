@@ -2,6 +2,14 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.71] Cuánto cubre un nodo y qué pasa si el margen no se usa
+
+- **Se retira el rango de 10% a 65%.** Comparaba el ingreso del nodo con un costo que no incluía agua, colegios ni puestos de salud. Con la inversión completa, un nodo cubre como máximo entre 1,5% y 28% de su costo anual mientras opera, y no más de 8% si se usa lo invertido en el Sur de Córdoba.
+- **La recuperación pasa de unos 13 a unos 30 años** después de graduarse, en el mejor caso y sin contar mantenimiento.
+- Sigue sin cifra la operación de hospitales, colegios y justicia. Sumarla baja más el porcentaje.
+- No cambian el costo de los tres nodos ($0,1 a $0,4 billones al año) ni el plazo de graduación.
+- **Regla del margen del déficit.** Si menos de la mitad financia inversión y empleo, primero se reasigna a los programas que sí ejecutan. Solo si al año siguiente sigue igual, la meta baja de 6% a 5%, por etapas; antes volvía a 4%. La prioridad de inversión y empleo es del autor; los dos pasos y los plazos son propuesta.
+
 ## [1.70] Cómo se dirigen los nodos
 
 Cuatro cambios aprobados por el autor. Los parámetros marcados como propuesta quedan abiertos a su revisión.
