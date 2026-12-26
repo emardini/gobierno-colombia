@@ -25,7 +25,7 @@ Una hora de trabajo produce en Colombia cerca de US$21, frente a unos US$71 en p
 
 El caso más difícil es el del trabajador por cuenta propia, que un mes puede ganar menos del mínimo y al siguiente el doble. La regla no se adapta a eso. Por debajo del mínimo no está obligado a cotizar, y desde septiembre de 2026 puede hacerlo a pensión por semanas, contadas por días trabajados y no por lo que ganó. Apenas llega al mínimo debe pagar de golpe cerca de $549.000 al mes en 2027, lo mismo que quien gana dos y medio. El plan propone un aporte que suba con el ingreso ([Crecer y repartir](transversal/crecer-y-repartir.md)). El piloto lo puede hacer el Ejecutivo, y quitar el salto exige ley.
 
-El otro caso es el crédito de la microempresa urbana. Existe y crece, pero es caro para empezar y corto para comprar una máquina, sobre todo porque colocar un préstamo pequeño cuesta casi lo mismo que colocar uno grande. El Frente XII (12.3 G) propone un piloto que ataca ese costo y financia el equipo. Extenderlo no tiene fuente todavía.
+El otro caso es el crédito de la microempresa urbana. Existe y crece, pero es caro para empezar y corto para comprar una máquina, sobre todo porque colocar un préstamo pequeño cuesta casi lo mismo que colocar uno grande. El Frente XII (12.3 G) propone un piloto en el que nadie paga más de 25% hasta $30 millones, con el Estado cubriendo lo que falte, y varias salidas para la máquina más cara. Extenderlo no tiene fuente todavía.
 
 La honestidad de siempre: cada causa tiene respaldo, pero cuánto pesa cada una no está medido, y la cadena que las une es la lectura de este plan. Las fuentes están en [Fundamentos](transversal/fundamentos-investigacion.md), fila 51.
 

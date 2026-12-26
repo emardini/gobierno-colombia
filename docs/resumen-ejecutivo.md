@@ -78,7 +78,7 @@ Acceso real, no de papel, a agua, saneamiento y conectividad en los nodos. El di
 
 ### [XII. Ciudades, turismo y productividad urbana](frentes/frente-12-ciudades-turismo.md)
 
-El 80% vive en ciudades y ahí se genera el recaudo que financia todo lo demás. Un módulo de productividad urbana ataca la caída de valor por trabajador recualificando al adulto, difundiendo tecnología a las pymes y quitando el castigo tributario al crecer. Agrega un piloto de crédito para el negocio pequeño, con un primer préstamo menos caro y plazo largo para comprar la máquina. Suma un motor de emprendimiento donde el Estado nunca escoge la empresa, y en turismo elimina fricciones para pasar de 11.000 a entre 17.000 y 20.000 millones de dólares en divisas.
+El 80% vive en ciudades y ahí se genera el recaudo que financia todo lo demás. Un módulo de productividad urbana ataca la caída de valor por trabajador recualificando al adulto, difundiendo tecnología a las pymes y quitando el castigo tributario al crecer. Agrega un piloto de crédito para el negocio pequeño, a 25% anual como máximo hasta 30 millones, y leasing, compra entre varios o taller compartido para la máquina más cara. Suma un motor de emprendimiento donde el Estado nunca escoge la empresa, y en turismo elimina fricciones para pasar de 11.000 a entre 17.000 y 20.000 millones de dólares en divisas.
 
 ### [XIII. Integridad y diseño de mecanismos](frentes/frente-13-integridad-mecanismos.md)
 

@@ -96,7 +96,7 @@ Con menos plata, el orden importa más. Entran primero las opciones que contrata
 | Empleo garantizado en los nodos | $1,2 billones | 25.000 | Contratación directa donde el Estado ya está llegando |
 | Mejoramiento de vivienda | $1,0 billón | 4.900 a 9.200 | Mercado para carpintería, muebles y materiales del país |
 | Cuadrillas de vías rurales y restauración, fuera de los nodos | $0,8 billones | 3.900 a 14.700 | Baja el costo de sacar la cosecha |
-| Capital para la banca de desarrollo | $0,5 billones | Se cuentan en la industria | Puede respaldar entre $3 y $3,5 billones de crédito que se recupera. De ahí salen también $0,11 a $0,13 billones para la microempresa urbana ([Frente XII](../frentes/frente-12-ciudades-turismo.md), 12.3 G), lo que baja ese crédito a entre $2,3 y $2,7 billones |
+| Capital para la banca de desarrollo | $0,5 billones | Se cuentan en la industria | Puede respaldar entre $3 y $3,5 billones de crédito que se recupera. De ahí salen también $0,14 a $0,20 billones para la microempresa urbana ([Frente XII](../frentes/frente-12-ciudades-turismo.md), 12.3 G), lo que baja ese crédito a entre $1,8 y $2,5 billones |
 | **Total** | **$5,0 billones** | **61.000 a 77.000** | |
 
 *El reparto es una propuesta y se puede mover. Los empleos son órdenes de magnitud con los mismos supuestos de la tabla anterior.*
