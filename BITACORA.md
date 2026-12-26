@@ -371,3 +371,9 @@ La salida no fue escribir más, sino armar una versión corta con pedazos del mi
 El autor recordó algo que el plan daba por sentado: también se trata de que la gente se asocie, porque es más fácil prestarle a una cooperativa y dialogar con quien tiene fuerza para negociar. La idea estaba regada en varias secciones y ninguna decía qué se gana.
 
 La evidencia le dio la razón a medias. Un préstamo grande sale más barato que cuarenta pequeños. Pagar bien es otra cosa: hay grupos que pagan mejor que los individuos y cooperativas con la mitad de los préstamos en mora. Además, cuando la plata llega antes que el trabajo en común, el grupo se arma para recibirla. De ahí salió el orden que propone el plan: primero un negocio juntos, después el crédito, y siempre la puerta abierta para el que quiera seguir solo.
+
+## v1.84: Lo más protegido colgaba de lo más frágil
+
+El autor volvió sobre lo que más le preocupa: que un cambio de gobierno acabe con todo. Al revisar medida por medida apareció una contradicción. Los giros al adulto mayor eran lo primero en el orden de protección y dependían del diésel, que un gobierno con mayoría acababa de retirar en cuestión de días. Se invirtió el orden: primero el giro, y el diésel para pagar menos deuda.
+
+También hubo que bajar el tono. El plan hablaba de irreversibilidad, y Familias en Acción, con ley y cuatro presidencias, se acabó con un decreto. Y prometía firmar y nombrar en la transición cosas que un presidente electo no puede hacer. El autor agregó la causa que faltaba: hay grupos que viven del estado actual de las cosas, y los gobernantes les deben la elección. La respuesta incomoda, porque el plan podría caer en lo mismo si compra votos con cargos.

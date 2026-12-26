@@ -24,6 +24,8 @@ El programa con más alcance es Colombia Mayor. Le gira hasta $230.000 al mes a 
 
 El problema es que no se presupuesta completo. Para 2026 se pidieron $8,4 billones y se asignaron $4,6, y hubo que buscar plata a mitad de año. Según la prensa, el proyecto de presupuesto de 2027 financiaba 3,5 de los 12 giros. Si esa cifra siguiera igual en el presupuesto liquidado, lo que no se pudo confirmar, faltarían unos $5,7 billones. A la vez se anunció un aumento a $400.000 para los mayores de 90 años. **Un piso que depende de una adición en noviembre no es un piso.** El primer compromiso es sencillo de enunciar: los doce giros quedan en el presupuesto inicial, antes de cualquier aumento y de cualquier programa nuevo.
 
+No hace falta crear el derecho. La [Ley 2381 de 2024](https://normativa.colpensiones.gov.co/colpens/compilacion/docs/ley_2381_2024.htm) ya incluye una renta básica para los mayores pobres sin pensión, con la línea de pobreza extrema como piso, y a ella pasarían los beneficiarios de Colombia Mayor. Si la ley se sostiene en la Corte, el trabajo es pagarla completa. Quitar un derecho escrito en una ley cuesta más que recortar un programa.
+
 El segundo paso es cerrar la pobreza extrema, que afecta a 4,97 millones de personas. Lo que les falta para llegar a la línea suma unos $5,5 billones al año, un promedio de $91.000 mensuales por persona. Es un mínimo teórico, porque supone acertar siempre. La OCDE calcula que más de 30% del presupuesto de Renta Ciudadana llega a hogares que no son pobres; con esa misma fuga el costo sería cercano a $7,8 billones, 0,4% del PIB. Se llega por etapas, comenzando por los hogares con niños:
 
 - Año 1: $1 billón, que cubriría la brecha de unas 640.000 personas aun con esa fuga, y un solo registro que cruce Sisbén, PILA y registro civil.
@@ -149,14 +151,14 @@ En pensiones, el Ministerio de Hacienda afirmó en 2021 que 74% de los subsidios
 
 El empleo directo y la redistribución gastan contra el mismo espacio fiscal. Lo propio de esta sección suma $7,1 billones en un año inicial: $5,7 para completar los doce giros de Colombia Mayor, si el faltante se confirma, $1,0 para la primera etapa contra la pobreza extrema y $0,4 para el puente a la formalidad. La canasta de [Industrias que emplean](industrias-que-emplean.md) agrega $5 billones. Con la tierra y el catastro, el total se acerca a $14 billones, y la suma completa está en el [Cuadro fiscal](cuadro-fiscal.md).
 
-Ninguna fuente nueva está asegurada hoy. La reducción gradual del diésel pagaría hacia el Año 4 cerca de $6 de los $7,1 billones de esta sección, y mientras tanto la diferencia se cubre con deuda en pesos que baja cada año. La canasta de empleo se financia aparte, con deuda dentro del margen para inversión y empleo. Por eso arranca con $5 billones y no con los $10 de su versión completa. El orden, dentro de esta cuenta, es (el de todo el plan está en el [Cuadro fiscal](cuadro-fiscal.md)):
+Ninguna fuente nueva está asegurada hoy. Los giros entran primero en el presupuesto y lo que falte se cubre con deuda en pesos. El diésel, si rinde, reemplazaría hacia el Año 4 cerca de $6 de los $7,1 billones de esta sección. La canasta de empleo se financia aparte, con deuda dentro del margen para inversión y empleo. Por eso arranca con $5 billones y no con los $10 de su versión completa. El orden, dentro de esta cuenta, es (el de todo el plan está en el [Cuadro fiscal](cuadro-fiscal.md)):
 
 1. Los doce giros del adulto mayor. Interrumpirlos golpea a quien no puede trabajar.
 2. La primera etapa contra la pobreza extrema, empezando por los niños.
 3. El puente a la formalidad, por barato y porque se evalúa rápido.
 4. La canasta de empleo, con $5 billones el primer año. Sube hacia $10 a medida que se compruebe el espacio y que las obras contratadas se ejecuten.
 
-La primera fuente posible es el subsidio al diésel, cuyo ajuste no pasó en el Congreso en diciembre de 2026. Es un gasto que en 2026 cuesta unos $13,1 billones, más que un año entero de Colombia Mayor. El autor decidió reducirlo poco a poco. La propuesta es de $100 por galón al mes, después de seis meses dedicados al apoyo para el transportador pequeño y el transporte público. La cuenta, su efecto en los precios y el freno están en el [Cuadro fiscal](cuadro-fiscal.md). No es plata adicional: es la decisión de a quién se le da.
+El primer ingreso para bajar esa deuda es el subsidio al diésel, que en 2026 cuesta unos $13,1 billones y que el autor decidió reducir poco a poco. El ritmo, el apoyo previo a los transportadores y lo que se aplaza si el alza se frena están en el [Cuadro fiscal](cuadro-fiscal.md).
 
 ## Qué se puede hacer y por qué vía
 
