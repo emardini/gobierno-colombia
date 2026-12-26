@@ -356,7 +356,11 @@ El autor trajo un modelo de desarrollo en cuatro fases y se quedó con una idea:
 
 Los datos del DANE le dieron la razón en lo principal e incomodaron en los detalles. El café, la panela y el turismo gastan pocos dólares y emplean mucho. La vivienda, que se creía nacional, gasta casi tantos como la confección. Y la defensa importa mucho y emplea a poca gente, y ahí el autor puso el criterio: la defensa es un tema de soberanía y luego de exportación, de modo que no se juzga por los dólares ni por los puestos que crea. También cambió el orden de las fases: la obra pública importa desde el primer día, así que ganar dólares no puede esperar a que termine.
 
-## v1.80: Juntarse para tener voz
+## v1.80: La meta que nadie había dividido
+
+La Visión prometía exportar US$2.000 millones al año en defensa, y al hacer la cuenta salió que hoy se exporta cerca de la centésima parte. El autor aclaró para qué quiere esa industria: primero soberanía, después exportación. La meta se cambió en ese orden. Falta un dato: no se encontró publicado qué parte de lo que usa la Fuerza Pública se hace aquí. El autor preguntó entonces qué pasaría si ya fuera el 70%. La meta habría quedado vacía, así que ese número pasó a ser un piso y se agregó lo que de verdad duele: qué deja de funcionar si un proveedor extranjero corta el suministro.
+
+## v1.81: Juntarse para tener voz
 
 El autor recordó algo que el plan daba por sentado: también se trata de que la gente se asocie, porque es más fácil prestarle a una cooperativa y dialogar con quien tiene fuerza para negociar. La idea estaba regada en varias secciones y ninguna decía qué se gana.
 

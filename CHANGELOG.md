@@ -2,7 +2,7 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
-## [1.80] Asociarse, que convenga sin ser obligatorio
+## [1.81] Asociarse, que convenga sin ser obligatorio
 
 La idea de promover la asociatividad es decisión del autor. Umbrales, plazos y montos son propuesta y quedan abiertos a su revisión.
 
@@ -10,6 +10,13 @@ La idea de promover la asociatividad es decisión del autor. Umbrales, plazos y 
 - **Evidencia matizada:** prestarle a una organización cuesta menos, pero no siempre se paga mejor.
 - **Corregido:** la garantía del FNG para la cooperativa rural baja de 90% a 70%, como en el Frente XII. Los dos frentes decían cosas distintas.
 - Enlaces desde crédito, turismo, tierra, agroindustria, integridad y participación. Fila 54 de Fundamentos.
+
+## [1.80] La defensa, primero soberanía
+
+- **Cambio al núcleo, aprobado por el autor.** La Visión 2042 deja la meta de exportar US$2.000 millones al año en defensa. Pone primero la soberanía: al menos 70% del valor agregado en el país en mantenimiento, munición y armamento ligero, por separado, y ningún insumo crítico con un solo proveedor extranjero. Después, exportar US$100 millones.
+- **El 70% es un piso.** El autor preguntó qué pasa si ya se cumple: no se baja de ahí y el esfuerzo pasa a los insumos críticos.
+- **La cuenta queda en el Frente X**, con sus límites: la línea de base de soberanía no está publicada y se mide en el Año 1.
+- Indicador nuevo en Medición.
 
 ## [1.78] Tres motores industriales, ordenados por los dólares que gastan
 
