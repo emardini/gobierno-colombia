@@ -35,7 +35,7 @@ Este módulo responde a una incoherencia del propio plan: el principio rector "a
 
 > **Por qué es necesario (diagnóstico 2025-2026):** Colombia logró el desempleo más bajo del siglo mientras la productividad por trabajador *cayó* ~3,1% (2022-2025) y la PTF apenas creció ~0,9%. En 2026 empeoró: a septiembre la PTF aportó 0,15 puntos y la productividad por persona ocupada cayó 0,98%. El empleo crece en servicios de baja productividad; la transformación estructural se redujo a la mitad en una década. El país demuestra que crear empleo formal y subir la productividad **no son lo mismo**. Este módulo ataca lo segundo, donde vive el 80% urbano y el grueso de las firmas formales.
 
-**Distinción honesta:** los nodos persiguen seguridad, equidad y control territorial (las dos raíces). Este módulo persigue productividad y competitividad. Son objetivos distintos que viven en lugares distintos; el módulo corre **en paralelo** a los nodos, no los reemplaza.
+**Distinción honesta:** los nodos atacan las dos raíces donde el Estado no ha llegado. Este módulo ataca la segunda en las ciudades, donde el Estado está pero sus reglas castigan al que produce, contrata y se formaliza (ver [Diagnóstico](../03-diagnostico.md)). La baja productividad es el síntoma que se mide. Son tareas distintas que viven en lugares distintos; el módulo corre **en paralelo** a los nodos, no los reemplaza.
 
 ### A. Recualificación del trabajador en activo
 

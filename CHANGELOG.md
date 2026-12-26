@@ -2,6 +2,14 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.74] La segunda raíz incluye las reglas
+
+- **Cambio al núcleo, por decisión del autor.** Siguen siendo dos raíces. La segunda se precisa: un Estado que no cumple sus reglas, y reglas que castigan al que produce, contrata y se formaliza.
+- **La baja productividad queda como síntoma**, con sus cinco causas, la raíz de cada una y el frente que la atiende.
+- **Dos huecos declarados:** ningún frente cambia la cotización del independiente sobre un mínimo completo, ni hay crédito pensado para la microempresa urbana.
+- El Frente XII ya no dice que su módulo de productividad queda por fuera de las dos raíces: ataca la segunda en las ciudades.
+- Mismo texto en Resumen ejecutivo, README, CONTRIBUTING y presentación. Fila 51 en Fundamentos.
+
 ## [1.73] Criterios para escoger nodos
 
 - **Los municipios nombrados son ejemplos, no una selección**, por decisión del autor. Se escogen solo si el plan se va a ejecutar. Se ajustan Hitos, Resumen ejecutivo, Cuadro fiscal e Industrias.

@@ -4,7 +4,7 @@
 
 ## La tesis en breve
 
-Colombia no tiene veinte problemas, tiene dos raíces: un Estado que no controla ni sirve buena parte de su territorio, e instituciones débiles con un fisco frágil. Casi todo lo demás cuelga de ahí, y atacar síntomas sin tocar las raíces es gasto sin resultado.
+Colombia no tiene veinte problemas, tiene dos raíces: un Estado que no controla ni sirve buena parte de su territorio, e instituciones débiles con un fisco frágil, donde el Estado no cumple sus reglas y las reglas castigan al que produce, contrata y se formaliza. Casi todo lo demás cuelga de ahí, y atacar síntomas sin tocar las raíces es gasto sin resultado.
 
 El método para atacarlas es el nodo: en vez de repartir pedazos de Estado por todo el país, el Estado llega completo y al mismo tiempo a un municipio (seguridad, economía, servicios, instituciones y tierra), lo transforma y solo entonces pasa al siguiente. El plan asume gobernar en minoría, con cerca del 30% del Congreso, así que ejecuta su núcleo por decreto y contrato y deja redactado, para cuando haya mayoría, lo que exige ley. Lo ordenan cuatro disciplinas: honestidad fiscal (cada promesa con su fuente), secuencia (primero lo que se puede, se mide, se expande por resultado), contrapesos antes que confianza en cualquier actor, y una carga que en seguridad, impuestos y ajuste nunca recae sobre los más pobres. El horizonte es 2042, cuatro gobiernos, con la honestidad de decir que ninguno lo termina solo.
 
@@ -16,7 +16,7 @@ No es una promesa de campaña sino una brújula que da coherencia a 16 años de 
 
 ### [Diagnóstico: dos raíces](03-diagnostico.md)
 
-La primera raíz, el Estado ausente, produce inseguridad, economías ilegales e informalidad (54,5% nacional y 82,4% rural, con unos 28.800 integrantes de grupos armados en 2026). La segunda, instituciones débiles y fisco frágil, se ve en pasivos de las EPS por 40,3 billones, un déficit del Gobierno Nacional Central que pasó de 6,4% del PIB en 2025 a entre 7,2% y 7,8% en 2026, y una calificación crediticia partida. Todo el programa se define como atacar estas dos raíces.
+La primera raíz, el Estado ausente, produce inseguridad, economías ilegales e informalidad (54,5% nacional y 82,4% rural, con unos 28.800 integrantes de grupos armados en 2026). La segunda, instituciones débiles y fisco frágil, se ve en pasivos de las EPS por 40,3 billones, un déficit del Gobierno Nacional Central que pasó de 6,4% del PIB en 2025 a entre 7,2% y 7,8% en 2026, y una calificación crediticia partida. También se ve en las ciudades, donde el Estado sí está y 40,6% de los ocupados son informales: formalizarse cuesta demasiado, el crédito es caro para el pequeño, hay poca competencia y la formación es débil. La baja productividad es el síntoma de esa cadena. Todo el programa se define como atacar estas dos raíces.
 
 ### [El modelo de país: la brújula](02-modelo-de-pais.md)
 

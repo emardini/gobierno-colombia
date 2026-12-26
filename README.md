@@ -14,7 +14,7 @@ Se publica en abierto por una razón simple: como no hay nada electoral que prot
 
 ## La tesis en una página
 
-Casi todas las crisis grandes de Colombia cuelgan de **dos raíces**: (1) el Estado no controla ni sirve buena parte de su territorio, y (2) sus instituciones son débiles o capturadas y su fisco es frágil. Atacar síntomas sin tocar esas raíces es gastar sin resultado.
+Casi todas las crisis grandes de Colombia cuelgan de **dos raíces**: (1) el Estado no controla ni sirve buena parte de su territorio, y (2) sus instituciones son débiles o capturadas y su fisco es frágil: el Estado no cumple sus reglas, y las reglas castigan al que produce, contrata y se formaliza. Atacar síntomas sin tocar esas raíces es gastar sin resultado.
 
 La respuesta es un **modelo de nodos**: concentrar y secuenciar el Estado en pocos municipios a la vez, seguridad + economía + servicios + instituciones + tierra desplegados juntos, expandiendo por **olas que dispara el resultado, no el calendario**. Todo el plan se sostiene en cuatro compromisos: honestidad fiscal, atacar raíces y no síntomas, contrapesos antes que confianza, y que la carga (en seguridad, impuestos y ajuste) nunca recaiga sobre los más pobres. Y usa **diseño de mecanismos** para que el plan funcione aun cuando algunos actores intenten capturarlo.
 
