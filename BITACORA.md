@@ -358,4 +358,4 @@ Los datos del DANE le dieron la razón en lo principal e incomodaron en los deta
 
 ## v1.80: La meta que nadie había dividido
 
-La Visión prometía exportar US$2.000 millones al año en defensa, y al hacer la cuenta salió que hoy se exporta cerca de la centésima parte. El autor aclaró para qué quiere esa industria: primero soberanía, después exportación. La meta se cambió en ese orden. Falta un dato, y se dice: nadie publica qué parte de lo que usa la Fuerza Pública se hace aquí.
+La Visión prometía exportar US$2.000 millones al año en defensa, y al hacer la cuenta salió que hoy se exporta cerca de la centésima parte. El autor aclaró para qué quiere esa industria: primero soberanía, después exportación. La meta se cambió en ese orden. Falta un dato: no se encontró publicado qué parte de lo que usa la Fuerza Pública se hace aquí. El autor preguntó entonces qué pasaría si ya fuera el 70%. La meta habría quedado vacía, así que ese número pasó a ser un piso y se agregó lo que de verdad duele: qué deja de funcionar si un proveedor extranjero corta el suministro.
