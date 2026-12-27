@@ -405,3 +405,9 @@ La salida apareció al preguntar quién tiene el expediente mientras pasa el tie
 El primer borrador daba hasta dieciséis meses a una obra grande. Al autor le pareció demasiado y puso el tope en seis. Rehacer la cuenta mostró que tenía margen: casi todo lo recortado eran pasos en fila, y la conversación conserva la mitad del plazo. A cambio hace falta más del doble de gente, y una de cada cinco consultas probablemente se pasará.
 
 La otra lección fue jurídica. La tentación es arreglarlo con una directiva, y ya se cayeron en parte dos por ese camino. El plan escoge el más largo, una ley estatutaria consultada, y entretanto hace lo que cabe por gestión y por acuerdo.
+
+## v1.88: Prender un motor
+
+El autor dijo que veía la inversión como prender un motor, y recordó que ahí entran el turismo y la agroindustria. La imagen explicaba en una frase lo que el plan tenía repartido en tres secciones: para qué se endeuda el Estado, por qué se empieza por esas industrias y cuándo hay que parar.
+
+Una buena imagen también obliga. Si es un motor, hay que poder decir si prendió, y el plan no lo decía. De ahí salieron dos reglas: la obra que mueve negocios va primero donde ya hay compradores, y la prueba es que las ventas y el empleo aguanten cuando el Estado retire la mano. También se cuidó lo que la imagen puede hacer creer. Un motor que prende no devuelve lo que costó la chispa, y eso quedó escrito al lado.

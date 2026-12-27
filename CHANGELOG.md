@@ -2,6 +2,16 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.88] La economía del plan, explicada como un motor
+
+La imagen es del autor: invertir es prender un motor. El autor aprobó también las dos reglas nuevas.
+
+- **Presentación:** la lámina "Empleo primero, con las cuentas a la vista" se reemplaza por "Prender el motor, en vez de empujar el carro". La chispa es la inversión en pesos; el motor, la agroindustria y el turismo; el combustible, las ventas; el freno, las señales publicadas. Siguen siendo ocho láminas.
+- **Resumen ejecutivo:** la misma imagen en la tesis y en "Industrias que emplean".
+- **Industrias que emplean, dos reglas nuevas:** la obra que mueve negocios va primero donde ya hay compradores, y un motor se da por prendido si las ventas y el empleo formal crecen dos años mientras baja la inversión pública que lo apoya.
+- **Lo que la imagen no dice:** que la inversión se pague sola. Devuelve una parte en impuestos y aportes, y la deuda sube durante el período.
+- La generación vigila dos cifras más de la presentación.
+
 ## [1.87] Consulta previa: que decida, y que no se eternice
 
 Que la consulta previa no sirva para bloquear ni se vuelva un trámite interminable es decisión del autor, igual que el tope de seis meses. El reparto de los días, las metas, el costo y los mecanismos son propuesta y quedan abiertos a su revisión.
