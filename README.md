@@ -59,6 +59,7 @@ Si vas a revisarlo o a pedirle una opinión a alguien, empieza por la [versión 
 - [Empleo primero: financiar el desarrollo sin disparar la inflación](docs/transversal/financiacion-del-desarrollo.md)
 - [Fundamentos en la investigación reciente](docs/transversal/fundamentos-investigacion.md)
 - [Crecer y repartir: cómo le llega el crecimiento a la gente](docs/transversal/crecer-y-repartir.md)
+- [La reforma tributaria: que pague la tierra ociosa, la gran riqueza y el contrabando](docs/transversal/reforma-tributaria.md)
 - [Productividad y competitividad nacional](docs/transversal/productividad-competitividad.md)
 - [Industrias que emplean: qué producir, con qué máquinas y para quién](docs/transversal/industrias-que-emplean.md)
 - [Fertilizantes: producir lo que se pueda y asegurar el resto](docs/transversal/fertilizantes.md)

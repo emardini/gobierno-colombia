@@ -1,4 +1,4 @@
-> **GUÍA.** Dice dónde responde el plan a las críticas que más se repiten. No agrega propuestas ni cifras. Si algo aquí difiere de la sección enlazada, manda la sección. Al día con la versión 1.89.
+> **GUÍA.** Dice dónde responde el plan a las críticas que más se repiten. No agrega propuestas ni cifras. Si algo aquí difiere de la sección enlazada, manda la sección. Al día con la versión 1.90.
 
 # Preguntas de revisores: dónde responde el plan
 
@@ -8,6 +8,7 @@ El plan es largo y muchos lectores, entre ellos varios asistentes de inteligenci
 |---|---|---|
 | ¿Cómo se gobierna sin mayoría en el Congreso? | Con pocas batallas, mayorías por tema y una lista pública de lo que no se negocia. Cada mecanismo dice si va por decreto o exige ley | [Economía política de la transición](transversal/economia-politica-transicion.md), "El camino estrecho", y [Viabilidad jurídica](transversal/viabilidad-juridica.md) |
 | ¿De dónde sale la plata? | Cada compromiso tiene una fuente con nombre y dice si está asegurada. Casi ninguna lo está hoy, y el plan ordena qué se aplaza | [Cuadro fiscal](transversal/cuadro-fiscal.md) |
+| ¿La reforma tributaria la paga la gente de a pie? | No sube el IVA de la canasta ni carga al pequeño. Cobra a la gran tierra ociosa, a la gran riqueza y al lujo, y empieza por el contrabando y la evasión. Dice también que esa lista, sola, recauda poco | [La reforma tributaria](transversal/reforma-tributaria.md) |
 | ¿Los giros al adulto mayor dependen del diésel? | No. Van primero en el presupuesto; el diésel reemplaza deuda, y si se frena se aplaza lo de abajo | [Cuadro fiscal](transversal/cuadro-fiscal.md), "A cada compromiso, su fuente" |
 | ¿Y la deuda con quien financia la campaña? | Aportes publicados, nada en efectivo y acuerdos sin cargos ni contratos. La norma vigente tiene huecos que solo cierra el Congreso | [Economía política de la transición](transversal/economia-politica-transicion.md), "La deuda electoral" |
 | ¿No es irresponsable poner el empleo antes que el déficit? | Hay un techo para el déficit y una meta más exigente, que el plan llama aspiración. Reconoce que hoy ninguno de los dos tiene con qué cumplirse, porque los intereses crecen. Dice cuánta deuda cuesta y qué señales obligan a frenar | [Cuadro fiscal](transversal/cuadro-fiscal.md), "Senda de déficit" y "Señales de freno" |
