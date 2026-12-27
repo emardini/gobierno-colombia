@@ -4,7 +4,7 @@
 
 Responde a la crítica de que el financiamiento descansaba en leyes que el propio programa duda conseguir y en ahorros burocráticos que rara vez se materializan a la escala proyectada. La solución es construir dos escenarios, ponerle a cada compromiso una fuente con nombre y decir qué queda sin pagar cuando esa fuente falla.
 
-Lo esencial cabe en cuatro frases. Hoy no hay plata nueva asegurada. Los giros al adulto mayor van primero en el presupuesto y no dependen de ningún ahorro nuevo: lo que falte se cubre con deuda en pesos, que baja a medida que rinda el diésel. Los tres nodos cuestan más de lo que decía este cuadro, pero son una parte pequeña de la cuenta. Y el déficit deja de tener una cifra fija: el plan intenta entregarlo 2 puntos del PIB por debajo del que reciba, y se compromete a no pasar de 7%. Lo primero es muy difícil y lo segundo se puede cumplir.
+Lo esencial cabe en cuatro frases. Hoy no hay plata nueva asegurada. Los giros al adulto mayor van primero en el presupuesto y no dependen de ningún ahorro nuevo: lo que falte se cubre con deuda en pesos, que baja a medida que rinda el diésel. Los tres nodos cuestan más de lo que decía este cuadro, pero son una parte pequeña de la cuenta. Y el déficit deja de tener una cifra fija: el plan intenta entregarlo 2 puntos del PIB por debajo del que reciba, y se compromete a no pasar de 7%. Lo primero es muy difícil. Lo segundo tampoco se cumple con las fuentes de hoy, porque los intereses crecen cada año: el déficit del Año 4 quedaría entre 8% y 8,8%. El autor mantiene el techo, y más abajo se dice qué tendría que pasar para cumplirlo.
 
 ## Punto de partida
 
@@ -12,7 +12,9 @@ Lo esencial cabe en cuatro frases. Hoy no hay plata nueva asegurada. Los giros a
 
 **Lo que cambió con la Ley de Rescate (Ley 2646 de 2026).** Sancionada el 24 de diciembre, elimina el impuesto al patrimonio desde 2027, sube ingresos por IVA y aportes a la seguridad social, y ordena recortes de personal y contratación. El Grupo Cibest calcula una mejora de $42,2 billones en 2027 (2% del PIB) y Corficolombiana unos $32,8 billones, y aun así el primero espera un déficit de 7,3% del PIB ese año. Esa mejora no se le suma al espacio fiscal de los escenarios de abajo, porque parte de ella sale de las mismas palancas (control de la evasión y recorte del gasto) y contarla otra vez sería contar dos veces la misma plata. Son cálculos de analistas recogidos por la prensa; falta contrastarlos con el texto oficial de la ley.
 
-**Con qué se recibiría en 2030.** Nadie lo sabe, y los cálculos serios no coinciden. El [CARF](https://www.carf.gov.co/documents/d/guest/pronunciamiento-ley-de-rescate-economico) proyecta para ese año, con la ley, un déficit de 7,5% del PIB, con 5,8% solo de intereses, y una deuda neta de 78,1%. [Corficolombiana](https://www.bloomberglinea.com/latinoamerica/colombia/ley-de-rescate-no-salvaria-las-finanzas-de-colombia-y-el-pais-necesitaria-nuevas-reformas/) y Cibest ven la deuda cerca de 71%. Hacienda espera 64% y un pequeño superávit antes de intereses. Este cuadro usa como caso central el 7,5% del CARF, por ser independiente del Gobierno y por prudencia. Lo calculó en noviembre, sobre el proyecto y no sobre la ley final, que salió sin el ajuste del diésel.
+**Con qué se recibiría en 2030.** Nadie lo sabe, y los cálculos serios no coinciden. El [CARF](https://www.carf.gov.co/documents/d/guest/pronunciamiento-ley-de-rescate-economico) proyecta para ese año, con la ley, un déficit de 7,5% del PIB, con 5,8% solo de intereses, y una deuda neta de 78,1%. [Corficolombiana](https://www.bloomberglinea.com/latinoamerica/colombia/ley-de-rescate-no-salvaria-las-finanzas-de-colombia-y-el-pais-necesitaria-nuevas-reformas/) y Cibest ven la deuda cerca de 71%. Hacienda espera 64% y un pequeño superávit antes de intereses. Este cuadro usa como caso central el 7,5% del CARF, por ser independiente del Gobierno y por prudencia. Lo calculó en noviembre, sobre el proyecto y no sobre la ley final, que salió sin el ajuste del diésel. En diciembre, con el texto del primer debate, el mismo comité [subió la deuda de 2030 a 81,1%](https://abceconomia.co/2026/12/09/carf-ley-rescate-economico-primer-debate-deuda-81-1-pib-2030-ajuste-fiscal-2-25/). No publicó un déficit nuevo que se haya encontrado, así que el 7,5% se mantiene y puede quedarse corto.
+
+**Un ingreso que se acaba ese mismo año.** La Ley 2646 cobra a las empresas grandes hasta cinco puntos más de renta, y esa sobretasa [solo va hasta el año gravable 2030](https://www.goyenlegal.com/ley-de-rescate) (artículo 70). El primer año completo del nuevo gobierno empieza sin ella. No se encontró cuánto recauda por separado, y las cuentas de este cuadro no descuentan esa pérdida.
 
 ## Escenario base: sin reforma tributaria
 
@@ -83,7 +85,7 @@ Hasta aquí el cuadro fiscal solo tenía ingresos y espacio; le faltaba la contr
 | Brigada del Servicio Nacional de Vida (catastro y agua) | Costo ya contabilizado en el Frente XIV, no se duplica aquí | El Servicio aporta mano de obra, no gasto adicional del nodo |
 | **Subtotal Fase 1** | **~$6.000-11.000M/año** | |
 
-**Costo total anualizado del nodo.** El primer año cuesta entre $19.000M y $31.000M, con el catastro incluido. Después, mientras el nodo opera, entre $11.000M y $16.000M al año: los $6.000-11.000M de la Fase 1 más los $5.200M del equipo territorial, que sigue ahí hasta la graduación. La versión anterior dejaba ese equipo por fuera de los años siguientes y el costo parecía menor. Para los tres nodos de Ola 1, con escala comparable, son $60.000-90.000M el primer año y $34.000-49.000M en los demás. Esa cuenta cubre el equipo, el catastro, el crédito y un tramo de vía. No es un nodo completo.
+**Costo total anualizado del nodo.** El primer año cuesta entre $19.000M y $31.000M, con el catastro incluido. Después, mientras el nodo opera, entre $11.000M y $16.000M al año: los $6.000-11.000M de la Fase 1 más los $5.200M del equipo territorial, que sigue ahí hasta la graduación. La versión anterior dejaba ese equipo por fuera de los años siguientes y el costo parecía menor. Para los tres nodos de Ola 1, con escala comparable, son $60.000-90.000M el primer año y $34.000-49.000M en los demás. Esa cuenta cubre el equipo, el catastro, el crédito y un tramo de vía. No es un nodo completo: falta la inversión grande y falta lo que cuesta operarlo.
 
 **Los tres nodos, con la inversión que les falta.** El autor decidió que sean tres. Un nodo completo lleva además agua, energía, riego, puestos de salud, colegios y justicia. Mientras no haya diseños, lo mejor que se puede hacer es mirar cuánto se invirtió en municipios parecidos.
 
@@ -92,13 +94,27 @@ Hasta aquí el cuadro fiscal solo tenía ingresos y espacio; le faltaba la contr
 | Plan de Consolidación de La Macarena: [hasta US$107 millones en seis municipios](https://ageconsearch.umn.edu/record/107426/files/cede%202011-13%20ingles%20web%20_2_.pdf), 89% en infraestructura | Cerca de $62.000M a la tasa de cambio de hoy, sin ajustar por inflación | Cerca de $62.000M |
 | Inversión PDET en el Sur de Córdoba, donde están Tierralta y Valencia: [$987.000M de 2016 en cinco municipios](https://www.renovacionterritorio.gov.co/sites/default/files/2026-02/6_MegaFicha_SurdeCordoba.pdf), a junio de 2025 | Cerca de $345.000M de hoy | Cerca de $345.000M |
 | Más el equipo, el crédito y la vía que ya estaban costeados | | $34.000-49.000M |
-| **Total de los tres nodos** | | **$0,1 a $0,4 billones al año** |
+| **Subtotal de los tres nodos, sin operarlos** | | **$0,1 a $0,4 billones al año** |
 
 *Cálculo propio. Supone ocho municipios en total, sin contar las capitales, y reparte la inversión en ocho años. El plan solo nombra los del primer nodo, así que el número está por definir.*
 
-El presupuesto debe reservar el extremo alto, $0,4 billones al año, porque es el que viene de la misma zona. Tres nodos siguen siendo una parte pequeña del programa. Faltan por sumar la operación de los hospitales y colegios, los jueces y los policías adicionales. No se encontró con qué estimarlos y no se deben dar por incluidos.
+**Lo que cuesta operarlos.** Una escuela sin maestros no es un Estado que llegó. Esta tabla toma un nodo de dos municipios como Tierralta y Valencia, de unos 139.000 habitantes. Los costos por unidad tienen fuente, salvo el del policía y la operación del agua. Las cantidades son supuestos.
 
-**Aprendices y auditorías por sorteo.** Tampoco estaban en la cuenta. Un aprendiz local costaría unos $90M al año, si se supone un salario de $5M al mes y 50% más por prestaciones y aportes. Con cinco cargos clave por nodo son cerca de $1.400M al año entre los tres. Si cada uno de los ocho municipios supuestos necesita los cinco, son unos $3.600M, menos de 1% de la reserva de $0,4 billones. El salario es un supuesto por verificar con la escala de cada alcaldía, y el gasto baja cuando el aprendiz ya es funcionario de planta. La plata del nodo puede pagarlo mientras se forma; después lo paga el municipio o la empresa que opera el servicio, y por eso se acuerda antes. Para la auditoría no se encontró un costo comparable. Se cotiza con el contrato del tercero independiente y no se debe dar por incluida.
+| Componente | Cantidad supuesta | Costo por unidad | Al año, por nodo |
+|---|---|---|---|
+| Seguridad | 100 a 200 policías | $90M, supuesto | $9.000-18.000M |
+| Justicia | 3 a 5 despachos | $1.500M a $2.000M: presupuesto de la Rama Judicial entre sus despachos | $4.500-10.000M |
+| Salud | 15 a 25 equipos básicos | [$60M a $65M](https://www.portafolio.co/economia/gobierno/equipos-basicos-de-salud-4-2-billones-sin-medicion-clara-y-bajo-sospecha-de-uso-politico-489324), leído como costo mensual. La Ley 2646 (art. 105) permite reducir o suspender el programa | $10.800-19.500M |
+| Educación | 1.770 a 3.540 cupos nuevos | $6,9M: [giro nacional para educación](https://colaboracion.dnp.gov.co/CDT/Inversiones%20y%20finanzas%20pblicas/Documentos%20GFT/Distribuciones%20SGP/DD%20SGP-111-2026.pdf) entre la matrícula oficial | $12.200-24.400M |
+| Agua y saneamiento | 25.000 a 45.000 personas | Supuesto | $3.000-7.000M |
+| Mantenimiento de lo construido | 1% a 3% de la inversión; en vías, [$4,1M por kilómetro](https://colaboracion.dnp.gov.co/CDT/PublishingImages/Planeacion-y-desarrollo/2023/noviembre/pdf/Inversion-de-recursos-publicos-en-infraestructura-de-vias-terciarias.pdf) de 2020 | | $2.900-8.500M |
+| **Total por nodo** | | | **$42.000-87.000M** |
+
+Para los tres nodos son entre $0,2 y $0,3 billones al año. Sumados al subtotal anterior, **los tres nodos completos cuestan $0,3 a $0,7 billones al año**. Quedan sin estimar la energía, el riego, la conectividad, la atención de los hospitales que paga la UPC y la auditoría, así que la cifra es un piso.
+
+El presupuesto debe reservar el extremo alto, $0,7 billones al año. Tres nodos siguen siendo una parte pequeña del programa. Cerca de la mitad de la operación es seguridad y educación, que ya tienen presupuesto propio: no es plata nueva, pero hay que moverla y se le quita a otro lugar. Sin ellas, los tres nodos piden entre $0,2 y $0,6 billones nuevos al año.
+
+**Aprendices y auditorías por sorteo.** Tampoco estaban en la cuenta. Un aprendiz local costaría unos $90M al año, si se supone un salario de $5M al mes y 50% más por prestaciones y aportes. Con cinco cargos clave por nodo son cerca de $1.400M al año entre los tres. Si cada uno de los ocho municipios supuestos necesita los cinco, son unos $3.600M, menos de 1% de la reserva de $0,7 billones. El salario es un supuesto por verificar con la escala de cada alcaldía, y el gasto baja cuando el aprendiz ya es funcionario de planta. La plata del nodo puede pagarlo mientras se forma; después lo paga el municipio o la empresa que opera el servicio, y por eso se acuerda antes. Para la auditoría no se encontró un costo comparable. Se cotiza con el contrato del tercero independiente y no se debe dar por incluida.
 
 Parte de esa inversión ya tiene dueño y fuente. El OCAD Paz, que reparte regalías para los municipios PDET, [aprobó $1,76 billones en una sola convocatoria](https://www.dnp.gov.co/Prensa_/Noticias/Paginas/historica-aprobacion-ocad-paz-1-76-billones-proyectos-municipios-pdet-la-mayor-asignacion-registrada-en-convocatorias.aspx) en octubre de 2025. El equipo del nodo debe llegar con proyectos listos para competir por esa plata, sin contarla antes de ganarla. Hay también una advertencia: el Sur de Córdoba ya recibió esa inversión, y la pobreza multidimensional de la subregión era de 29,8% en 2022. La plata sola no alcanza. Lo que el nodo tiene que aportar es que las obras lleguen juntas, funcionen y se mantengan.
 
@@ -115,12 +131,13 @@ Dos gastos van por otra cuenta. El catastro de esta tabla, a los $65.000 por hec
 | **Ingreso adicional estimable** | **$1.500M** | **$7.400M** |
 | Equipo, crédito y vía | $16.000M | $11.000M |
 | Inversión que completa el nodo en los dos municipios | $86.000M | $15.500M |
-| **Costo mientras el nodo opera** | **$102.000M** | **$26.500M** |
-| **Parte del costo que se cubre, como máximo** | **Cerca de 1,5%** | **Cerca de 28%** |
+| Operación y mantenimiento | $87.000M | $42.000M |
+| **Costo mientras el nodo opera** | **$189.000M** | **$68.500M** |
+| **Parte del costo que se cubre, como máximo** | **Menos de 1%** | **Cerca de 11%** |
 
 *Cálculos propios, de orden de magnitud, ya con el predial nuevo cobrándose por completo. La inversión sale de la tabla de los tres nodos: por municipio, $345.000M según el Sur de Córdoba (escenario bajo) y $62.000M según La Macarena (escenario alto), repartidos en ocho años. Los aprendices locales no están sumados: cuestan entre $450M y $1.200M al año por nodo y casi no mueven el resultado.*
 
-**Por qué cambió el porcentaje.** Este cuadro decía que un nodo cubría entre 10% y 65% de su costo. Comparaba el ingreso con el equipo, el crédito y un tramo de vía, y dejaba por fuera el agua, los colegios, los puestos de salud y la energía. Con esas obras adentro el porcentaje cae. El 28% es el caso más favorable, porque junta el ingreso alto con el costo de La Macarena. Con la inversión que se hizo en la misma zona del nodo, no pasa de 8% ni siquiera con el ingreso alto. Y todavía falta la operación de hospitales, colegios y justicia, para la que no se encontró una cifra: al sumarla, la parte cubierta sería menor.
+**Por qué cambió el porcentaje.** Este cuadro llegó a decir que un nodo cubría entre 10% y 65% de su costo, y después hasta 28%. La primera cuenta dejaba por fuera las obras y la segunda, la operación. Con las dos adentro el máximo es 11%, y es el caso más favorable, porque junta el ingreso alto con el costo de La Macarena. Con la inversión que se hizo en la misma zona del nodo queda cerca de 5%, aun con el ingreso alto y la operación más barata.
 
 De dónde sale cada cifra:
 
@@ -134,13 +151,13 @@ De dónde sale cada cifra:
 
 **El calendario tampoco ayuda.** Con el mapa listo en el Año 1 y el efecto fiscal aplazado un año, el cobro nuevo empieza hacia el Año 3. Donde rige el tope de inflación más ocho puntos, subir 37% toma unos cuatro años y duplicarse, nueve: el alza completa llegaría entre el Año 7 y el Año 12. En los predios que nunca tuvieron catastro ese tope no aplica y podría ser antes, salvo que se apruebe la protección que este plan pide para el pequeño.
 
-**Qué pasa después.** Al graduarse el nodo, el equipo se va y termina la inversión extraordinaria, mientras el ingreso nuevo queda. Con la inversión completa, ocho años habrán costado entre $220.000M y $830.000M. En el mejor de los dos escenarios esa suma tardaría unos 30 años en recuperarse después de la graduación. En el peor no se recupera. Falta restar el mantenimiento de lo construido, que no está costeado y aleja todavía más la fecha.
+**Qué pasa después.** Al graduarse el nodo, el equipo se va y termina la inversión extraordinaria, pero los maestros, los jueces, los equipos de salud y el mantenimiento se quedan. Son entre $42.000M y $87.000M al año por nodo, frente a un ingreso local nuevo de $1.500M a $7.400M. Cerca de la mitad la pagan los presupuestos de seguridad y educación. **El resto es un gasto permanente que hoy no tiene fuente**, y debe quedar asignado a una entidad antes de abrir el nodo. La versión anterior calculaba que en el mejor caso la inversión se recuperaba en unos 30 años. Con la operación adentro no se recupera en ninguno de los dos casos.
 
 **Graduarse y pagarse son cosas distintas.** El plazo de graduación de la Columna vertebral, entre los años 6 y 10, se sostiene con sus propias fases y no depende de esta cuenta. Un nodo que llegue a Fase 1 en el Año 3 necesita 12 meses de empleo sostenido y otros 24 con los indicadores en pie, así que se gradúa como pronto en el Año 6; si llega en el Año 4, en el 7. Hay una alerta: para pasar de fase, el predial debe cubrir más de la mitad del gasto municipal básico, y con el cobro aplazado esa condición puede ser la que más demore. Conviene revisarla con los datos de cada municipio.
 
 El nodo se justifica por lo que cambia en la vida de la gente y por lo poco que pesa en el presupuesto nacional. Presentarlo como una inversión que se devuelve sola sería prometer lo que estas cifras no muestran.
 
-**El límite de este costeo, sin rodeos.** Estas cifras son un modelo de orden de magnitud, no un presupuesto ejecutado ni una partida aprobada. Los rubros de vía y catastro se apoyan en comparaciones externas (costos típicos de proyectos similares en Colombia) y no en un estudio de ingeniería del nodo específico, que solo existiría tras la Fase 0. La inversión en agua, colegios y puestos de salud se aproxima con lo gastado en otros municipios, y la operación de esos servicios y de la justicia, que se paga con otros presupuestos, no está sumada. El valor de este ejercicio es que cualquiera puede recalcularlo si tiene mejor información: cambiar el supuesto del salario, del costo por predio, del predial o de los empleos, y ver si la conclusión se sostiene.
+**El límite de este costeo, sin rodeos.** Estas cifras son un modelo de orden de magnitud, no un presupuesto ejecutado ni una partida aprobada. Los rubros de vía y catastro se apoyan en comparaciones externas (costos típicos de proyectos similares en Colombia) y no en un estudio de ingeniería del nodo específico, que solo existiría tras la Fase 0. La inversión en agua, colegios y puestos de salud se aproxima con lo gastado en otros municipios, y su operación, con costos nacionales por unidad y cantidades supuestas. El valor de este ejercicio es que cualquiera puede recalcularlo si tiene mejor información: cambiar el supuesto del salario, del costo por predio, del predial o de los empleos, y ver si la conclusión se sostiene.
 
 ## A cada compromiso, su fuente
 
@@ -154,13 +171,13 @@ Esta tabla junta las propuestas para un año inicial, sin contar dos veces lo qu
 | 3 | Puente a la formalidad, en régimen. El Año 1 incluye el piloto para quien trabaja por su cuenta (0,1) | 0,4 | La misma, después de los giros | No |
 | 3 | Canasta de empleo ([Industrias que emplean](industrias-que-emplean.md)): cuidado 1,5; 25.000 puestos en los nodos 1,2; vivienda 1,0; vías y restauración 0,8; banca de desarrollo y garantías 0,5 | 5,0 | Deuda en pesos, dentro del margen del déficit reservado a inversión y empleo | Depende de la regla fiscal |
 | 4 | Salud: lo que falte para la tarifa a costo real y los hospitales únicos (cuenta aparte, más abajo) | 0 a 5, fuera del total | Ley 2646, si se suma al aporte de la Nación; el resto, recaudo adicional de la DIAN | No |
-| 5 | Tres nodos completos | 0,1 a 0,4 | Presupuesto de inversión y regalías para la paz ganadas con proyectos | Una parte |
+| 5 | Tres nodos completos | 0,3 a 0,7 | Presupuesto de inversión y regalías para la paz ganadas con proyectos; la operación, con los presupuestos de cada sector | Una parte |
 | 6 | [Catastro](catastro-acelerado.md), primer año | 0,7 a 0,9 | Recaudo adicional de la DIAN o crédito en pesos | No |
 | 7 | [Redistribución de tierra](redistribuir-tierra-sin-conflicto.md) e industrias nuevas | 1,2 | Recaudo adicional de la DIAN | No |
 | Sin puesto | Servicio Nacional de Vida voluntario | 0,3 a 0,6 el Año 1; hasta 2,2 después | Lo que quede | No |
 | | **Total del año inicial** | **cerca de 15** | | |
 
-El orden es decisión del autor. El Servicio voluntario no tiene puesto todavía y espera a que lo protegido esté pagado. El cuidado, que son $1,5 billones de la canasta, se parece más a un gasto permanente que a una obra: si se queda, necesita ingreso propio, y no deuda.
+El orden es decisión del autor. Dice quién se protege cuando varios compromisos compiten por la misma plata. No congela a quien trae una fuente que los de arriba no pueden usar: las regalías para la paz de los nodos avanzan aunque la salud siga incompleta. Sin esa aclaración, los $10 a $16 billones que le faltan a la salud detendrían todo lo que va debajo. El Servicio voluntario no tiene puesto todavía y espera a que lo protegido esté pagado. El cuidado, que son $1,5 billones de la canasta, se parece más a un gasto permanente que a una obra: si se queda, necesita ingreso propio, y no deuda.
 
 La pobreza extrema va de segunda porque no hay democracia que se sostenga sobre gente que no tiene con qué comer. Ese dinero ataca la pobreza monetaria. La multidimensional baja con agua, vivienda, escuela, salud y trabajo formal. Las líneas de base y las metas propuestas de ambas están en [Crecer y repartir](crecer-y-repartir.md).
 
@@ -229,7 +246,7 @@ Una cifra escrita hoy puede quedar absurda en 2030. Comparar lo recibido con lo 
 | Se logran los 2 puntos | 7% | 6,5% | 6% | 5,5% |
 | Se queda en el techo | 7% | 7% | 7% | 7% |
 
-Los pasos anuales son propuesta. Bajar 2 puntos pide mejorar cerca de $43 billones al año, a precios de hoy. Quedarse en 7% pide unos $11 billones. La meta anterior, de 6%, pedía unos $28 billones porque partía de 7,3%: los 2 puntos son un esfuerzo mayor, y el techo, uno menor.
+Los pasos anuales son propuesta. Bajar 2 puntos pide mejorar cerca de $43 billones al año, a precios de hoy. Quedarse en 7% pide unos $11 billones. Las dos cifras suponen que los intereses no suben, y más abajo se corrigen. La meta anterior, de 6%, pedía unos $28 billones porque partía de 7,3%: los 2 puntos son un esfuerzo mayor, y el techo, uno menor.
 
 **Qué pasa según lo que se reciba.**
 
@@ -237,10 +254,12 @@ Los pasos anuales son propuesta. Bajar 2 puntos pide mejorar cerca de $43 billon
 |---|---|---|
 | Menos de 7% (por ejemplo, 6%) | 4% | Intenta bajar. El techo no es un permiso para subir: lo que pase de lo recibido solo puede financiar inversión y empleo |
 | Entre 7% y 9% (por ejemplo, 8%) | 6% | Baja cerca de medio punto por año. El techo se cumple cuando la baja lo alcanza, el Año 2 en este ejemplo |
-| 9% | 7% | Las dos metas coinciden en el Año 4 |
-| Más de 9% (por ejemplo, 10%) | 8% | Con los 2 puntos no alcanza. Se compromete la baja, no el techo, y la ley fija la fecha en que se llega a 7% |
+| 9% | 7% | En el papel, las dos metas coinciden en el Año 4. Con los intereses adentro, llegar a 7% pide unos $68 billones al año. Se compromete la baja, no el techo, y rige el mínimo protegido |
+| Más de 9% (por ejemplo, 10%) | 8% | Con los 2 puntos no alcanza. Se compromete la baja, no el techo, la ley fija la fecha en que se llega a 7% y rige el mínimo protegido |
 
-El último caso hay que decirlo de frente. Pasar de 10% a 7% en cuatro años costaría unos $64 billones al año, el tipo de recorte que destruye el empleo que el plan quiere proteger. Prometer el techo ahí sería falso. Mientras el déficit siga por encima de 7%, los compromisos nuevos solo entran con fuente propia, y se conserva el orden de protección.
+El último caso hay que decirlo de frente. Pasar de 10% a 7% en cuatro años costaría unos $64 billones al año, el tipo de recorte que destruye el empleo que el plan quiere proteger. Prometer el techo ahí sería falso. En los casos de 9% o más, los compromisos nuevos solo entran con fuente propia mientras el déficit siga por encima de 7%, y se conserva el orden de protección.
+
+**El mínimo que no se suelta.** Esa regla, sola, dejaba sin plata el empleo justo cuando más se necesita. El autor decidió proteger un mínimo aun en ese caso: los doce giros al adulto mayor, la primera etapa contra la pobreza extrema, el puente a la formalidad y 25.000 puestos de trabajo público. Son $8,3 billones al año, y se pagan moviendo plata de otros programas, no con deuda nueva. El resto de la canasta de empleo, $3,8 billones, espera a tener fuente. Tiene un costo: quedan 25.000 puestos temporales y no los 42.000 a 88.000 de la meta. También tiene un riesgo. Mover $8,3 billones es cerca de 9% de la inversión de 2027, y si no se consigue, los giros van primero y el empleo se recorta.
 
 **Dos seguros.** El primero es que un tercero diga cuánto se recibió. El CARF certificaría el déficit con que cerraría 2030 según las decisiones vigentes al 7 de agosto, con las cuentas sin pagar anotadas aparte. Así nadie infla la herencia para lucirse después. El segundo es que en una recesión no se recorta. Eso significa que ese año el déficit puede pasar de 7%, y hay que decirlo antes y no después.
 
@@ -252,11 +271,48 @@ El último caso hay que decirlo de frente. Pasar de 10% a 7% en cuatro años cos
 | Entra el diésel y la DIAN rinde la mitad. Se paga todo (16,7) | 7,7% | 5,7% | 1,6% al año | Tiene que caer 0,3% al año |
 | Entran el diésel, la DIAN completa y la reforma tributaria. Se paga todo | 7,0% | 5,1% | 2,5% al año, igual que la economía | 0,6% al año |
 
-*Cálculo propio, de orden de magnitud. Parte de un déficit de 7,5%, un gasto antes de intereses de 20,8% del PIB en 2030 (CARF), un crecimiento real de 2,5% anual y un PIB de $2.125 billones, el de 2027. "Todo" incluye el tope del Servicio voluntario, pero no la cobertura completa de la pobreza extrema ni la salud, que agregaría entre 0,5 y 0,8 puntos. Tampoco cuenta el alza de los intereses, que se explica abajo.*
+*Cálculo propio, de orden de magnitud. Usa $0,4 billones para los nodos; con $0,7 el resultado cambia cerca de 0,01 puntos. Parte de un déficit de 7,5%, un gasto antes de intereses de 20,8% del PIB en 2030 (CARF), un crecimiento real de 2,5% anual y un PIB de $2.125 billones, el de 2027. "Todo" incluye el tope del Servicio voluntario, pero no la cobertura completa de la pobreza extrema ni la salud, que agregaría entre 0,5 y 0,8 puntos. **Tampoco cuenta el alza de los intereses, y por eso esta tabla sola engaña.***
 
-**El techo es creíble. Los 2 puntos son una aspiración.** Para no pasar de 7% basta con que el resto del gasto crezca 1,5% al año por encima de la inflación, aun si solo entra el diésel. Para bajar 2 puntos tendrían que rendir el diésel, la DIAN y la reforma tributaria, y además el resto del gasto tendría que quedarse casi quieto cuatro años. Pensiones, salud y transferencias a las regiones suben por ley, así que eso no ha sido lo normal. Al presentar el plan conviene prometer el techo e informar cada año cuánto se avanzó hacia los 2 puntos.
+**Con los intereses adentro, el techo tampoco alcanza.** Este cuadro decía que el techo de 7% era creíble si el resto del gasto crecía 1,5% al año sobre la inflación. Era cierto solo si los intereses se quedaban quietos, y la deuda sigue subiendo. La misma cuenta, con ellos:
 
-**La regla fiscal.** Desde 2028 vuelve a aplicarse completa. La [Ley 2155 de 2021](https://leyes.co/se_expide_la_ley_de_inversion_social/60.htm) exige, con una deuda neta por encima de su límite de 71% del PIB, un superávit primario de al menos 1,8%: recaudar más de lo que se gasta antes de pagar intereses. Con los intereses de 5,8% que proyecta el CARF, un déficit de 5,5% deja un superávit de 0,3% y uno de 7%, un faltante de 1,2%. Para cumplir la regla faltan 1,5 puntos en el primer caso y 3 en el segundo. Ninguno de los dos cabe en la norma vigente, y por eso ambos necesitan una ley.
+| % del PIB, caso central | Recibido | Año 1 | Año 2 | Año 3 | Año 4 |
+|---|---|---|---|---|---|
+| Déficit antes de intereses | 1,7 | 2,0 | 1,7 | 1,5 | 1,2 |
+| Intereses | 5,8 | 6,2 | 6,7 | 7,2 | 7,6 |
+| **Déficit total** | **7,5** | **8,2** | **8,4** | **8,6** | **8,8** |
+
+*Cálculo propio: crecimiento de 2,5%, inflación de 3,9%, resto del gasto a 1,5% real, deuda nueva al 9,2% y 22% de la deuda en UVR, que sube con los precios. Paga hasta los nodos y cuenta el diésel. Con una tasa fija de 8,3% y sin el ajuste de los TES en UVR, el Año 4 queda cerca de 8%.*
+
+La tabla muestra dos cosas. Lo que el gobierno maneja, que es el déficit antes de intereses, sí mejora entre el comienzo y el final. Lo que hereda, que son los intereses, se come esa mejora y algo más. Para llegar a 7% en el Año 4 harían falta cerca de $29 billones al año, de ingreso nuevo o de recorte, desde el primer año. Es más de lo que daría toda la reforma tributaria.
+
+**El techo se mantiene, y hay que decir qué exige.** Con esta cuenta a la vista, el autor decidió conservar el 7%. Hoy es un compromiso sin fuente completa, y se presenta así. Hay un camino para llegar, y pide tres cosas a la vez:
+
+| Qué tiene que pasar | Cuánto aporta al año |
+|---|---|
+| La DIAN rinde todo lo previsto | $10 a $15 billones, por confirmar con el piloto |
+| Se aprueba la reforma tributaria | $8 a $11 billones como techo, sin comprobar; pide mayoría en el Congreso |
+| El resto del gasto crece entre 0,7% y 1,3% al año sobre la inflación, en vez de 1,5% | Lo que falte hasta los $29 billones |
+
+*Cálculo propio. Supone que las dos primeras entran completas desde el Año 1, lo que es optimista: si llegan después, el gasto tiene que crecer menos.*
+
+Si ninguna de las dos aparece, el resto del gasto tendría que caer 0,6% al año sobre la inflación durante cuatro años. Eso no se logra sin tocar programas que hoy funcionan. Por eso cada presupuesto publica cuánto falta para el 7% y de dónde saldría, y mientras falte decide el orden de protección.
+
+**Los 2 puntos son una aspiración.** Para bajar 2 puntos tendrían que rendir el diésel, la DIAN y la reforma tributaria, y además el resto del gasto tendría que quedarse casi quieto cuatro años. Pensiones, salud y transferencias a las regiones suben por ley, así que eso no ha sido lo normal. Al presentar el plan conviene informar cada año las dos partes por separado, el déficit antes de intereses y los intereses.
+
+**La regla fiscal.** La Ley 2646 la reescribió ([texto de la ley](https://www.goyenlegal.com/ley-de-rescate), artículos 94 a 101). El superávit fijo de 1,8% que citaba este cuadro ya no es la norma. Lo que encontrará el gobierno que empiece en 2030 es esto:
+
+| Qué dice la ley | Qué significa para este plan |
+|---|---|
+| Antes del 15 de diciembre de su primer año, el gobierno fija por decreto el balance mínimo antes de intereses de los cuatro años siguientes. Después no lo puede cambiar | La decisión fiscal más importante se toma en los primeros cuatro meses |
+| Esas metas deben, al menos, estabilizar la deuda durante el gobierno y llevarla hacia 55% del PIB en diez años | El techo de 7% no cumple, porque con él la deuda sigue subiendo |
+| Con una deuda de 71% del PIB o más, el gobierno debe presentar medidas para bajarla de ese límite al cierre del año siguiente | Con la deuda del CARF, esto aplica desde el primer día |
+| En ese caso, personal, compras, inversión y varias transferencias no crecen más que la inflación, y no hay vigencias futuras nuevas para inversión | Limita la plata de los nodos y cierra una forma usual de pagar obras largas |
+| Un desvío acumulado de 0,5% del PIB obliga a un plan de ajuste, y si falla llegan topes de gasto parecidos | Incumplir tiene consecuencias automáticas |
+| La cláusula de escape pide un hecho imprevisto que además comprometa la estabilidad, y dura máximo tres años | Una deuda alta que ya se conocía no parece bastar |
+
+Ninguna de esas medidas puede afectar el gasto público social, y la seguridad social queda fuera de los topes. Eso protege los giros. Si también cubre el empleo público o los nodos lo debe decir un abogado.
+
+La distancia es grande. Para que la deuda deje de subir, el déficit de 1,7% antes de intereses tendría que volverse un superávit de entre 1% y 2%. Son de $57 a $77 billones al año, según el cálculo de este cuadro y el de la prueba con intereses. El techo de 7% pide $29.
 
 El autor pone el empleo y el desarrollo por encima de la regla. La forma legal de hacerlo es cambiarla, no incumplirla. El plan lleva escrito un artículo de transición con cuatro partes:
 
@@ -265,7 +321,9 @@ El autor pone el empleo y el desarrollo por encima de la regla. La forma legal d
 3. Una corrección en dos pasos si el margen no financia inversión y empleo: primero se reasigna a los programas que sí ejecutan y, si tampoco se logra, el techo baja medio punto por año.
 4. Las señales de freno de la sección siguiente.
 
-Si el Congreso no lo aprueba, se cumple la regla vigente, y entonces el orden de protección decide qué se aplaza. No hay tercera opción.
+La ley nueva hace más necesario ese artículo, no menos. También le pone fecha: si no está aprobado antes del 15 de diciembre del primer año, el gobierno tiene que firmar metas que estabilicen la deuda. Con 30% del Congreso, lo prudente es preparar los dos caminos desde el empalme.
+
+Si el Congreso no lo aprueba, se cumple la regla vigente, y entonces el orden de protección decide qué se aplaza. La ley deja fijar metas por debajo de su fórmula de referencia si se justifica en público, pero mantiene la exigencia de estabilizar la deuda. Cuánto espacio da eso es pregunta para un abogado.
 
 ## Lo que cuesta poner el empleo primero
 
@@ -278,7 +336,7 @@ La decisión es legítima y tiene precio. Colombia emite la moneda en la que deb
 | Si se recibe en 71% del PIB (Cibest, Corficolombiana) | 78% | 81% |
 | Si se recibe en 78% (CARF) | 83% | 86% |
 
-*Cálculo propio, con una economía que crece 6,5% al año en pesos corrientes.*
+*Cálculo propio, con una economía que crece 6,5% al año en pesos corrientes. Supone que se cumple cada meta. Si el déficit queda entre 8% y 8,8%, como muestra la cuenta con intereses, la deuda recibida en 78% llega al Año 4 entre 90% y 94%. Con el 81,1% que el CARF calculó en diciembre serían unos 3 puntos más.*
 
 Más importante es hacia dónde va. Un déficit que se queda para siempre en el mismo nivel termina llevando la deuda a un punto fijo. Con ese crecimiento de 6,5%, un déficit permanente de 7% la llevaría a cerca de 115% del PIB, uno de 6% a 98% y uno de 5% a 82%. Si la economía creciera 7%, serían 107%, 92% y 76%. Llegar ahí toma décadas, pero muestra que el 7% sirve como techo de un período y no como lugar para quedarse. Para que la deuda deje de subir desde 78% haría falta un déficit de 4,8%, y desde 71%, uno de 4,3%. Ese ajuste queda para el gobierno siguiente.
 
@@ -318,7 +376,7 @@ Todo está en pesos y con la situación de 2026 y 2027. El primer gobierno que p
 |---|---|---|
 | Crecimiento 1 pp menor de lo proyectado | Menor recaudo estructural en Años 3-4 | El núcleo no depende del crecimiento alto; las olas siguientes se ralentizan vía el activador por resultado, el diseño ya es contracíclico |
 | El rating no se recupera a tiempo | El ahorro de intereses llega más tarde | El escenario base no presupuesta el ahorro de intereses como financiación de gasto nuevo; es alivio, no fuente |
-| La reforma tributaria no pasa | Sin los +$8-11 billones/año | No hay cobertura completa de la pobreza extrema y los 2 puntos de baja quedan fuera de alcance. Se sostiene el techo de 7%. Los giros y los nodos siguen, con el puente de deuda |
+| La reforma tributaria no pasa | Sin los +$8-11 billones/año | No hay cobertura completa de la pobreza extrema y los 2 puntos de baja quedan fuera de alcance. El techo de 7% tampoco se cumple sin otra fuente. Los giros y los nodos siguen, con el puente de deuda |
 | El diésel se detiene a mitad de camino | Cerca de $3 billones menos de ahorro neto en el Año 4 | Otra fuente en seis meses; entretanto se aplaza lo de abajo, nunca los giros |
 | El dividendo ético (empleo por reasignación) rinde menos de lo estimado | Menos empleo reasignado (60.000-97.000 es el rango completo) | El dividendo ético se mide en empleos, no en billones, y ningún compromiso duro del núcleo lo presupuesta como fuente fiscal: es *margen al alza* de cohesión social, no de caja, así que su faltante no descuadra ni el núcleo ni la senda de déficit |
 | Cae el precio o la demanda del petróleo antes de lo previsto | El fisco pierde de golpe una renta de la que hoy depende cerca del 41% de las exportaciones (combustibles e industrias extractivas, enero a octubre de 2026) (ver Frente XV) | No es un riesgo hipotético, es tendencial: se trata como certeza de calendario incierto, no como cisne negro. La hoja de ruta fiscal de la transición (Frente XV) reinvierte de forma trazable la renta fósil que aún entra en diversificación productiva, para que el hueco no aparezca de un día para otro cuando el precio caiga |

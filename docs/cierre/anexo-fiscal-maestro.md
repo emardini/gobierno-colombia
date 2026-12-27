@@ -8,7 +8,7 @@ La lógica de fondo está en el [Cuadro Fiscal](../transversal/cuadro-fiscal.md)
 
 | Frente | Costo aproximado y horizonte | Se financia con | Requiere ley | Riesgo de realización |
 |---|---|---|---|---|
-| I. Empleo y nodo | Canasta de empleo: $5 billones al año. Tres nodos: $0,1 a $0,4 billones al año, sin la operación de salud, colegios y justicia | Deuda en pesos dentro del margen para inversión y empleo; presupuesto de inversión y regalías para la paz | Sí, para ajustar la regla fiscal | Medio: depende de esa ley y de los equipos |
+| I. Empleo y nodo | Canasta de empleo: $5 billones al año. Tres nodos: $0,3 a $0,7 billones al año, con operación y mantenimiento | Deuda en pesos dentro del margen para inversión y empleo; presupuesto de inversión y regalías para la paz | Sí, para ajustar la regla fiscal | Medio: depende de esa ley y de los equipos |
 | II. Reforma agraria | Extinción y Fondo de Tierras sin costo nuevo mayor (redirige recaudo); motor georgista es ingreso, no gasto | Recaudo propio municipal + escenario base para el paquete habilitador | Parcial (extinción ya es ley; motor pleno requiere levantar topes del Congreso) | Medio: depende de alcaldías dispuestas y de la extinción, que es litigio lento |
 | III. Seguridad | Dentro del núcleo (Ola 1) + presupuesto de Defensa ya existente redirigido | Escenario base + redirección | No | Medio: depende de que el control territorial se sostenga |
 | IV. Anticorrupción y plataforma | Costo de desarrollo tecnológico, cifra menor frente al recaudo que protege | Escenario base (eficiencia del gasto financia parte de sí misma) | No (mayoría ejecutiva) | Bajo: la plataforma es barata comparada con lo que audita |
