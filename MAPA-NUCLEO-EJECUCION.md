@@ -14,7 +14,7 @@ Este archivo resume, de un vistazo, la frontera entre lo que se puede cambiar po
 
 ## 🔓 Ejecución: abierto a corrección con evidencia
 
-Los **quince frentes**, salvo tres que son mixtos (V, XIII y XV). Entre las **transversales**, la viabilidad jurídica, los fundamentos de investigación, la financiación del desarrollo, crecer y repartir, las industrias que emplean, los fertilizantes, la plataforma de trazabilidad, el desmantelamiento de economías ilegales, el catastro y la redistribución de la tierra. También el **rendimiento compuesto**, la **secuencia de gobierno**, el **anexo fiscal maestro**, los **riesgos**, los **hitos** y los **Anexos A (Colombia Viva) y B (datos del índice de nodos)**.
+Los **quince frentes**, salvo tres que son mixtos (V, XIII y XV). Entre las **transversales**, la viabilidad jurídica, los fundamentos de investigación, la financiación del desarrollo, crecer y repartir, las industrias que emplean, los fertilizantes, la plataforma de trazabilidad, el desmantelamiento de economías ilegales, el catastro, la redistribución de la tierra y la consulta previa. También el **rendimiento compuesto**, la **secuencia de gobierno**, el **anexo fiscal maestro**, los **riesgos**, los **hitos** y los **Anexos A (Colombia Viva) y B (datos del índice de nodos)**.
 
 Aquí entran: cifras, vías jurídicas, plazos, criterios de selección de nodos, umbrales, indicadores, costeos y el detalle de cada mecanismo. **Es donde el aporte externo vale más.**
 

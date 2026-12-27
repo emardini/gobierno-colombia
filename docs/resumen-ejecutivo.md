@@ -1,6 +1,6 @@
 # Estado en el Territorio: resumen ejecutivo
 
-> **RESUMEN.** Síntesis del plan para lectura rápida. El desarrollo completo, las cifras con su fuente y los matices están en cada sección enlazada. Si algo aquí y el detalle difieren, manda el detalle. Al día con la versión 1.86. El plan completo, todo en una página, está en [completo.html](https://emardini.github.io/gobierno-colombia/completo.html).
+> **RESUMEN.** Síntesis del plan para lectura rápida. El desarrollo completo, las cifras con su fuente y los matices están en cada sección enlazada. Si algo aquí y el detalle difieren, manda el detalle. Al día con la versión 1.87. El plan completo, todo en una página, está en [completo.html](https://emardini.github.io/gobierno-colombia/completo.html).
 
 ## La tesis en breve
 
@@ -121,6 +121,10 @@ El país lleva 41% de su territorio con catastro al día. El plan separa el mapa
 ### [Redistribuir la tierra sin conflicto](transversal/redistribuir-tierra-sin-conflicto.md)
 
 El Estado dice tener cerca de un millón de hectáreas sin entregar, y por ahí se empieza. Siguen los baldíos que un juez puede recuperar, y al final una compra pequeña por subasta. Invadir no adelanta el turno, y desalojar por mano propia tampoco. La familia que recibe puede vender, sin escoger al comprador, para que la tierra no vuelva a concentrarse; hacerlo por cualquier motivo necesita ley. Son unas 60.000 familias en cuatro años y 1,2 billones anuales. No baja en un período la desigualdad de la tierra.
+
+### [Consulta previa](transversal/consulta-previa.md)
+
+De 2.197 proyectos en consulta, el 64% lleva más de tres años. El plan le pone plazos al Estado y a la empresa, y acuerda el calendario con cada comunidad. Quien firma primero no recibe menos que quien espera, y la plata de los acuerdos se deposita antes de la obra. Si no hay acuerdo se decide con razones, salvo donde la Corte exige consentimiento y en la gran minería, donde el no se respeta. Las reglas generales necesitan una ley estatutaria consultada: dos directivas que tomaron el atajo ya se cayeron en parte.
 
 ### [Viabilidad jurídica: qué se puede sin Congreso](transversal/viabilidad-juridica.md)
 

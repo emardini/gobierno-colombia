@@ -395,3 +395,11 @@ El autor pidió además que oponerse saliera muy caro, y casi enseguida se corri
 Luego preguntó si algún país lo había hecho. Hay piezas sueltas y ninguno lo tiene completo, así que el mecanismo entra como prueba en un solo nodo, con revisión al año.
 
 De paso aparecieron cuatro apoyos legales que no aguantaban. El plan contaba con una figura que ya no se firma, una ley derogada, una intervención que no existe y unos permisos exprés que necesitan al Congreso.
+
+## v1.87: El reloj de quién
+
+El autor pidió que la consulta previa no se volviera un mecanismo de bloqueo ni un trámite interminable. El plan decía dos cosas que no encajaban: en una tabla prometía plazos máximos y, unas páginas después, que ahí no se acelera nada.
+
+La salida apareció al preguntar quién tiene el expediente mientras pasa el tiempo. Cuatro de cada diez proyectos siguen en la etapa inicial, y el propio ministro contó que un proyecto de gas tenía cientos de consultas sin un responsable. Nadie ha medido cuánta demora es de cada quien. De ahí salió la regla: plazos para el Estado y la empresa, y calendario acordado con la comunidad.
+
+La otra lección fue jurídica. La tentación es arreglarlo con una directiva, y ya se cayeron en parte dos por ese camino. El plan escoge el más largo, una ley estatutaria consultada, y entretanto hace lo que cabe por gestión y por acuerdo.

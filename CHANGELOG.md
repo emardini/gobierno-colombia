@@ -2,6 +2,17 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.87] Consulta previa: que decida, y que no se eternice
+
+Que la consulta previa no sirva para bloquear ni se vuelva un trámite interminable es decisión del autor. Tiempos, metas, costo y mecanismos son propuesta y quedan abiertos a su revisión.
+
+- **Nueva sección transversal, [Consulta previa](docs/transversal/consulta-previa.md).** El reloj corre para el Estado y la empresa; el calendario del diálogo se acuerda con la comunidad y obliga a todos. Incluye cinco pasos con tiempos, qué pasa cuando se vencen, y cuándo un no detiene el proyecto.
+- **Contra la demora como negocio:** trato igual para quien firma antes, asesores que no cobran por etapa, vocería de asamblea y plata en fiducia antes de la obra.
+- **Vía jurídica:** el Consejo de Estado anuló en 2022 y 2023 partes de dos directivas presidenciales sobre el tema. Las reglas generales van por ley estatutaria consultada; mientras tanto, gestión y pactos voluntarios. Se registra el estado de la Directiva 06, el Decreto 1851 y el Proyecto de Ley 218 de 2026.
+- **Cambia el Frente XIII:** la fila de consulta previa prometía "plazos máximos por tipo de proyecto" sin decir a quién obligaban. Y donde el plan decía que en estos casos no se acelera nada, ahora distingue el tiempo que protege a la comunidad del expediente abandonado.
+- **No cambia el Frente XV:** en la gran minería el no de la comunidad se respeta.
+- Enlaces desde los Frentes IX, XIII y XV, la Columna vertebral, la Dimensión deliberativa y la tierra. Un riesgo, dos filas de Viabilidad jurídica y la fila 58 de Fundamentos. Resumen y preguntas de revisores al día; la presentación se releyó y no necesitó cambios.
+
 ## [1.86] El nodo no reemplaza al alcalde
 
 Que el nodo no debilite el cargo de alcalde, que entregue capacidades poco a poco, que el desarrollo avance aunque el alcalde se oponga, que bloquear le cueste muy caro y que se reconozca la oposición justificada son decisiones del autor. Plazos, etapas, escalones y umbrales son propuesta y quedan abiertos a su revisión.
