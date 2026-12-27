@@ -124,7 +124,7 @@ El Estado dice tener cerca de un millón de hectáreas sin entregar, y por ahí 
 
 ### [Consulta previa](transversal/consulta-previa.md)
 
-De 2.197 proyectos en consulta, el 64% lleva más de tres años. El plan le pone plazos al Estado y a la empresa, y acuerda el calendario con cada comunidad. Quien firma primero no recibe menos que quien espera, y la plata de los acuerdos se deposita antes de la obra. Si no hay acuerdo se decide con razones, salvo donde la Corte exige consentimiento y en la gran minería, donde el no se respeta. Las reglas generales necesitan una ley estatutaria consultada: dos directivas que tomaron el atajo ya se cayeron en parte.
+De 2.197 proyectos en consulta, el 64% lleva más de tres años. El plan fija un tope de seis meses, con acuerdo o sin él: plazos para el Estado y la empresa, y calendario acordado con cada comunidad dentro de ese tope. Quien firma primero no recibe menos que quien espera, y la plata de los acuerdos se deposita antes de la obra. Si no hay acuerdo se decide con razones, salvo donde la Corte exige consentimiento y en la gran minería, donde el no se respeta. Que el tope obligue a todos necesita una ley estatutaria consultada: dos directivas que tomaron el atajo ya se cayeron en parte.
 
 ### [Viabilidad jurídica: qué se puede sin Congreso](transversal/viabilidad-juridica.md)
 

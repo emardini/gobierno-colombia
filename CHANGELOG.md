@@ -4,9 +4,9 @@ Todas las decisiones relevantes sobre el plan se registran aquí. El formato sig
 
 ## [1.87] Consulta previa: que decida, y que no se eternice
 
-Que la consulta previa no sirva para bloquear ni se vuelva un trámite interminable es decisión del autor. Tiempos, metas, costo y mecanismos son propuesta y quedan abiertos a su revisión.
+Que la consulta previa no sirva para bloquear ni se vuelva un trámite interminable es decisión del autor, igual que el tope de seis meses. El reparto de los días, las metas, el costo y los mecanismos son propuesta y quedan abiertos a su revisión.
 
-- **Nueva sección transversal, [Consulta previa](docs/transversal/consulta-previa.md).** El reloj corre para el Estado y la empresa; el calendario del diálogo se acuerda con la comunidad y obliga a todos. Incluye cinco pasos con tiempos, qué pasa cuando se vencen, y cuándo un no detiene el proyecto.
+- **Nueva sección transversal, [Consulta previa](docs/transversal/consulta-previa.md).** Seis meses como máximo, con acuerdo o sin él. Los plazos obligan al Estado y a la empresa, y el calendario del diálogo se acuerda con la comunidad. Incluye cinco pasos con sus días, cuatro causas para detener el reloj, qué pasa el día 180 y cuándo un no detiene el proyecto.
 - **Contra la demora como negocio:** trato igual para quien firma antes, asesores que no cobran por etapa, vocería de asamblea y plata en fiducia antes de la obra.
 - **Vía jurídica:** el Consejo de Estado anuló en 2022 y 2023 partes de dos directivas presidenciales sobre el tema. Las reglas generales van por ley estatutaria consultada; mientras tanto, gestión y pactos voluntarios. Se registra el estado de la Directiva 06, el Decreto 1851 y el Proyecto de Ley 218 de 2026.
 - **Cambia el Frente XIII:** la fila de consulta previa prometía "plazos máximos por tipo de proyecto" sin decir a quién obligaban. Y donde el plan decía que en estos casos no se acelera nada, ahora distingue el tiempo que protege a la comunidad del expediente abandonado.

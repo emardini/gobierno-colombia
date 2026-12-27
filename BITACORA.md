@@ -402,4 +402,6 @@ El autor pidió que la consulta previa no se volviera un mecanismo de bloqueo ni
 
 La salida apareció al preguntar quién tiene el expediente mientras pasa el tiempo. Cuatro de cada diez proyectos siguen en la etapa inicial, y el propio ministro contó que un proyecto de gas tenía cientos de consultas sin un responsable. Nadie ha medido cuánta demora es de cada quien. De ahí salió la regla: plazos para el Estado y la empresa, y calendario acordado con la comunidad.
 
+El primer borrador daba hasta dieciséis meses a una obra grande. Al autor le pareció demasiado y puso el tope en seis. Rehacer la cuenta mostró que tenía margen: casi todo lo recortado eran pasos en fila, y la conversación conserva la mitad del plazo. A cambio hace falta más del doble de gente, y una de cada cinco consultas probablemente se pasará.
+
 La otra lección fue jurídica. La tentación es arreglarlo con una directiva, y ya se cayeron en parte dos por ese camino. El plan escoge el más largo, una ley estatutaria consultada, y entretanto hace lo que cabe por gestión y por acuerdo.

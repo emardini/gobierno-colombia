@@ -4,7 +4,7 @@
 
 La consulta previa es el derecho de los pueblos indígenas y las comunidades negras, raizales, palenqueras y rrom a ser consultados antes de una obra, una norma o un proyecto que los afecte directamente. Hoy les falla a casi todos. La comunidad espera años sin saber qué pasó con lo que pidió, la empresa no sabe cuándo termina y el país paga obras que no llegan.
 
-Esta sección propone que la consulta tenga comienzo, fin y consecuencias. La regla que la ordena es una: **el reloj corre para el Estado y para la empresa; el tiempo del diálogo se acuerda con la comunidad, y una vez acordado obliga a todos.** Apurar a la comunidad vulnera un derecho fundamental y puede tumbar la obra años después. Dejar un expediente quieto en un escritorio no protege a nadie.
+Esta sección propone que la consulta tenga comienzo, fin y consecuencias. El tope es de **seis meses, con acuerdo o sin él**, también para las obras grandes. Los plazos obligan al Estado y a la empresa. El calendario del diálogo se acuerda con la comunidad dentro de ese tope y, una vez acordado, obliga a todos. Apurar a la comunidad vulnera un derecho fundamental y puede tumbar la obra años después. Dejar un expediente quieto en un escritorio no protege a nadie.
 
 ## Dónde se va el tiempo
 
@@ -36,30 +36,49 @@ El plan mantiene aquí una regla más exigente que la de la Corte. En la gran mi
 
 El nivel se define al comienzo, en un acto con razones que se puede demandar. **Un no temprano le sirve a todo el mundo.** Cuesta poco cambiar un trazado en el papel, y muchísimo cuando ya hay contratos firmados.
 
-## El recorrido, con tiempos
+## El recorrido: seis meses como máximo
 
-Los tiempos son propuesta del plan. Los del Estado son límites. Los del diálogo son una referencia para la conversación en la que cada comunidad acuerda los suyos, porque la jurisprudencia obliga a definir con ella el modo de consultarla ([T-446 de 2021](https://www.corteconstitucional.gov.co/relatoria/2021/T-446-21.htm), párrafo 94).
+El reloj arranca el día en que la empresa o la entidad radica la solicitud completa, con el trazado y los estudios de impacto. El Ministerio tiene cinco días para decir si falta algo; si calla, se entiende completa. Ese silencio solo pone a correr el reloj y no aprueba nada.
 
-| Paso | Quién responde | Tiempo |
-|---|---|---|
-| 1. ¿Hay que consultar, a quién y en qué nivel? | Ministerio del Interior. Visita el terreno si la información no alcanza, como exige la [T-189 de 2025](https://www.corteconstitucional.gov.co/relatoria/2025/T-189-25.htm) | 30 días hábiles |
-| 2. Acuerdo de ruta: calendario, idioma, sitios, voceros, asesores, costos y qué se hace si alguien se atrasa | Las tres partes | 2 meses |
-| 3. Diálogo sobre daños y medidas | Las tres partes, con el calendario pactado | Obra pequeña, 2 a 3 meses; mediana, 4 a 6; grande, 8 a 12 |
-| 4. Si no hay acuerdo, mediación con alguien aceptado por ambos lados | Mediador, con Defensoría presente | 1 mes |
-| 5. Decisión con razones | La autoridad competente | 30 días hábiles |
+| Paso | Quién responde | Obra pequeña | Obra grande |
+|---|---|---|---|
+| 1. ¿Hay que consultar, a quién y en qué nivel? Con visita al terreno si la información no alcanza, como exige la [T-189 de 2025](https://www.corteconstitucional.gov.co/relatoria/2025/T-189-25.htm) | Ministerio del Interior | Días 1 a 15 | Días 1 a 20 |
+| 2. Acuerdo de ruta: calendario, idioma, sitios, voceros, asesores y costos | Las tres partes | Días 16 a 25 | Días 21 a 40 |
+| 3. Diálogo sobre daños y medidas, con mediador presente desde la mitad | Las tres partes | Días 26 a 65 | Días 41 a 130 |
+| 4. Último intento de acuerdo, con el mediador y la Defensoría | Mediador | Días 66 a 75 | Días 131 a 150 |
+| 5. Decisión con razones | La autoridad competente | Días 76 a 90 | Días 151 a 180 |
 
-Con acuerdo, una obra pequeña tomaría unos seis meses y una grande entre once y dieciséis. Sin acuerdo se suman cerca de dos meses y medio. Es una meta de diseño y no una promesa: hay pueblos cuyas autoridades se reúnen pocas veces al año, y su calendario pesa más que esta tabla.
+Son días calendario. Si hay acuerdo, los pasos 4 y 5 sobran y se firma antes: cerca del día 65 en una obra pequeña y del 130 en una grande.
 
-Perú sirve de referencia, con cuidado. Sus normas fijan un máximo de 120 días. En 25 consultas mineras, [Merino (2025)](https://journals.sagepub.com/doi/10.1177/1866802X241284645) halló que 14 duraron entre 30 y 40 días. También halló que muchas se volvieron un trámite para acceder a beneficios. En el petróleo amazónico, varias se pasaron de 180 días. Se puede ser rápido y no haber consultado nada.
+**De dónde sale el tiempo que se ahorra.** No sale de la conversación, que conserva la mitad del plazo. Sale de lo que hoy se hace en fila o empieza tarde:
 
-**Cuando el calendario se vence.** No hay aprobación automática por silencio. El mediador dice en diez días quién causó la demora, y el acuerdo de ruta ya traía la consecuencia:
+- Los estudios llegan listos el primer día, y la licencia ambiental se evalúa al mismo tiempo.
+- El equipo, los intérpretes y la plata de los viajes se asignan al radicar.
+- Los protocolos propios, escritos antes de que haya proyecto, resuelven buena parte del paso 2.
+- En un corredor con muchas comunidades trabajan varios equipos a la vez, no uno que las visita por turnos.
 
-- **Fue el Estado.** El caso sube al viceministro, se publica con nombre del responsable y se manda otro equipo. A la comunidad no se le descuenta un día.
-- **Fue la empresa**, porque entregó tarde los estudios o cambió el proyecto. El reloj vuelve a empezar en ese punto y ella paga el costo.
-- **Fue la comunidad con una razón**, como un duelo, una amenaza armada o una elección interna. Se acuerda una prórroga.
-- **Fue la comunidad sin una razón.** Tras tres convocatorias hechas como se pactó, y con la Defensoría certificando que hubo garantías, se pasa a la decisión con razones. No equivale a un sí, y las medidas de protección se fijan igual.
+**¿Es posible?** Perú tiene un tope legal de 120 días. De 37 consultas mineras y petroleras que estudió [Merino (2025)](https://journals.sagepub.com/doi/10.1177/1866802X241284645), al menos 31 terminaron en 180 días o menos. Es una señal a favor, con dos advertencias. Muchas de las mineras fueron un trámite para acceder a beneficios, y cuatro de las doce petroleras, donde había más en juego y varias federaciones se disputaban la vocería, se pasaron de los seis meses. Lo difícil es cumplir el tope conversando de verdad.
 
-La última consecuencia solo vale en las rutas donde la comunidad la aceptó. Imponerla a todas necesita una ley, por lo que se explica más abajo.
+**Cuando el reloj se detiene.** Solo por cuatro causas. La Defensoría las verifica en cinco días y se publican:
+
+1. Un grupo armado impide hablar con libertad.
+2. Hay un duelo, una emergencia o una época ceremonial que el protocolo de la comunidad ya preveía.
+3. La comunidad está escogiendo a sus autoridades. La pausa es de 30 días como máximo.
+4. Un juez ordena parar.
+
+Los pueblos en aislamiento no entran en este reloj, porque a ellos no se les busca para consultarlos.
+
+**Qué pasa el día 180.** Siempre hay una respuesta, y no siempre es un sí. Puede ser aprobar con medidas de protección, pedir cambios o negar. Donde se exige consentimiento y no lo hubo, la respuesta es no, y la empresa puede volver con otro proyecto. Si la consulta se hizo mal, tampoco se aprueba: vencer el plazo no la arregla.
+
+**Quién paga el atraso:**
+
+- **El Estado.** Lo descuenta de sus propios pasos, nunca del diálogo. Si aun así se pasa, el caso sube al viceministro y se publica con el nombre del responsable.
+- **La empresa**, porque cambió el proyecto o entregó tarde un estudio. El reloj vuelve a empezar y ella asume el costo.
+- **La comunidad, sin una de las cuatro causas.** Tras tres convocatorias hechas como se pactó, y con la Defensoría certificando que hubo garantías, se pasa a la decisión. No equivale a un sí, y las medidas de protección se fijan igual.
+
+Se publican dos cuentas: los días desde la radicación y los días desde que la empresa pidió la primera reunión. Así nadie cumple los seis meses dejando la solicitud meses en la puerta.
+
+**Hasta dónde obliga hoy.** El Estado se puede imponer estos plazos. A una comunidad solo la obligan si los acepta en la ruta, porque la jurisprudencia manda definir con ella el modo de consultarla ([T-446 de 2021](https://www.corteconstitucional.gov.co/relatoria/2021/T-446-21.htm), párrafo 94). Volver el tope obligatorio para todos necesita la ley que se explica más abajo. Mientras no exista, cerrar a los seis meses contra la voluntad de una comunidad es posible, con razones y garantías probadas, y corre el riesgo de que un juez ordene repetir.
 
 ## Cómo se evita que alguien viva de la demora
 
@@ -101,10 +120,10 @@ De ahí el plan toma y deja. Conserva que la licencia y la consulta avancen al t
 | Medida | Vía | Cuándo |
 |---|---|---|
 | Un responsable por proyecto, expediente digital, inventario de los casos abiertos y medición pública de quién demora | Gestión del Ministerio | Primeros 90 días |
-| Límites de tiempo para las actuaciones del propio Estado | Decreto o resolución interna, sin tocar los derechos ni los tiempos de las comunidades | Año 1 |
+| Plazos de cada paso para las actuaciones del propio Estado | Decreto o resolución interna, sin tocar los derechos ni los tiempos de las comunidades | Año 1 |
 | Acuerdo de ruta con calendario y consecuencias, trato igual, fiducia y tarifa pública de asesores | Pacto voluntario entre las partes | Año 1, en los proyectos piloto |
 | Protocolos propios y acuerdos marco | Convenio con cada pueblo o consejo comunitario | Año 1 en adelante |
-| Consecuencias generales de no asistir, reglas de cierre, niveles de afectación y efectos de no llegar a acuerdo | **Ley estatutaria**, consultada antes de radicarla | Se consulta en los Años 1 y 2, y se radica cuando haya acuerdo y mayoría |
+| Tope de seis meses obligatorio para todos, consecuencias de no asistir, reglas de cierre, niveles de afectación y efectos de no llegar a acuerdo | **Ley estatutaria**, consultada antes de radicarla | Se consulta en los Años 1 y 2, y se radica cuando haya acuerdo y mayoría |
 
 La Corte recordó en 2026 que una ley que afecte directamente a los pueblos étnicos se consulta [antes de radicarla](https://www.corteconstitucional.gov.co/relatoria/2026/c-197-26.htm) y que saltarse ese paso es un vicio de fondo. Consultar las reglas de la consulta puede tomar un año o más. Es más corto que volver a empezar por tercera vez. Los vecinos dejan la misma enseñanza. Según [Falleti y Riofrancos (2018)](https://www.cambridge.org/core/product/B9F6129B795EF75011B27B72BCC26C50), en Bolivia la consulta de hidrocarburos se fortaleció cuando el movimiento indígena que la reclamaba entró a las decisiones del Estado. En Ecuador se reguló por decreto como simple entrega de información, y terminó sin legitimidad y aplicada a medias.
 
@@ -112,12 +131,12 @@ La Corte recordó en 2026 que una ley que afecte directamente a los pueblos étn
 
 Los 2.197 proyectos abiertos se clasifican en 90 días en cuatro grupos: los que ya tienen acuerdo y solo necesitan seguimiento, los abandonados por la empresa, los que esperan una firma del Estado y los que están de verdad en conversación. Se cierran los segundos, avisando a la comunidad, y se despachan los terceros. Después se prueba el recorrido completo en tres proyectos de tamaño distinto donde las comunidades quieran hacerlo. Al año un tercero publica los resultados, y con eso se extiende o se corrige.
 
-**Lo que cuesta.** Con un funcionario de planta por cada 15 proyectos harían falta unas 150 personas. A un costo completo de $120 a $180 millones anuales cada una, son entre $18.000 y $27.000 millones al año, sin contar viajes, intérpretes ni protocolos propios. Es una cuenta propia, de orden de magnitud, y no se encontró cuánto gasta hoy la entidad. Debe salir de reorganizar los contratos actuales y, si no alcanza, del ahorro del Frente XIII, que tampoco está asegurado.
+**Lo que cuesta.** Ir rápido y en paralelo pide más gente. Con 283 proyectos nuevos al año y seis meses cada uno, habría unos 140 en curso. Con un equipo de cuatro personas por cada tres proyectos se necesitan cerca de 190, y otras 150 para evacuar lo represado, a razón de una por cada 15 proyectos. Son unas 340 personas. A un costo completo de $120 a $180 millones anuales cada una, suman entre $41.000 y $61.000 millones al año, sin contar viajes, intérpretes ni protocolos propios. Es una cuenta propia, de orden de magnitud, y no se encontró cuánto gasta hoy la entidad. Un corredor con cientos de comunidades pide refuerzos aparte. La plata debe salir de reorganizar los contratos actuales y, si no alcanza, del ahorro del Frente XIII, que tampoco está asegurado. Sin esa gente, el tope de seis meses es un letrero.
 
 | Qué se mide | Meta al Año 4 |
 |---|---|
 | Actuaciones del Estado dentro de su plazo | 90% |
-| Rutas acordadas que terminan en el calendario pactado, con acuerdo o sin él | 70% |
+| Consultas nuevas que terminan en seis meses o menos, con acuerdo o sin él | 80% |
 | Compromisos cumplidos a 12 meses, verificados por un tercero | 85% |
 | Comunidades que dicen que pudieron influir en el resultado, en encuesta independiente | La línea base se levanta en el Año 1 |
 | Proyectos que un juez devuelve por falta de consulta | Que baje cada año |
@@ -126,7 +145,7 @@ La cuarta fila cuida a las otras. Si los tiempos mejoran y las comunidades dicen
 
 ## La honestidad de siempre
 
-Nada de esto elimina el desacuerdo. Habrá comunidades que no quieran una obra necesaria, y un gobierno tendrá que decidir, explicar y aguantar la demanda. Habrá consultas largas por buenas razones. El 70% de la segunda meta admite que casi una de cada tres se saldrá del calendario.
+Nada de esto elimina el desacuerdo. Habrá comunidades que no quieran una obra necesaria, y un gobierno tendrá que decidir, explicar y aguantar la demanda. El 80% de la segunda meta admite que una de cada cinco se pasará de los seis meses, por una pausa válida o porque algo salió mal. Las candidatas se conocen: corredores con cientos de comunidades, zonas con grupos armados, vocerías en disputa y proyectos que exigen consentimiento.
 
 También puede fallar el diseño. La tabla de compensaciones puede quedar corta, el mediador puede estar capturado y la presencia de un grupo armado puede hacer imposible que alguien hable con libertad. En ese último caso no se consulta, porque un sí con miedo no vale.
 
