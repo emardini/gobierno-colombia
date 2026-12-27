@@ -290,7 +290,7 @@ La tabla muestra dos cosas. Lo que el gobierno maneja, que es el déficit antes 
 | Qué tiene que pasar | Cuánto aporta al año |
 |---|---|
 | La DIAN rinde todo lo previsto | $10 a $15 billones, por confirmar con el piloto |
-| Se aprueba la reforma tributaria | $8 a $11 billones; pide mayoría en el Congreso |
+| Se aprueba la reforma tributaria | $8 a $11 billones como techo, sin comprobar; pide mayoría en el Congreso |
 | El resto del gasto crece entre 0,7% y 1,3% al año sobre la inflación, en vez de 1,5% | Lo que falte hasta los $29 billones |
 
 *Cálculo propio. Supone que las dos primeras entran completas desde el Año 1, lo que es optimista: si llegan después, el gasto tiene que crecer menos.*

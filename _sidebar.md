@@ -53,6 +53,7 @@
   - [Descentralización y competencias](/docs/transversal/descentralizacion.md)
   - [Seguridad ciudadana urbana](/docs/transversal/seguridad-ciudadana.md)
   - [Redistribuir la tierra por la ley y sin conflicto](/docs/transversal/redistribuir-tierra-sin-conflicto.md)
+  - [Consulta previa: que decida y no se eternice](/docs/transversal/consulta-previa.md)
   - [La expansión: cómo el modelo cubre el país](/docs/transversal/expansion-y-cobertura.md)
 
 - **Cierre**

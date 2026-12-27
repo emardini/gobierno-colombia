@@ -8,6 +8,8 @@ Colombia no tiene veinte problemas, tiene dos raíces: un Estado que no controla
 
 El método para atacarlas es el nodo: en vez de repartir pedazos de Estado por todo el país, el Estado llega completo y al mismo tiempo a un municipio (seguridad, economía, servicios, instituciones y tierra), empieza por tres, uno cada tres meses, y solo se expande cuando hay resultados. El plan asume gobernar en minoría, con cerca del 30% del Congreso, así que ejecuta su núcleo por decreto y contrato y deja redactado, para cuando haya mayoría, lo que exige ley. Lo ordenan cuatro disciplinas: honestidad fiscal (cada promesa con su fuente), secuencia (primero lo que se puede, se mide, se expande por resultado), contrapesos antes que confianza en cualquier actor, y una carga que en seguridad, impuestos y ajuste nunca recae sobre los más pobres. El horizonte es 2042, cuatro gobiernos, con la honestidad de decir que ninguno lo termina solo.
 
+La economía cabe en una imagen: prender un motor, en vez de empujar el carro todos los días. La chispa es la inversión pública en pesos. El motor son la agroindustria y el turismo, que deben seguir andando cuando la obra termine. El combustible son las ventas, sobre todo a otros países, porque traen los dólares que Colombia no puede emitir. El freno son señales publicadas que congelan el gasto nuevo si la inflación sube. La chispa no se paga sola: devuelve una parte en impuestos y aportes, y mientras tanto la deuda crece.
+
 ## Fundamentos
 
 ### [Visión 2042](01-vision-2042.md)
@@ -34,7 +36,7 @@ Concentrar todas las inversiones en el mismo lugar y momento hace que cada una m
 
 ### [I. Empleo](frentes/frente-01-empleo.md)
 
-El empleo no es un frente aparte, es un resultado con dos motores: la productividad urbana para el 80% que vive en ciudades, y el nodo para la periferia rural. Rediseña los incentivos tributarios para premiar empleo formal verificado en PILA y no la mera ubicación, abre una microempresa en menos de cinco días, y usa la compra pública para jalonar a la empresa pequeña. Quien se asocia gana un solo crédito para todos, comprador, contador compartido y voz; quien no, conserva el crédito individual. Lo acompaña una canasta pública de empleo que arranca con 5 billones ([detalle](transversal/industrias-que-emplean.md)).
+El empleo no es un frente aparte, es un resultado con dos caminos: la productividad urbana para el 80% que vive en ciudades, y el nodo para la periferia rural. Rediseña los incentivos tributarios para premiar empleo formal verificado en PILA y no la mera ubicación, abre una microempresa en menos de cinco días, y usa la compra pública para jalonar a la empresa pequeña. Quien se asocia gana un solo crédito para todos, comprador, contador compartido y voz; quien no, conserva el crédito individual. Lo acompaña una canasta pública de empleo que arranca con 5 billones ([detalle](transversal/industrias-que-emplean.md)).
 
 ### [II. Reforma agraria](frentes/frente-02-reforma-agraria.md)
 
@@ -104,7 +106,7 @@ Colombia emite su moneda y debe en ella 78% de su deuda pública, así que no qu
 
 ### [Industrias que emplean](transversal/industrias-que-emplean.md)
 
-Los motores son agroindustria, turismo y defensa. Primero van las industrias que gastan pocos dólares y emplean mucho: café, panela, carnes, lácteos y turismo, con la confección como apoyo. La obra pública y la generación de dólares arrancan juntas. Las máquinas se importan en grande cuando esos dólares alcancen, y se aprende a repararlas, ensamblarlas, diseñarlas y exportarlas. Con 5 billones, la meta del primer año es de 42.000 a 88.000 empleos, y sube solo si se ejecuta, si los puestos aparecen en PILA, si hay espacio fiscal y si la inflación cede. Los puestos temporales se cuentan aparte y no se presentan como empleo de calidad. Ninguna industria resuelve sola el desempleo: aun creciendo 20%, estas emplearían al 2% de los desocupados.
+Los primeros motores en prenderse gastan pocos dólares y emplean mucho: café, panela, carnes, lácteos y turismo, con la confección como apoyo. La defensa es el tercero y se mide por soberanía. La obra que mueve negocios va primero donde ya hay compradores, y el motor prendió si las ventas y el empleo formal siguen creciendo cuando el Estado invierte menos. Las máquinas se importan en grande cuando esos dólares alcancen, y se aprende a repararlas, ensamblarlas, diseñarlas y exportarlas. Con 5 billones, la meta del primer año es de 42.000 a 88.000 empleos, y sube solo si se ejecuta, si los puestos aparecen en PILA, si hay espacio fiscal y si la inflación cede. Los puestos temporales se cuentan aparte. Ninguna industria resuelve sola el desempleo: aun creciendo 20%, estas emplearían al 2% de los desocupados.
 
 ### [Fertilizantes](transversal/fertilizantes.md)
 
@@ -112,7 +114,7 @@ Son industria estratégica: emplean a pocos, pero sin ellos no hay cosecha. El p
 
 ### [Crecer y repartir](transversal/crecer-y-repartir.md)
 
-La pobreza bajó en 2025 sobre todo por el trabajo, y los impuestos y las transferencias corrigen poco. El plan propone un piso que se pague los doce meses (Colombia Mayor completo y, por etapas, la pobreza extrema), un puente para que formalizarse no cueste la ayuda, un aporte que suba y baje con el ingreso para quien trabaja por su cuenta (piloto por decreto, el resto por ley), y prioridad en el apoyo público para los proyectos que dejen mayor parte de su valor en salarios. La meta propuesta es bajar la pobreza monetaria extrema de 9,6% a 8,5% en cuatro años, o a 5% si pasa la reforma tributaria progresiva, que queda redactada a la espera de mayoría. El primer año cuesta unos 7 billones.
+La pobreza bajó en 2025 sobre todo por el trabajo, y los impuestos y las transferencias corrigen poco. El plan propone un piso que se pague los doce meses (Colombia Mayor completo y, por etapas, la pobreza extrema), un puente para que formalizarse no cueste la ayuda, un aporte que suba y baje con el ingreso para quien trabaja por su cuenta (piloto por decreto, el resto por ley), y prioridad en el apoyo público para los proyectos que dejen mayor parte de su valor en salarios. La meta propuesta es bajar la pobreza monetaria extrema de 9,6% a 8,5% en cuatro años, o a 5% si la reforma tributaria pasa y recauda lo previsto, algo sin comprobar, que queda redactada a la espera de mayoría. El primer año cuesta unos 7 billones.
 
 ### [El catastro en el menor tiempo posible](transversal/catastro-acelerado.md)
 
@@ -121,6 +123,10 @@ El país lleva 41% de su territorio con catastro al día. El plan separa el mapa
 ### [Redistribuir la tierra sin conflicto](transversal/redistribuir-tierra-sin-conflicto.md)
 
 El Estado dice tener cerca de un millón de hectáreas sin entregar, y por ahí se empieza. Siguen los baldíos que un juez puede recuperar, y al final una compra pequeña por subasta. Invadir no adelanta el turno, y desalojar por mano propia tampoco. La familia que recibe puede vender, sin escoger al comprador, para que la tierra no vuelva a concentrarse; hacerlo por cualquier motivo necesita ley. Son unas 60.000 familias en cuatro años y 1,2 billones anuales. No baja en un período la desigualdad de la tierra.
+
+### [Consulta previa](transversal/consulta-previa.md)
+
+De 2.197 proyectos en consulta, el 64% lleva más de tres años. El plan fija un tope de seis meses, con acuerdo o sin él: plazos para el Estado y la empresa, y calendario acordado con cada comunidad dentro de ese tope. Quien firma primero no recibe menos que quien espera, y la plata de los acuerdos se deposita antes de la obra. Si no hay acuerdo se decide con razones, salvo donde la Corte exige consentimiento y en la gran minería, donde el no se respeta. Que el tope obligue a todos necesita una ley estatutaria consultada: dos directivas que tomaron el atajo ya se cayeron en parte.
 
 ### [Viabilidad jurídica: qué se puede sin Congreso](transversal/viabilidad-juridica.md)
 

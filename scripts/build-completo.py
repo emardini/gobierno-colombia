@@ -440,10 +440,12 @@ _CATASTRO = 'docs/transversal/catastro-acelerado.md'
 # (documento manual, texto que cita, sección fuente, texto que debe seguir en la fuente)
 CIFRAS_VIGILADAS = [
     (PRESENTACION, 'de 6,4% del PIB en 2025', _FISCAL, '6,4%'),
-    (PRESENTACION, 'no pasa de 7% del PIB', _FISCAL, 'techo de 7%'),
+    (PRESENTACION, 'techo del déficit es 7% del PIB', _FISCAL, 'techo de 7%'),
     (PRESENTACION, 'entre 0,3 y 0,7 billones', _FISCAL, '$0,3 a $0,7 billones al año'),
     (PRESENTACION, 'cerca de 15 billones', _FISCAL, '**cerca de 15**'),
     (PRESENTACION, '42.000 a 88.000', 'docs/transversal/industrias-que-emplean.md', '42.000 a 88.000'),
+    (PRESENTACION, 'entre 7 y 16', 'docs/transversal/industrias-que-emplean.md', '$11 a $13 / $13 a $16'),
+    (PRESENTACION, 'unos 13 de lo que gasta', 'docs/transversal/industrias-que-emplean.md', 'unos $13 se van en importaciones'),
     (PRESENTACION, '(hoy es 41%)', _CATASTRO, 'va en 41%'),
     (PRESENTACION, '90% del territorio en cuatro años', _CATASTRO, 'cerca de 90% del territorio'),
     (PRESENTACION, '60.000 familias', 'docs/transversal/redistribuir-tierra-sin-conflicto.md', '60.000 familias en 4 años'),
@@ -453,6 +455,7 @@ CIFRAS_VIGILADAS = [
     (RESUMEN, 'suman cerca de 15 billones', _FISCAL, '**cerca de 15**'),
     (RESUMEN, 'entre 10 y 16 al año', _FISCAL, '**10 a 16**'),
     (RESUMEN, 'no pasar de 7%', _FISCAL, 'techo de 7%'),
+    (RESUMEN, 'unos 13.300 millones', 'docs/transversal/reforma-tributaria.md', 'unos $13.300 millones'),
     (RESUMEN, 'entre 78% y 86% del PIB', _FISCAL, '86%'),
     (RESUMEN, '42.000 a 88.000', 'docs/transversal/industrias-que-emplean.md', '42.000 a 88.000'),
     (RESUMEN, '100.000 empleos formales netos', 'docs/cierre/hitos-credibilidad.md', '100.000 empleos formales netos'),
