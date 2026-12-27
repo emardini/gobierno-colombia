@@ -1,4 +1,4 @@
-> **GUÍA.** Dice dónde responde el plan a las críticas que más se repiten. No agrega propuestas ni cifras. Si algo aquí difiere de la sección enlazada, manda la sección. Al día con la versión 1.86.
+> **GUÍA.** Dice dónde responde el plan a las críticas que más se repiten. No agrega propuestas ni cifras. Si algo aquí difiere de la sección enlazada, manda la sección. Al día con la versión 1.88.
 
 # Preguntas de revisores: dónde responde el plan
 

@@ -444,6 +444,8 @@ CIFRAS_VIGILADAS = [
     (PRESENTACION, 'entre 0,1 y 0,4 billones', _FISCAL, '$0,1 a $0,4 billones al año'),
     (PRESENTACION, 'cerca de 15 billones', _FISCAL, '**cerca de 15**'),
     (PRESENTACION, '42.000 a 88.000', 'docs/transversal/industrias-que-emplean.md', '42.000 a 88.000'),
+    (PRESENTACION, 'entre 7 y 16', 'docs/transversal/industrias-que-emplean.md', '$11 a $13 / $13 a $16'),
+    (PRESENTACION, 'unos 13 de lo que gasta', 'docs/transversal/industrias-que-emplean.md', 'unos $13 se van en importaciones'),
     (PRESENTACION, '(hoy es 41%)', _CATASTRO, 'va en 41%'),
     (PRESENTACION, '90% del territorio en cuatro años', _CATASTRO, 'cerca de 90% del territorio'),
     (PRESENTACION, '60.000 familias', 'docs/transversal/redistribuir-tierra-sin-conflicto.md', '60.000 familias en 4 años'),
