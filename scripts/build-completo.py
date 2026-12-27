@@ -440,7 +440,7 @@ _CATASTRO = 'docs/transversal/catastro-acelerado.md'
 # (documento manual, texto que cita, sección fuente, texto que debe seguir en la fuente)
 CIFRAS_VIGILADAS = [
     (PRESENTACION, 'de 6,4% del PIB en 2025', _FISCAL, '6,4%'),
-    (PRESENTACION, 'no pasa de 7% del PIB', _FISCAL, 'techo de 7%'),
+    (PRESENTACION, 'techo del déficit es 7% del PIB', _FISCAL, 'techo de 7%'),
     (PRESENTACION, 'entre 0,1 y 0,4 billones', _FISCAL, '$0,1 a $0,4 billones al año'),
     (PRESENTACION, 'cerca de 15 billones', _FISCAL, '**cerca de 15**'),
     (PRESENTACION, '42.000 a 88.000', 'docs/transversal/industrias-que-emplean.md', '42.000 a 88.000'),
