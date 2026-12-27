@@ -291,11 +291,13 @@ El contrato de desempeño obliga a los dos lados. El alcalde responde por sus en
 
 **Si el alcalde se opone, puede tener razón.** Conoce el municipio mejor que el equipo que llega, y la gente lo eligió con un programa que debe cumplir (art. 259 de la Constitución). Son razones válidas, entre otras, que la obra no sirva o esté mal ubicada, que el municipio no pueda pagar su operación, que dañe el ambiente o a una comunidad, que sea ilegal, o que su programa tenga otra prioridad y él proponga cómo llegar a la misma meta.
 
-El trámite es corto. El alcalde publica sus razones en 15 días y se busca un acuerdo en otros 15. Si no lo hay, tres expertos dan un concepto público en 20 días más: uno lo escoge el alcalde, otro la nación y el tercero sale por sorteo entre universidades públicas. El concepto no obliga al alcalde, porque nadie puede decidir por él en lo que es suyo. Define qué pasa después:
+El trámite es corto. El alcalde publica sus razones en 15 días y se busca un acuerdo en otros 15. Si no lo hay, tres expertos dan un concepto público en 20 días más: uno lo escoge el alcalde, otro la nación y el tercero sale por sorteo entre universidades públicas de otra región. El concepto no obliga al alcalde, porque nadie puede decidir por él en lo que es suyo. Define qué pasa después:
 
 - **Tiene razón, o queda la duda.** La obra se corrige o se cambia por la que él propone. No paga ningún costo, el acierto se publica con el mismo tamaño que se publicaría un bloqueo, y el error cuenta en la evaluación del Gerente.
 - **Lo están amenazando.** Lo dice por un canal reservado. No se publica nada, no hay costo y responde el Frente III con protección.
 - **No da razones, o los expertos las descartan, y aun así frena.** Eso es un bloqueo. El nodo sigue por el **carril nacional** y al alcalde le sale muy caro.
+
+**Una vía corta para lo pequeño.** Cincuenta días sirven para una obra grande y sobran para arreglar un puente veredal. En contratos de hasta $500 millones, el mismo corte que ya usa la interventoría nacional ([Frente XIII](frentes/frente-13-integridad-mecanismos.md), 13.9), el alcalde da sus razones en 5 días, se busca acuerdo en otros 5 y un solo experto, sorteado de una lista que las dos partes aceptaron al firmar el pacto, conceptúa en 5 más. Son unos 15 días. La duda también lo favorece. No aplica si la obra puede afectar el ambiente, exige consulta previa o es parte de una mayor: partir un contrato para usar esta vía cuenta como falta del Gerente.
 
 **Lo que cuesta bloquear sin razones.** El precio lo paga quien bloquea, nunca su gente, y sube por escalones:
 
@@ -310,6 +312,19 @@ El trámite es corto. El alcalde publica sus razones en 15 días y se busca un a
 La plata solo sale del municipio si, pasado el plazo publicado, no hay otra obra que hacer allí sin la alcaldía. Los giros, la salud, los salarios y las obras empezadas no se tocan. Castigar al pueblo convertiría al alcalde en víctima y al nodo en chantaje.
 
 **Para que no sea persecución.** Las reglas son iguales para aliados y opositores, y cada semestre se publica cuántos bloqueos hubo por partido. La ficha solo trae hechos, y las nuevas se suspenden en los cuatro meses previos a una elección regional. La revocatoria del mandato es de los ciudadanos: el gobierno no la promueve ni la financia. El alcalde puede demandar cualquier decisión. Una duda razonable siempre se resuelve a su favor, porque un alcalde que teme objetar una mala obra le hace más daño al nodo que uno que la demora mes y medio.
+
+**Primero se prueba en un nodo.** El concepto de los expertos y los escalones de costo empiezan solo en el primer nodo. En los otros dos rigen desde el comienzo la copresidencia, el traspaso y el carril nacional; si hay desacuerdo se conversa 30 días, con la gobernación como mediadora, y no hay sanciones. Al cumplirse un año, el tercero independiente publica cuántas objeciones hubo, cuánto tardaron, cuántas veces tenía razón el alcalde, si las obras avanzaron y qué opinan las alcaldías y los expertos. Con eso el mecanismo se extiende, se corrige o se retira. Si hubo menos de cinco objeciones, la prueba sigue un año más, porque con tan pocas no se aprende. Sin informe publicado no se extiende.
+
+**Qué se ha visto en otros países.** No se encontró un país que use el mecanismo completo. Hay piezas:
+
+| Pieza | Dónde | Qué enseña, y su límite |
+|---|---|---|
+| Panel de expertos | Grandes contratos de obra | En [una encuesta de 2018](https://www.fenwickelliott.com/knowledge-hub/articles-papers/the-effectiveness-of-dispute-boards-an-historical-overview/), 66% de 512 decisiones se cumplió de inmediato y 6% fue a arbitraje. Se presentó ante el gremio que promueve estos paneles, y son disputas entre empresas y entidades, no con alcaldes |
+| Otro ejecutor para una tarea incumplida | Italia, [fondos europeos de recuperación](https://www.assolombarda.it/pnrr/pnrr-e-governance/governance/poteri-sostitutivi) | Se dan hasta 30 días, se escucha a la entidad y luego se puede nombrar un comisario para esa tarea. Allá lo permite una norma que Colombia no tiene, y no se encontró una medición de resultados |
+| Disolver concejos infiltrados por mafias | Italia, [Fenizia y Saggio, 2024](https://www.nber.org/system/files/working_papers/w32002/w32002.pdf) | El empleo formal terminó cerca de 17% por encima de municipios parecidos nueve años después. Subió desde que hubo nuevas elecciones, y no donde volvieron los mismos. El nodo no hace esto: es otra figura, con otra ley |
+| Comunidades que escogen sus obras | Filipinas, [198 municipios sorteados](https://assets.mcc.gov/content/uploads/evalbrief-20190022225-philippines-kc.pdf) | Mejoraron el agua, el acceso y la matrícula escolar. No bajó la pobreza ni creció la participación fuera del proyecto |
+
+La última fila es la que más debe preocupar: una obra puede salir bien y no dejar capacidad. Por eso el traspaso importa tanto, aunque sea la pieza menos probada.
 
 **Lo que sigue sin su firma.**
 
@@ -343,7 +358,7 @@ Con un alcalde que se opone, el traspaso no espera. Sigue con los funcionarios d
 
 **Dos errores que hay que evitar.** El primero es quitarle la gente a la alcaldía. En aldeas de Uganda, una organización extranjera contrató a la trabajadora de salud del gobierno en cerca de 40% de los casos, y allí la atención y la mortalidad infantil empeoraron. Donde contrató a otra persona, mejoraron ([Deserranno, Nansamba y Qian](https://www.nber.org/papers/w26928)). Por eso el nodo no contrata a funcionarios de la alcaldía, salvo que el alcalde lo pida por escrito y haya reemplazo. El segundo es crear capacidad que nadie puede pagar. Otro programa en Uganda fortaleció al comienzo a los gobiernos locales, y [el Banco Mundial encontró](https://ieg.worldbankgroup.org/node/3978) que lo ganado se estaba perdiendo cuando cayeron los ingresos propios y los giros libres. De ahí que la etapa 3 exija que el municipio ya pague el cargo.
 
-**Lo que esto no garantiza.** Son casos de otro país, y ninguno prueba este traspaso por etapas. Los plazos, los escalones y los umbrales son una propuesta que el primer nodo debe poner a prueba. Tampoco se encontró evidencia de cuánto pesa la vergüenza pública en un alcalde que controla los medios o los votos de su municipio, y ahí puede pesar poco. Un municipio muy pobre quizá nunca pueda pagar las cinco funciones, y tendrá que compartirlas con sus vecinos. Una alcaldía capturada puede aprender a contratar bien en el papel, así que la auditoría por sorteo continúa mientras haya plata del nodo.
+**Lo que esto no garantiza.** Son casos de otros países, y ninguno prueba este traspaso por etapas. En un municipio pequeño será difícil encontrar expertos independientes y sin miedo, y por eso salen de universidades de otra región y pueden pedir protección. Los plazos, los escalones y los umbrales son una propuesta que el primer nodo debe poner a prueba. Tampoco se encontró evidencia de cuánto pesa la vergüenza pública en un alcalde que controla los medios o los votos de su municipio, y ahí puede pesar poco. Un municipio muy pobre quizá nunca pueda pagar las cinco funciones, y tendrá que compartirlas con sus vecinos. Una alcaldía capturada puede aprender a contratar bien en el papel, así que la auditoría por sorteo continúa mientras haya plata del nodo.
 
 > El nodo no reemplaza al alcalde: le presta capacidad hasta que no la necesite. Y si el alcalde no la quiere, el Estado llega de todos modos con lo que es suyo.
 

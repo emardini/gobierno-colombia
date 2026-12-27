@@ -392,4 +392,6 @@ Después agregó la otra mitad: el desarrollo tiene que salir adelante aunque el
 
 El autor pidió además que oponerse saliera muy caro, y casi enseguida se corrigió a medias: la oposición puede estar bien justificada. De ahí salió la parte más útil. Antes de cobrar hay que preguntar si el alcalde tiene razón, y si la tiene, el que queda mal es el Gerente.
 
+Luego preguntó si algún país lo había hecho. Hay piezas sueltas y ninguno lo tiene completo, así que el mecanismo entra como prueba en un solo nodo, con revisión al año.
+
 De paso aparecieron cuatro apoyos legales que no aguantaban. El plan contaba con una figura que ya no se firma, una ley derogada, una intervención que no existe y unos permisos exprés que necesitan al Congreso.

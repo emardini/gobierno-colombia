@@ -8,13 +8,15 @@ Que el nodo no debilite el cargo de alcalde, que entregue capacidades poco a poc
 
 - **Nueva sección 3.4.1c en la Columna vertebral:** quién decide qué, qué sigue sin la firma del alcalde y cómo se traspasa cada función en cuatro etapas.
 - **Oponerse con razones no cuesta; bloquear sin ellas, sí.** Tres expertos distinguen lo uno de lo otro, la duda favorece al alcalde y hay cinco escalones de costo que nunca recaen sobre la gente.
+- **Vía corta** de unos 15 días para contratos de hasta $500 millones, y **prueba de un año en el primer nodo** antes de llevar expertos y costos a los otros dos.
+- **Experiencia de otros países:** hay piezas en Italia, Filipinas y los grandes contratos de obra. No se encontró el mecanismo completo.
 - **Cambia la regla del alcalde que no coopera.** Antes el nodo pasaba a mantenimiento o se iba a otro municipio. Ahora sigue por el carril nacional. Solo se escoge otro municipio si el nodo no ha empezado y ese carril no alcanza.
 - **El alcalde copreside el Comité de Nodo**, el contrato de desempeño obliga también a la nación, y el Gerente se evalúa por las funciones que entrega. La graduación exige que esas funciones estén en manos locales.
 - **Corregido, contrato plan:** esa figura terminó; la vigente es el pacto territorial.
 - **Corregido, permisos:** los 20 días con silencio positivo, el traslado de permisos y la apelación acelerada necesitan ley. Hoy rigen 45 días hábiles, y las vías y los acueductos no piden licencia urbanística.
 - **Corregido, "intervención departamental":** no existe como figura general. A un alcalde solo se le suspende en los casos que fija la ley.
 - **Corregido, juntas comunales:** la Ley 743 de 2002 fue reemplazada por la Ley 2166 de 2021.
-- Tres riesgos, un indicador y la fila 56 de Fundamentos. Resumen, preguntas de revisores y presentación al día.
+- Tres riesgos, un indicador y las filas 56 y 57 de Fundamentos. Resumen, preguntas de revisores y presentación al día.
 
 ## [1.85] Primero el giro, después el diésel
 
