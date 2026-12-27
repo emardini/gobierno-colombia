@@ -231,6 +231,21 @@
     color:var(--ink);
   }
 
+  /* ---------- MOTOR ---------- */
+  .motor{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px 44px;
+  }
+  .pieza{display:grid;grid-template-columns:92px 1fr;gap:22px;align-items:start;}
+  .pieza svg{display:block;width:92px;height:92px;}
+  .pieza .eyebrow{margin:0;}
+  .pieza h3{font-size:1.3rem;margin-top:6px;color:var(--ink);}
+  .pieza p:not(.eyebrow){color:var(--ink-dim);font-weight:300;font-size:0.95rem;margin:10px 0 0;}
+
   /* ---------- METODO GRID ---------- */
   .metodo-grid{
     display:grid;
@@ -258,7 +273,7 @@
     margin-top:10px;
   }
 
-  .metodo-item .detalle{
+  .detalle{
     display:inline-block;
     margin:6px 18px 0 0;
     padding:6px 0;
@@ -332,6 +347,9 @@
     .raices{grid-template-columns:1fr;}
     .wilmer{grid-template-columns:1fr;}
     .metodo-grid{grid-template-columns:1fr;}
+    .motor{grid-template-columns:1fr;gap:34px;}
+    .pieza{grid-template-columns:64px 1fr;gap:18px;}
+    .pieza svg{width:64px;height:64px;}
     .olas{grid-template-columns:1fr;}
     .ola{display:grid;grid-template-columns:84px 1fr;gap:20px;align-items:center;text-align:left;}
     .ola svg{width:84px;height:84px;margin:0;}
@@ -508,39 +526,83 @@
 <section>
   <div class="wrap">
     <div class="section-head reveal">
-      <p class="eyebrow">Lo que propone</p>
-      <h2>Empleo primero, con las cuentas a la vista</h2>
-      <p>Cuatro apuestas que acompañan a los nodos.</p>
+      <p class="eyebrow">Cómo se mueve la economía</p>
+      <h2>Prender el motor, en vez de empujar el carro</h2>
+      <p>Un gobierno puede empujar la economía con gasto todos los años, hasta que se cansa. Este plan usa la inversión para prender algo que después ande por su cuenta.</p>
     </div>
+    <ol class="motor reveal">
+      <li class="pieza">
+        <svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="60" cy="60" r="52" fill="none" stroke="#D6A544" stroke-width="1.3" opacity="0.4"/>
+          <path d="M66,24 L40,66 H57 L52,96 L80,52 H62 Z" fill="#D6A544"/>
+        </svg>
+        <div>
+          <p class="eyebrow">La chispa</p>
+          <h3>Inversión en pesos</h3>
+          <p>Vías, agua, vivienda y cuidado. La obra que mueve negocios va primero donde ya hay compradores. Con 5 billones de pesos para empleo, la meta del primer año es de 42.000 a 88.000 puestos, incluidos los temporales.</p>
+        </div>
+      </li>
+      <li class="pieza">
+        <svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="60" cy="60" r="52" fill="none" stroke="#3E8567" stroke-width="1.3" opacity="0.6"/>
+          <circle cx="60" cy="60" r="27" fill="none" stroke="#3E8567" stroke-width="9"/>
+          <g stroke="#3E8567" stroke-width="10"><path d="M60,31 V20 M60,89 V100 M31,60 H20 M89,60 H100 M39.5,39.5 L31.7,31.7 M80.5,80.5 L88.3,88.3 M80.5,39.5 L88.3,31.7 M39.5,80.5 L31.7,88.3"/></g>
+          <circle cx="60" cy="60" r="7" fill="#3E8567"/>
+        </svg>
+        <div>
+          <p class="eyebrow">El motor</p>
+          <h3>Agroindustria y turismo</h3>
+          <p>Emplean a mucha gente y dejan casi todo en casa. De cada 100 pesos de panela o café se importan entre 7 y 16, y unos 13 de lo que gasta un turista extranjero. En barcos y aviones son 37.</p>
+        </div>
+      </li>
+      <li class="pieza">
+        <svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="60" cy="60" r="52" fill="none" stroke="#F4F1E6" stroke-width="1.3" opacity="0.35"/>
+          <path d="M60,22 C72,42 84,54 84,70 A24,24 0 0 1 36,70 C36,54 48,42 60,22 Z" fill="none" stroke="#F4F1E6" stroke-width="3"/>
+          <path d="M39,66 H81 C82,84 73,91 60,91 C47,91 38,84 39,66 Z" fill="#F4F1E6" opacity="0.85"/>
+        </svg>
+        <div>
+          <p class="eyebrow">El combustible</p>
+          <h3>Las ventas</h3>
+          <p>Sobre todo a otros países, porque traen los dólares que Colombia no puede emitir. Cuando alcancen, se importan máquinas en grande y se aprende a repararlas y a fabricarlas.</p>
+        </div>
+      </li>
+      <li class="pieza">
+        <svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="60" cy="60" r="52" fill="none" stroke="#B2543A" stroke-width="1.3" opacity="0.7"/>
+          <circle cx="60" cy="60" r="33" fill="none" stroke="#B2543A" stroke-width="3"/>
+          <circle cx="60" cy="60" r="9" fill="none" stroke="#B2543A" stroke-width="3"/>
+          <path d="M78.9,33 A33,33 0 0 1 78.9,87" fill="none" stroke="#B2543A" stroke-width="13"/>
+        </svg>
+        <div>
+          <p class="eyebrow">El freno</p>
+          <h3>Señales publicadas</h3>
+          <p>Si la inflación básica sube dos trimestres seguidos, se congela la canasta de empleo y no se abren industrias nuevas. El techo del déficit es 7% del PIB, y hoy falta con qué cumplirlo, porque los intereses crecen.</p>
+        </div>
+      </li>
+    </ol>
+    <p class="principio-line reveal">Sabremos que prendió si las ventas y el empleo siguen creciendo cuando el Estado invierta menos. La chispa no se paga sola: devuelve una parte en impuestos y aportes, y la deuda sigue subiendo en esos cuatro años, algo que solo cabe si el Congreso ajusta la regla fiscal.</p>
+    <p class="nodo-caption reveal">
+      <a class="detalle" href="index.html#/docs/transversal/industrias-que-emplean">Industrias</a>
+      <a class="detalle" href="index.html#/docs/transversal/financiacion-del-desarrollo">Financiación</a>
+      <a class="detalle" href="index.html#/docs/transversal/fertilizantes">Fertilizantes</a>
+    </p>
     <div class="metodo-grid reveal">
       <div class="metodo-item">
-        <p class="eyebrow">01</p>
-        <h3>Industria que emplea</h3>
-        <p>Primero agroindustria y turismo, que gastan pocos dólares y emplean a mucha gente. Las máquinas se importan en grande cuando alcancen los dólares, y se aprende a repararlas y a fabricarlas. Con 5 billones de pesos para empleo, la meta del primer año es de 42.000 a 88.000 puestos, incluidos los temporales.</p>
-        <a class="detalle" href="index.html#/docs/transversal/industrias-que-emplean">Industrias</a>
-        <a class="detalle" href="index.html#/docs/transversal/fertilizantes">Fertilizantes</a>
-      </div>
-      <div class="metodo-item">
-        <p class="eyebrow">02</p>
-        <h3>Financiación en pesos</h3>
-        <p>Dólares solo con justificación, y emitir más solo cuando la inflación ceda. El déficit no pasa de 7% del PIB, y se intenta entregarlo 2 puntos por debajo del recibido. A cambio de cuidar el empleo, la deuda sigue subiendo en esos cuatro años.</p>
-        <a class="detalle" href="index.html#/docs/transversal/financiacion-del-desarrollo">Financiación</a>
-      </div>
-      <div class="metodo-item">
-        <p class="eyebrow">03</p>
+        <p class="eyebrow">Que alcance para todos</p>
         <h3>Crecer y repartir</h3>
         <p>Los doce giros de Colombia Mayor completos y primeros en el presupuesto, una ayuda que no se pierde el día que alguien consigue contrato y un piloto de crédito para el negocio pequeño, solo o asociado. Los impuestos progresivos esperan mayoría en el Congreso.</p>
         <a class="detalle" href="index.html#/docs/transversal/crecer-y-repartir">Redistribución</a>
       </div>
       <div class="metodo-item">
-        <p class="eyebrow">04</p>
+        <p class="eyebrow">Que haya dónde producir</p>
         <h3>Tierra sin conflicto</h3>
         <p>Catastro al día en 90% del territorio en cuatro años (hoy es 41%), sin cobrar el nuevo predial hasta proteger al pequeño propietario. La entrega empieza por la tierra que ya es pública, para unas 60.000 familias.</p>
         <a class="detalle" href="index.html#/docs/transversal/catastro-acelerado">Catastro</a>
         <a class="detalle" href="index.html#/docs/transversal/redistribuir-tierra-sin-conflicto">Reforma agraria</a>
       </div>
     </div>
-    <p class="principio-line reveal">Cuestan cerca de 15 billones de pesos en un año inicial, y hoy no hay plata nueva asegurada. Si falta, van primero el adulto mayor y la pobreza extrema.</p>
+    <p class="nodo-caption reveal">Todo junto cuesta cerca de 15 billones de pesos en un año inicial, y hoy no hay plata nueva asegurada. Si falta, van primero el adulto mayor y la pobreza extrema.</p>
   </div>
 </section>
 
@@ -590,7 +652,7 @@
 </section>
 
 <footer class="wrap">
-  <span>Estado en el Territorio, plan de gobierno abierto, versionado y corregible. Al día con la versión 1.86. <a href="https://github.com/emardini/gobierno-colombia" target="_blank" rel="noopener">Ver el repositorio</a></span>
+  <span>Estado en el Territorio, plan de gobierno abierto, versionado y corregible. Al día con la versión 1.89. <a href="https://github.com/emardini/gobierno-colombia" target="_blank" rel="noopener">Ver el repositorio</a></span>
   <span>Licencia <a href="LICENSE" target="_blank" rel="noopener">CC BY-SA 4.0</a></span>
 </footer>
 

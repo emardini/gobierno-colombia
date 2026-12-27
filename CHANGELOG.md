@@ -15,6 +15,27 @@ Sale de una prueba del peor escenario que pidió un revisor. El núcleo no cambi
 - **Orden de protección:** un compromiso con fuente propia avanza aunque el de arriba siga incompleto. Los nodos no esperan a que la salud esté completa.
 - **Corregido, regla fiscal:** se leyó el texto de la Ley 2646 (artículos 94 a 101). Ya no exige un superávit fijo de 1,8%: cada gobierno fija sus metas antes del 15 de diciembre de su primer año y deben estabilizar la deuda. El techo de 7% no cumple, así que el artículo de transición sigue siendo necesario y ahora tiene fecha.
 
+## [1.88] La economía del plan, explicada como un motor
+
+La imagen es del autor: invertir es prender un motor. El autor aprobó también las dos reglas nuevas.
+
+- **Presentación:** la lámina "Empleo primero, con las cuentas a la vista" se reemplaza por "Prender el motor, en vez de empujar el carro". La chispa es la inversión en pesos; el motor, la agroindustria y el turismo; el combustible, las ventas; el freno, las señales publicadas. Siguen siendo ocho láminas.
+- **Resumen ejecutivo:** la misma imagen en la tesis y en "Industrias que emplean".
+- **Industrias que emplean, dos reglas nuevas:** la obra que mueve negocios va primero donde ya hay compradores, y un motor se da por prendido si las ventas y el empleo formal crecen dos años mientras baja la inversión pública que lo apoya.
+- **Lo que la imagen no dice:** que la inversión se pague sola. Devuelve una parte en impuestos y aportes, y la deuda sube durante el período.
+- La generación vigila dos cifras más de la presentación.
+
+## [1.87] Consulta previa: que decida, y que no se eternice
+
+Que la consulta previa no sirva para bloquear ni se vuelva un trámite interminable es decisión del autor, igual que el tope de seis meses. El reparto de los días, las metas, el costo y los mecanismos son propuesta y quedan abiertos a su revisión.
+
+- **Nueva sección transversal, [Consulta previa](docs/transversal/consulta-previa.md).** Seis meses como máximo, con acuerdo o sin él. Los plazos obligan al Estado y a la empresa, y el calendario del diálogo se acuerda con la comunidad. Incluye cinco pasos con sus días, cuatro causas para detener el reloj, qué pasa el día 180 y cuándo un no detiene el proyecto.
+- **Contra la demora como negocio:** trato igual para quien firma antes, asesores que no cobran por etapa, vocería de asamblea y plata en fiducia antes de la obra.
+- **Vía jurídica:** el Consejo de Estado anuló en 2022 y 2023 partes de dos directivas presidenciales sobre el tema. Las reglas generales van por ley estatutaria consultada; mientras tanto, gestión y pactos voluntarios. Se registra el estado de la Directiva 06, el Decreto 1851 y el Proyecto de Ley 218 de 2026.
+- **Cambia el Frente XIII:** la fila de consulta previa prometía "plazos máximos por tipo de proyecto" sin decir a quién obligaban. Y donde el plan decía que en estos casos no se acelera nada, ahora distingue el tiempo que protege a la comunidad del expediente abandonado.
+- **No cambia el Frente XV:** en la gran minería el no de la comunidad se respeta.
+- Enlaces desde los Frentes IX, XIII y XV, la Columna vertebral, la Dimensión deliberativa y la tierra. Un riesgo, dos filas de Viabilidad jurídica y la fila 58 de Fundamentos. Resumen y preguntas de revisores al día; la presentación se releyó y no necesitó cambios.
+
 ## [1.86] El nodo no reemplaza al alcalde
 
 Que el nodo no debilite el cargo de alcalde, que entregue capacidades poco a poco, que el desarrollo avance aunque el alcalde se oponga, que bloquear le cueste muy caro y que se reconozca la oposición justificada son decisiones del autor. Plazos, etapas, escalones y umbrales son propuesta y quedan abiertos a su revisión.
