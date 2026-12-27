@@ -12,6 +12,7 @@ Las fuentes (tierra improductiva, patrimonio muy alto, juegos, licor, cigarrillo
 - **Patrimonio:** el umbral sube de $5.000 a unos $13.300 millones y el recaudo baja de $1,3 a entre $0,6 y $1,1 billones.
 - **Juegos, licores y cigarrillos:** la Ley 2646 ya los grava, así que suman cero. No se suben más mientras lo ilegal no baje de 25%.
 - **Cuentas:** la lista sola da $1 a $2,6 billones. El autor decidió incluir el límite a los beneficios de renta, solo para los ingresos más altos. Con él se conserva el rango de $8 a $11, como techo: falta que la DIAN muestre cuánto da desde unos $483 millones de renta al año.
+- **Documentos conexos al día:** dos riesgos, dos filas de viabilidad jurídica, presentación, índice, mapa de capas y versión para revisores, que ahora trae las cuentas de la reforma.
 - Fila 58 de Fundamentos. Ajustes en Crecer y repartir, Cuadro fiscal, Frentes II y V, Economías ilegales, resumen y preguntas de revisores.
 
 ## [1.89] Las cuentas, con los intereses y con el nodo funcionando

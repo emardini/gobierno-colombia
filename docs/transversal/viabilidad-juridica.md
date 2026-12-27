@@ -40,6 +40,8 @@ Esta sección es nueva. Responde a la objeción de que el programa pretende hace
 | Lenguaje claro | Ley + reglamento (consecuencia en evaluación, no nulidad) | Año 1 | Reformulado: sin nulidad por incomprensibilidad |
 | Jurisdicción Agraria y Rural | **Ya creada**: Acto Legislativo 03/2023 (constitucional) + Ley Estatutaria 2570/2026 (estructura). Falta ley ordinaria de competencias/procedimiento (hundida en junio de 2026, radicada de nuevo en julio) + implementación y financiación | En curso | **Actualizado**: el programa no la crea, la implementa, financia y conecta a los nodos; empuja la ley ordinaria pendiente |
 | Reforma Ley 80 | Ley ordinaria | Años 1-2 | Sin cambios |
+| Controles al contrabando, factura y PILA para pagar contratos | Leyes 2586 y 2646 de 2026, ya vigentes + decreto, convenio y cláusula de contrato | Año 1 | No espera al Congreso. El código en cigarrillos y licores se acuerda con los departamentos, dueños de esas rentas |
+| Impuestos de la reforma tributaria: tierra subutilizada, patrimonio, lujo y beneficios de los ingresos altos | Ley ordinaria, con inicio en la Cámara (arts. 154 y 338) | Cuando haya mayoría | La renta presuntiva no choca con el artículo 317 (C-238 de 1997). **Por confirmar**: que pueda limitarse a cierta tierra y sumarse al patrimonio ([detalle](reforma-tributaria.md)) |
 | Inhabilidad para contratar de quien financió campañas | **Ya existe** (Ley 1778 de 2016, art. 33, por encima de 2% del tope). Cerrar sus huecos pide ley | Vigente; la reforma, cuando haya mayoría | **Corregido**: el plan decía que faltaba crearla |
 | Campañas pagadas solo por el Estado; elección del CNE | Ley estatutaria / reforma constitucional | Después del Año 1 | Se hundió en diciembre de 2024 |
 
