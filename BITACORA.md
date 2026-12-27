@@ -396,6 +396,16 @@ Luego preguntó si algún país lo había hecho. Hay piezas sueltas y ninguno lo
 
 De paso aparecieron cuatro apoyos legales que no aguantaban. El plan contaba con una figura que ya no se firma, una ley derogada, una intervención que no existe y unos permisos exprés que necesitan al Congreso.
 
+## v1.87: El reloj de quién
+
+El autor pidió que la consulta previa no se volviera un mecanismo de bloqueo ni un trámite interminable. El plan decía dos cosas que no encajaban: en una tabla prometía plazos máximos y, unas páginas después, que ahí no se acelera nada.
+
+La salida apareció al preguntar quién tiene el expediente mientras pasa el tiempo. Cuatro de cada diez proyectos siguen en la etapa inicial, y el propio ministro contó que un proyecto de gas tenía cientos de consultas sin un responsable. Nadie ha medido cuánta demora es de cada quien. De ahí salió la regla: plazos para el Estado y la empresa, y calendario acordado con la comunidad.
+
+El primer borrador daba hasta dieciséis meses a una obra grande. Al autor le pareció demasiado y puso el tope en seis. Rehacer la cuenta mostró que tenía margen: casi todo lo recortado eran pasos en fila, y la conversación conserva la mitad del plazo. A cambio hace falta más del doble de gente, y una de cada cinco consultas probablemente se pasará.
+
+La otra lección fue jurídica. La tentación es arreglarlo con una directiva, y ya se cayeron en parte dos por ese camino. El plan escoge el más largo, una ley estatutaria consultada, y entretanto hace lo que cabe por gestión y por acuerdo.
+
 ## v1.88: Prender un motor
 
 El autor dijo que veía la inversión como prender un motor, y recordó que ahí entran el turismo y la agroindustria. La imagen explicaba en una frase lo que el plan tenía repartido en tres secciones: para qué se endeuda el Estado, por qué se empieza por esas industrias y cuándo hay que parar.

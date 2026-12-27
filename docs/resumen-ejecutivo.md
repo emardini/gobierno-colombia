@@ -124,6 +124,10 @@ El país lleva 41% de su territorio con catastro al día. El plan separa el mapa
 
 El Estado dice tener cerca de un millón de hectáreas sin entregar, y por ahí se empieza. Siguen los baldíos que un juez puede recuperar, y al final una compra pequeña por subasta. Invadir no adelanta el turno, y desalojar por mano propia tampoco. La familia que recibe puede vender, sin escoger al comprador, para que la tierra no vuelva a concentrarse; hacerlo por cualquier motivo necesita ley. Son unas 60.000 familias en cuatro años y 1,2 billones anuales. No baja en un período la desigualdad de la tierra.
 
+### [Consulta previa](transversal/consulta-previa.md)
+
+De 2.197 proyectos en consulta, el 64% lleva más de tres años. El plan fija un tope de seis meses, con acuerdo o sin él: plazos para el Estado y la empresa, y calendario acordado con cada comunidad dentro de ese tope. Quien firma primero no recibe menos que quien espera, y la plata de los acuerdos se deposita antes de la obra. Si no hay acuerdo se decide con razones, salvo donde la Corte exige consentimiento y en la gran minería, donde el no se respeta. Que el tope obligue a todos necesita una ley estatutaria consultada: dos directivas que tomaron el atajo ya se cayeron en parte.
+
 ### [Viabilidad jurídica: qué se puede sin Congreso](transversal/viabilidad-juridica.md)
 
 Cada mecanismo declara si se hace por decreto o exige ley. Lo administrativo arranca con el gobierno (equipos, catastro y fiducias, con concepto jurídico previo). Los nodos entran como un artículo del Plan de Desarrollo, y su ley propia espera resultados. Sin ella hay tres sustitutos. Ninguno obliga a un alcalde que se niega, y en ese caso la nación sigue con lo que es de su competencia.
