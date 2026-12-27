@@ -23,6 +23,7 @@
 | Personas con acceso real a agua (no nominal) | Resultado del Frente XI | Municipios con proyecto | DANE + CRA | Anual |
 | Entregas del nodo cumplidas en su fecha, y obras en uso un año después | Si el nodo cumple lo que prometió | Obras contratadas o inauguradas | Tercero independiente | Semestral |
 | Cargos clave en manos de la persona local formada, 12 meses después del retiro del equipo | La capacidad que queda | Personas capacitadas | Tercero independiente | Anual, desde el retiro |
+| Funciones del nodo en manos de la alcaldía o de la entidad local, y parte de la plata del nodo que ellas ejecutan | Si la capacidad se está quedando | Talleres dictados o convenios firmados | Tercero independiente | Semestral |
 | Facturas de salud verificadas y pagadas a tiempo, y pacientes prioritarios que no perdieron tratamiento en un traslado de EPS | Si la caja se ordenó sin soltar a nadie | % de la UPC girado directo | ADRES + Supersalud | Mensual |
 | Tablero semanal de señales tempranas (nodos Ola 1) | Si el proceso corre | Resultado final | DNP + Presidencia | Semanal |
 

@@ -1,4 +1,4 @@
-> **GUÍA.** Dice dónde responde el plan a las críticas que más se repiten. No agrega propuestas ni cifras. Si algo aquí difiere de la sección enlazada, manda la sección. Al día con la versión 1.85.
+> **GUÍA.** Dice dónde responde el plan a las críticas que más se repiten. No agrega propuestas ni cifras. Si algo aquí difiere de la sección enlazada, manda la sección. Al día con la versión 1.86.
 
 # Preguntas de revisores: dónde responde el plan
 
@@ -15,6 +15,8 @@ El plan es largo y muchos lectores, entre ellos varios asistentes de inteligenci
 | ¿Con qué dólares se industrializa? | Empieza por agroindustria y turismo, que gastan pocos y emplean mucho, y solo después importa máquinas en grande. La defensa se mide por soberanía | [Industrias que emplean](transversal/industrias-que-emplean.md) e [Industria avanzada](frentes/frente-10-industria.md) |
 | ¿Se escogen los nodos a dedo? | Un índice público descarta primero los municipios donde manda un grupo armado. Los que el plan nombra son ejemplos | [Columna vertebral](05-columna-vertebral.md), 3.3, y [Anexo B](anexos/anexo-b-datos-indice-nodos.md) |
 | ¿Quién frena al gerente de un nodo? | El Consejo de Nodo, con juntas comunales y consejos de planeación, prioriza obras secundarias y puede pausar un contrato hasta que le respondan | [Columna vertebral](05-columna-vertebral.md), 3.4.1b |
+| ¿El nodo no es una alcaldía paralela? | El alcalde copreside, decide lo municipal y recibe las funciones por etapas. El gerente se evalúa por lo que entrega | [Columna vertebral](05-columna-vertebral.md), 3.4.1c |
+| ¿Y si el alcalde se opone? | Si tiene razón, se corrige la obra. Si bloquea sin razones, le sale caro a él y no a su gente, y lo nacional sigue sin su firma. Se prueba primero en un nodo. Sin alcaldía el nodo no se gradúa | [Columna vertebral](05-columna-vertebral.md), 3.4.1c |
 | ¿No se crean monopolios con las concesiones largas? | Se revisan cada cinco años. Si el operador incumple dos veces seguidas, el activo vuelve a licitarse | [Columna vertebral](05-columna-vertebral.md), 3.4.1, y [Servicios básicos](frentes/frente-11-servicios-basicos.md) |
 | ¿Y si otro gobierno lo desmonta, o el modelo falla? | Nada lo impide del todo. Hay seis razones que lo harían costoso y visible. Si falla las pruebas fijadas de antemano, hay salida ordenada y se cambia el modelo | [Columna vertebral](05-columna-vertebral.md), 3.4.1, 3.4.3 y 3.7 |
 | ¿Por qué lo haría bien un Estado que ya fracasó? | Ata el diseño a las causas de cuatro fracasos y concentra la poca capacidad en pocos lugares antes de expandirse | [Capacidad estatal](frentes/frente-08-capacidad-estatal.md) y [Economía política de la transición](transversal/economia-politica-transicion.md) |
