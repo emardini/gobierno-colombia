@@ -383,3 +383,13 @@ Lo que se genera solo estaba bien; lo atrasado era lo que se escribe a mano. Por
 El autor volvió sobre lo que más le preocupa: que un cambio de gobierno acabe con todo. Al revisar medida por medida apareció una contradicción. Los giros al adulto mayor eran lo primero en el orden de protección y dependían del diésel, que un gobierno con mayoría acababa de retirar en cuestión de días. Se invirtió el orden: primero el giro, y el diésel para pagar menos deuda.
 
 También hubo que bajar el tono. El plan hablaba de irreversibilidad, y Familias en Acción, con ley y cuatro presidencias, se acabó con un decreto. Y prometía firmar y nombrar en la transición cosas que un presidente electo no puede hacer. El autor agregó la causa que faltaba: hay grupos que viven del estado actual de las cosas, y los gobernantes les deben la elección. La respuesta incomoda, porque el plan podría caer en lo mismo si compra votos con cargos.
+
+## v1.86: El alcalde que nadie había invitado
+
+El autor vio un peligro en su propio modelo: que el nodo terminara gobernando al lado del alcalde. Al revisar quién decidía qué, tenía razón. El alcalde firmaba obligaciones, se le vigilaba y no tenía voto en nada. Su instrucción fue no debilitar un cargo de elección popular, así lo hayan elegido mafias, y dejar capacidades que se queden.
+
+Después agregó la otra mitad: el desarrollo tiene que salir adelante aunque el alcalde se oponga. Las dos cosas parecen contradecirse y se resuelven separando lo que es de cada quien. Lo nacional avanza sin su firma, y lo municipal no se le quita. Queda un límite que ninguna redacción borra: sin una alcaldía que quiera recibirlo, un nodo puede funcionar, pero no graduarse.
+
+El autor pidió además que oponerse saliera muy caro, y casi enseguida se corrigió a medias: la oposición puede estar bien justificada. De ahí salió la parte más útil. Antes de cobrar hay que preguntar si el alcalde tiene razón, y si la tiene, el que queda mal es el Gerente.
+
+De paso aparecieron cuatro apoyos legales que no aguantaban. El plan contaba con una figura que ya no se firma, una ley derogada, una intervención que no existe y unos permisos exprés que necesitan al Congreso.
