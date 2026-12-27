@@ -75,6 +75,14 @@ La advertencia viene de la propia experiencia colombiana. Entre 1993 y 2016, qui
 
 Desde 2027 un carro de US$30.000 o más y un avión privado pagan 18% de impuesto al consumo, además del IVA. Un yate paga 10%, lo mismo que un carro familiar (artículos 62 y 63 de la Ley 2646). La propuesta es una sola tarifa de 28% para yates y aeronaves de uso privado y para carros de más de US$60.000. No toca lanchas de pesca ni de transporte, ni aeronaves de trabajo. Daría cerca de $0,2 billones, con unos 7.500 carros de gama alta al año como referencia. Es una medida de justicia más que de caja.
 
+### Beneficios de renta de los ingresos más altos
+
+Una deducción le ahorra 39 pesos de cada 100 a quien está en la tarifa más alta y 9 a quien apenas empieza a pagar. En 2024 estos beneficios de las personas costaron [$28,3 billones](https://www.riogrande.com.co/2026/06/29/las-gabelas-tributarias-le-cuestan-al-pais-cinco-reformas-fiscales-minhacienda/). La Ley 2646 ya bajó el tope general a 1.180 UVT al año, unos $66 millones (artículo 51).
+
+La propuesta es que se reduzcan poco a poco desde 8.670 UVT de renta anual, unos $483 millones, cerca de $40 millones al mes. Es el punto donde hoy empieza la tarifa de 35%. **Quien gana menos no pierde ningún beneficio.** Entran también los que hoy están por fuera del tope general, y se respetan los aportes obligatorios a salud y pensión.
+
+**El recaudo está sin comprobar con ese umbral.** Los $7 a $9,5 billones salen de recortar entre una cuarta y una tercera parte del costo total, sin mirar quién lo recibe. Si solo se tocara el tope general, llegar a $7 billones pediría que unas 270.000 a 300.000 personas lo perdieran completo, y es dudoso que haya tantas por encima de ese ingreso. La cifra puede quedar bastante por debajo. Antes de radicar la ley, la DIAN debe publicar cuánto recibe cada nivel de ingreso. Si no alcanza, se ajusta la cuenta y no el umbral.
+
 ## Lo que ya se cobra y no se debe volver a contar
 
 | Producto | Qué dice hoy la Ley 2646 | ¿Plata nueva para el Gobierno nacional? |
@@ -103,11 +111,11 @@ No sube el IVA de la canasta familiar, ni el de servicios públicos, ni nada sob
 | **La lista del autor** | **1,0 a 2,6** | |
 | Juegos, licores y cigarrillos | 0 | Ya los cobra la Ley 2646 |
 | Contrabando | Hasta 2,3 | Ya está dentro de la DIAN |
-| Límite a los beneficios de renta de los ingresos más altos | 7 a 9,5, techo | Está en el plan y no estaba en la lista; por decidir |
+| Límite a los beneficios de renta de los ingresos más altos | 7 a 9,5, techo | Sí, si pasa la ley. El autor la incluyó, solo para los ingresos más altos |
 
 *Cálculos propios, de orden de magnitud. **Tierra:** avalúo catastral rural de $254,8 billones en 2024 ([Conpes 4142](https://colaboracion.dnp.gov.co/CDT/Conpes/Econ%C3%B3micos/4142.pdf)). En el caso bajo, 20% corresponde a gran propiedad y 30% de ella está subutilizada, con renta presunta de 3,5%. En el alto, 30% y 50%, con avalúos al doble y renta de 5%. Impuesto de 35% en ambos. Esas proporciones son supuestos. **Patrimonio:** los declarantes de más de 239.000 UVT aportaron [$878.486 millones en 2025](https://www.elnuevosiglo.com.co/economia/recaudo-del-impuesto-al-patrimonio-llego-122-billones-en-2025). Con las tarifas vigentes y el número de declarantes de 2024, eso implica unos $43 billones por encima del umbral, que a 1,5% dan $0,6 y a 2,5% darían $1,1. **Lujo:** 3.780 carros de gama alta en el primer semestre de 2025, llevados a un año, a un precio supuesto de $250 millones y diez puntos más de tarifa; supone que todos superan los US$60.000, así que es un techo.*
 
-**Con la lista sola, el plan pierde casi toda su reforma.** El [Cuadro fiscal](cuadro-fiscal.md) cuenta con $8 a $11 billones, y entre $7 y $9,5 de ellos salen de limitar rentas exentas y deducciones a quienes más ganan. Sin esa pieza no hay con qué pagar la cobertura completa contra la pobreza extrema ($6,8 billones) ni con qué acercarse al techo de déficit de 7%, que pide unos $29. Con ella el total queda entre $8 y $12, y el cuadro conserva su cifra. No contradice la regla del autor, porque el 10% de mayores ingresos paga cerca de 98% del impuesto de renta de las personas. Conviene fijarla solo sobre los ingresos más altos, para no alcanzar al asalariado medio.
+**Con la lista sola, el plan perdería casi toda su reforma.** El [Cuadro fiscal](cuadro-fiscal.md) cuenta con $8 a $11 billones, y entre $7 y $9,5 de ellos salen de limitar rentas exentas y deducciones a quienes más ganan. Sin esa pieza no hay con qué pagar la cobertura completa contra la pobreza extrema ($6,8 billones) ni con qué acercarse al techo de déficit de 7%, que pide unos $29. Por eso el autor decidió incluirla. Con ella el total llega como máximo a entre $8 y $12, y el cuadro conserva su cifra, también como techo. No contradice la regla del autor, porque el 10% de mayores ingresos paga cerca de 98% del impuesto de renta de las personas.
 
 La plata alcanza para una cosa a la vez. Lo que entre por la reforma paga primero la pobreza extrema, y solo el resto cuenta para el déficit. En 2030 termina además la sobretasa a las empresas grandes, así que una parte del esfuerzo será reponer lo que se va.
 

@@ -11,7 +11,7 @@ Las fuentes (tierra improductiva, patrimonio muy alto, juegos, licor, cigarrillo
 - **Tierra:** se revive la renta presuntiva, hoy en 0%, solo para la gran tierra subutilizada. No es predial y no toca el aplazamiento del cobro nuevo.
 - **Patrimonio:** el umbral sube de $5.000 a unos $13.300 millones y el recaudo baja de $1,3 a entre $0,6 y $1,1 billones.
 - **Juegos, licores y cigarrillos:** la Ley 2646 ya los grava, así que suman cero. No se suben más mientras lo ilegal no baje de 25%.
-- **Cuentas:** la lista sola da $1 a $2,6 billones. El rango de $8 a $11 se conserva solo si sigue el límite a los beneficios de renta de los ingresos más altos, que está por decidir.
+- **Cuentas:** la lista sola da $1 a $2,6 billones. El autor decidió incluir el límite a los beneficios de renta, solo para los ingresos más altos. Con él se conserva el rango de $8 a $11, como techo: falta que la DIAN muestre cuánto da desde unos $483 millones de renta al año.
 - Fila 58 de Fundamentos. Ajustes en Crecer y repartir, Cuadro fiscal, Frentes II y V, Economías ilegales, resumen y preguntas de revisores.
 
 ## [1.89] Las cuentas, con los intereses y con el nodo funcionando
