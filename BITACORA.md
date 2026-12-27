@@ -419,3 +419,9 @@ Un revisor pidió imaginar el peor comienzo posible y preguntar qué quedaba en 
 Con los nodos pasó algo parecido. El plan repetía que faltaba sumar maestros, jueces y policías, y seguía citando la cifra sin ellos. Al sumarlos, los nodos siguen siendo una parte pequeña de la cuenta. Lo incómodo es lo otro: un nodo que se gradúa sigue costando, y nadie había dicho quién lo paga.
 
 El autor vio la cuenta y mantuvo el techo. Es una decisión legítima, y obliga a escribir al lado lo que cuesta. También decidió que, en el peor comienzo, el empleo no puede ser lo primero en caer. La ley nueva complicó las dos cosas: pide que la deuda deje de subir durante el gobierno, y le da al presidente cuatro meses para comprometerse.
+
+## v1.90: La lista era justa y recaudaba poco
+
+El autor dijo de dónde debía salir una reforma, si había que hacerla: de la tierra que no produce, de la gran riqueza, del juego, el licor, el cigarrillo y el lujo, sin tocar a la gente de a pie y peleando duro contra el contrabando. Al ponerle números aparecieron dos sorpresas. La ley de diciembre ya cobraba la mitad de la lista. Y la otra mitad, siendo la más justa, sumaba muy poco al lado de lo que el plan necesita.
+
+El contrabando también se veía distinto de cerca. La mayor parte no cruza una trocha de noche: entra por el puerto, de día y con papeles, declarado por menos de lo que vale. Eso cambió la pelea, que pasó de pedir más cárcel a cuidar la aduana y seguir al que pone la plata.

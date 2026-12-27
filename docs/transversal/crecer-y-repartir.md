@@ -132,8 +132,12 @@ Eso obligó a corregir el escenario ampliado del [Cuadro fiscal](cuadro-fiscal.m
 |---|---|---|
 | Limitar rentas exentas y deducciones en los ingresos más altos | El beneficio que crece con el ingreso | $7 a $9,5 billones, techo |
 | Dividendos con tarifa por tramos, hasta 20% | La ganancia que se reparte paga hoy la mitad que antes en el tramo alto | Sin estimación |
-| Patrimonio con umbral alto y cruce de información del exterior | Concentración y evasión | Cerca de $1,3 billones |
+| Patrimonio desde unos $13.300 millones, con cruce de información del exterior | Concentración y evasión | $0,6 a $1,1 billones |
+| Renta presunta para la gran tierra subutilizada | Tierra que puede producir y no produce | $0,2 a $1,3 billones |
+| Bienes de lujo a una sola tarifa de 28% | Un yate paga hoy lo mismo que un carro familiar | Cerca de $0,2 billones |
 | Tarifa del RUGE atada a empleos verificados | Beneficio sin contraprestación laboral | No recauda; ordena |
+
+El diseño completo, con el contrabando y la evasión como primera pieza y la lista de lo que ya cobra la Ley 2646, está en [La reforma tributaria](reforma-tributaria.md). El umbral del patrimonio sube y su recaudo baja; la tierra y el lujo compensan, y el rango de $8 a $11 billones se conserva.
 
 Sobre el patrimonio, la experiencia propia es útil. Londoño-Vélez y Ávila-Mahecha (2021) hallaron que casi 12.000 personas revelaron activos ocultos por 1,73% del PIB cuando la amenaza de ser detectadas se volvió creíble, y que después pagaron 39% más de impuesto de renta. El fruto está en la fiscalización tanto como en la tarifa, y eso sí está al alcance del Ejecutivo.
 

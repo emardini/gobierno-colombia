@@ -34,6 +34,8 @@ La etiqueta de capa ayuda a dirigir la crítica. El **núcleo** es la tesis del 
 
 {{incluir docs/transversal/cuadro-fiscal.md | Señales de freno}}
 
+{{incluir docs/transversal/reforma-tributaria.md | Cuánto suma}}
+
 {{incluir docs/resumen-ejecutivo.md | Empleo primero}}
 
 ## 3. La ruta política

@@ -40,6 +40,8 @@ El dinero ilegal se lava en dos capas distintas, y conviene no tratarlas como un
 | Comercio subfacturado (contrabando técnico) | La DIAN cruza automáticamente el valor declarado de cada importación contra el precio internacional de referencia del producto, usando bases de precios de commodities que ya existen | El 90% del contrabando detectado en Colombia es subfacturación. Hoy se detecta por auditoría manual caso a caso; automatizarlo lo vuelve sistemático en vez de esporádico |
 | Casas de cambio y "peso brokers" | Reporte obligatorio en tiempo real de toda operación de cambio sobre un umbral bajo, cruzado contra el mismo motor de alertas, con foco específico en las zonas fronterizas donde el mecanismo se concentra (Cúcuta) | El "peso broker" evita cruzar dólares por la frontera físicamente; el punto detectable es la entrega del peso limpio en Colombia, no el dólar que nunca sale de Estados Unidos |
 
+El contrabando tiene su propia ruta, con el sorteo de inspectores, el código en cigarrillos y licores y una meta anual, en [La reforma tributaria](reforma-tributaria.md).
+
 **Candado de habeas data.** Todos los cruces de datos personales de esta sección (beneficiario final de inmuebles, operaciones de cambio, comercializadores mineros) se rigen por el mismo candado del Frente III (III.8.4) y de la plataforma de trazabilidad: minimización, finalidad restringida, control judicial previo para lo intrusivo, y prohibición expresa de usarlos como vigilancia política. El registro biométrico del comercializador minero verifica identidad para comercializar, no perfila personas.
 
 ### La capa internacional: cooperación, no unilateralismo

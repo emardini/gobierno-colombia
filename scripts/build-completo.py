@@ -455,6 +455,7 @@ CIFRAS_VIGILADAS = [
     (RESUMEN, 'suman cerca de 15 billones', _FISCAL, '**cerca de 15**'),
     (RESUMEN, 'entre 10 y 16 al año', _FISCAL, '**10 a 16**'),
     (RESUMEN, 'no pasar de 7%', _FISCAL, 'techo de 7%'),
+    (RESUMEN, 'unos 13.300 millones', 'docs/transversal/reforma-tributaria.md', 'unos $13.300 millones'),
     (RESUMEN, 'entre 78% y 86% del PIB', _FISCAL, '86%'),
     (RESUMEN, '42.000 a 88.000', 'docs/transversal/industrias-que-emplean.md', '42.000 a 88.000'),
     (RESUMEN, '100.000 empleos formales netos', 'docs/cierre/hitos-credibilidad.md', '100.000 empleos formales netos'),
