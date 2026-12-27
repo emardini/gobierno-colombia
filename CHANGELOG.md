@@ -4,15 +4,16 @@ Todas las decisiones relevantes sobre el plan se registran aquí. El formato sig
 
 ## [1.89] Las cuentas, con los intereses y con el nodo funcionando
 
-Sale de una prueba del peor escenario que pidió un revisor. Son correcciones con evidencia; el núcleo no cambia. Qué se promete sobre el déficit queda por decidir del autor.
+Sale de una prueba del peor escenario que pidió un revisor. El núcleo no cambia. Mantener el techo de 7% y proteger un mínimo de empleo son decisiones del autor; lo demás son correcciones con evidencia.
 
-- **Corregido, techo de 7%:** el cuadro lo llamaba creíble sin sumar el alza de los intereses. Con ella, el déficit del Año 4 queda entre 8% y 8,8%. Llegar a 7% pide cerca de $29 billones al año. La regla sigue escrita mientras el autor decide.
+- **Corregido, techo de 7%:** el cuadro lo llamaba creíble sin sumar el alza de los intereses. Con ella, el déficit del Año 4 queda entre 8% y 8,8%. Llegar a 7% pide cerca de $29 billones al año. El autor lo mantiene, y el cuadro dice qué tendría que pasar: la DIAN completa, la reforma tributaria y un gasto que crezca menos.
+- **Nuevo, mínimo protegido:** si se recibe un déficit de 9% o más, se pagan los giros, la primera etapa contra la pobreza extrema, la formalización y 25.000 puestos, moviendo plata de otros programas. El resto de la canasta espera.
 - **Corregido, costo de los nodos:** los tres pasan de $0,1-0,4 a $0,3-0,7 billones al año, porque faltaba operar escuelas, justicia, seguridad, agua y equipos de salud. Un nodo cubre como máximo 11% de su costo, no 28%.
 - **Nuevo:** un nodo graduado sigue costando $42.000 a $87.000 millones al año, y una parte no tiene fuente. Sale el cálculo de recuperación en 30 años.
 - **Deuda de partida:** se agrega el 81,1% del PIB que el CARF calculó en diciembre, junto al 78,1% de noviembre.
 - **Sobretasa a empresas grandes:** termina en 2030, y el primer año completo del nuevo gobierno empieza sin ella.
 - **Orden de protección:** un compromiso con fuente propia avanza aunque el de arriba siga incompleto. Los nodos no esperan a que la salud esté completa.
-- **Por verificar, regla fiscal:** la Ley 2646 la cambió y falta leer el texto sancionado. El cuadro lo advierte y no se reescribe todavía.
+- **Corregido, regla fiscal:** se leyó el texto de la Ley 2646 (artículos 94 a 101). Ya no exige un superávit fijo de 1,8%: cada gobierno fija sus metas antes del 15 de diciembre de su primer año y deben estabilizar la deuda. El techo de 7% no cumple, así que el artículo de transición sigue siendo necesario y ahora tiene fecha.
 
 ## [1.86] El nodo no reemplaza al alcalde
 

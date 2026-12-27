@@ -401,3 +401,5 @@ De paso aparecieron cuatro apoyos legales que no aguantaban. El plan contaba con
 Un revisor pidió imaginar el peor comienzo posible y preguntar qué quedaba en pie. La respuesta sobre el peor caso era previsible. La sorpresa estaba en el caso normal: el techo de 7% que el plan presentaba como creíble no se cumplía, porque la tabla dejaba los intereses quietos y una nota al pie avisaba que no estaban contados. Avisar no alcanza cuando la conclusión de arriba dice lo contrario.
 
 Con los nodos pasó algo parecido. El plan repetía que faltaba sumar maestros, jueces y policías, y seguía citando la cifra sin ellos. Al sumarlos, los nodos siguen siendo una parte pequeña de la cuenta. Lo incómodo es lo otro: un nodo que se gradúa sigue costando, y nadie había dicho quién lo paga.
+
+El autor vio la cuenta y mantuvo el techo. Es una decisión legítima, y obliga a escribir al lado lo que cuesta. También decidió que, en el peor comienzo, el empleo no puede ser lo primero en caer. La ley nueva complicó las dos cosas: pide que la deuda deje de subir durante el gobierno, y le da al presidente cuatro meses para comprometerse.

@@ -4,7 +4,7 @@
 
 Responde a la crítica de que el financiamiento descansaba en leyes que el propio programa duda conseguir y en ahorros burocráticos que rara vez se materializan a la escala proyectada. La solución es construir dos escenarios, ponerle a cada compromiso una fuente con nombre y decir qué queda sin pagar cuando esa fuente falla.
 
-Lo esencial cabe en cuatro frases. Hoy no hay plata nueva asegurada. Los giros al adulto mayor van primero en el presupuesto y no dependen de ningún ahorro nuevo: lo que falte se cubre con deuda en pesos, que baja a medida que rinda el diésel. Los tres nodos cuestan más de lo que decía este cuadro, pero son una parte pequeña de la cuenta. Y el déficit deja de tener una cifra fija: el plan intenta entregarlo 2 puntos del PIB por debajo del que reciba, y se compromete a no pasar de 7%. Lo primero es muy difícil. Lo segundo tampoco se cumple con las fuentes de hoy, porque los intereses crecen cada año: el déficit del Año 4 quedaría entre 8% y 8,8%. Más abajo se explica por qué y qué falta decidir.
+Lo esencial cabe en cuatro frases. Hoy no hay plata nueva asegurada. Los giros al adulto mayor van primero en el presupuesto y no dependen de ningún ahorro nuevo: lo que falte se cubre con deuda en pesos, que baja a medida que rinda el diésel. Los tres nodos cuestan más de lo que decía este cuadro, pero son una parte pequeña de la cuenta. Y el déficit deja de tener una cifra fija: el plan intenta entregarlo 2 puntos del PIB por debajo del que reciba, y se compromete a no pasar de 7%. Lo primero es muy difícil. Lo segundo tampoco se cumple con las fuentes de hoy, porque los intereses crecen cada año: el déficit del Año 4 quedaría entre 8% y 8,8%. El autor mantiene el techo, y más abajo se dice qué tendría que pasar para cumplirlo.
 
 ## Punto de partida
 
@@ -14,7 +14,7 @@ Lo esencial cabe en cuatro frases. Hoy no hay plata nueva asegurada. Los giros a
 
 **Con qué se recibiría en 2030.** Nadie lo sabe, y los cálculos serios no coinciden. El [CARF](https://www.carf.gov.co/documents/d/guest/pronunciamiento-ley-de-rescate-economico) proyecta para ese año, con la ley, un déficit de 7,5% del PIB, con 5,8% solo de intereses, y una deuda neta de 78,1%. [Corficolombiana](https://www.bloomberglinea.com/latinoamerica/colombia/ley-de-rescate-no-salvaria-las-finanzas-de-colombia-y-el-pais-necesitaria-nuevas-reformas/) y Cibest ven la deuda cerca de 71%. Hacienda espera 64% y un pequeño superávit antes de intereses. Este cuadro usa como caso central el 7,5% del CARF, por ser independiente del Gobierno y por prudencia. Lo calculó en noviembre, sobre el proyecto y no sobre la ley final, que salió sin el ajuste del diésel. En diciembre, con el texto del primer debate, el mismo comité [subió la deuda de 2030 a 81,1%](https://abceconomia.co/2026/12/09/carf-ley-rescate-economico-primer-debate-deuda-81-1-pib-2030-ajuste-fiscal-2-25/). No publicó un déficit nuevo que se haya encontrado, así que el 7,5% se mantiene y puede quedarse corto.
 
-**Un ingreso que se acaba ese mismo año.** La Ley 2646 cobra a las empresas grandes hasta cinco puntos más de renta, y esa sobretasa [solo va hasta 2030](https://www.portafolio.co/economia/gobierno/colombia-aprueba-su-mayor-ajuste-fiscal-en-35-anos-pero-no-llega-ni-a-la-mitad-de-lo-que-se-requiere-508788). El primer año completo del nuevo gobierno empieza sin ella. No se encontró cuánto recauda por separado, y las cuentas de este cuadro no descuentan esa pérdida.
+**Un ingreso que se acaba ese mismo año.** La Ley 2646 cobra a las empresas grandes hasta cinco puntos más de renta, y esa sobretasa [solo va hasta el año gravable 2030](https://www.goyenlegal.com/ley-de-rescate) (artículo 70). El primer año completo del nuevo gobierno empieza sin ella. No se encontró cuánto recauda por separado, y las cuentas de este cuadro no descuentan esa pérdida.
 
 ## Escenario base: sin reforma tributaria
 
@@ -104,7 +104,7 @@ Hasta aquí el cuadro fiscal solo tenía ingresos y espacio; le faltaba la contr
 |---|---|---|---|
 | Seguridad | 100 a 200 policías | $90M, supuesto | $9.000-18.000M |
 | Justicia | 3 a 5 despachos | $1.500M a $2.000M: presupuesto de la Rama Judicial entre sus despachos | $4.500-10.000M |
-| Salud | 15 a 25 equipos básicos | [$60M a $65M](https://www.portafolio.co/economia/gobierno/equipos-basicos-de-salud-4-2-billones-sin-medicion-clara-y-bajo-sospecha-de-uso-politico-489324), leído como costo mensual | $10.800-19.500M |
+| Salud | 15 a 25 equipos básicos | [$60M a $65M](https://www.portafolio.co/economia/gobierno/equipos-basicos-de-salud-4-2-billones-sin-medicion-clara-y-bajo-sospecha-de-uso-politico-489324), leído como costo mensual. La Ley 2646 (art. 105) permite reducir o suspender el programa | $10.800-19.500M |
 | Educación | 1.770 a 3.540 cupos nuevos | $6,9M: [giro nacional para educación](https://colaboracion.dnp.gov.co/CDT/Inversiones%20y%20finanzas%20pblicas/Documentos%20GFT/Distribuciones%20SGP/DD%20SGP-111-2026.pdf) entre la matrícula oficial | $12.200-24.400M |
 | Agua y saneamiento | 25.000 a 45.000 personas | Supuesto | $3.000-7.000M |
 | Mantenimiento de lo construido | 1% a 3% de la inversión; en vías, [$4,1M por kilómetro](https://colaboracion.dnp.gov.co/CDT/PublishingImages/Planeacion-y-desarrollo/2023/noviembre/pdf/Inversion-de-recursos-publicos-en-infraestructura-de-vias-terciarias.pdf) de 2020 | | $2.900-8.500M |
@@ -254,10 +254,12 @@ Los pasos anuales son propuesta. Bajar 2 puntos pide mejorar cerca de $43 billon
 |---|---|---|
 | Menos de 7% (por ejemplo, 6%) | 4% | Intenta bajar. El techo no es un permiso para subir: lo que pase de lo recibido solo puede financiar inversión y empleo |
 | Entre 7% y 9% (por ejemplo, 8%) | 6% | Baja cerca de medio punto por año. El techo se cumple cuando la baja lo alcanza, el Año 2 en este ejemplo |
-| 9% | 7% | En el papel, las dos metas coinciden en el Año 4. Con los intereses adentro, llegar a 7% pide unos $68 billones al año y no se logra |
-| Más de 9% (por ejemplo, 10%) | 8% | Con los 2 puntos no alcanza. Se compromete la baja, no el techo, y la ley fija la fecha en que se llega a 7% |
+| 9% | 7% | En el papel, las dos metas coinciden en el Año 4. Con los intereses adentro, llegar a 7% pide unos $68 billones al año. Se compromete la baja, no el techo, y rige el mínimo protegido |
+| Más de 9% (por ejemplo, 10%) | 8% | Con los 2 puntos no alcanza. Se compromete la baja, no el techo, la ley fija la fecha en que se llega a 7% y rige el mínimo protegido |
 
-El último caso hay que decirlo de frente. Pasar de 10% a 7% en cuatro años costaría unos $64 billones al año, el tipo de recorte que destruye el empleo que el plan quiere proteger. Prometer el techo ahí sería falso. Mientras el déficit siga por encima de 7%, los compromisos nuevos solo entran con fuente propia, y se conserva el orden de protección.
+El último caso hay que decirlo de frente. Pasar de 10% a 7% en cuatro años costaría unos $64 billones al año, el tipo de recorte que destruye el empleo que el plan quiere proteger. Prometer el techo ahí sería falso. En los casos de 9% o más, los compromisos nuevos solo entran con fuente propia mientras el déficit siga por encima de 7%, y se conserva el orden de protección.
+
+**El mínimo que no se suelta.** Esa regla, sola, dejaba sin plata el empleo justo cuando más se necesita. El autor decidió proteger un mínimo aun en ese caso: los doce giros al adulto mayor, la primera etapa contra la pobreza extrema, el puente a la formalidad y 25.000 puestos de trabajo público. Son $8,3 billones al año, y se pagan moviendo plata de otros programas, no con deuda nueva. El resto de la canasta de empleo, $3,8 billones, espera a tener fuente. Tiene un costo: quedan 25.000 puestos temporales y no los 42.000 a 88.000 de la meta. También tiene un riesgo. Mover $8,3 billones es cerca de 9% de la inversión de 2027, y si no se consigue, los giros van primero y el empleo se recorta.
 
 **Dos seguros.** El primero es que un tercero diga cuánto se recibió. El CARF certificaría el déficit con que cerraría 2030 según las decisiones vigentes al 7 de agosto, con las cuentas sin pagar anotadas aparte. Así nadie infla la herencia para lucirse después. El segundo es que en una recesión no se recorta. Eso significa que ese año el déficit puede pasar de 7%, y hay que decirlo antes y no después.
 
@@ -283,11 +285,34 @@ El último caso hay que decirlo de frente. Pasar de 10% a 7% en cuatro años cos
 
 La tabla muestra dos cosas. Lo que el gobierno maneja, que es el déficit antes de intereses, sí mejora entre el comienzo y el final. Lo que hereda, que son los intereses, se come esa mejora y algo más. Para llegar a 7% en el Año 4 harían falta cerca de $29 billones al año, de ingreso nuevo o de recorte, desde el primer año. Es más de lo que daría toda la reforma tributaria.
 
-**Queda por decidir qué se promete.** El techo de 7% lo fijó el autor, y esta corrección no lo cambia: muestra que hoy no tiene con qué cumplirse. Las reglas de esta sección siguen escritas con él mientras se decide.
+**El techo se mantiene, y hay que decir qué exige.** Con esta cuenta a la vista, el autor decidió conservar el 7%. Hoy es un compromiso sin fuente completa, y se presenta así. Hay un camino para llegar, y pide tres cosas a la vez:
+
+| Qué tiene que pasar | Cuánto aporta al año |
+|---|---|
+| La DIAN rinde todo lo previsto | $10 a $15 billones, por confirmar con el piloto |
+| Se aprueba la reforma tributaria | $8 a $11 billones; pide mayoría en el Congreso |
+| El resto del gasto crece entre 0,7% y 1,3% al año sobre la inflación, en vez de 1,5% | Lo que falte hasta los $29 billones |
+
+*Cálculo propio. Supone que las dos primeras entran completas desde el Año 1, lo que es optimista: si llegan después, el gasto tiene que crecer menos.*
+
+Si ninguna de las dos aparece, el resto del gasto tendría que caer 0,6% al año sobre la inflación durante cuatro años. Eso no se logra sin tocar programas que hoy funcionan. Por eso cada presupuesto publica cuánto falta para el 7% y de dónde saldría, y mientras falte decide el orden de protección.
 
 **Los 2 puntos son una aspiración.** Para bajar 2 puntos tendrían que rendir el diésel, la DIAN y la reforma tributaria, y además el resto del gasto tendría que quedarse casi quieto cuatro años. Pensiones, salud y transferencias a las regiones suben por ley, así que eso no ha sido lo normal. Al presentar el plan conviene informar cada año las dos partes por separado, el déficit antes de intereses y los intereses.
 
-**La regla fiscal.** *Por verificar: la Ley 2646 cambió esta regla. Según [un análisis de la ponencia](https://www.ofiscal.org/post/ley-de-rescate-m%C3%A1s-flexibilidad-o-menos-exigencia-para-cumplir-la-regla-fiscal), anterior a la ley final, cada gobierno fijaría sus metas de cuatro años por decreto, y con una deuda de 71% del PIB o más varios gastos no podrían crecer sobre la inflación. Este párrafo y los tres siguientes describen la norma anterior y se corrigen cuando se lea el texto sancionado.* Desde 2028 vuelve a aplicarse completa. La [Ley 2155 de 2021](https://leyes.co/se_expide_la_ley_de_inversion_social/60.htm) exige, con una deuda neta por encima de su límite de 71% del PIB, un superávit primario de al menos 1,8%: recaudar más de lo que se gasta antes de pagar intereses. Con los intereses de 5,8% que proyecta el CARF, un déficit de 5,5% deja un superávit de 0,3% y uno de 7%, un faltante de 1,2%. Para cumplir la regla faltan 1,5 puntos en el primer caso y 3 en el segundo. Ninguno de los dos cabe en la norma vigente, y por eso ambos necesitan una ley.
+**La regla fiscal.** La Ley 2646 la reescribió ([texto de la ley](https://www.goyenlegal.com/ley-de-rescate), artículos 94 a 101). El superávit fijo de 1,8% que citaba este cuadro ya no es la norma. Lo que encontrará el gobierno que empiece en 2030 es esto:
+
+| Qué dice la ley | Qué significa para este plan |
+|---|---|
+| Antes del 15 de diciembre de su primer año, el gobierno fija por decreto el balance mínimo antes de intereses de los cuatro años siguientes. Después no lo puede cambiar | La decisión fiscal más importante se toma en los primeros cuatro meses |
+| Esas metas deben, al menos, estabilizar la deuda durante el gobierno y llevarla hacia 55% del PIB en diez años | El techo de 7% no cumple, porque con él la deuda sigue subiendo |
+| Con una deuda de 71% del PIB o más, el gobierno debe presentar medidas para bajarla de ese límite al cierre del año siguiente | Con la deuda del CARF, esto aplica desde el primer día |
+| En ese caso, personal, compras, inversión y varias transferencias no crecen más que la inflación, y no hay vigencias futuras nuevas para inversión | Limita la plata de los nodos y cierra una forma usual de pagar obras largas |
+| Un desvío acumulado de 0,5% del PIB obliga a un plan de ajuste, y si falla llegan topes de gasto parecidos | Incumplir tiene consecuencias automáticas |
+| La cláusula de escape pide un hecho imprevisto que además comprometa la estabilidad, y dura máximo tres años | Una deuda alta que ya se conocía no parece bastar |
+
+Ninguna de esas medidas puede afectar el gasto público social, y la seguridad social queda fuera de los topes. Eso protege los giros. Si también cubre el empleo público o los nodos lo debe decir un abogado.
+
+La distancia es grande. Para que la deuda deje de subir, el déficit de 1,7% antes de intereses tendría que volverse un superávit de entre 1% y 2%. Son de $57 a $77 billones al año, según el cálculo de este cuadro y el de la prueba con intereses. El techo de 7% pide $29.
 
 El autor pone el empleo y el desarrollo por encima de la regla. La forma legal de hacerlo es cambiarla, no incumplirla. El plan lleva escrito un artículo de transición con cuatro partes:
 
@@ -296,7 +321,9 @@ El autor pone el empleo y el desarrollo por encima de la regla. La forma legal d
 3. Una corrección en dos pasos si el margen no financia inversión y empleo: primero se reasigna a los programas que sí ejecutan y, si tampoco se logra, el techo baja medio punto por año.
 4. Las señales de freno de la sección siguiente.
 
-Si el Congreso no lo aprueba, se cumple la regla vigente, y entonces el orden de protección decide qué se aplaza. No hay tercera opción.
+La ley nueva hace más necesario ese artículo, no menos. También le pone fecha: si no está aprobado antes del 15 de diciembre del primer año, el gobierno tiene que firmar metas que estabilicen la deuda. Con 30% del Congreso, lo prudente es preparar los dos caminos desde el empalme.
+
+Si el Congreso no lo aprueba, se cumple la regla vigente, y entonces el orden de protección decide qué se aplaza. La ley deja fijar metas por debajo de su fórmula de referencia si se justifica en público, pero mantiene la exigencia de estabilizar la deuda. Cuánto espacio da eso es pregunta para un abogado.
 
 ## Lo que cuesta poner el empleo primero
 
