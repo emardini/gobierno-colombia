@@ -395,3 +395,9 @@ El autor pidió además que oponerse saliera muy caro, y casi enseguida se corri
 Luego preguntó si algún país lo había hecho. Hay piezas sueltas y ninguno lo tiene completo, así que el mecanismo entra como prueba en un solo nodo, con revisión al año.
 
 De paso aparecieron cuatro apoyos legales que no aguantaban. El plan contaba con una figura que ya no se firma, una ley derogada, una intervención que no existe y unos permisos exprés que necesitan al Congreso.
+
+## v1.89: La cuenta que faltaba sumar
+
+Un revisor pidió imaginar el peor comienzo posible y preguntar qué quedaba en pie. La respuesta sobre el peor caso era previsible. La sorpresa estaba en el caso normal: el techo de 7% que el plan presentaba como creíble no se cumplía, porque la tabla dejaba los intereses quietos y una nota al pie avisaba que no estaban contados. Avisar no alcanza cuando la conclusión de arriba dice lo contrario.
+
+Con los nodos pasó algo parecido. El plan repetía que faltaba sumar maestros, jueces y policías, y seguía citando la cifra sin ellos. Al sumarlos, los nodos siguen siendo una parte pequeña de la cuenta. Lo incómodo es lo otro: un nodo que se gradúa sigue costando, y nadie había dicho quién lo paga.

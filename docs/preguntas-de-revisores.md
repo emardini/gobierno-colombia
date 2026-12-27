@@ -1,4 +1,4 @@
-> **GUÍA.** Dice dónde responde el plan a las críticas que más se repiten. No agrega propuestas ni cifras. Si algo aquí difiere de la sección enlazada, manda la sección. Al día con la versión 1.86.
+> **GUÍA.** Dice dónde responde el plan a las críticas que más se repiten. No agrega propuestas ni cifras. Si algo aquí difiere de la sección enlazada, manda la sección. Al día con la versión 1.89.
 
 # Preguntas de revisores: dónde responde el plan
 
@@ -10,7 +10,7 @@ El plan es largo y muchos lectores, entre ellos varios asistentes de inteligenci
 | ¿De dónde sale la plata? | Cada compromiso tiene una fuente con nombre y dice si está asegurada. Casi ninguna lo está hoy, y el plan ordena qué se aplaza | [Cuadro fiscal](transversal/cuadro-fiscal.md) |
 | ¿Los giros al adulto mayor dependen del diésel? | No. Van primero en el presupuesto; el diésel reemplaza deuda, y si se frena se aplaza lo de abajo | [Cuadro fiscal](transversal/cuadro-fiscal.md), "A cada compromiso, su fuente" |
 | ¿Y la deuda con quien financia la campaña? | Aportes publicados, nada en efectivo y acuerdos sin cargos ni contratos. La norma vigente tiene huecos que solo cierra el Congreso | [Economía política de la transición](transversal/economia-politica-transicion.md), "La deuda electoral" |
-| ¿No es irresponsable poner el empleo antes que el déficit? | Hay un techo para el déficit y una meta más exigente, que el plan llama aspiración. Dice cuánta deuda cuesta y qué señales obligan a frenar | [Cuadro fiscal](transversal/cuadro-fiscal.md), "Senda de déficit" y "Señales de freno" |
+| ¿No es irresponsable poner el empleo antes que el déficit? | Hay un techo para el déficit y una meta más exigente, que el plan llama aspiración. Reconoce que hoy ninguno de los dos tiene con qué cumplirse, porque los intereses crecen. Dice cuánta deuda cuesta y qué señales obligan a frenar | [Cuadro fiscal](transversal/cuadro-fiscal.md), "Senda de déficit" y "Señales de freno" |
 | ¿Se financia imprimiendo dinero? | No cuenta la emisión como ingreso. Usa una escalera atada a la inflación que dice cuándo cabe y cuándo no | [Empleo primero: financiar el desarrollo](transversal/financiacion-del-desarrollo.md) |
 | ¿Con qué dólares se industrializa? | Empieza por agroindustria y turismo, que gastan pocos y emplean mucho, y solo después importa máquinas en grande. La defensa se mide por soberanía | [Industrias que emplean](transversal/industrias-que-emplean.md) e [Industria avanzada](frentes/frente-10-industria.md) |
 | ¿Se escogen los nodos a dedo? | Un índice público descarta primero los municipios donde manda un grupo armado. Los que el plan nombra son ejemplos | [Columna vertebral](05-columna-vertebral.md), 3.3, y [Anexo B](anexos/anexo-b-datos-indice-nodos.md) |
