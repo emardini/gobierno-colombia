@@ -72,6 +72,7 @@ Si vas a revisarlo o a pedirle una opinión a alguien, empieza por la [versión 
 - [Descentralización: por qué más plata al territorio no basta](docs/transversal/descentralizacion.md)
 - [Seguridad ciudadana: el delito que vive el 80%](docs/transversal/seguridad-ciudadana.md)
 - [Redistribuir la tierra por la ley y sin conflicto](docs/transversal/redistribuir-tierra-sin-conflicto.md)
+- [Consulta previa: que decida, y que no se eternice](docs/transversal/consulta-previa.md)
 - [La expansión: cómo el modelo llega a cubrir el país](docs/transversal/expansion-y-cobertura.md)
 
 ### Cierre
