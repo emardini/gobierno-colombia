@@ -85,7 +85,7 @@ El empleo en un nodo no apareció porque alguien lo decretó. Apareció porque, 
 | 0 | Preparación | Seguridad + presencia institucional + catastro y titulación del núcleo productivo + piso básico universal | Títulos del núcleo productivo de Fase 1 en firme (no el 80% del municipio); homicidios en descenso sostenido 6 meses, sin señales de que la calma la imponga un grupo armado (3.3.1) |
 | 1 | Activación | Conectividad ancla + capacitación + garantías de crédito + ventanilla única + compras públicas como demanda ancla | >200 empleos formales netos en PILA, **adicionales** frente a municipios comparables; al menos 1 empresa ancla operando; sin aumento de la violencia en los municipios vecinos atribuible al nodo |
 | 2 | Consolidación | Inversión privada atraída, cooperativas formadas, medición de empleo persistente | Empleo formal adicional sostenido 12 meses; predial cubriendo >50% gasto municipal básico |
-| 3 | Graduación | Baja intensidad estatal; recursos reciclados al siguiente nodo | Indicadores Fase 2 sostenidos 24 meses, los **últimos 12 sin el equipo extraordinario**; las cinco funciones del nodo en manos de la alcaldía o de la entidad local que las opera (3.4.1c); siguiente nodo en Fase 0 activo |
+| 3 | Graduación | Baja intensidad estatal; recursos reciclados al siguiente nodo | Indicadores Fase 2 sostenidos 24 meses, los **últimos 12 sin el equipo extraordinario**; las cinco funciones del nodo en manos de la alcaldía o de la entidad local que las opera (3.4.1c); quién paga la operación, por escrito |
 
 **Tres pruebas para que el resultado sea creíble.**
 
@@ -93,7 +93,7 @@ El empleo en un nodo no apareció porque alguien lo decretó. Apareció porque, 
 
 *Vecinos.* La violencia que baja en el nodo puede haberse corrido. Homicidios, desplazamiento forzado, extorsión y reclutamiento se miden también en los municipios que lo rodean, y se publican juntos. Si suben en los vecinos más que en la región, el nodo no cambia de fase hasta entender por qué y responder allá.
 
-*Retiro.* El equipo extraordinario sale 12 meses antes de graduar, y vuelve solo si los indicadores caen. Para entonces, cada cargo clave lo ejerce la persona local que se formó al lado del equipo ([Frente VIII](frentes/frente-08-capacidad-estatal.md), sección F). Un municipio que se sostiene únicamente con el equipo presente todavía no se graduó. Los servicios corrientes (jueces, médicos, maestros, policía) no se retiran.
+*Retiro.* El equipo extraordinario sale 12 meses antes de graduar, y vuelve solo si los indicadores caen. Para entonces, cada cargo clave lo ejerce la persona local que se formó al lado del equipo ([Frente VIII](frentes/frente-08-capacidad-estatal.md), sección F). Un municipio que se sostiene únicamente con el equipo presente todavía no se graduó. Los servicios corrientes (jueces, médicos, maestros, policía) no se retiran, y desde antes de abrir el nodo un acta firmada dice qué entidad los paga después. La plata extraordinaria baja por escalones, 75%, 50% y 25%, en los tres años que terminan con la graduación. En Abruzos, Italia, el ingreso por habitante quedó 5,5% por debajo de lo esperado ocho años después de acabarse la ayuda europea, una pérdida parecida a todo lo ganado ([Barone, David y de Blasio, 2016](https://cepr.org/voxeu/columns/eu-regional-funding-when-party-over)). Es una sola región, pero basta para no cantar victoria el día de la graduación: el resultado se mide otra vez a los tres y a los cinco años.
 
 El costo es que graduar será más difícil y puede tardar más que los 6 a 10 años previstos.
 
@@ -142,6 +142,8 @@ Dos reglas evitan leer mal los datos. **El silencio no cuenta a favor:** pocas d
 
 Son casi las proporciones de antes entre estos tres criterios. La seguridad pasó al paso 1 y la geografía quedó como regla: máximo dos nodos por región en cada ola.
 
+**Un mínimo productivo que la pobreza no compensa.** Los programas que dejaron empleo después de la ayuda empezaron donde ya había mercado o trabajadores ([Frente VIII](frentes/frente-08-capacidad-estatal.md)). Para entrar a los nueve, un municipio necesita al menos la mitad de los puntos de potencial productivo y un comprador con contrato o ventas comprobadas. El que no llega recibe otra cosa: servicios, giros y apoyo para trabajar en un lugar con más demanda. Es una regla dura con los municipios más pobres. Prometerles una economía que nadie sabe crear allí sería peor. El corte es una propuesta y debe ensayarse.
+
 **Que no gane siempre el caso fácil.** Escoger solo municipios en verde daría buenos resultados y probaría poco, porque el problema que el plan quiere resolver está donde el Estado falta. Al menos uno de los tres nodos sale de los amarillos, además del nodo de aprendizaje en zona dura. Los resultados se publican al lado de la dificultad inicial de cada uno.
 
 **Que la capital no tape al resto.** En Montería, con unos [585.000 habitantes](https://telencuestas.com/censos-de-poblacion/colombia/2026/cordoba/monteria), 200 empleos formales se pierden entre los que aparecen y desaparecen cada mes. La capital puede prestar hospital, mercado y universidad, pero la necesidad y la seguridad se miden en los municipios que recibirán la inversión, y los 200 empleos se cuentan solo allí. Lo que pase en la capital se publica aparte.
@@ -155,7 +157,7 @@ Son casi las proporciones de antes entre estos tres criterios. La seguridad pas�
 - El DANE calcula el índice, y dos universidades lo repiten con los mismos datos y el código abierto.
 - Se recalcula moviendo cada peso diez puntos. Si un municipio solo entra con los pesos exactos, se dice.
 - El resultado se publica 30 días antes de decidir en la Ola 1 y 90 en las siguientes, para recibir objeciones.
-- El Gobierno escoge entre los **nueve primeros**. El quintil superior de antes dejaba más de 200 municipios para elegir a dedo. Las diferencias de menos de tres puntos en el corte se resuelven por sorteo público.
+- Entre los **nueve primeros** decide un **sorteo público**, con dos condiciones: que salga al menos un amarillo y no más de dos por región. El quintil superior de antes dejaba más de 200 municipios para elegir a dedo, y nueve todavía dejan espacio para un favor. Los seis que no salen son la comparación más justa que puede tener el nodo, porque solo los separa la suerte. Quedan primeros en la fila de la Ola 2 y conservan el piso universal. Las diferencias de menos de tres puntos en el corte también se sortean.
 - El color del paso 1 no se cambia por decisión política. Solo cambia con datos nuevos y publicados.
 
 **Qué datos faltan y qué mostró la prueba.** No se encontró una tabla por municipio que diga dónde manda un grupo armado, ni una publicación periódica del empleo formal municipal. Pedirlas a la Defensoría y al DANE es la primera tarea.
@@ -204,10 +206,10 @@ Alerta roja en los hitos de los primeros 14 días activa revisión del Equipo de
 
 | Situación | Regla | Fundamento |
 |---|---|---|
-| Deterioro de seguridad en Fase 0 (antes del primer desembolso de obras) | Pausa técnica hasta 90 días. Si la tendencia no se recupera, el municipio alternativo de mayor IPN lo reemplaza. Los recursos en la fiducia esperan. | La selección fue correcta con los datos disponibles. El deterioro activa la sustitución prevista en las reglas del nodo. |
+| Deterioro de seguridad en Fase 0 (antes del primer desembolso de obras) | Pausa técnica hasta 90 días. Si la tendencia no se recupera, lo reemplaza el siguiente del sorteo. Los recursos en la fiducia esperan. | La selección fue correcta con los datos disponibles. El deterioro activa la sustitución prevista en las reglas del nodo. |
 | Deterioro en Fase 1 (obras iniciadas) | Plan de contingencia de seguridad del Frente III. No se abandona la inversión; se refuerza el equipo. Se pausa la expansión, no se revierte la Fase 0. | Una obra en construcción no se "desinvierte". Protegerla cuesta menos que abandonarla. |
-| El gobierno elige fuera de los nueve primeros | Posible solo entre municipios en verde o amarillo, con justificación técnica escrita, aprobada por DNP, publicada 30 días antes, auditada por el DANE. El nombre del director de DNP firmante va en el expediente. | El costo reputacional de firmar una excepción pública supera el beneficio político de un municipio amigo. Compatibilidad de incentivos. |
-| El alcalde rechaza el nodo antes de empezar | La oferta se publica y se discute 30 días con el concejo y el Consejo Territorial de Planeación. Si mantiene el no, el tercero independiente dice si el carril nacional (3.4.1c) alcanza para la Fase 0 y los 200 empleos. Si alcanza, el nodo entra así. Si no, entra el siguiente de la lista y el municipio conserva el piso universal y los programas nacionales. | Un no del alcalde no debería dejar a la gente sin títulos, crédito ni seguridad. Tampoco conviene gastar uno de tres cupos donde lo que falta es justo lo municipal. |
+| El gobierno quiere un municipio que no salió en el sorteo | En la Ola 1 no se puede, porque dañaría la comparación. Desde la Ola 2, solo entre municipios en verde o amarillo, con justificación técnica escrita, aprobada por DNP, publicada 30 días antes, auditada por el DANE. El nombre del director de DNP firmante va en el expediente. | El costo reputacional de firmar una excepción pública supera el beneficio político de un municipio amigo. Compatibilidad de incentivos. |
+| El alcalde rechaza el nodo antes de empezar | La oferta se publica y se discute 30 días con el concejo y el Consejo Territorial de Planeación. Si mantiene el no, el tercero independiente dice si el carril nacional (3.4.1c) alcanza para la Fase 0 y los 200 empleos. Si alcanza, el nodo entra así. Si no, entra el siguiente del sorteo y el municipio conserva el piso universal y los programas nacionales. | Un no del alcalde no debería dejar a la gente sin títulos, crédito ni seguridad. Tampoco conviene gastar uno de tres cupos donde lo que falta es justo lo municipal. |
 | El alcalde se opone con el nodo en marcha, o el nuevo no renueva | El nodo sigue por el carril nacional. No se reemplaza. | Irse premiaría el bloqueo y castigaría a los vecinos. |
 | Cambio de gobierno que quiere mover nodos | Puede seleccionar nuevos nodos con el mismo IPN. No puede cancelar nodos en Fase 1 o 2 sin costos contractuales, salvo por la vía de *caducidad por fracaso* (3.4.3). | Moverse es más barato que quedarse solo para nodos no empezados; una vez empezado, el costo de salida supera el beneficio político de cancelar, excepto cuando la evidencia justifica la salida. |
 
@@ -356,6 +358,8 @@ El tercero independiente verifica cada paso. Si una función falla, retrocede es
 
 Con un alcalde que se opone, el traspaso no espera. Sigue con los funcionarios de carrera, si él no lo impide, y con quienes van a operar lo construido: la empresa comunitaria de agua, la cooperativa, la gobernación o una asociación de municipios. Lo que es de la alcaldía queda ofrecido, y se retoma con él o con el siguiente. Si suspenden al alcalde, el pacto sigue con quien lo reemplace y las obras nacionales no paran.
 
+**Lo que enseña Italia sobre entregar.** En 1971 la plata para el sur de Italia pasó de una agencia nacional a las regiones. Un estudio calcula que el ingreso por habitante quedó cerca de 11% por debajo de lo que habría sido, y lo atribuye a que los fondos se repartieron por afinidad política ([Buscemi, 2025](https://link.springer.com/article/10.1007/s11698-025-00310-0)). El autor infiere esa causa sin medirla, y en esos años llegó también la crisis petrolera. La precaución es barata: mientras haya plata de la nación, la obra se escoge con los mismos criterios públicos después del traspaso, y cambiar a quien ejerce un cargo clave exige concurso.
+
 **Dos errores que hay que evitar.** El primero es quitarle la gente a la alcaldía. En aldeas de Uganda, una organización extranjera contrató a la trabajadora de salud del gobierno en cerca de 40% de los casos, y allí la atención y la mortalidad infantil empeoraron. Donde contrató a otra persona, mejoraron ([Deserranno, Nansamba y Qian](https://www.nber.org/papers/w26928)). Por eso el nodo no contrata a funcionarios de la alcaldía, salvo que el alcalde lo pida por escrito y haya reemplazo. El segundo es crear capacidad que nadie puede pagar. Otro programa en Uganda fortaleció al comienzo a los gobiernos locales, y [el Banco Mundial encontró](https://ieg.worldbankgroup.org/node/3978) que lo ganado se estaba perdiendo cuando cayeron los ingresos propios y los giros libres. De ahí que la etapa 3 exija que el municipio ya pague el cargo.
 
 **Lo que esto no garantiza.** Son casos de otros países, y ninguno prueba este traspaso por etapas. En un municipio pequeño será difícil encontrar expertos independientes y sin miedo, y por eso salen de universidades de otra región y pueden pedir protección. Los plazos, los escalones y los umbrales son una propuesta que el primer nodo debe poner a prueba. Tampoco se encontró evidencia de cuánto pesa la vergüenza pública en un alcalde que controla los medios o los votos de su municipio, y ahí puede pesar poco. Un municipio muy pobre quizá nunca pueda pagar las cinco funciones, y tendrá que compartirlas con sus vecinos. Una alcaldía capturada puede aprender a contratar bien en el papel, así que la auditoría por sorteo continúa mientras haya plata del nodo.
@@ -378,16 +382,28 @@ La irreversibilidad debe proteger contra la reversión clientelista o de revanch
 
 | Elemento | Regla |
 |---|---|
-| Disparador | Un nodo incumple las métricas pre-registradas que condicionaban su continuidad (empleo formal neto, % ejecución, indicadores de seguridad), verificado por el tercero independiente. **El disparador se calibra a la curva de maduración real, no al ciclo de 24 meses:** la evidencia de programas de "gran empuje" seguidos a diez años muestra que los efectos crecen durante los primeros ~7 años antes de estabilizarse, de modo que declarar fracaso antes de tiempo destruiría nodos que aún están en su curva ascendente. La caducidad distingue *trayectoria plana o descendente sostenida* (fracaso real) de *maduración lenta pero positiva* (esperar), usando hitos intermedios pre-registrados a 18, 36 y 60 meses en vez de un único corte. |
+| Disparador | Un nodo incumple las métricas pre-registradas que condicionaban su continuidad (empleo formal neto, % ejecución, indicadores de seguridad), verificado por el tercero independiente. Los cortes son a los 18, 36 y 60 meses, con los números de la tabla de abajo. |
 | Procedimiento | El gobierno (actual o sucesor) puede iniciar el desmonte ordenado del nodo **con** publicación del expediente de evidencia en la plataforma de trazabilidad y concepto del panel técnico. La decisión es pública y auditable. |
 | Efecto sobre contratos | La salida justificada por caducidad **reduce o exime la penalidad contractual** que aplicaría a una cancelación arbitraria. Las concesiones de largo plazo solo existen sobre nodos que pasaron Fase 1, de modo que el caso de caducidad recae sobre compromisos aún reversibles. |
 | Lo que se preserva | Los activos comunitarios ya entregados (EOC, títulos, cooperativas) no se expropian. Lo que termina es el flujo de inversión nueva, no la propiedad de la comunidad. |
+
+**Los números, escritos antes de empezar.** El plan hablaba de métricas fijadas de antemano y no decía cuáles. Estas son la propuesta:
+
+| Corte | Qué debe haber | Si no se cumple |
+|---|---|---|
+| Mes 18 | Dos de cada tres entregas prometidas, con máximo seis meses de atraso. Juez, médico y maestros en su puesto. Primeros títulos del núcleo productivo en firme | Se cambia el Gerente o el plan de trabajo, y no se abren obras nuevas |
+| Mes 36 | Fase 1: 200 empleos formales adicionales y ningún aumento de la violencia en los vecinos atribuible al nodo | Diagnóstico independiente (3.7). Hay una sola prórroga, de 12 meses, y solo si la distancia con los municipios de comparación viene creciendo a favor del nodo |
+| Mes 60 | Empleo adicional sostenido 12 meses, al menos la mitad de las ventas de la empresa ancla a compradores distintos del Estado y dos de las cinco funciones en etapa 3 (3.4.1c) | Salida ordenada. No hay segunda prórroga |
+
+El plan pedía antes siete años de paciencia, con el argumento de que los programas de gran empuje maduran lento. Ese dato viene de familias que recibieron un animal, capacitación y ahorro ([Fundamentos](transversal/fundamentos-investigacion.md), fila 5). No dice cuánto tarda un municipio, y usarlo así le daba al nodo una excusa para no rendir cuentas. Los plazos de arriba son un juicio razonado, sin un estudio que los fije.
 
 > Un nodo en Fase 3 (graduado) tiene EOC propietaria, empresas con inversión activa, empleo verificable y datos abiertos. Desmantelarlo por capricho exige desmantelar todo eso, costo que ningún gobierno racional paga. Desmontarlo por fracaso probado, en cambio, tiene una vía limpia. Esa simetría es lo que hace al blindaje compatible con la democracia.
 
 ### 3.4.4 Sabotaje armado no es fracaso de modelo: la distinción que evita premiar al que dispara
 
 La caducidad tiene un flanco peligroso que hay que cerrar de frente. Concentrar el Estado en pocos municipios crea, por diseño, blancos de alto valor: a un grupo armado le puede convenir sabotear un nodo (atacar la obra, asesinar al líder, forzar el desplazamiento) precisamente para que incumpla sus métricas y se declare fracasado. Si la caducidad no distingue el fracaso por sabotaje del fracaso por mal diseño, le enseña al actor armado que disparar es la forma de matar el programa, y convierte una herramienta de honestidad en un premio a la violencia. La regla que lo evita: cuando un nodo incumple sus métricas y la causa verificada es la acción armada deliberada, no se activa la caducidad, se activa el plan de contingencia de seguridad del Frente III y el refuerzo del equipo (coherente con la regla de deterioro en Fase 1 de 3.3.4). La caducidad se reserva para el fracaso del modelo con seguridad estable: cuando el Estado pudo operar y aun así el nodo no prendió. El tercero independiente que verifica la caducidad debe pronunciarse explícitamente sobre esta distinción antes de que cualquier desmonte proceda.
+
+**La excepción tiene límite.** Sin él, cualquier mal resultado en una zona difícil se explicaría por el sabotaje, y el modelo no podría fallar nunca. El sabotaje suspende el reloj una sola vez, por 12 meses como máximo. Si después el grupo todavía impide operar, el resultado se publica como lo que es: el nodo no funciona donde un grupo armado conserva ese poder. La plata pasa a proteger a la gente y a los servicios básicos, y lo entregado se conserva. No es darle la razón al que dispara. El Estado se queda, con seguridad y servicios; termina el experimento productivo.
 
 Con todo, hay un límite que el plan no puede disolver y prefiere nombrar: en un territorio genuinamente disputado, el modelo puede simplemente no prender, no por mal diseño ni por sabotaje puntual, sino porque el actor armado conserva capacidad de veto sostenido sobre la vida del municipio. Por eso el nodo de aprendizaje (3.6) se limita a Fase 0 y por eso la escalera de dificultad sube un peldaño a la vez: el plan no promete que el Estado gane en todas partes, promete no engañarse sobre dónde todavía no puede.
 
@@ -421,6 +437,16 @@ Para responder a la crítica de que el modelo solo escoge casos ganables (nodos 
 
 **La escalera de dificultad progresiva.** Un solo nodo de aprendizaje aislado corre el riesgo de quedarse como experimento único: si cada ola escoge solo municipios sin problemas de control armado, el modelo puede escoger indefinidamente los casos más ganables y no tocar nunca los más duros, dejando para siempre sin Estado a los territorios que más lo necesitan. La corrección es que el nodo de aprendizaje no sea un experimento aislado sino el primer peldaño de una escalera deliberada: cada ola sucesiva incluye, junto a sus nodos más viables, un territorio un escalón más difícil que el anterior, informado por lo que el nodo de aprendizaje previo dejó documentado. No se salta de lo fácil a un territorio como el Catatumbo de un golpe; se sube en dificultad progresiva, un peldaño verificado a la vez, hasta que el modelo acumula suficiente experiencia real, no teórica, para intentar los casos más difíciles con una base de aprendizaje detrás y no como salto al vacío.
 
+### El carril liviano: la comparación que le falta al nodo
+
+Comparar tres nodos con municipios que no recibieron nada responde si el nodo hace algo. Falta la pregunta más útil: si hace bastante más que una ayuda mucho más barata. Por eso, junto a la Ola 1, se escogen 60 municipios verdes o amarillos que no quedaron entre los nueve, y un sorteo deja 30 con un equipo pequeño y 30 sin él.
+
+El equipo es de cuatro personas por tres años: un ingeniero que formula y supervisa, alguien de finanzas y contratación, alguien de tierras y catastro, y un gestor con línea directa al Comisionado de Destrabe. No traen obras ni plata propia. Ayudan a la alcaldía a terminar lo parado, competir por regalías, cobrar mejor y conseguir que las entidades cumplan. Entran con acuerdo del alcalde, y los que no quieran salen de la lista antes del sorteo. Cuesta cerca de $31.000 millones al año, entre 4% y 10% de lo que valen los tres nodos, sin viajes ni encuestas.
+
+**La regla de decisión.** Al tercer año, el tercero independiente compara servicios, títulos, ejecución, ingreso de los hogares y confianza. Si el carril liviano logra al menos la mitad de la mejora del nodo, la Ola 2 se hace con equipos livianos en muchos municipios y no con nodos completos. Si no mueve nada, se cierra. El experimento de Medellín invita a no esperar demasiado de él, y por eso también se prueba.
+
+**Por qué los homicidios no bastan para juzgar.** Se hizo un ejercicio con 40 municipios de Córdoba y Meta, sin sus capitales. Se tomaron tres al azar, miles de veces, y se comparó su cambio en homicidios con el de los demás. Nadie había hecho nada en ellos. Aun así, en la mitad de los intentos la diferencia pasó de 20%, y en uno de cada ocho los tres "bajaron" 30% o más ([Anexo B](anexos/anexo-b-datos-indice-nodos.md)). Tres nodos pueden parecer un éxito o un desastre por pura suerte. La prueba principal será entonces una encuesta a los mismos hogares antes, durante y después, en los nodos, en los seis finalistas no sorteados y en los dos grupos del carril liviano. Los homicidios se siguen publicando como alarma. Aun con la encuesta, tres nodos permiten ver diferencias grandes, no pequeñas.
+
 ## 3.7 Plazo de revisión: que una Ola 1 estancada no congele a todos (nuevo)
 
 El activador por resultado tiene un riesgo: si la Ola 1 se atasca, las olas siguientes, y los municipios que esperan, quedan congelados indefinidamente. La regla de revisión lo evita sin romper la disciplina del activador.
@@ -429,6 +455,19 @@ El activador por resultado tiene un riesgo: si la Ola 1 se atasca, las olas sigu
 - El diagnóstico distingue dos causas: **atraso de ejecución** (corregible: se activan los protocolos de destrabe del Frente VIII) o **falla de modelo** (repensar el diseño antes de insistir).
 - **Si el diagnóstico concluye falla de modelo, se cambia el modelo, no solo sus parámetros.** Lo mismo si el nodo prende pero la violencia se corre a los vecinos, o si el empleo se cae al retirar el equipo. La [gobernanza](../GOVERNANCE.md) reconoce esa prueba como razón suficiente.
 - No es expansión automática (no se premia el atraso) ni congelamiento indefinido (no se castiga a quienes esperan por un atraso que es de ejecución, no de concepto).
+- **El atraso de ejecución también tiene límite.** Un modelo que solo funciona con una ejecución casi perfecta no le sirve a este Estado. Si dos de los tres nodos fallan por ejecución, cuenta como falla del modelo.
+
+### Qué haría abandonar la idea
+
+Quien lleva mucho tiempo con una idea termina encontrando razones para conservarla. La defensa es escribir antes de empezar qué la tumbaría. El nodo se abandona o se reemplaza si pasa cualquiera de estas cosas:
+
+1. Se acabó la prórroga (mes 48, o 60 si hubo sabotaje verificado) y ninguno de los tres nodos llegó a Fase 1.
+2. El carril liviano logra al menos la mitad de la mejora con una fracción de la plata.
+3. La violencia sube en los vecinos de dos de los tres nodos más que en la región, y el tercero independiente la atribuye al nodo.
+4. Un año después de retirar el equipo, se perdió más de la mitad del empleo adicional o de las funciones entregadas a la alcaldía.
+5. Nadie firma quién paga la operación. En ese caso el nodo ni siquiera se abre.
+
+Quien evalúa no puede haber ayudado a diseñar los nodos, y publica primero, sin pasar por el Gobierno. Los números son propuesta y se cierran antes del primer desembolso. Después no se mueven.
 
 ## 3.8 El nodo es ejecución de alta precisión: su mayor fortaleza y su mayor riesgo
 

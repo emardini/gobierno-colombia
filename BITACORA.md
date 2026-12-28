@@ -425,3 +425,13 @@ El autor vio la cuenta y mantuvo el techo. Es una decisión legítima, y obliga 
 El autor dijo de dónde debía salir una reforma, si había que hacerla: de la tierra que no produce, de la gran riqueza, del juego, el licor, el cigarrillo y el lujo, sin tocar a la gente de a pie y peleando duro contra el contrabando. Al ponerle números aparecieron dos sorpresas. La ley de diciembre ya cobraba la mitad de la lista. Y la otra mitad, siendo la más justa, sumaba muy poco al lado de lo que el plan necesita.
 
 El contrabando también se veía distinto de cerca. La mayor parte no cruza una trocha de noche: entra por el puerto, de día y con papeles, declarado por menos de lo que vale. Eso cambió la pelea, que pasó de pedir más cárcel a cuidar la aduana y seguir al que pone la plata.
+
+## v1.91: El miedo a estar enamorado
+
+El autor llevaba más de un año con los nodos y dijo que temía no poder verlos con distancia. La sospecha era justa, y alcanzaba también al asistente que ayudó a escribirlos.
+
+La prueba apareció rápido. El plan afirmaba que nadie había evaluado con rigor la Consolidación Territorial, y la evaluación existía, con encuestas en Tierralta y Valencia, los municipios que el plan usa de ejemplo. No la habíamos buscado porque la frase nos convenía. Había otras señales del mismo mal: un dato sobre familias usado para pedirle paciencia a un municipio, y tantas excepciones a la regla de salida que el nodo no podía perder.
+
+La revisión no tumbó la idea ni la confirmó. Mostró que lo más parecido no tiene éxito demostrado, y que lo que sí ha durado empezó en lugares con más ventajas. Entre defender el nodo y borrarlo quedaba una tercera salida: ponerlo a competir. Un sorteo, una versión barata al lado y unos números que no se mueven después.
+
+También cambió para qué sirve. Si se mide por empleos, el nodo es una mala compra. Solo se justifica si deja un Estado que se sostiene, y esa es la pregunta que ahora tiene que contestar.

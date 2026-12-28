@@ -98,7 +98,7 @@ Los datos 2025-2026: Colombia cayó al puesto 99 del IPC; la Contraloría abrió
 
 ## 13.8 Los ocho mecanismos de diseño
 
-**Mecanismo 1: Subasta de puntaje para selección de nodos.** Los municipios "compiten" contra el IPN publicado antes de que nadie sepa quién califica. El gobierno escoge entre los nueve primeros. Si quiere incluir un aliado que no quedó ahí, debe justificarlo en público, y no puede si el municipio está en rojo: el costo reputacional supera el beneficio político.
+**Mecanismo 1: Subasta de puntaje para selección de nodos.** Los municipios "compiten" contra el IPN publicado antes de que nadie sepa quién califica. Entre los nueve primeros decide un sorteo público. En la Ola 1 nadie puede entrar por fuera de él. En las siguientes, incluir a un aliado que no quedó exige justificarlo en público, y no se puede si el municipio está en rojo: el costo reputacional supera el beneficio político.
 
 **Mecanismo 2: Torneo con retroalimentación para Jóvenes en Paz.** Las organizaciones compiten por contratos de 6 meses con propuestas diferenciadas; todas miden el mismo indicador (empleabilidad a 12 meses + ausencia de reclutamiento, verificado en PILA + Policía). Las tres mejores reciben contratos del doble; las que no demuestran resultado se descontinúan. Produce información sobre qué funciona en qué territorio y competencia que baja costos.
 

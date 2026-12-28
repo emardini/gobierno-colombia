@@ -212,7 +212,17 @@ Además de la canasta y del piloto de empleo garantizado, que se pagan con el pr
 | Dos líneas de origen | Asistencia para certificar hilo y tela antes de que entre en vigor el arancel cero | Ejecución (MinComercio, ProColombia) | Año 1 |
 | Talleres satélite formales | La marca que recibe apoyo responde por la afiliación de sus talleres, verificada en PILA | Contrato de apoyo | Años 1 y 2 |
 
-El apoyo exige dos llaves: empleo formal neto medido en PILA, como en el [Frente I](../frentes/frente-01-empleo.md), y al tercer año calidad y precio cercanos a los internacionales, medidos por un tercero. La exportación se publica como resultado y no como requisito. Los umbrales de calidad se exigen de entrada a la empresa mediana y grande, y por etapas a la pequeña. Quien no cumpla, pierde el apoyo.
+El apoyo exige dos llaves: empleo formal neto medido en PILA, como en el [Frente I](../frentes/frente-01-empleo.md), y al tercer año ventas ganadas en competencia. La exportación se publica como resultado y no como requisito. Los umbrales de calidad se exigen de entrada a la empresa mediana y grande, y por etapas a la pequeña. Quien no cumpla, pierde el apoyo.
+
+**Ventas ganadas en competencia.** Corea ató la ayuda a exportar, y eso tenía una ventaja: afuera nadie compra por favor. Colombia no puede atar la ayuda a exportar, porque la OMC lo prohíbe. Sí puede exigir lo que esa regla buscaba, que un comprador libre escoja el producto. Al tercer año, la mediana y la gran empresa apoyadas deben mostrar tres cosas:
+
+- Al menos la mitad de las ventas de la línea apoyada va a compradores que no son el Estado ni empresas del mismo dueño.
+- Esos compradores podían comprar el equivalente importado.
+- El precio no pasa de 10% por encima de ese equivalente, sin contar arancel, con una calidad certificada por un laboratorio independiente.
+
+Vender en Medellín o en Miami vale igual, y así la ayuda no queda condicionada a exportar. El verificador publica el resultado y, si falta una de las tres, el desembolso siguiente no sale. Ningún ministro puede prorrogarlo. La única pausa, de un año, es para una caída del precio mundial que golpee a todo el sector. Lo ya recibido se devuelve según el contrato.
+
+La regla no toca a la tienda, la microempresa, el campesino ni la cooperativa pequeña. Tampoco a la defensa, que se mide por soberanía. La compra pública sirve para arrancar, y por eso la mitad de las ventas puede venir de ahí. Los porcentajes son una propuesta, y un abogado de comercio debe confirmar que la regla no se lee como una ayuda a exportar disfrazada: el [acuerdo](https://www.wto.org/ENGLISH/docs_e/legal_e/24-scm.pdf) también prohíbe la que lo es de hecho. En Corea las industrias escogidas [conservaron la ventaja](https://arxiv.org/abs/2505.20566v1) después de la ayuda, pero ese estudio no separa cuánto se debió a la disciplina. Eso sigue siendo una interpretación.
 
 ## La honestidad de siempre
 
