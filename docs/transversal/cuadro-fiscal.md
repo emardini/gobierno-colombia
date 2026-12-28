@@ -197,6 +197,8 @@ Son unos $16 billones acumulados en cuatro años, cerca de 0,8% del PIB. Sin di�
 
 El crédito para la microempresa urbana usa $0,14 a $0,20 de los $0,5 billones de banca de desarrollo y garantías, y entre la mitad y dos terceras partes no vuelven. Extenderlo costaría entre $0,7 y $1,0 billones al año, sin fuente ([Frente XII](../frentes/frente-12-ciudades-turismo.md), 12.3 G).
 
+De esos mismos $0,5 billones saldrían, por una sola vez, hasta $11.500 millones para el fondo regional piloto donde los hogares compran cuotas de empresas de su zona ([Crecer y repartir](crecer-y-repartir.md)). La contribución de valorización ([Frente IX](../frentes/frente-09-infraestructura.md), 9.5) vale cero en este cuadro mientras no entre en caja.
+
 El primer presupuesto exige cuidado. El proyecto para 2031 lo presenta en julio de 2030 el gobierno saliente. Las comisiones económicas pueden devolverlo antes del 15 de agosto, y el gobierno nuevo presenta entonces el suyo antes del 30, con los doce giros completos ([Decreto 111 de 1996](https://www.unidadvictimas.gov.co/wp-content/uploads/Documentos/decretos/DECRETO_111_1996.pdf), art. 56). Si no lo devuelven, los giros se piden en el primer debate, porque a falta de ley rige el proyecto con esos cambios (art. 59).
 
 **Lo que está por fuera de la tabla.** Quedan $1,4 billones de compras de tierra anteriores sin pagar, por el monto que pase la auditoría, y la reserva rotativa de fertilizantes, que inmovilizaría entre $0,19 y $0,37 billones en producto. Las compras de TES por el Banco de la República y el crédito con garantía pública no aparecen porque no son ingreso ([Financiar el desarrollo](financiacion-del-desarrollo.md)). La salud tampoco está sumada y tiene cuenta propia, en la sección siguiente.

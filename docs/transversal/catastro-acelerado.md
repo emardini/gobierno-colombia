@@ -80,6 +80,8 @@ La protección actual tiene huecos que importan. La Ley 1995 de 2019 limita el a
 
 En la zona rural ese tope tampoco ampara a los predios de más de 100 hectáreas. Ahí hay más margen para la tarifa progresiva de lo que dice hoy el Frente II, aunque siguen el tope de la Ley 44 de 1990 y la tarifa general máxima de 16 por mil.
 
+La [valorización](../frentes/frente-09-infraestructura.md) (9.5) es un cobro distinto, de una sola vez y por una obra concreta. No arranca donde haya una pelea abierta por avalúos, para que nadie vea dos cobros por la misma tierra y culpe al catastro.
+
 La secuencia es esta:
 
 1. El mapa se inscribe apenas queda en firme y sirve desde ese día para titular, dar crédito y planear.

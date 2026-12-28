@@ -63,6 +63,8 @@ La UPRA encontró [13,3 millones de hectáreas subutilizadas en predios que se p
 
 **Recauda poco, y está bien.** Serían entre $0,2 y $1,3 billones al año, y menos cada año si funciona, porque lo que se busca es que la tierra se use o cambie de manos. El rango es ancho porque no se encontró cuánto vale la tierra grande y subutilizada, y los avalúos están atrasados. La Ley 2646 suspendió además el ajuste de ese atraso (artículo 154), así que cobrar sobre el valor real espera al catastro. El riesgo es tumbar monte para simular uso: el bosque no cuenta como tierra ociosa, y talar para salir del impuesto lo duplica.
 
+La ganancia que una obra pública le deja a la tierra vecina se cobra por otra vía, la [contribución de valorización](../frentes/frente-09-infraestructura.md) (9.5): una sola vez, máximo 35% de esa ganancia y con el pequeño por fuera. No necesita esta reforma ni suma en sus cuentas.
+
 ### Patrimonio, con el umbral muy arriba
 
 El impuesto desaparece en 2027. En 2025 lo debía quien tuviera más de 72.000 UVT, y lo pagaron [29.244 personas](https://www.elcolombiano.com/negocios/impuestos-al-patrimonio-reforma-tributaria-ley-de-rescate-MB45112493). La propuesta es cobrarlo solo por encima de 239.000 UVT, unos $13.300 millones de 2027. En 2024 había 3.240 declarantes de ese tamaño. Nueve de cada diez que pagaban dejarían de hacerlo, incluida la familia con un apartamento valorizado y unos ahorros.
