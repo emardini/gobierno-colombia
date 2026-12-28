@@ -82,7 +82,7 @@ El empleo en un nodo no apareció porque alguien lo decretó. Apareció porque, 
 
 | Fase | Nombre | Acciones concretas | Activador para siguiente fase |
 |---|---|---|---|
-| 0 | Preparación | Seguridad + presencia institucional + catastro y titulación del núcleo productivo + piso básico universal | Títulos del núcleo productivo de Fase 1 en firme (no el 80% del municipio); homicidios en descenso sostenido 6 meses, sin señales de que la calma la imponga un grupo armado (3.3.1); al menos un contrato de compra o ventas comprobadas |
+| 0 | Preparación | Seguridad + presencia institucional + arreglo de la ruta por donde sale la producción + catastro y titulación del núcleo productivo + piso básico universal | Títulos del núcleo productivo de Fase 1 en firme (no el 80% del municipio); homicidios en descenso sostenido 6 meses, sin señales de que la calma la imponga un grupo armado (3.3.1); ruta transitable todo el año; al menos un contrato de compra o ventas comprobadas |
 | 1 | Activación | Conectividad ancla + capacitación + garantías de crédito + ventanilla única + compras públicas como demanda ancla | >200 empleos formales netos en PILA, **adicionales** frente a municipios comparables; al menos 1 empresa ancla operando; sin aumento de la violencia en los municipios vecinos atribuible al nodo |
 | 2 | Consolidación | Inversión privada atraída, cooperativas formadas, medición de empleo persistente | Empleo formal adicional sostenido 12 meses; predial cubriendo >50% gasto municipal básico |
 | 3 | Graduación | Baja intensidad estatal; recursos reciclados al siguiente nodo | Indicadores Fase 2 sostenidos 24 meses, los **últimos 12 sin el equipo extraordinario**; las cinco funciones del nodo en manos de la alcaldía o de la entidad local que las opera (3.4.1c); quién paga la operación, por escrito |
@@ -144,6 +144,18 @@ Son casi las proporciones de antes entre estos tres criterios. La seguridad pas�
 
 **Ir a donde se necesita, con un potencial que se pueda comprobar.** Los programas que dejaron empleo después de la ayuda empezaron donde ya había mercado o trabajadores ([Frente VIII](frentes/frente-08-capacidad-estatal.md)). Para entrar a los nueve basta con mostrar que el potencial existe: un producto que la tierra o la gente del lugar puede dar, y una ruta posible para llevarlo a un mercado, revisados por alguien distinto a la alcaldía. Tener ya un comprador suma puntos y no es requisito, porque exigirlo dejaría por fuera a los que más necesitan el nodo. Conseguirlo es tarea del nodo durante la preparación. Si al mes 18 no hay al menos un contrato de compra o ventas comprobadas, no empieza la inversión productiva grande, y al mes 36 se aplica la misma salida que a los demás. El municipio sin un potencial comprobable recibe servicios, giros y apoyo para trabajar donde haya más demanda.
 
+**La vía se mira antes de escoger.** Una vía demora, y el nodo tiene 36 meses para mostrar empleo. Si la producción depende de una carretera que no existe, el reloj se acaba antes de que la prueba empiece. Por eso un ingeniero distinto a la alcaldía y al nodo responde una pregunta antes del sorteo: ¿la producción puede salir todo el año a más tardar en el mes 18, por carretera, río o avión?
+
+| Qué falta | Qué se hace |
+|---|---|
+| Nada, o arreglos en una ruta que ya existe: puntos críticos, puentes cortos, placa huella en las cuestas, mantenimiento | Puede entrar al sorteo |
+| Una obra grande que ya está en construcción, con plata, predios y permisos resueltos | Entra si el ingeniero calcula que se entrega antes del mes 18 |
+| Una obra grande que no ha empezado | No entra en esta ola. Queda en la fila, con los estudios de la vía contratados desde ya, y conserva el piso universal |
+
+El cálculo usa lo que han demorado obras parecidas y no lo que dice el contrato. En 192 convenios de caminos con juntas comunales, los tres meses previstos se volvieron [diez en promedio](https://www.portafolio.co/economia/infraestructura/contraloria-identifica-48-hallazgos-fiscales-por-1-513-millones-en-el-programa-caminos-comunitarios-484497). A ese ritmo, un arreglo contratado en el tercer mes termina hacia el mes 13, y quedan cinco de margen. Con una carretera grande no hay margen que alcance: la concesión Mulaló-Loboguerrero, de 32 kilómetros, empezó en 2015 y en [agosto de 2026](https://www.valoraanalitik.com/?p=602438) no había arrancado la obra principal. Es un caso extremo, pero muestra el tamaño del riesgo.
+
+Esta regla deja por fuera a municipios que necesitan mucho el nodo, justo porque nadie les hizo la vía. Es un costo real. Se prefirió a la otra salida, darles más plazo a los nodos sin vía, porque el atraso de una obra se puede alegar siempre y ningún nodo fracasaría nunca. Si la ruta que se prometió no queda lista, cuenta como atraso de ejecución y no agrega prórrogas a las de la sección 3.4.3.
+
 **Que no gane siempre el caso fácil.** Escoger solo municipios en verde daría buenos resultados y probaría poco, porque el problema que el plan quiere resolver está donde el Estado falta. Al menos uno de los tres nodos sale de los amarillos, además del nodo de aprendizaje en zona dura. Los resultados se publican al lado de la dificultad inicial de cada uno.
 
 **Que la capital no tape al resto.** En Montería, con unos [585.000 habitantes](https://telencuestas.com/censos-de-poblacion/colombia/2026/cordoba/monteria), 200 empleos formales se pierden entre los que aparecen y desaparecen cada mes. La capital puede prestar hospital, mercado y universidad, pero la necesidad y la seguridad se miden en los municipios que recibirán la inversión, y los 200 empleos se cuentan solo allí. Lo que pase en la capital se publica aparte.
@@ -184,6 +196,19 @@ Fijada la lista del IPN y elegidos los nodos, la velocidad es la única protecci
 
 Los tres nodos no arrancan el mismo día. Entra uno cada tres meses, con los tres en marcha dentro del primer año, y los 100 días de la tabla se cuentan desde el arranque de cada uno. Así ninguno empieza con el equipo a medias y el primero le ahorra errores al segundo. Los convenios con las alcaldías de los tres quedan firmados antes de finales de junio de 2031, porque la ley de garantías cierra esa puerta cuatro meses antes de las elecciones regionales.
 
+**Entran juntas, pero no todas esperan lo mismo.** El autor considera que lo que más frena a estas regiones es la seguridad y las vías. Eso ordena el trabajo de la preparación sin poner las piezas en fila, porque esperar a que la vía esté lista para empezar lo demás haría perder más de un año.
+
+| Cuándo | Qué se hace |
+|---|---|
+| Desde la primera semana | Seguridad en el casco urbano, el núcleo productivo y la ruta que los une |
+| Desde el tercer mes | Arreglo de esa ruta, empezando por el punto que más días la cierra |
+| Al mismo tiempo | Títulos, formación, asistencia técnica y crédito pequeño para lo que ya se produce y ya se vende |
+| Solo con la ruta abierta | La planta, el centro de acopio grande y el crédito que se paga únicamente si pasan camiones |
+
+La seguridad de la ruta no es un detalle. En los municipios con placa huella hubo más ataques armados dos años después, y mucho menos cerca de una brigada ([Frente IX](frentes/frente-09-infraestructura.md), 9.5). Los cultivos nuevos de árbol, como el cacao o el café, tampoco resuelven la meta del mes 36, porque tardan años en dar. Los 200 empleos tienen que salir sobre todo de lo que ya se produce.
+
+La plata obliga a escoger bien el punto. Los $4.000 a $8.000 millones al año previstos para vías y conectividad en cada nodo alcanzan, si todo se fuera en placa huella, para [entre 3,5 y 7 kilómetros](https://colaboracion.dnp.gov.co/CDT/PublishingImages/Planeacion-y-desarrollo/2023/noviembre/pdf/Inversion-de-recursos-publicos-en-infraestructura-de-vias-terciarias.pdf) a precios de 2020, y para menos hoy. Eso arregla los peores pasos de una ruta. No hace una vía.
+
 **Prometer poco, con fecha, y cumplirlo.** Al arrancar, cada nodo publica entre tres y cinco entregas, cada una con fecha, responsable y costo. Se escogen con el Consejo de Nodo y se anuncian solo cuando tienen plata asignada. Lo demás se trabaja sin prometerlo. Si una entrega se atrasa, el Gerente explica en público por qué y pone fecha nueva, y el atraso queda registrado. La razón es un experimento de Medellín en el que llevar más Estado a los sectores donde era débil no mejoró nada, y allí las entidades incumplieron el doble (Frente VIII).
 
 **Terminar antes de empezar.** Ningún nodo abre obra nueva mientras tenga una inconclusa que se pueda terminar. En los primeros 45 días se revisa cada obra parada del municipio y se decide si se termina, se cierra o se demuele, con concepto técnico, jurídico y financiero. La [Ley 2020 de 2020](https://relatoria.colombiacompra.gov.co/normativa/ley-2020-de-2020) ya obliga a registrar las obras inconclusas y a decidir qué hacer con ellas, pero no pone plazo ni da prioridad a terminarlas. El nodo agrega las dos cosas. En Ghana, donde cerca de un tercio de las obras locales nunca se acaba, el fondo que exigía terminar antes de empezar completó 78,5% de sus proyectos en tres años, frente a 64% del fondo que no lo exigía ([Williams, 2016](https://thedocs.worldbank.org/en/doc/105341466186382250-0050022016/original/MartinWilliamsUnfinishedDevelopmentProjects160531.pdf)).
@@ -197,7 +222,7 @@ Hay tres excepciones: las emergencias, el agua potable y la salud que no dan esp
 | 15-30 | Interventoría nacional independiente + primer desembolso a la fiducia | DNP + Colombia Compra + MinHacienda | Publicación SECOP; comprobante en tablero público | Amarillo |
 | 15-45 | Revisión de obras inconclusas del municipio y publicación de las 3 a 5 entregas con fecha | Gerente de nodo + alcaldía + interventoría | Lista de obras con decisión (terminar, cerrar o demoler) y entregas publicadas en el tablero | Amarillo |
 | 30-60 | Inicio catastro multipropósito (brigadas Servicio Nacional de Vida + IGAC) | IGAC + Servicio Nacional de Vida | % hectáreas en plataforma de trazabilidad | Amarillo |
-| 60-100 | Primeros contratos de obras de Fase 0: primero las inconclusas que se puedan terminar; después conectividad ancla, riego y electrificación | Gerente de nodo + Colombia Compra | Contratos en SECOP con interventoría activa | Amarillo |
+| 60-100 | Primeros contratos de obras de Fase 0: primero las inconclusas que se puedan terminar; después la ruta por donde sale la producción, y luego conectividad ancla, riego y electrificación | Gerente de nodo + Colombia Compra | Contratos en SECOP con interventoría activa | Amarillo |
 | 100 | Primer tablero público de señales tempranas (7 indicadores semanales) | DNP + plataforma trazabilidad | URL pública del tablero | Rojo si no hay tablero |
 
 Alerta roja en los hitos de los primeros 14 días activa revisión del Equipo de Ejecución de Presidencia. Tres semanas consecutivas de retraso en cualquier hito disparan alerta amarilla del Frente XIII.
@@ -391,7 +416,7 @@ La irreversibilidad debe proteger contra la reversión clientelista o de revanch
 
 | Corte | Qué debe haber | Si no se cumple |
 |---|---|---|
-| Mes 18 | Dos de cada tres entregas prometidas, con máximo seis meses de atraso. Juez, médico y maestros en su puesto. Primeros títulos del núcleo productivo en firme. Un contrato de compra o ventas comprobadas | Se cambia el Gerente o el plan de trabajo, y no se abren obras nuevas |
+| Mes 18 | Dos de cada tres entregas prometidas, con máximo seis meses de atraso. Juez, médico y maestros en su puesto. Primeros títulos del núcleo productivo en firme. La ruta de salida transitable todo el año. Un contrato de compra o ventas comprobadas | Se cambia el Gerente o el plan de trabajo, y no se abren obras nuevas |
 | Mes 36 | Fase 1: 200 empleos formales adicionales y ningún aumento de la violencia en los vecinos atribuible al nodo | Diagnóstico independiente (3.7). Hay una sola prórroga, de 12 meses, y solo si la distancia con los municipios de comparación viene creciendo a favor del nodo |
 | Mes 60 | Empleo adicional sostenido 12 meses, al menos la mitad de las ventas de la empresa ancla a compradores distintos del Estado y dos de las cinco funciones en etapa 3 (3.4.1c) | Salida ordenada. No hay segunda prórroga |
 
@@ -481,6 +506,8 @@ Quien lleva mucho tiempo con una idea termina encontrando razones para conservar
 4. Un año después de retirar el equipo, se perdió más de la mitad del empleo adicional o de las funciones entregadas a la alcaldía.
 5. Nadie firma quién paga la operación. En ese caso el nodo ni siquiera se abre.
 
+Estas cinco son para los nodos. Las señales de que el plan le está haciendo daño al país entero están en [Riesgos y límites](cierre/riesgos-limites.md).
+
 Quien evalúa no puede haber ayudado a diseñar los nodos, y publica primero, sin pasar por el Gobierno. Los números son propuesta y se cierran antes del primer desembolso. Después no se mueven.
 
 ## 3.8 El nodo es ejecución de alta precisión: su mayor fortaleza y su mayor riesgo
@@ -556,7 +583,7 @@ Un nodo se gradúa entre el año 6 y el 10 (ver el costeo en [Cuadro Fiscal](tra
 
 | Entregable a 4 años | Por qué es verificable y no depende del Congreso |
 |---|---|
-| Los tres nodos de Ola 1 en Fase 0 completa: seguridad, presencia institucional y títulos del núcleo productivo | Es lo que el Ejecutivo controla directo; se mide con datos públicos (homicidios, predios titulados, presencia de juez y médico) |
+| Los tres nodos de Ola 1 en Fase 0 completa: seguridad, presencia institucional, ruta de salida abierta y títulos del núcleo productivo | Es lo que el Ejecutivo controla directo; se mide con datos públicos (homicidios, predios titulados, presencia de juez y médico) |
 | Al menos el primer nodo en Fase 1: 200 empleos formales netos y adicionales en PILA y una empresa ancla operando | PILA es dato duro y mensual; el empleo formal neto es el indicador que ningún discurso puede fingir |
 | El piso universal entregado a todo el país, no solo a los nodos | Giro directo en salud, ventanilla única de formalización, ancla fiscal recuperada: todo por decreto y gestión, visible para el 80% urbano desde el año 1 |
 | Los tableros públicos a 100 días funcionando en cada nodo | La transparencia misma es el entregable: cualquier ciudadano ve el avance o el atraso en tiempo real |

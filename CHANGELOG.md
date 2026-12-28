@@ -2,6 +2,17 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.94] La vía demora, y el plan también puede hacer daño
+
+El autor señaló la seguridad y las vías como los principales frenos, recordó que las vías demoran, y dijo que más desempleo o destrucción de empresas lo harían dudar de sus políticas. Los plazos, umbrales y consecuencias son propuesta.
+
+- **Selección de nodos (Columna vertebral, 3.3.1):** no entra al sorteo un municipio cuya producción no pueda salir todo el año a más tardar en el mes 18. El atraso de la vía no da más plazo. El costo, escrito: quedan por fuera lugares que necesitan mucho el nodo.
+- **Orden (3.1 y 3.3.3):** la ruta de salida pasa a la Fase 0, después de la seguridad y al tiempo que títulos, formación y crédito pequeño. La planta y el crédito grande esperan la ruta. Corrige un vacío: la tabla de fases no nombraba la vía, y el Cuadro fiscal la ponía en la Fase 1.
+- **Corte del mes 18 (3.4.3):** suma la ruta transitable.
+- **Señales para todo el país (Riesgos y límites):** desempleo, empresas con más de 10 trabajadores y empleo formal, con número, plazo, comparación y qué se retira. Se restan los puestos que paga el plan.
+- **Costo:** ninguno nuevo en la vía. Se aclara que la plata prevista alcanza para 3,5 a 7 kilómetros de placa huella al año. Los estudios para los municipios que quedan en la fila no están costeados.
+- Fila 65 de Fundamentos y ajustes en Hitos, Cuadro fiscal, resumen y preguntas.
+
 ## [1.93] De empleados a dueños
 
 Sale de un documento del autor sobre capitalismo democrático. Son decisiones suyas incluir las tres piezas, el tope de 35% en la valorización, el 20% que el Estado pone y pierde primero, y el nombre. Lo demás (exenciones, plazos, topes por empresa y por hogar, piloto) es propuesta. El núcleo no cambia.
