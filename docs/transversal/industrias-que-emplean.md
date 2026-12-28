@@ -8,6 +8,16 @@ Un motor también puede prender y apagarse, y por eso se proponen dos reglas. La
 
 Las máquinas que pide la agroindustria son el puente hacia la industria propia, y comparten oficios con la defensa: soldadura, mecanizado, motores y electrónica. La meta es repararlas, luego fabricarlas y algún día exportarlas.
 
+## De empleados a dueños
+
+La imagen del motor explica cómo se prende. Falta decir de quién será cuando ande solo. Un país puede crecer y seguir siendo de los mismos: la planta exporta, la vía llega, la tierra sube de precio, y quien trabajó recibe un salario mientras otro se queda con todo lo que aumentó de valor.
+
+La propuesta es que cada pieza que el Estado enciende deje dueños. El campesino, con [su título](redistribuir-tierra-sin-conflicto.md). El trabajador, con una parte de la ganancia y [acciones de su empresa](crecer-y-repartir.md). El productor, con su cooperativa. El vecino, con una [cuota de las empresas de su región](crecer-y-repartir.md). El Estado pone la chispa y el riesgo del comienzo, y donde haya puesto capital vende su parte cuando el negocio camina.
+
+**Retirarse tiene una prueba**, la misma del motor: las ventas y el empleo formal crecen dos años seguidos mientras baja la inversión pública que los apoya. Cumplida, el Estado ofrece su participación primero a los trabajadores y a los habitantes de la región, en cuotas pequeñas y a un precio fijado por un tercero. La escuela, el juez, el agua y la seguridad no se retiran, porque son derechos y no negocios.
+
+**La propiedad no reemplaza el salario ni la pensión.** Quien vive al día no puede volverse inversionista por decreto. Primero va el empleo con buen salario, después un ahorro para emergencias y solo entonces una cuota de dueño.
+
 ## A quién hay que emplear
 
 En octubre de 2026 el desempleo fue de 8,4%, unos 2,2 millones de personas (cálculo propio con los 24,05 millones de ocupados). La tasa es de 11,1% entre las mujeres y de 6,4% entre los hombres. En 2025, 43,5% de los desocupados tenía como máximo nivel la educación media. Quien busca trabajo hoy es, con mucha frecuencia, una persona bachiller, y las mujeres lo encuentran menos.
@@ -134,7 +144,7 @@ Con menos plata, el orden importa más. Entran primero las opciones que contrata
 | Empleo garantizado en los nodos | $1,2 billones | 25.000 | Contratación directa donde el Estado ya está llegando |
 | Mejoramiento de vivienda | $1,0 billón | 4.900 a 9.200 | Mercado para carpintería, muebles y materiales del país |
 | Cuadrillas de vías rurales y restauración, fuera de los nodos | $0,8 billones | 3.900 a 14.700 | Baja el costo de sacar la cosecha |
-| Capital para la banca de desarrollo | $0,5 billones | Se cuentan en la industria | Puede respaldar entre $3 y $3,5 billones de crédito que se recupera. De ahí salen también $0,14 a $0,20 billones para la microempresa urbana ([Frente XII](../frentes/frente-12-ciudades-turismo.md), 12.3 G), lo que baja ese crédito a entre $1,8 y $2,5 billones |
+| Capital para la banca de desarrollo | $0,5 billones | Se cuentan en la industria | Puede respaldar entre $3 y $3,5 billones de crédito que se recupera. De ahí salen también $0,14 a $0,20 billones para la microempresa urbana ([Frente XII](../frentes/frente-12-ciudades-turismo.md), 12.3 G), lo que baja ese crédito a entre $1,8 y $2,5 billones. El [fondo regional piloto](crecer-y-repartir.md) toma otros $11.500 millones como máximo, por una sola vez |
 | **Total** | **$5,0 billones** | **61.000 a 77.000** | |
 
 *El reparto es una propuesta y se puede mover. Los empleos son órdenes de magnitud con los mismos supuestos de la tabla anterior.*

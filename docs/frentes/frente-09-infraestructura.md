@@ -51,3 +51,38 @@ Con ese molde, cinco apuestas de alto retorno y de las que un país puede sentir
 Dos apuestas de esta familia viven, con razón, en otros frentes, y aquí solo se nombran para que el mapa quede completo: la energía barata y limpia que abarata todo lo demás (sobre todo la geotérmica del cinturón volcánico, con el proyecto Nereidas ya aprobado) está en el [Frente XV](frente-15-medio-ambiente.md), y la fibra óptica troncal como bien público que habilita educación, salud y trabajo remoto en la periferia, en el Frente XII y la plataforma de trazabilidad.
 
 Y la verdad más incómoda para un frente de concreto, que conviene decir de frente: la infraestructura de mayor retorno documentado no es de concreto. Es la primera infancia. La evidencia de Heckman cifra el retorno de los programas integrales de 0 a 5 años cerca del 13% anual por niño, vía mejor salud, empleo e ingreso décadas después, mejor que cualquier autopista. Esa inversión vive en los frentes social y de educación, pero pertenece a esta conversación: preparar el futuro es más que asfalto. El problema de todas estas apuestas es el mismo, y por eso la capa se blinda: su retorno tarda más que un período de gobierno, así que siempre pierde ante el corte de cinta, y la única forma de que sobrevivan es medirlas por estructuración y entregarlas armadas al siguiente gobierno, no enterradas.
+
+## 9.5 Valorización: que ponga más quien más gana con la obra
+
+Cuando el Estado abre una vía, la tierra de al lado vale más sin que su dueño haya hecho nada. La contribución de valorización recupera una parte de esa ganancia. No es el predial: se cobra una sola vez, por una obra concreta.
+
+Colombia la usa desde 1921 y sabe hacerla bien. En Manizales, tras unas obras viales, cerca de 80% del cobro se pagó durante el primer año ([Borrero, 2011](https://www.lincolninst.edu/es/publications/articles/evaluacion-la-contribucion-valorizacion-en-colombia/)). También sabe hacerla mal. En la vía Barranquilla-Cartagena, el Tribunal del Atlántico [suspendió el cobro en 2025](https://www.eluniversal.com.co/cartagena/2025/06/03/lo-que-sigue-tras-la-suspension-del-cobro-de-valorizacion-en-la-via-del-mar/) porque no se discutió bien con la gente quién ganaba y quién podía pagar.
+
+**El límite que puso la Corte.** En 2025 la Corte Constitucional tumbó la norma que permitía aprobar el cobro nacional hasta cinco años después de abrir la obra ([C-244 de 2025](https://www.corteconstitucional.gov.co/relatoria/2025/C-244-25.htm)). Volvió la regla anterior: la Nación solo puede aprobarlo antes de la obra o mientras se construye. La ley deja repartir el pago hasta en 20 años, con intereses ([Ley 1819 de 2016, artículos 249 y 252](https://normograma.dian.gov.co/DIAN/compilacion/docs/decreto_1255_2022.htm)). De ahí sale el diseño: **se aprueba antes, con la gente, y la primera cuota vence cuando la vía ya sirve.**
+
+| Regla | Propuesta |
+|---|---|
+| Dónde | Obras nacionales que suben mucho el valor del suelo: variantes, accesos a puertos y aeropuertos, vías a zonas turísticas. No se aplica a la placa huella ni al mantenimiento de vías veredales |
+| Quién paga | Grandes predios rurales, lotes de urbanizadores, bodegas, hoteles y comercio grande de la zona beneficiada |
+| Quién no paga | Predios de hasta una Unidad Agrícola Familiar, vivienda de estratos 1 a 3 y quien no tenga capacidad de pago. Los territorios colectivos quedan por fuera. Lo que ellos no pagan lo asume la Nación, y no los demás vecinos |
+| Cuánto | Máximo 35% de lo que el predio ganó por la obra, medido por un avaluador independiente. La ley permite cobrar hasta todo el beneficio; el tope es decisión del autor |
+| Desde qué precio se mide | El valor anterior al anuncio, para que quien compró con información privilegiada no quede protegido |
+| Cuándo | Aprobación antes de la obra, con audiencias en cada municipio. Primera cuota al abrir la vía, y hasta diez años para pagar |
+| Si la obra no se abre | No se cobra, y lo recibido se devuelve con intereses |
+| A dónde va | Al pago de la misma obra, a su mantenimiento y a las vías que la conectan con las veredas, con cuentas publicadas |
+
+Las exenciones se parecen a las que ya fijó [Invías](https://valorizacion.invias.gov.co/docs/abc_valorizacion.pdf) para el Caribe.
+
+**Un ejemplo.** Una finca de 200 hectáreas vale $10 millones por hectárea, $2.000 millones en total. La vía la sube 20%, y el dueño gana $400 millones sin invertir. Pagaría como máximo $140 millones, unos $14 millones al año durante diez años, más los intereses. Los otros $260 millones son suyos. Las cifras son supuestas y solo muestran cómo funciona la regla.
+
+**Quién decide.** La Nación solo cobra por sus proyectos de transporte. En las vías municipales decide el concejo, con normas propias, y allí el cobro [puede hacerse también al terminar](https://minvivienda.gov.co/sites/default/files/documentos/contribucionvalorizacion.pdf). El plan ofrecería ayuda técnica al municipio que quiera usarla con estas mismas protecciones, sin obligarlo.
+
+### Lo que la valorización no resuelve
+
+No paga las obras. En el Caribe, Invías esperaba recoger entre [$850.000 millones](https://www.bluradio.com/regiones/caribe/cobro-de-valorizacion-en-via-cartagena-barranquilla-se-mantendra-en-2026-rg10) y [$1,2 billones](https://valorizacion.invias.gov.co/docs/abc_valorizacion.pdf), según el documento, y el cobro quedó suspendido. Lo más reciente que se encontró sobre ese pleito es de [diciembre de 2025](https://www.eltiempo.com/colombia/barranquilla/atlantico-consejo-de-estado-niega-por-segunda-vez-tutela-del-invias-para-levantar-suspension-del-cobro-de-valorizacion-3517326). El tope de 35% la hace más fácil de defender y recoge menos que lo que la ley permitiría. En el [Cuadro fiscal](../transversal/cuadro-fiscal.md) vale cero hasta que entre en caja.
+
+Puede confundirse con el predial, cuyo cobro nuevo está aplazado para proteger el [catastro](../transversal/catastro-acelerado.md). Por eso no arranca donde haya una pelea abierta por avalúos: el campesino vería dos cobros por la misma tierra.
+
+La vía, además, necesita Estado alrededor. Moreno, Gallego y Vargas encontraron que los municipios con placa huella tuvieron [más ataques armados dos años después](https://urosario.edu.co/periodico-nova-et-vetera/economia/mas-vias-terciarias-mas-productividad-mas-violencia), y que el aumento fue mucho menor cerca de una brigada. No recomiendan dejar de hacer vías; piden instituciones que las acompañen, que es lo que propone el nodo.
+
+Quedan tres dudas. Un tributarista debe confirmar que la primera cuota puede amarrarse a la apertura de la vía y que la devolución con intereses cabe en la norma actual. Y no se halló una medición sólida de cuánto sube la tierra rural en Colombia cuando llega una carretera, así que no se promete un recaudo.

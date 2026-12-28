@@ -2,6 +2,17 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.93] De empleados a dueños
+
+Sale de un documento del autor sobre capitalismo democrático. Son decisiones suyas incluir las tres piezas, el tope de 35% en la valorización, el 20% que el Estado pone y pierde primero, y el nombre. Lo demás (exenciones, plazos, topes por empresa y por hogar, piloto) es propuesta. El núcleo no cambia.
+
+- **Tesis, en Industrias que emplean:** lo que el Estado enciende debe dejar dueños. Cuando un negocio pasa la prueba del motor, el Estado vende su parte, primero a trabajadores y habitantes. La escuela, el juez, el agua y la seguridad no se retiran.
+- **Valorización (Frente IX, 9.5):** el gran propietario devuelve como máximo 35% de lo que gana su tierra por una obra nacional, con la primera cuota al abrir la vía. Por la C-244 de 2025 el cobro se aprueba antes de la obra o durante ella. Vale cero en el Cuadro fiscal.
+- **Ahorro que vuelve dueños (Crecer y repartir):** colchón, TES pequeños y cuota de un fondo regional a prueba. Hasta $11.500 millones por una sola vez, dentro de los $0,5 billones de banca de desarrollo. Falta costear la administración.
+- **Por fuera, por decisión del autor:** la sobretasa predial, los corredores como programa aparte y la cuenta de cuánto vuelve en impuestos por cada $100 emitidos.
+- **Por confirmar:** dos dudas para un tributarista, el tipo de fondo con la Superintendencia Financiera y cuánto sube la tierra rural cuando llega una vía.
+- Filas 63 y 64 de Fundamentos, dos riesgos, dos filas de viabilidad jurídica, y ajustes en Cuadro fiscal, Reforma tributaria, Catastro, resumen, preguntas y presentación.
+
 ## [1.92] Un nodo que cumple abre otro
 
 El autor decidió no esperar siempre a la comparación con el equipo pequeño para abrir más nodos.

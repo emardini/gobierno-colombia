@@ -120,6 +120,40 @@ El plan adopta entonces una medida que hoy casi nadie publica, la **porción lab
 
 **Falta una condición en el régimen de grandes inversiones.** La Ley 2646 de 2026 les ofrece una tarifa de renta de 20% durante 16 años, frente a la general de 35%, y exige inversión mínima y 30% de compras nacionales. En los resúmenes consultados no aparece un número de empleos exigible. Un reglamento puede pedir que se reporten; volverlos requisito para conservar la tarifa necesita ley, y no debe aplicarse a quien ya firmó.
 
+### Ahorro que vuelve dueños
+
+El salario y las acciones llegan a quien tiene contrato en una empresa. Para los demás se propone un camino que cualquier hogar pueda recorrer a su paso. Hace parte de la idea [de empleados a dueños](industrias-que-emplean.md). Los montos, topes y plazos son propuesta; que el Estado ponga 20% del fondo y pierda primero es decisión del autor.
+
+En 2025, 83,9% de los adultos tenía cuenta de ahorros y solo 3,6% tenía un CDT. En el campo disperso el CDT llega a 0,7% ([Banca de las Oportunidades](https://www.bancadelasoportunidades.gov.co/sites/default/files/2026-08/presentacion-rif_2025.pdf)). La gente tiene dónde guardar la plata del mes. Le falta de dónde ahorrar y algo propio en qué invertir cerca de su casa. El camino tiene tres pasos, en orden:
+
+1. **Colchón.** Un ahorro para emergencias, en una cuenta común, disponible cualquier día. No se dirige a ningún proyecto.
+2. **Préstamo a la Nación.** TES en montos pequeños, que [siguen en estudio](financiacion-del-desarrollo.md).
+3. **Cuota de dueño.** Una parte de un fondo regional que invierte en plantas de alimentos, centros de acopio, hoteles y otras empresas de la zona. Nadie llega aquí sin tener al menos un mes de gastos en el primer paso.
+
+**El fondo lo maneja un gestor independiente, escogido por concurso.** El Gerente de Nodo, el alcalde y el gobernador no deciden en qué se invierte. Ninguna empresa recibe más de 10% del fondo. Solo se entra donde ya hay ventas, como pide la regla del motor, y no se rescata a la empresa que perdió otro apoyo por no [ganar ventas en competencia](industrias-que-emplean.md).
+
+**El vecino es el último en perder.** Primero pierde el Estado, después los inversionistas grandes y solo al final el ahorrador pequeño. Con un fondo supuesto de $50.000 millones se ve así:
+
+| Quién | Pone | Si se pierde 20% | Si se pierde 40% |
+|---|---|---|---|
+| Estado | $10.000 millones | Pierde $10.000 | Pierde $10.000 |
+| Inversionistas grandes | $25.000 millones | $0 | Pierden $10.000 |
+| 15.000 hogares, $1 millón cada uno | $15.000 millones | $0 | $0 |
+
+El hogar empieza a perder cuando el fondo pierde más de 70%. Los inversionistas grandes pedirán ganar más por ir delante, así que la cuota del hogar rinde menos. Es el precio de la protección, y se le dice antes de entrar.
+
+Cada persona puede poner hasta 10% de su ingreso anual. Una planta no se vende en un día, de modo que el fondo guarda una reserva y abre una ventana de retiro cada año. Quien pueda necesitar la plata antes debe quedarse en el primer paso.
+
+**Lo que enseñan otros casos.** En Portland, Estados Unidos, los vecinos compran desde US$10 al mes una parte de un centro comercial de su barrio, con garantía bancaria contra pérdidas. Desde 2017 han entrado 328 personas, con dividendos de 7,6% anual en promedio hasta 2022 ([Results for America](https://catalog.results4america.org/case-studies/community-investment-trust-portland-or)). Es un solo edificio, y el banco no ha querido ampliar la garantía. En Colombia, la plataforma a2censo ha movido más de $128.000 millones con unos 15.800 inversionistas, desde $500.000 cada uno ([Vanguardia, octubre de 2026](https://www.vanguardia.com/economia/2026/10/15/mas-de-128000-millones-asi-a2censo-conecta-inversionistas-con-pymes-colombianas/)). Sirve a otro público, y el fondo podría invertir ahí junto a los demás, en las mismas condiciones.
+
+Regalar plata al que ahorra sirve menos de lo que parece. En Tulsa, un programa puso dos dólares por cada dólar ahorrado para comprar vivienda, y a los diez años los participantes no tenían más casa propia que los demás ([Grinstein-Weiss y coautores, 2011](https://www.brookings.edu/articles/ten-year-impacts-of-individual-development-accounts-on-homeownership-evidence-from-a-randomized-experiment)). El ensayo de Lima, citado arriba, tampoco movió mucho. Por eso el aporte público se sortea: a la mitad de los hogares del piloto se le suma 20% de lo que ahorre el primer año, igual que en los [BEPS](https://www.semana.com/economia/macroeconomia/articulo/los-beps-de-colpensiones-llegaron-a-10-anos-cuantos-colombianos-ahorran-con-esta-opcion-que-les-puede-dar-un-ingreso-vitalicio/202530/), y a la otra mitad no.
+
+**Dos cosas que no se harían.** No se castiga el CDT, porque los bancos prestan esa plata a empresas y familias. Y no se crea otra rebaja de impuestos para la pensión voluntaria: la aprovecharían sobre todo quienes más ganan, y la [reforma tributaria](reforma-tributaria.md) busca limitar justamente esos beneficios.
+
+**Cuánto cuesta y cómo se frena.** Un fondo piloto pide hasta $10.000 millones de primera pérdida y, como máximo, $1.500 millones de aportes a los hogares sorteados. Salen de los $0,5 billones de banca de desarrollo que ya están en la canasta de empleo, y ese crédito se reduce en la misma proporción. La administración va aparte y falta costearla. Es un solo fondo durante tres años. Se abre otro únicamente si más de la mitad de los hogares sigue aportando al segundo año, si las cuentas auditadas no muestran favores y si las empresas crecen en ventas y empleo formal.
+
+**El límite.** Quince mil hogares son muy pocos, y la mayoría de los colombianos necesita primero un ingreso que deje algo para ahorrar. El mayor riesgo es político: que un gobierno use el fondo para rescatar empresas amigas con la plata de los vecinos. Si no encuentra buenos negocios, el fondo devuelve la plata. Falta que la Superintendencia Financiera diga qué tipo de fondo puede recibir cuotas pequeñas de hogares con primera pérdida del Estado, porque no se encontró un caso colombiano igual.
+
 ## Cuarto mecanismo: que aporte más quien más gana
 
 Aquí el país acaba de moverse en la dirección contraria. Desde 2027 desaparece el impuesto al patrimonio, y los dividendos de personas residentes dejan de sumarse a la tabla general, donde el tramo más alto quedaba en cerca de 20% después del descuento, para pagar 10% sobre lo que exceda unos $16,7 millones.
@@ -175,6 +209,7 @@ El primer ingreso para bajar esa deuda es el subsidio al diésel, que en 2026 cu
 | Cierre anual y subida gradual entre uno y dos mínimos y medio | Ley | Redactada, a la espera de mayoría y de fuente |
 | Porción laboral como puntaje, participación y mesa de salarios en proyectos apoyados | Contrato y reglas de convocatoria | Desde el primer proyecto |
 | Promover la entrega de acciones a trabajadores | Ley ya vigente; divulgación y asistencia | Año 1 |
+| Fondo regional piloto, con 20% del Estado como primera pérdida | Partida de la banca de desarrollo y concurso para el gestor; tipo de fondo por confirmar con la Superintendencia Financiera | Cuando haya concepto; prueba de tres años |
 | Fiscalización de grandes patrimonios y rentas altas | Ejecución de la DIAN | Año 1 |
 | Medición anual de cuánto redistribuye el Estado | DANE, con academia independiente | Año 1 |
 | Rentas exentas, dividendos, patrimonio y condición de empleo en el RUGE | Ley | Redactada, a la espera de mayoría |

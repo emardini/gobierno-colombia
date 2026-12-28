@@ -441,3 +441,11 @@ También cambió para qué sirve. Si se mide por empleos, el nodo es una mala co
 La regla recién escrita dejaba un hueco: un nodo podía cumplir su meta antes de que se supiera si lo barato servía igual. El asistente recomendó esperar siempre. El autor dijo que no: si un nodo cumple, se abre otro, y con él crece la comparación.
 
 Tiene sentido. Un modelo que cumple y no recibe nada a cambio pierde a quienes lo empujan, y cada apertura trae más municipios contra los cuales medirse. También tiene un costo, que quedó escrito: puede abrirse un nodo que la comparación, meses después, no habría recomendado.
+
+## v1.93: De quién es el motor
+
+El plan explicaba cómo prender la economía y no decía de quién sería cuando anduviera sola. El autor trajo la pregunta en un documento propio: que la gente produzca, ahorre, se vuelva dueña, y que el Estado se retire cuando ya no haga falta.
+
+No entró todo. La sobretasa a la tierra chocaba con el aplazamiento del predial, y la cuenta de cuánto vuelve en impuestos prometía más de lo que su fuente permitía. Quedaron tres piezas. En la valorización el asistente propuso cobrar hasta la mitad de lo que gana la tierra, y el autor lo bajó a 35%. Recoge menos y se defiende mejor ante quien tiene que pagar.
+
+El asistente también se equivocó en el camino. Había recomendado cobrar solo después de que la obra funcionara, hasta que una sentencia de 2025 mostró que la Nación ya no puede aprobar el cobro tan tarde. De ahí salió la regla: se aprueba antes, con la gente, y se empieza a pagar cuando la vía sirve.
