@@ -2,6 +2,20 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.91] El nodo, puesto a prueba
+
+El autor pidió mejorar los nodos y dijo que temía estar enamorado de la idea. Los números y reglas nuevos son propuesta. El principio del nodo no cambia; sí cambia lo que se afirma de él y lo que haría abandonarlo.
+
+- **Corregido, los antecedentes:** el Frente VIII decía que nadie midió con rigor la Consolidación Territorial. USAID la midió, con Tierralta y Valencia adentro, y no encontró el efecto general que buscaba. Tampoco se sostiene llamar fracaso a los PDET: la pobreza multidimensional bajó allí al mismo ritmo que en el país. Sale el dato de 0,3% de pobreza extrema rural, que no tenía fuente.
+- **Corregido, los siete años de paciencia:** venían de programas para familias, no para municipios.
+- **Nueva sección en el Frente VIII, "Qué ha funcionado y qué ha fallado",** en lugar de "Los cuatro ancestros muertos". Compara los nodos con gastar la misma plata sin ellos y aclara que no son la política de empleo.
+- **Selección:** sorteo público entre los nueve finalistas y un potencial productivo comprobable para entrar. El comprador se consigue durante la preparación, a más tardar en el mes 18.
+- **Carril liviano:** equipos de cuatro personas en 15 municipios sorteados, comparados con otros 15, cerca de $16.000 millones al año. El número es decisión del autor. Solo alcanza para ver diferencias grandes, y hay una regla para el resultado dudoso: una sola prórroga de dos años, sin abrir nodos nuevos mientras dure la duda.
+- **Salida:** números a los 18, 36 y 60 meses, límite a las excusas de sabotaje y de mala ejecución, y cinco hechos que harían abandonar la idea.
+- **Traspaso y retiro:** la plata baja por escalones, un acta dice quién paga la operación y se mide a los tres y cinco años. Graduar un nodo ya no depende de que otro haya empezado.
+- **Industria:** el apoyo a la empresa mediana y grande exige ventas ganadas en competencia, adentro o afuera, con retiro automático. No se ata a exportar porque la OMC lo prohíbe.
+- Filas 5, 60, 61 y 62 de Fundamentos, ejercicio de azar en el Anexo B y ajustes en Cuadro fiscal, Frentes X y XIII, Gobernanza, resumen, preguntas y presentación.
+
 ## [1.90] La reforma tributaria, con nombre y con cuentas
 
 Las fuentes (tierra improductiva, patrimonio muy alto, juegos, licor, cigarrillo y lujo), la pelea contra el contrabando y la evasión, y no afectar a las clases populares son decisiones del autor. Umbrales, tarifas y reglas son propuesta. El núcleo no cambia.

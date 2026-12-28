@@ -41,3 +41,11 @@ Se probó el paso 1 con diez municipios que el plan menciona o que ayudan a cont
 El caso que importa es Montelíbano. Con la regla anterior tenía la mejor nota en seguridad, y la Defensoría lo ubica en [un "entorno de control hegemónico"](https://alertasstg.blob.core.windows.net/informes/280.pdf) del Clan del Golfo (EGC), igual que a Tierralta. En los dos casi nadie denuncia extorsión, y por eso sumar ese dato sin la regla del silencio habría empeorado el índice.
 
 El ejercicio tiene límites. Las cifras de 2026 son preliminares. Las fuentes se pisan entre sí, porque el índice de victimización ya usa alertas de la Defensoría. "Por verificar" significa que no se encontró una señal suficiente, no que el municipio esté bien. Y el paso 2 no se probó, porque faltan pobreza y empleo actualizados por municipio. Los umbrales (20%, nueve finalistas, tres puntos, diez puntos) son propuesta y deben ensayarse con todo el país antes de usarlos.
+
+## Cuánto cambian los homicidios por azar
+
+El ejercicio que cita la Columna vertebral (3.6) usa los [homicidios de la Policía](https://www.datos.gov.co/resource/m8fd-ahd9.json) en Córdoba y Meta. Compara 2025 y 2026 con 2023 y 2024; como 2026 llega hasta noviembre, se llevó a doce meses. Quedaron por fuera Montería y Villavicencio, y los municipios con menos de cinco homicidios en los dos primeros años. Son 40.
+
+En 40.000 sorteos se tomaron tres municipios y se comparó su cambio con el de los demás de su departamento. Nueve de cada diez resultados cayeron entre 42% menos y 63% más. En la mitad de los casos la diferencia pasó de 20%, y en 13% los tres bajaron 30% o más. Con los 23 municipios que tenían diez homicidios o más, las cifras son 45% y 7%.
+
+Es una ilustración con dos departamentos y no un cálculo formal de precisión. Un nodo puede tener más de un municipio, y eso reduciría algo el azar.

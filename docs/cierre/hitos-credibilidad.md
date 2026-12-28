@@ -32,7 +32,7 @@ Las victorias tempranas no tienen que ser las más grandes, tienen que ser las q
 | Año 3 | Primer nodo de Ola 1 en Fase 1, o diagnóstico independiente publicado | Si a los 36 meses ningún nodo llega a Fase 1, se activa la revisión de la Columna vertebral (3.7) |
 | Año 4 | ≥100.000 empleos formales netos | Netos, persistentes, con adicionalidad. Los nodos aportan muy poco de esta cifra; ver la nota de abajo |
 | Año 4 | Los tres nodos de Ola 1 en Fase 0 completa y al menos uno en Fase 1 | Títulos del núcleo productivo en firme y homicidios en descenso en los tres, sin señales de control armado; en el primero, 200 empleos formales netos y adicionales en PILA y una empresa ancla operando |
-| Año 4 | Ola 2 lista, sin lanzarla | Criterios y municipios candidatos publicados. Si el primer nodo cumple antes el activador, la ola puede empezar antes; es una ganancia posible y no una promesa |
+| Año 4 | Ola 2 lista, sin lanzarla | Criterios y municipios candidatos publicados. Si el primer nodo cumple antes el activador, la ola puede empezar antes, salvo que la comparación con el carril liviano haya quedado en duda; es una ganancia posible y no una promesa |
 | Año 4 | Municipios prioritarios de agua entregados y operando (La Guajira, Tumaco, Buenaventura, Quibdó) | Plantas operando, medido por Contraloría; la meta de 5 millones es del horizonte 5-8 años, no del cuatrienio |
 | Año 4 | Sistema multimodal completo | Río + tren + puertos integrados |
 | Año 4 | Informalidad nacional en descenso medido (la meta ≤44% es de la Visión 2042, no del cuatrienio) | El número más difícil de falsificar y de revertir |
