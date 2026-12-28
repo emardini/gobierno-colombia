@@ -437,6 +437,7 @@ PRESENTACION = 'presentacion.html'
 AL_DIA = (RESUMEN, 'docs/preguntas-de-revisores.md', PRESENTACION)
 _FISCAL = 'docs/transversal/cuadro-fiscal.md'
 _CATASTRO = 'docs/transversal/catastro-acelerado.md'
+_RIESGOS = 'docs/cierre/riesgos-limites.md'
 # (documento manual, texto que cita, sección fuente, texto que debe seguir en la fuente)
 CIFRAS_VIGILADAS = [
     (PRESENTACION, 'de 6,4% del PIB en 2025', _FISCAL, '6,4%'),
@@ -451,6 +452,13 @@ CIFRAS_VIGILADAS = [
     (PRESENTACION, '60.000 familias', 'docs/transversal/redistribuir-tierra-sin-conflicto.md', '60.000 familias en 4 años'),
     (PRESENTACION, 'entre 6 y 10 años', 'docs/05-columna-vertebral.md', '6 a 10 años'),
     (PRESENTACION, '200 empleos formales netos', 'docs/cierre/hitos-credibilidad.md', '200 empleos formales netos'),
+    (PRESENTACION, 'mes 18', 'docs/05-columna-vertebral.md', 'a más tardar en el mes 18'),
+    (PRESENTACION, 'sube un punto o más', _RIESGOS, 'un punto o más por encima'),
+    (PRESENTACION, '3% menos de empresas', _RIESGOS, 'son 3% menos que un año antes'),
+    (PRESENTACION, 'empleo formal cae 2%', _RIESGOS, 'son 2% menos que un año antes'),
+    (RESUMEN, 'suba un punto o más', _RIESGOS, 'un punto o más por encima'),
+    (RESUMEN, '3% menos de empresas', _RIESGOS, 'son 3% menos que un año antes'),
+    (RESUMEN, 'empleo formal caiga 2%', _RIESGOS, 'son 2% menos que un año antes'),
     (RESUMEN, 'entre 0,3 y 0,7 billones al año', _FISCAL, '$0,3 a $0,7 billones al año'),
     (RESUMEN, 'suman cerca de 15 billones', _FISCAL, '**cerca de 15**'),
     (RESUMEN, 'entre 10 y 16 al año', _FISCAL, '**10 a 16**'),

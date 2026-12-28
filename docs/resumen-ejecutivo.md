@@ -1,6 +1,6 @@
 # Estado en el Territorio: resumen ejecutivo
 
-> **RESUMEN.** Síntesis del plan para lectura rápida. El desarrollo completo, las cifras con su fuente y los matices están en cada sección enlazada. Si algo aquí y el detalle difieren, manda el detalle. Al día con la versión 1.94. El plan completo, todo en una página, está en [completo.html](https://emardini.github.io/gobierno-colombia/completo.html).
+> **RESUMEN.** Síntesis del plan para lectura rápida. El desarrollo completo, las cifras con su fuente y los matices están en cada sección enlazada. Si algo aquí y el detalle difieren, manda el detalle. Al día con la versión 1.95. El plan completo, todo en una página, está en [completo.html](https://emardini.github.io/gobierno-colombia/completo.html).
 
 ## La tesis en breve
 
@@ -162,7 +162,7 @@ Los años se cuentan desde la posesión del gobierno que adopte el plan, y antes
 
 ### [Riesgos y límites honestos](cierre/riesgos-limites.md)
 
-Una tabla enumera los riesgos con su probabilidad, señal temprana, umbral de pausa y mitigación. El cierre dice lo que ningún gobierno honesto puede prometer (Colombia sin coca con demanda global, cero muertos, resultados culturales en un período); lo serio es voltear la curva.
+Una tabla enumera los riesgos con su probabilidad, señal temprana, umbral de pausa y mitigación. Además, tres señales avisan si el plan le hace daño al país: que el desempleo suba un punto o más sobre el último año antes de la posesión, que haya 3% menos de empresas con más de 10 trabajadores o que el empleo formal caiga 2% en un año. Cada una debe durar dos trimestres seguidos, y los puestos que paga el plan no cuentan. Si suena una, evaluadores independientes buscan la causa en 60 días y se corrige la medida que hace el daño; si doce meses después la señal sigue encendida, esa medida se retira. Los umbrales son una propuesta y la alarma llega tarde, porque los datos de empleo formal se corrigen durante meses. El cierre dice lo que ningún gobierno honesto puede prometer (Colombia sin coca con demanda global, cero muertos, resultados culturales en un período); lo serio es voltear la curva.
 
 ### [El patriotismo como resultado](cierre/patriotismo.md)
 
