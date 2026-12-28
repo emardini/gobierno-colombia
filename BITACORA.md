@@ -435,3 +435,9 @@ La prueba apareció rápido. El plan afirmaba que nadie había evaluado con rigo
 La revisión no tumbó la idea ni la confirmó. Mostró que lo más parecido no tiene éxito demostrado, y que lo que sí ha durado empezó en lugares con más ventajas. Entre defender el nodo y borrarlo quedaba una tercera salida: ponerlo a competir. Un sorteo, una versión barata al lado y unos números que no se mueven después.
 
 También cambió para qué sirve. Si se mide por empleos, el nodo es una mala compra. Solo se justifica si deja un Estado que se sostiene, y esa es la pregunta que ahora tiene que contestar.
+
+## v1.92: Premiar al que cumple
+
+La regla recién escrita dejaba un hueco: un nodo podía cumplir su meta antes de que se supiera si lo barato servía igual. El asistente recomendó esperar siempre. El autor dijo que no: si un nodo cumple, se abre otro, y con él crece la comparación.
+
+Tiene sentido. Un modelo que cumple y no recibe nada a cambio pierde a quienes lo empujan, y cada apertura trae más municipios contra los cuales medirse. También tiene un costo, que quedó escrito: puede abrirse un nodo que la comparación, meses después, no habría recomendado.

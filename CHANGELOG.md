@@ -2,6 +2,16 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.92] Un nodo que cumple abre otro
+
+El autor decidió no esperar siempre a la comparación con el equipo pequeño para abrir más nodos.
+
+- **Regla nueva (Columna vertebral, 3.3.2 y 3.6):** por cada nodo de la Ola 1 que cumpla la meta de empleo se abre otro y se suman cinco comparaciones: cinco municipios con equipo pequeño y cinco sin él, por sorteo. La ola completa sí espera un resultado favorable.
+- **Límites propuestos:** tres nodos nuevos como máximo antes del resultado, escogidos por sorteo entre los finalistas, cada uno con su fuente. Si el resultado queda en duda sigue la regla de la 1.91: ninguno nuevo.
+- **Riesgo escrito:** cumplir la meta no prueba que el nodo sea mejor que lo barato.
+- **Costo:** unos $5.000 millones al año por las cinco comparaciones y entre $0,1 y $0,2 billones por cada nodo nuevo, fuera de los totales del Cuadro fiscal.
+- Ajustes en Hitos, Frente VIII, resumen y presentación.
+
 ## [1.91] El nodo, puesto a prueba
 
 El autor pidió mejorar los nodos y dijo que temía estar enamorado de la idea. Los números y reglas nuevos son propuesta. El principio del nodo no cambia; sí cambia lo que se afirma de él y lo que haría abandonarlo.
