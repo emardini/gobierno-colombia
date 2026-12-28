@@ -82,7 +82,7 @@ El empleo en un nodo no apareció porque alguien lo decretó. Apareció porque, 
 
 | Fase | Nombre | Acciones concretas | Activador para siguiente fase |
 |---|---|---|---|
-| 0 | Preparación | Seguridad + presencia institucional + catastro y titulación del núcleo productivo + piso básico universal | Títulos del núcleo productivo de Fase 1 en firme (no el 80% del municipio); homicidios en descenso sostenido 6 meses, sin señales de que la calma la imponga un grupo armado (3.3.1) |
+| 0 | Preparación | Seguridad + presencia institucional + catastro y titulación del núcleo productivo + piso básico universal | Títulos del núcleo productivo de Fase 1 en firme (no el 80% del municipio); homicidios en descenso sostenido 6 meses, sin señales de que la calma la imponga un grupo armado (3.3.1); al menos un contrato de compra o ventas comprobadas |
 | 1 | Activación | Conectividad ancla + capacitación + garantías de crédito + ventanilla única + compras públicas como demanda ancla | >200 empleos formales netos en PILA, **adicionales** frente a municipios comparables; al menos 1 empresa ancla operando; sin aumento de la violencia en los municipios vecinos atribuible al nodo |
 | 2 | Consolidación | Inversión privada atraída, cooperativas formadas, medición de empleo persistente | Empleo formal adicional sostenido 12 meses; predial cubriendo >50% gasto municipal básico |
 | 3 | Graduación | Baja intensidad estatal; recursos reciclados al siguiente nodo | Indicadores Fase 2 sostenidos 24 meses, los **últimos 12 sin el equipo extraordinario**; las cinco funciones del nodo en manos de la alcaldía o de la entidad local que las opera (3.4.1c); quién paga la operación, por escrito |
@@ -142,7 +142,7 @@ Dos reglas evitan leer mal los datos. **El silencio no cuenta a favor:** pocas d
 
 Son casi las proporciones de antes entre estos tres criterios. La seguridad pasó al paso 1 y la geografía quedó como regla: máximo dos nodos por región en cada ola.
 
-**Un mínimo productivo que la pobreza no compensa.** Los programas que dejaron empleo después de la ayuda empezaron donde ya había mercado o trabajadores ([Frente VIII](frentes/frente-08-capacidad-estatal.md)). Para entrar a los nueve, un municipio necesita al menos la mitad de los puntos de potencial productivo y un comprador con contrato o ventas comprobadas. El que no llega recibe otra cosa: servicios, giros y apoyo para trabajar en un lugar con más demanda. Es una regla dura con los municipios más pobres. Prometerles una economía que nadie sabe crear allí sería peor. El corte es una propuesta y debe ensayarse.
+**Ir a donde se necesita, con un potencial que se pueda comprobar.** Los programas que dejaron empleo después de la ayuda empezaron donde ya había mercado o trabajadores ([Frente VIII](frentes/frente-08-capacidad-estatal.md)). Para entrar a los nueve basta con mostrar que el potencial existe: un producto que la tierra o la gente del lugar puede dar, y una ruta posible para llevarlo a un mercado, revisados por alguien distinto a la alcaldía. Tener ya un comprador suma puntos y no es requisito, porque exigirlo dejaría por fuera a los que más necesitan el nodo. Conseguirlo es tarea del nodo durante la preparación. Si al mes 18 no hay al menos un contrato de compra o ventas comprobadas, no empieza la inversión productiva grande, y al mes 36 se aplica la misma salida que a los demás. El municipio sin un potencial comprobable recibe servicios, giros y apoyo para trabajar donde haya más demanda.
 
 **Que no gane siempre el caso fácil.** Escoger solo municipios en verde daría buenos resultados y probaría poco, porque el problema que el plan quiere resolver está donde el Estado falta. Al menos uno de los tres nodos sale de los amarillos, además del nodo de aprendizaje en zona dura. Los resultados se publican al lado de la dificultad inicial de cada uno.
 
@@ -391,7 +391,7 @@ La irreversibilidad debe proteger contra la reversión clientelista o de revanch
 
 | Corte | Qué debe haber | Si no se cumple |
 |---|---|---|
-| Mes 18 | Dos de cada tres entregas prometidas, con máximo seis meses de atraso. Juez, médico y maestros en su puesto. Primeros títulos del núcleo productivo en firme | Se cambia el Gerente o el plan de trabajo, y no se abren obras nuevas |
+| Mes 18 | Dos de cada tres entregas prometidas, con máximo seis meses de atraso. Juez, médico y maestros en su puesto. Primeros títulos del núcleo productivo en firme. Un contrato de compra o ventas comprobadas | Se cambia el Gerente o el plan de trabajo, y no se abren obras nuevas |
 | Mes 36 | Fase 1: 200 empleos formales adicionales y ningún aumento de la violencia en los vecinos atribuible al nodo | Diagnóstico independiente (3.7). Hay una sola prórroga, de 12 meses, y solo si la distancia con los municipios de comparación viene creciendo a favor del nodo |
 | Mes 60 | Empleo adicional sostenido 12 meses, al menos la mitad de las ventas de la empresa ancla a compradores distintos del Estado y dos de las cinco funciones en etapa 3 (3.4.1c) | Salida ordenada. No hay segunda prórroga |
 

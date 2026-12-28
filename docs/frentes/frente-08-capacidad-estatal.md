@@ -55,6 +55,8 @@ Los tres nodos cuestan entre $0,3 y $0,7 billones al año. La pregunta honesta e
 
 Ninguna alternativa gana con claridad en todo. Si la meta fuera solo bajar la pobreza este año, ganan los giros. Si fuera crear empleo, el nodo sería de las peores compras: con los 200 empleos de la Fase 1, cada uno costaría entre $340 y $945 millones al año, frente a $48 millones de un puesto del programa de empleo garantizado. La comparación es dura con el nodo, que además paga escuelas, jueces y salud, pero deja algo en claro. **El nodo no es la política de empleo del plan.** Se justifica si construye un Estado que después se sostiene, y eso es justo lo que nadie ha demostrado.
 
+El autor resume así el propósito: ayudar a una región con potencial, ponerle todas las condiciones posibles, recoger la experiencia y ver si el modelo se puede ampliar. Pide paciencia y también criterios de salida. Puede que no funcione, y aun así vale la pena intentarlo.
+
 La conclusión es tratarlo como una prueba seria. El plan conserva los tres nodos y les pone al lado una versión mucho más barata, escoge por sorteo entre los finalistas y fija con números qué haría abandonar la idea ([Columna Vertebral](../05-columna-vertebral.md), 3.3.1, 3.4.3, 3.6 y 3.7).
 
 ## Prepararse para el éxito, no solo para el fracaso
