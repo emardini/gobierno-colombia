@@ -439,11 +439,15 @@ Para responder a la crítica de que el modelo solo escoge casos ganables (nodos 
 
 ### El carril liviano: la comparación que le falta al nodo
 
-Comparar tres nodos con municipios que no recibieron nada responde si el nodo hace algo. Falta la pregunta más útil: si hace bastante más que una ayuda mucho más barata. Por eso, junto a la Ola 1, se escogen 60 municipios verdes o amarillos que no quedaron entre los nueve, y un sorteo deja 30 con un equipo pequeño y 30 sin él.
+Comparar tres nodos con municipios que no recibieron nada responde si el nodo hace algo. Falta la pregunta más útil: si hace bastante más que una ayuda mucho más barata. Por eso, junto a la Ola 1, se escogen 30 municipios verdes o amarillos que no quedaron entre los nueve, y un sorteo deja 15 con un equipo pequeño y 15 sin él.
 
-El equipo es de cuatro personas por tres años: un ingeniero que formula y supervisa, alguien de finanzas y contratación, alguien de tierras y catastro, y un gestor con línea directa al Comisionado de Destrabe. No traen obras ni plata propia. Ayudan a la alcaldía a terminar lo parado, competir por regalías, cobrar mejor y conseguir que las entidades cumplan. Entran con acuerdo del alcalde, y los que no quieran salen de la lista antes del sorteo. Cuesta cerca de $31.000 millones al año, entre 4% y 10% de lo que valen los tres nodos, sin viajes ni encuestas.
+El equipo es de cuatro personas por tres años: un ingeniero que formula y supervisa, alguien de finanzas y contratación, alguien de tierras y catastro, y un gestor con línea directa al Comisionado de Destrabe. No traen obras ni plata propia. Ayudan a la alcaldía a terminar lo parado, competir por regalías, cobrar mejor y conseguir que las entidades cumplan. Entran con acuerdo del alcalde, y los que no quieran salen de la lista antes del sorteo. Cuesta cerca de $16.000 millones al año, entre 2% y 5% de lo que valen los tres nodos, sin viajes ni encuestas.
 
-**La regla de decisión.** Al tercer año, el tercero independiente compara servicios, títulos, ejecución, ingreso de los hogares y confianza. Si el carril liviano logra al menos la mitad de la mejora del nodo, la Ola 2 se hace con equipos livianos en muchos municipios y no con nodos completos. Si no mueve nada, se cierra. El experimento de Medellín invita a no esperar demasiado de él, y por eso también se prueba.
+**La regla de decisión.** Al tercer año, el tercero independiente compara servicios, títulos, ejecución, ingreso de los hogares y confianza. Si el carril liviano logra al menos la mitad de la mejora del nodo, la Ola 2 se hace con equipos livianos en muchos municipios y no con nodos completos. Si queda claro que no mueve nada, se cierra.
+
+**Lo que 15 municipios alcanzan a decir.** Sirven para ver un efecto grande, del tamaño de la diferencia típica que ya hay entre un municipio y otro. Uno moderado puede pasar sin que se note. Con tres nodos al otro lado, tampoco se podrá medir con precisión si lo barato logró 40% o 60% de la mejora. Por eso hay un tercer resultado posible, "no se sabe", y tiene su regla: si el margen de error deja la mitad adentro, no se reemplaza el nodo ni se declara ganador. La prueba sigue dos años más con los mismos municipios, y en la Ola 2 se suman otros. Medir varias veces a los mismos hogares y emparejar los municipios antes del sorteo ayuda a afinar. Los cortes de cada nodo a los 18, 36 y 60 meses siguen iguales, porque dependen de lo que ese nodo entregue. Los que comparan con otros municipios (empleo adicional y vecinos) se publican con su margen de error.
+
+El experimento de Medellín invita a no esperar demasiado del carril liviano, y por eso también se prueba.
 
 **Por qué los homicidios no bastan para juzgar.** Se hizo un ejercicio con 40 municipios de Córdoba y Meta, sin sus capitales. Se tomaron tres al azar, miles de veces, y se comparó su cambio en homicidios con el de los demás. Nadie había hecho nada en ellos. Aun así, en la mitad de los intentos la diferencia pasó de 20%, y en uno de cada ocho los tres "bajaron" 30% o más ([Anexo B](anexos/anexo-b-datos-indice-nodos.md)). Tres nodos pueden parecer un éxito o un desastre por pura suerte. La prueba principal será entonces una encuesta a los mismos hogares antes, durante y después, en los nodos, en los seis finalistas no sorteados y en los dos grupos del carril liviano. Los homicidios se siguen publicando como alarma. Aun con la encuesta, tres nodos permiten ver diferencias grandes, no pequeñas.
 
@@ -462,7 +466,7 @@ El activador por resultado tiene un riesgo: si la Ola 1 se atasca, las olas sigu
 Quien lleva mucho tiempo con una idea termina encontrando razones para conservarla. La defensa es escribir antes de empezar qué la tumbaría. El nodo se abandona o se reemplaza si pasa cualquiera de estas cosas:
 
 1. Se acabó la prórroga (mes 48, o 60 si hubo sabotaje verificado) y ninguno de los tres nodos llegó a Fase 1.
-2. El carril liviano logra al menos la mitad de la mejora con una fracción de la plata.
+2. El carril liviano logra al menos la mitad de la mejora con una fracción de la plata, y el margen de error permite afirmarlo.
 3. La violencia sube en los vecinos de dos de los tres nodos más que en la región, y el tercero independiente la atribuye al nodo.
 4. Un año después de retirar el equipo, se perdió más de la mitad del empleo adicional o de las funciones entregadas a la alcaldía.
 5. Nadie firma quién paga la operación. En ese caso el nodo ni siquiera se abre.
