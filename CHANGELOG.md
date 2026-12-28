@@ -2,6 +2,14 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.95] Las señales, donde se leen primero
+
+El plan ya decía qué mostraría que le hace daño al país, pero solo en el detalle de Riesgos y límites. No cambia ninguna propuesta ni cifra.
+
+- **Resumen ejecutivo:** suma las tres señales (desempleo, empresas y empleo formal) con su número, su plazo, lo que se hace y su límite.
+- **Presentación:** las señales reemplazan el recuadro "Honesto con sus límites", y la Ola 1 dice que la vía se mira antes del sorteo. No hay láminas nuevas.
+- **Comprobación automática:** vigila que esos números sigan iguales a los de su sección.
+
 ## [1.94] La vía demora, y el plan también puede hacer daño
 
 El autor señaló la seguridad y las vías como los principales frenos, recordó que las vías demoran, y dijo que más desempleo o destrucción de empresas lo harían dudar de sus políticas. Los plazos, umbrales y consecuencias son propuesta.
