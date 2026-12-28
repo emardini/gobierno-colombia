@@ -29,4 +29,30 @@
 
 > **Lo que ningún gobierno honesto puede prometer:** Colombia sin coca mientras haya demanda global; cero muertos en seguridad; resultados culturales o educativos en un período. Lo serio es prometer que robar empezó a costar, el reclutamiento empezó a secarse, y la curva se volteó.
 
+## Qué mostraría que el plan le hace daño al país
+
+Los nodos tienen escrito qué los haría abandonar ([Columna vertebral](../05-columna-vertebral.md), 3.7). Al resto del plan le faltaba lo mismo. Al autor le preguntaron qué lo haría aceptar que una política suya falló, y respondió que ver más desempleo o destrucción de empresas. Aquí quedan esas dos señales, más el empleo formal, porque el desempleo también baja cuando la gente se rebusca.
+
+| Señal | Cuándo suena | Contra qué se compara |
+|---|---|---|
+| Desempleo | El promedio de doce meses queda un punto o más por encima del último año completo antes de la posesión, durante dos trimestres seguidos | Brasil, Chile, México y Perú, escogidos desde ahora |
+| Empresas | Las que tienen más de 10 trabajadores y pagan seguridad social (PILA) son 3% menos que un año antes, durante dos trimestres seguidos | Los sectores que el plan toca con impuestos, crédito o aranceles, frente a los que no toca |
+| Empleo formal | Los asalariados en PILA son 2% menos que un año antes, durante dos trimestres seguidos. Se publica aparte el sector privado | Los mismos países, y los mismos sectores |
+
+**Los puestos que paga el plan no cuentan.** El empleo garantizado y las obras temporales se restan de las tres medidas. Si no, el Gobierno podría apagar la alarma contratando.
+
+**Qué pasa cuando suena una.**
+
+1. En 60 días, evaluadores que no diseñaron la política publican si el daño viene de afuera, de una medida del plan o de otra causa. Mientras tanto el programa de trabajo crece, como ya manda el [Cuadro fiscal](../transversal/cuadro-fiscal.md).
+2. Si los países comparables no empeoraron igual, si suenan dos señales a la vez o si no se puede saber la causa, no se amplía ninguna medida que encarezca contratar o producir. La duda no favorece al plan.
+3. Si se identifica la medida que hace el daño, se corrige. Si doce meses después la señal sigue encendida, esa medida se retira y el Gobierno explica por qué se equivocó.
+
+**Por qué esos números.** Entre 2001 y 2025, fuera de la pandemia, la mayor subida del desempleo de un año a otro fue de [0,9 puntos, en 2019](https://www.dane.gov.co/files/operaciones/GEIH/pres-GEIH-dic2025.pdf). Comparar solo con el año anterior habría dejado pasar un deterioro lento: de 9,2% en 2015 a 10,9% en 2019 no hubo ningún salto de un punto. Por eso la referencia queda fija en el año antes de la posesión. Con los promedios anuales, y con esa regla aplicada a cada gobierno desde 2002, la alarma habría sonado una vez antes de la pandemia, en 2019, con 10,9% frente a 9,7% en 2017, y seguiría encendida en 2020 y 2021. En esos dos años la comparación con otros países habría mostrado que la causa venía de afuera.
+
+Con las empresas hay que cuidarse de una lectura fácil. Cada año se cancelan [13 de cada 100 matrículas](https://confecamaras.org.co/images/Dinamica-cancelaciones-empresas-en-Colombia.pdf), el 99% de microempresas, y casi 70% de los cierres ocurre entre enero y abril, por el calendario de renovación. Que cierren empresas es normal. Lo que avisa es que haya menos empresas con trabajadores. Las microempresas se publican aparte, porque muchas cierran sin cancelar nada.
+
+**No alarmarse con datos crudos.** Las planillas de seguridad social se corrigen durante un año. En su primera lectura, los asalariados de marzo de 2026 caían [1,0%](https://www.dane.gov.co/files/operaciones/RELAB/pres-RELAB-mar2026.pdf) frente al año anterior. Con las correcciones de los cuatro meses siguientes, [subían 2,1%](https://www.dane.gov.co/files/operaciones/RELAB/pres-RELAB-jul2026.pdf). Solo cuentan meses con al menos cuatro meses de correcciones, así que la alarma llega tarde: entre el daño y la decisión puede pasar cerca de un año.
+
+**Lo que no garantizan.** Los umbrales son una propuesta, sin un estudio que los fije. El del desempleo se pudo probar hacia atrás; los de empresas y empleo formal se apoyan en pocos años de datos y hay que revisarlos antes de empezar. Después no se mueven. Que suene una señal tampoco prueba que el plan sea culpable, y que no suene no prueba que esté funcionando. Un plan que no sirve para nada, sin hacer daño, no encendería ninguna: eso lo miden los [hitos](hitos-credibilidad.md).
+
 ---

@@ -80,7 +80,7 @@ Hasta aquí el cuadro fiscal solo tenía ingresos y espacio; le faltaba la contr
 
 | Rubro | Estimación anual | Supuesto y fuente |
 |---|---|---|
-| Vía terciaria y conectividad | ~$4.000-8.000M | Orden de magnitud de un tramo de vía terciaria mejorada en zona de montaña, sin cifra propia del plan; se marca como estimación externa, no como dato del documento |
+| Vía terciaria y conectividad | ~$4.000-8.000M | Orden de magnitud de un tramo de vía terciaria mejorada en zona de montaña, sin cifra propia del plan; se marca como estimación externa, no como dato del documento. A $1.143M por kilómetro de placa huella (DNP, pesos de 2020) serían entre 3,5 y 7 kilómetros. Por eso va a los peores pasos de la ruta, empieza en la Fase 0 y el nodo se escoge donde ya hay por dónde salir ([Columna vertebral](../05-columna-vertebral.md), 3.3) |
 | Garantías de crédito y capital semilla | ~$2.000-3.000M | Fondo de garantía para el paquete habilitador de tierra (crédito para insumos, siembra, mejora de finca), dimensionado sobre el número de hectáreas en el nodo |
 | Brigada del Servicio Nacional de Vida (catastro y agua) | Costo ya contabilizado en el Frente XIV, no se duplica aquí | El Servicio aporta mano de obra, no gasto adicional del nodo |
 | **Subtotal Fase 1** | **~$6.000-11.000M/año** | |
@@ -363,6 +363,8 @@ Se publican cada trimestre y las certifica el CARF. Los umbrales son una propues
 | Hay recesión: dos trimestres seguidos de caída del PIB según el DANE | No se recorta para cumplir la senda. El techo espera hasta que la economía vuelva a crecer dos trimestres |
 | La DIAN no llega a la mitad de lo previsto al cerrar el piloto | Su aporte sale del cuadro. Catastro, tierras e industrias esperan |
 | El desempleo sube dos trimestres seguidos | El programa de trabajo crece, aunque haya que recortar otro gasto |
+
+Estas señales cuidan las cuentas y protegen a la gente de inmediato. Las que preguntan si el plan mismo está destruyendo empleo o empresas, y qué se retira en ese caso, están en [Riesgos y límites](../cierre/riesgos-limites.md).
 
 **Cómo funciona la regla del margen.** El margen es la distancia entre el déficit de cada año y el que habría si se fuera bajando hacia los 2 puntos. En el caso central llega a 1,5 puntos en el Año 4, unos $32 billones de hoy. La prioridad del autor es la inversión y el empleo, y por eso el primer remedio es mover la plata y no recortarla. Si tampoco funciona, el techo baja medio punto por año, unos $11 billones cada vez, hasta encontrarse con la meta de los 2 puntos. Así no se cortan obras a la mitad.
 

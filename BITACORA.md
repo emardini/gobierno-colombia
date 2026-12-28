@@ -449,3 +449,11 @@ El plan explicaba cómo prender la economía y no decía de quién sería cuando
 No entró todo. La sobretasa a la tierra chocaba con el aplazamiento del predial, y la cuenta de cuánto vuelve en impuestos prometía más de lo que su fuente permitía. Quedaron tres piezas. En la valorización el asistente propuso cobrar hasta la mitad de lo que gana la tierra, y el autor lo bajó a 35%. Recoge menos y se defiende mejor ante quien tiene que pagar.
 
 El asistente también se equivocó en el camino. Había recomendado cobrar solo después de que la obra funcionara, hasta que una sentencia de 2025 mostró que la Nación ya no puede aprobar el cobro tan tarde. De ahí salió la regla: se aprueba antes, con la gente, y se empieza a pagar cuando la vía sirve.
+
+## v1.94: Qué me haría cambiar de opinión
+
+Al autor le preguntaron qué tendría que pasar para aceptar que una política suya falló. Contestó que era una buena pregunta, y que ver más desempleo o empresas destruidas lo haría pensar. El plan tenía frenos para las cuentas y salidas para los nodos, y nada que dijera cuándo el resto se había equivocado.
+
+La otra corrección empezó con cuatro palabras suyas: las vías demoran. El asistente le había sugerido poner todo en fila, primero la seguridad y luego la vía. Esperar así cuesta años. La respuesta fácil era darles más plazo a los nodos, y habría sido la excusa perfecta para no cerrarlos nunca. Se escogió la incómoda: mirar la vía antes de escoger, y aceptar que algunos lugares que necesitan el nodo tendrán que esperar.
+
+Buscar los números dejó una lección. Un dato oficial decía que el empleo formal caía, y cuatro meses después el mismo mes aparecía creciendo. Una alarma mal hecha también hace daño.
