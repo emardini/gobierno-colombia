@@ -10,7 +10,7 @@ El autor pidió mejorar los nodos y dijo que temía estar enamorado de la idea. 
 - **Corregido, los siete años de paciencia:** venían de programas para familias, no para municipios.
 - **Nueva sección en el Frente VIII, "Qué ha funcionado y qué ha fallado",** en lugar de "Los cuatro ancestros muertos". Compara los nodos con gastar la misma plata sin ellos y aclara que no son la política de empleo.
 - **Selección:** sorteo público entre los nueve finalistas y un potencial productivo comprobable para entrar. El comprador se consigue durante la preparación, a más tardar en el mes 18.
-- **Carril liviano:** equipos de cuatro personas en 15 municipios sorteados, comparados con otros 15, cerca de $16.000 millones al año. El número es decisión del autor. Solo alcanza para ver diferencias grandes, y hay una regla para cuando el resultado no sea concluyente.
+- **Carril liviano:** equipos de cuatro personas en 15 municipios sorteados, comparados con otros 15, cerca de $16.000 millones al año. El número es decisión del autor. Solo alcanza para ver diferencias grandes, y hay una regla para el resultado dudoso: una sola prórroga de dos años, sin abrir nodos nuevos mientras dure la duda.
 - **Salida:** números a los 18, 36 y 60 meses, límite a las excusas de sabotaje y de mala ejecución, y cinco hechos que harían abandonar la idea.
 - **Traspaso y retiro:** la plata baja por escalones, un acta dice quién paga la operación y se mide a los tres y cinco años. Graduar un nodo ya no depende de que otro haya empezado.
 - **Industria:** el apoyo a la empresa mediana y grande exige ventas ganadas en competencia, adentro o afuera, con retiro automático. No se ata a exportar porque la OMC lo prohíbe.

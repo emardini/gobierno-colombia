@@ -173,7 +173,7 @@ El paso 1 se probó con diez municipios, solo como ejercicio. Con la regla anter
 | Ola | Cuándo se selecciona | Datos que se usan | Quién valida el IPN |
 |---|---|---|---|
 | Ola 1 | Cálculo preliminar con datos públicos durante la transición, porque un presidente electo todavía no puede darle encargos al DANE. El cálculo oficial sale después de la posesión y antes de arrancar el primer nodo | Los más recientes de las fuentes de 3.3.1; ventana de 18 meses hacia atrás | DANE + panel técnico independiente (academia + CARF) |
-| Ola 2 | Al completarse la Fase 1 del primer nodo de Ola 1 (≥200 empleos formales netos y adicionales en PILA). El activador es el resultado, no el calendario. | DANE más reciente al momento de activación; ventana de 18 meses hacia atrás | DANE + panel técnico + veeduría de Ola 1 |
+| Ola 2 | Al completarse la Fase 1 del primer nodo de Ola 1 (≥200 empleos formales netos y adicionales en PILA). El activador es el resultado, no el calendario. No se activa mientras sea dudosa la comparación con el carril liviano (3.6). | DANE más reciente al momento de activación; ventana de 18 meses hacia atrás | DANE + panel técnico + veeduría de Ola 1 |
 | Ola 3+ | Misma regla: se activa cuando el primer nodo de la ola anterior alcanza Fase 1. No hay Ola 3 sin Ola 2 verificada. | Siempre los datos más frescos a la fecha de decisión | Panel técnico permanente + tercero independiente con proceso público |
 
 > El activador por resultado encadena la promesa de expansión al resultado, no al discurso: el gobierno que no ejecuta Ola 1 no puede lanzar Ola 2.
@@ -445,7 +445,11 @@ El equipo es de cuatro personas por tres años: un ingeniero que formula y super
 
 **La regla de decisión.** Al tercer año, el tercero independiente compara servicios, títulos, ejecución, ingreso de los hogares y confianza. Si el carril liviano logra al menos la mitad de la mejora del nodo, la Ola 2 se hace con equipos livianos en muchos municipios y no con nodos completos. Si queda claro que no mueve nada, se cierra.
 
-**Lo que 15 municipios alcanzan a decir.** Sirven para ver un efecto grande, del tamaño de la diferencia típica que ya hay entre un municipio y otro. Uno moderado puede pasar sin que se note. Con tres nodos al otro lado, tampoco se podrá medir con precisión si lo barato logró 40% o 60% de la mejora. Por eso hay un tercer resultado posible, "no se sabe", y tiene su regla: si el margen de error deja la mitad adentro, no se reemplaza el nodo ni se declara ganador. La prueba sigue dos años más con los mismos municipios, y en la Ola 2 se suman otros. Medir varias veces a los mismos hogares y emparejar los municipios antes del sorteo ayuda a afinar. Los cortes de cada nodo a los 18, 36 y 60 meses siguen iguales, porque dependen de lo que ese nodo entregue. Los que comparan con otros municipios (empleo adicional y vecinos) se publican con su margen de error.
+**Lo que 15 municipios alcanzan a decir.** Sirven para ver un efecto grande, del tamaño de la diferencia típica que ya hay entre un municipio y otro. Uno moderado puede pasar sin que se note. Con tres nodos al otro lado, tampoco se podrá medir con precisión si lo barato logró 40% o 60% de la mejora. Por eso hay un tercer resultado posible, "no se sabe", y tiene su regla: si el margen de error deja la mitad adentro, no se reemplaza el nodo ni se declara ganador. La prueba sigue dos años más con los mismos municipios, y se pueden sumar otros a la comparación.
+
+**La duda no puede favorecer al nodo.** Esa prórroga se da una sola vez. Mientras dure la duda no se abre ningún nodo nuevo, aunque la Ola 1 ya haya cumplido su activador. Si después de los dos años sigue sin saberse, no hay más nodos: los abiertos terminan bajo sus propios cortes y el plan deja de presentar el modelo como algo que se deba extender.
+
+Medir varias veces a los mismos hogares y emparejar los municipios antes del sorteo ayuda a afinar. Los cortes de cada nodo a los 18, 36 y 60 meses siguen iguales, porque dependen de lo que ese nodo entregue. Los que comparan con otros municipios (empleo adicional y vecinos) se publican con su margen de error.
 
 El experimento de Medellín invita a no esperar demasiado del carril liviano, y por eso también se prueba.
 
