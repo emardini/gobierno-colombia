@@ -457,3 +457,11 @@ Al autor le preguntaron qué tendría que pasar para aceptar que una política s
 La otra corrección empezó con cuatro palabras suyas: las vías demoran. El asistente le había sugerido poner todo en fila, primero la seguridad y luego la vía. Esperar así cuesta años. La respuesta fácil era darles más plazo a los nodos, y habría sido la excusa perfecta para no cerrarlos nunca. Se escogió la incómoda: mirar la vía antes de escoger, y aceptar que algunos lugares que necesitan el nodo tendrán que esperar.
 
 Buscar los números dejó una lección. Un dato oficial decía que el empleo formal caía, y cuatro meses después el mismo mes aparecía creciendo. Una alarma mal hecha también hace daño.
+
+## v1.96: Preguntarle a la gente, y no engañarse con la respuesta
+
+El autor preguntó por Orlando Fals Borda y el plan no lo nombraba. Era un vacío raro en un documento que quiere llevar el Estado al territorio y se apoya en las juntas de acción comunal, que él ayudó a comenzar en una vereda de Chocontá.
+
+La propuesta inicial era que cada comunidad hiciera su diagnóstico y evaluara los resultados. Al buscar evidencia apareció un problema: a la gente le gusta más un programa que la consulta, aunque termine haciendo casi lo mismo. El nodo consulta y el equipo pequeño no, así que contar la confianza en la comparación le daba ventaja al nodo. Se sacó de la regla.
+
+Queda una incomodidad sin resolver. Fals Borda desconfiaba de los gobiernos que usaban sus técnicas para fines ya decididos, y un nodo se parece a eso. El plan toma dos prácticas suyas y dice que no son su método.
