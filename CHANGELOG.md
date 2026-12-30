@@ -2,6 +2,15 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.97] Dos metas que se puedan cumplir y un antecedente que faltaba
+
+Sale de comparar el plan con los tres últimos gobiernos. El autor pidió corregir los tres puntos; los números nuevos son propuesta. No hay secciones nuevas y el núcleo no cambia.
+
+- **Tierras (Frente II):** el compromiso baja de 3 a 2 millones de hectáreas tituladas en cuatro años, y 3 millones quedan como aspiración. El punto de partida deja de ser la cifra del Ministerio (2,28 millones) y pasa a ser la del sistema de seguimiento (1,51), cercana a la de la Contraloría (1,45).
+- **Homicidios (Frente III):** la meta a cuatro años pasa de 18 a 22 por 100.000, el ritmo que tuvo el país entre 2011 y 2018. Dieciocho queda para el gobierno siguiente.
+- **Zonas Futuro (Frente VIII):** entran a la tabla de intentos parecidos al nodo.
+- Fila 60 de Fundamentos, resumen y Redistribuir la tierra ajustados. Las preguntas y la presentación se releyeron y no cambian.
+
 ## [1.96] La gente también diagnostica
 
 El autor aceptó preparar una propuesta para incluir a Orlando Fals Borda. Los plazos, reglas y costos son propuesta. El núcleo no cambia.

@@ -221,7 +221,7 @@ Sesenta mil familias a 12 hectáreas son 720.000 hectáreas. La cuenta exige que
 
 Cinco números cada trimestre: familias con título registrado que antes no tenían tierra; hectáreas del Fondo todavía sin entregar; disputas cerradas con acuerdo que siguen en pie un año después; invasiones y desalojos violentos en las zonas del programa frente a zonas parecidas; y qué parte de la tierra entregada sigue en manos de familias de la fila, a los 5 y a los 10 años. A los tres años, el ingreso de las familias.
 
-La formalización de quien ya ocupaba se reporta en otra casilla. Los tres millones de hectáreas del Frente II son en su mayoría titulación, valiosa, pero que casi no cambia quién tiene la tierra. Sumarlas como redistribución es lo que ha permitido anunciar una reforma que los campesinos no ven.
+La formalización de quien ya ocupaba se reporta en otra casilla. Los dos millones de hectáreas del Frente II son en su mayoría titulación, valiosa, pero que casi no cambia quién tiene la tierra. Sumarlas como redistribución es lo que ha permitido anunciar una reforma que los campesinos no ven.
 
 ## La honestidad de siempre
 
