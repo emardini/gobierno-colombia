@@ -2,6 +2,16 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.96] La gente también diagnostica
+
+El autor aceptó preparar una propuesta para incluir a Orlando Fals Borda. Los plazos, reglas y costos son propuesta. El núcleo no cambia.
+
+- **Sección nueva (Columna vertebral, 3.4.1d):** la comunidad hace su propio diagnóstico en los primeros 45 días, después del sorteo. Al menos dos de las primeras entregas salen de su lista. A los 18, 36 y 60 meses dice qué se cumplió y quién quedó por fuera.
+- **Límite:** esa lectura se publica al lado de los números y no los reemplaza. Si el diagnóstico no cambia nada en los tres nodos, se retira.
+- **Comparación con el carril liviano (3.6):** la confianza se publica aparte y deja de contar en la regla de la mitad. Ser consultado mejora la opinión aunque la obra sea la misma, y eso favorecía al nodo.
+- **Costo:** unos $700 millones por nodo en cinco años, con supuestos propios.
+- Fila 66 de Fundamentos, un riesgo y ajustes en la Dimensión deliberativa, Cuadro fiscal, resumen y preguntas. La presentación se releyó y no cambia.
+
 ## [1.95] Las señales, donde se leen primero
 
 El plan ya decía qué mostraría que le hace daño al país, pero solo en el detalle de Riesgos y límites. No cambia ninguna propuesta ni cifra.

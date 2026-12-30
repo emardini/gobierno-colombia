@@ -1,4 +1,4 @@
-> **GUÍA.** Dice dónde responde el plan a las críticas que más se repiten. No agrega propuestas ni cifras. Si algo aquí difiere de la sección enlazada, manda la sección. Al día con la versión 1.95.
+> **GUÍA.** Dice dónde responde el plan a las críticas que más se repiten. No agrega propuestas ni cifras. Si algo aquí difiere de la sección enlazada, manda la sección. Al día con la versión 1.96.
 
 # Preguntas de revisores: dónde responde el plan
 
@@ -18,6 +18,7 @@ El plan es largo y muchos lectores, entre ellos varios asistentes de inteligenci
 | ¿Con qué dólares se industrializa? | Empieza por agroindustria y turismo, que gastan pocos y emplean mucho, y solo después importa máquinas en grande. La defensa se mide por soberanía | [Industrias que emplean](transversal/industrias-que-emplean.md) e [Industria avanzada](frentes/frente-10-industria.md) |
 | ¿Se escogen los nodos a dedo? | Un índice público descarta primero los municipios donde manda un grupo armado, y un sorteo decide entre los finalistas. Los que el plan nombra son ejemplos | [Columna vertebral](05-columna-vertebral.md), 3.3, y [Anexo B](anexos/anexo-b-datos-indice-nodos.md) |
 | ¿Quién frena al gerente de un nodo? | El Consejo de Nodo, con juntas comunales y consejos de planeación, prioriza obras secundarias y puede pausar un contrato hasta que le respondan | [Columna vertebral](05-columna-vertebral.md), 3.4.1b |
+| ¿La comunidad decide algo o solo opina? | Hace su propio diagnóstico antes de que se contrate, y una parte de las primeras entregas sale de su lista. En cada corte dice qué se cumplió. No escoge los municipios ni puede aprobar un nodo que incumplió sus números | [Columna vertebral](05-columna-vertebral.md), 3.4.1b y 3.4.1d |
 | ¿El nodo no es una alcaldía paralela? | El alcalde copreside, decide lo municipal y recibe las funciones por etapas. El gerente se evalúa por lo que entrega | [Columna vertebral](05-columna-vertebral.md), 3.4.1c |
 | ¿Y si el alcalde se opone? | Si tiene razón, se corrige la obra. Si bloquea sin razones, le sale caro a él y no a su gente, y lo nacional sigue sin su firma. Se prueba primero en un nodo. Sin alcaldía el nodo no se gradúa | [Columna vertebral](05-columna-vertebral.md), 3.4.1c |
 | ¿La consulta previa no frena todas las obras? | Hay un tope de duración, con acuerdo o sin él. Los plazos obligan al Estado y a la empresa, y el calendario se acuerda con la comunidad. Sin acuerdo se decide con razones, salvo donde se exige consentimiento. Las reglas generales piden una ley estatutaria consultada | [Consulta previa](transversal/consulta-previa.md) |
