@@ -2,6 +2,16 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.97] El campesino que ya tiene tierra, y no le alcanza
+
+El autor preguntó si Fals Borda tenía algo útil sobre el minifundio y pidió ver una propuesta. El plan evitaba crear parcelas insuficientes, pero para las que ya existen solo ofrecía título y catastro. Todo lo nuevo es propuesta. El núcleo no cambia.
+
+- **Sección nueva ([El minifundio que ya existe](docs/transversal/minifundio.md)):** tres caminos según lo que le falta a la familia, y ella escoge: producir mejor, ampliar sin comprar, o completar con un empleo formal.
+- **Descartado tras revisar la evidencia:** obligar a no dividir la herencia (ya es ley y no lo evita), un programa nacional de permutas y comprar tractores.
+- **Cuenta que ordena todo:** agrandar cada finca pequeña a 12 hectáreas pediría unos 22 millones de hectáreas, y el Fondo tiene cerca de uno.
+- **Piloto:** dos zonas, tres años, cupos por sorteo, $15.600 millones con supuestos propios y sin fuente asegurada. No se amplía si el ingreso del hogar no sube al menos 10%.
+- Fila 67 de Fundamentos, un riesgo, una fila de viabilidad jurídica, y ajustes en Frentes I y II, Redistribuir la tierra, Cuadro fiscal, resumen y preguntas. La presentación se releyó y no cambia.
+
 ## [1.96] La gente también diagnostica
 
 El autor aceptó preparar una propuesta para incluir a Orlando Fals Borda. Los plazos, reglas y costos son propuesta. El núcleo no cambia.

@@ -465,3 +465,11 @@ El autor preguntó por Orlando Fals Borda y el plan no lo nombraba. Era un vací
 La propuesta inicial era que cada comunidad hiciera su diagnóstico y evaluara los resultados. Al buscar evidencia apareció un problema: a la gente le gusta más un programa que la consulta, aunque termine haciendo casi lo mismo. El nodo consulta y el equipo pequeño no, así que contar la confianza en la comparación le daba ventaja al nodo. Se sacó de la regla.
 
 Queda una incomodidad sin resolver. Fals Borda desconfiaba de los gobiernos que usaban sus técnicas para fines ya decididos, y un nodo se parece a eso. El plan toma dos prácticas suyas y dice que no son su método.
+
+## v1.97: La hectárea que no crece
+
+Fals Borda trajo otra pregunta. El plan tenía mucho que decir sobre la tierra que se reparte y casi nada sobre la finca de una hectárea que ya tiene dueño.
+
+El asistente propuso cuatro ideas de memoria, y al buscarles evidencia ninguna quedó igual. La que más cambió fue la de mantener unida la herencia. Sonaba razonable, hasta que apareció que la ley ya prohíbe dividir y que las regiones alemanas donde la tierra se repartió entre todos los hijos terminaron con más industria y más ingreso. También hubo que aceptar una cuenta incómoda: no hay tierra para volver suficiente cada finca pequeña.
+
+El autor pidió por esos días no explicar a Colombia por causas externas y mirar lo que se puede hacer desde dentro. La sección va por ahí. Lo que no resuelve es de dónde saldrá el empleo formal que necesita la familia que no va a vivir de la finca.

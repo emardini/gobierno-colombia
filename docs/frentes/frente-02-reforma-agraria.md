@@ -106,6 +106,8 @@ La titulación masiva del Frente II ya entrega seguridad jurídica; este módulo
 | Crédito para quien recibe título | Producto de Banco Agrario y Finagro para el pequeño productor. Si la tierra fue adjudicada por el Estado, los primeros siete años se respalda con cosecha, seguro y fondo de garantías, porque es inembargable (Decreto Ley 902 de 2017); si es propiedad privada formalizada, el título sirve desde el comienzo | Decreto + Finagro + Banco Agrario | Año 1 |
 | Catastro como base de extensión | Los datos del catastro multipropósito identifican qué produce cada predio y dónde falta asistencia, riego o vía, para dirigir la inversión con precisión | Vía administrativa (IGAC + ADR) | Años 1-2 |
 
+**El título solo no agranda una finca que no alcanza.** Para las familias que ya tienen tierra, pero no la suficiente, hay tres caminos: producir mejor, ampliar sin comprar o completar el ingreso con un empleo. Están en [El minifundio que ya existe](../transversal/minifundio.md), con un piloto en dos zonas.
+
 ### B. Extensión agropecuaria moderna: difusión, no solo insumos
 
 La brecha entre el campesino promedio y el productivo es de conocimiento y técnica disponible, no de esfuerzo. Colombia desmanteló su sistema de extensión rural; reconstruirlo es de las inversiones de mayor retorno.

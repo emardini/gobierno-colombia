@@ -1,6 +1,6 @@
 # Estado en el Territorio: resumen ejecutivo
 
-> **RESUMEN.** Síntesis del plan para lectura rápida. El desarrollo completo, las cifras con su fuente y los matices están en cada sección enlazada. Si algo aquí y el detalle difieren, manda el detalle. Al día con la versión 1.96. El plan completo, todo en una página, está en [completo.html](https://emardini.github.io/gobierno-colombia/completo.html).
+> **RESUMEN.** Síntesis del plan para lectura rápida. El desarrollo completo, las cifras con su fuente y los matices están en cada sección enlazada. Si algo aquí y el detalle difieren, manda el detalle. Al día con la versión 1.97. El plan completo, todo en una página, está en [completo.html](https://emardini.github.io/gobierno-colombia/completo.html).
 
 ## La tesis en breve
 
@@ -40,7 +40,7 @@ El empleo no es un frente aparte, es un resultado con dos caminos: la productivi
 
 ### [II. Reforma agraria](frentes/frente-02-reforma-agraria.md)
 
-Titular tres millones de hectáreas en cuatro años, en su mayoría a quien ya las trabaja, siempre con paquete habilitador (crédito, asistencia, mercado y vía) y nunca el título solo. Dos carriles según quién controle el territorio: el nodo lleva el Estado completo a la frontera violenta antes de tocar la tierra, y un motor georgista municipal (impuesto progresivo al suelo ocioso) encarece retener latifundio improductivo donde ya hay control y catastro, aunque hoy lo limitan los topes de ley y el cobro aplazado del nuevo predial. Se apoya en herramientas que ya son ley. La redistribución empieza por la tierra que ya es pública, y quien recibe una parcela puede salir sin que vuelva a concentrarse ([detalle](transversal/redistribuir-tierra-sin-conflicto.md)).
+Titular tres millones de hectáreas en cuatro años, en su mayoría a quien ya las trabaja, siempre con paquete habilitador (crédito, asistencia, mercado y vía) y nunca el título solo. Dos carriles según quién controle el territorio: el nodo lleva el Estado completo a la frontera violenta antes de tocar la tierra, y un motor georgista municipal (impuesto progresivo al suelo ocioso) encarece retener latifundio improductivo donde ya hay control y catastro, aunque hoy lo limitan los topes de ley y el cobro aplazado del nuevo predial. Se apoya en herramientas que ya son ley. La redistribución empieza por la tierra que ya es pública, y quien recibe una parcela puede salir sin que vuelva a concentrarse ([detalle](transversal/redistribuir-tierra-sin-conflicto.md)). Para quien ya tiene tierra y no le alcanza, un piloto ofrece producir mejor, ampliar sin comprar o completar con un empleo ([detalle](transversal/minifundio.md)).
 
 ### [III. Seguridad, soberanía e inteligencia](frentes/frente-03-seguridad.md)
 

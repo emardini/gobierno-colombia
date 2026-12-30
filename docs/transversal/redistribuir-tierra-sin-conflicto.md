@@ -54,7 +54,7 @@ El registro de sujetos de ordenamiento tiene más de 2,2 millones de personas in
 
 Llegado el turno, la familia escoge entre las parcelas disponibles de su región. Puede rechazar una vez sin perder el puesto. Es un mecanismo a prueba de estrategia: nadie mejora su resultado mintiendo sobre lo que prefiere, y la tierra le llega a quien la quiere y no a quien se la asignaron desde Bogotá.
 
-La parcela debe alcanzar para vivir. Entre 2022 y 2025 el promedio entregado fue de 3,9 hectáreas por familia, y 77% de los predios adjudicados que revisó la Procuraduría medía menos de 3. Repartir microfundios mejora la estadística y no saca a nadie de pobre. La unidad agrícola familiar de cada zona es el piso, salvo huertas y proyectos intensivos con mercado probado.
+La parcela debe alcanzar para vivir. Entre 2022 y 2025 el promedio entregado fue de 3,9 hectáreas por familia, y 77% de los predios adjudicados que revisó la Procuraduría medía menos de 3. Repartir microfundios mejora la estadística y no saca a nadie de pobre. La unidad agrícola familiar de cada zona es el piso, salvo huertas y proyectos intensivos con mercado probado. La otra excepción es el lote del Fondo que completa la finca de un vecino; lo que se propone para quienes ya tienen poca tierra está en [El minifundio que ya existe](minifundio.md).
 
 Hay evidencia propia de que vale la pena. Galán (2024) siguió a los hijos de solicitantes de la reforma de 1968 y comparó a quienes quedaron apenas por encima y por debajo del corte. Los hijos de los beneficiarios vivieron mejor y llegaron más a empleos formales y calificados, muchos en la ciudad. La tierra alivió la falta de crédito y pagó educación.
 

@@ -1,4 +1,4 @@
-> **GUÍA.** Dice dónde responde el plan a las críticas que más se repiten. No agrega propuestas ni cifras. Si algo aquí difiere de la sección enlazada, manda la sección. Al día con la versión 1.96.
+> **GUÍA.** Dice dónde responde el plan a las críticas que más se repiten. No agrega propuestas ni cifras. Si algo aquí difiere de la sección enlazada, manda la sección. Al día con la versión 1.97.
 
 # Preguntas de revisores: dónde responde el plan
 
@@ -28,6 +28,7 @@ El plan es largo y muchos lectores, entre ellos varios asistentes de inteligenci
 | ¿Qué mostraría que el plan le hace daño al país? | Tres señales con número, plazo y comparación: desempleo, empresas y empleo formal. Dicen también qué se corrige o se retira | [Riesgos y límites](cierre/riesgos-limites.md) |
 | ¿Esto no se intentó ya, y fracasó? | Se intentó varias veces y la evidencia más cercana es débil. El plan lo dice, compara el nodo con gastar la misma plata de otra forma y lo trata como una prueba con una versión barata al lado | [Capacidad estatal](frentes/frente-08-capacidad-estatal.md) y [Economía política de la transición](transversal/economia-politica-transicion.md) |
 | ¿Qué recibe quien no vive en un nodo? | Un piso universal. Para el que trabaja por su cuenta, un aporte según lo que gane y crédito con tasa limitada, solo o asociado, que empiezan como pilotos | [Columna vertebral](05-columna-vertebral.md), 3.5, [Crecer y repartir](transversal/crecer-y-repartir.md), [Ciudades](frentes/frente-12-ciudades-turismo.md) y [Empleo](frentes/frente-01-empleo.md), I.4 |
+| ¿Y el campesino que ya tiene tierra, pero muy poca? | No hay tierra para agrandar todas las fincas, y el plan lo dice. Ofrece tres caminos según lo que le falte a la familia, empieza con un piloto y no obliga a vender ni a juntar | [El minifundio que ya existe](transversal/minifundio.md) |
 | ¿Qué pasa con los pacientes si sale una EPS? | Ninguna sale de un departamento sin otra que tenga red para recibirlos. El faltante de la salud está calculado y no tiene fuente asegurada | [Salud](frentes/frente-06-salud.md), 6.2, y [Cuadro fiscal](transversal/cuadro-fiscal.md) |
 | ¿Quién paga y quién recibe? | Se protege primero al adulto mayor y a la pobreza extrema. Que aporte más quien más tiene exige una ley | [Crecer y repartir](transversal/crecer-y-repartir.md) |
 

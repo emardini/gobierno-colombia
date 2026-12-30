@@ -47,6 +47,8 @@ El nodo no apuesta solo al autoempleo y las cooperativas. El seguimiento a diez 
 
 Para que ese paso no le cueste a la familia la ayuda que recibe, y para que la empresa pequeña pueda asumir los primeros meses de cotización, el puente a la formalidad se detalla en [Crecer y repartir](../transversal/crecer-y-repartir.md).
 
+Para la familia campesina con muy poca tierra, este puente es el camino principal, y por eso cuenta al decidir dónde apoyar una planta o qué cursos dictar ([El minifundio que ya existe](../transversal/minifundio.md)).
+
 Para el adulto desocupado que necesita ingreso mientras llega ese empleo, el plan prueba un programa de trabajo en los nodos que empieza con 25.000 puestos. Su costo y sus límites están en [Industrias que emplean](../transversal/industrias-que-emplean.md).
 
 ## I.4 Asociarse: que convenga, sin que sea obligatorio
