@@ -1,6 +1,6 @@
 # Estado en el Territorio: resumen ejecutivo
 
-> **RESUMEN.** Síntesis del plan para lectura rápida. El desarrollo completo, las cifras con su fuente y los matices están en cada sección enlazada. Si algo aquí y el detalle difieren, manda el detalle. Al día con la versión 1.96. El plan completo, todo en una página, está en [completo.html](https://emardini.github.io/gobierno-colombia/completo.html).
+> **RESUMEN.** Síntesis del plan para lectura rápida. El desarrollo completo, las cifras con su fuente y los matices están en cada sección enlazada. Si algo aquí y el detalle difieren, manda el detalle. Al día con la versión 1.97. El plan completo, todo en una página, está en [completo.html](https://emardini.github.io/gobierno-colombia/completo.html).
 
 ## La tesis en breve
 
@@ -40,7 +40,7 @@ El empleo no es un frente aparte, es un resultado con dos caminos: la productivi
 
 ### [II. Reforma agraria](frentes/frente-02-reforma-agraria.md)
 
-Titular tres millones de hectáreas en cuatro años, en su mayoría a quien ya las trabaja, siempre con paquete habilitador (crédito, asistencia, mercado y vía) y nunca el título solo. Dos carriles según quién controle el territorio: el nodo lleva el Estado completo a la frontera violenta antes de tocar la tierra, y un motor georgista municipal (impuesto progresivo al suelo ocioso) encarece retener latifundio improductivo donde ya hay control y catastro, aunque hoy lo limitan los topes de ley y el cobro aplazado del nuevo predial. Se apoya en herramientas que ya son ley. La redistribución empieza por la tierra que ya es pública, y quien recibe una parcela puede salir sin que vuelva a concentrarse ([detalle](transversal/redistribuir-tierra-sin-conflicto.md)).
+Titular dos millones de hectáreas en cuatro años, un tercio más de lo registrado entre 2023 y junio de 2026, en su mayoría a quien ya las trabaja, siempre con paquete habilitador (crédito, asistencia, mercado y vía) y nunca el título solo. Dos carriles según quién controle el territorio: el nodo lleva el Estado completo a la frontera violenta antes de tocar la tierra, y un motor georgista municipal (impuesto progresivo al suelo ocioso) encarece retener latifundio improductivo donde ya hay control y catastro, aunque hoy lo limitan los topes de ley y el cobro aplazado del nuevo predial. Se apoya en herramientas que ya son ley. La redistribución empieza por la tierra que ya es pública, y quien recibe una parcela puede salir sin que vuelva a concentrarse ([detalle](transversal/redistribuir-tierra-sin-conflicto.md)).
 
 ### [III. Seguridad, soberanía e inteligencia](frentes/frente-03-seguridad.md)
 
@@ -64,7 +64,7 @@ Ninguna medida requiere ley nueva. La apuesta de mayor retorno es enseñar al ni
 
 ### [VIII. Capacidad del Estado](frentes/frente-08-capacidad-estatal.md)
 
-Es la condición de posibilidad de todos los demás frentes. Diagnostica por qué el Estado colombiano diseña bien y ejecuta mal (mímica isomórfica y sobrecarga prematura) y responde construyendo capacidad al hacer, concentrada en pocos nodos que se expanden por resultado. Reconoce que lo más parecido al nodo no tiene éxito demostrado: la Consolidación Territorial se midió sin encontrar el efecto general que buscaba, y en los PDET la pobreza bajó al mismo ritmo que en el país. Lo que ha durado en otras partes empezó donde ya había mercado y seguridad. Por eso los nodos son una prueba y no la política de empleo. En Medellín, donde el Estado era más débil, llevar más presencia no mejoró nada. Llegar sin cumplir puede ser peor que no prometer.
+Es la condición de posibilidad de todos los demás frentes. Diagnostica por qué el Estado colombiano diseña bien y ejecuta mal (mímica isomórfica y sobrecarga prematura) y responde construyendo capacidad al hacer, concentrada en pocos nodos que se expanden por resultado. Reconoce que lo más parecido al nodo no tiene éxito demostrado: la Consolidación Territorial se midió sin encontrar el efecto general que buscaba, en los PDET la pobreza bajó al mismo ritmo que en el país, y las Zonas Futuro terminaron sin una medida acordada. Lo que ha durado en otras partes empezó donde ya había mercado y seguridad. Por eso los nodos son una prueba y no la política de empleo. En Medellín, donde el Estado era más débil, llevar más presencia no mejoró nada. Llegar sin cumplir puede ser peor que no prometer.
 
 ### [IX. Infraestructura](frentes/frente-09-infraestructura.md)
 

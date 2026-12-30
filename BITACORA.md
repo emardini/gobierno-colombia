@@ -465,3 +465,9 @@ El autor preguntó por Orlando Fals Borda y el plan no lo nombraba. Era un vací
 La propuesta inicial era que cada comunidad hiciera su diagnóstico y evaluara los resultados. Al buscar evidencia apareció un problema: a la gente le gusta más un programa que la consulta, aunque termine haciendo casi lo mismo. El nodo consulta y el equipo pequeño no, así que contar la confianza en la comparación le daba ventaja al nodo. Se sacó de la regla.
 
 Queda una incomodidad sin resolver. Fals Borda desconfiaba de los gobiernos que usaban sus técnicas para fines ya decididos, y un nodo se parece a eso. El plan toma dos prácticas suyas y dice que no son su método.
+
+## v1.97: Prometer lo que alguien ya logró
+
+El autor preguntó qué tan original era el plan. Al compararlo con los tres últimos gobiernos aparecieron dos metas que ninguno había alcanzado, escritas como si bastara con querer. La de tierras se apoyaba en la cuenta más favorable que había, la del propio Ministerio. La de homicidios pedía en cuatro años más de lo que el país bajó en siete.
+
+Bajar una meta se siente como rendirse. Pero un plan que critica las promesas infladas no podía conservar dos de las suyas. También faltaba el antecedente más reciente del nodo, las Zonas Futuro, donde nadie acordó antes cómo medir y al final cada quien contó su versión.
