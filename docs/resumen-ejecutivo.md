@@ -1,6 +1,6 @@
 # Estado en el Territorio: resumen ejecutivo
 
-> **RESUMEN.** Síntesis del plan para lectura rápida. El desarrollo completo, las cifras con su fuente y los matices están en cada sección enlazada. Si algo aquí y el detalle difieren, manda el detalle. Al día con la versión 1.97. El plan completo, todo en una página, está en [completo.html](https://emardini.github.io/gobierno-colombia/completo.html).
+> **RESUMEN.** Síntesis del plan para lectura rápida. El desarrollo completo, las cifras con su fuente y los matices están en cada sección enlazada. Si algo aquí y el detalle difieren, manda el detalle. Al día con la versión 1.98. El plan completo, todo en una página, está en [completo.html](https://emardini.github.io/gobierno-colombia/completo.html).
 
 ## La tesis en breve
 
@@ -150,7 +150,7 @@ No promete acabar con el narcotráfico, cuya demanda externa no controla ningún
 
 ### [Integridad, plataforma y otras transversales](transversal/plataforma-trazabilidad.md)
 
-Una plataforma de trazabilidad sigue cada peso público e interopera por módulos, nunca todo el Estado de una vez. La productividad se trata como la variable que decide el ingreso por persona en el largo plazo. Y tres secciones cuidan la democracia: comunicación pública sobre la estructura y no el contenido, una dimensión deliberativa donde la comunidad cogobierna el nodo, y una política exterior de interés nacional y soberanía.
+Una plataforma de trazabilidad sigue cada peso público e interopera por módulos, nunca todo el Estado de una vez. La productividad se trata como la variable que decide el ingreso por persona en el largo plazo. Y tres secciones cuidan la democracia: comunicación pública sobre la estructura y no el contenido, una dimensión deliberativa donde la comunidad cogobierna el nodo y la JEP termina su trabajo con recursos y después se evalúa, y una política exterior de interés nacional y soberanía.
 
 ### [Medición y blindaje](cierre/medicion-blindaje.md)
 

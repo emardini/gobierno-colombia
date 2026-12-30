@@ -2,6 +2,15 @@
 
 Todas las decisiones relevantes sobre el plan se registran aquí. El formato sigue, de manera informal, la idea de *Keep a Changelog*: agrupar por versión y describir qué cambió y por qué.
 
+## [1.98] Una posición sobre la JEP
+
+El plan no tenía ninguna. El autor decidió que la JEP termine su labor, con los recursos necesarios, y que después se investigue cómo le fue para aprender. El plan público de cierre, las preguntas y las reglas de esa investigación son propuesta. No hay secciones nuevas y el núcleo no cambia.
+
+- **Dimensión deliberativa:** dos párrafos con los plazos de ley (2028 para acusar, 2033 para cerrar, 2038 como tope con una sola prórroga), los recursos y la investigación independiente posterior.
+- **Cuadro fiscal:** reponer el recorte de 2027 costaría unos $0,17 billones al año, sin fuente asegurada. No entra al total. Falta el costo de las sanciones y de la investigación.
+- **Sin decidir:** si el plan apoyaría una prórroga cuando la JEP no alcance a terminar en 2033.
+- Resumen y preguntas ajustados. La presentación se releyó y no cambia.
+
 ## [1.97] Dos metas que se puedan cumplir y un antecedente que faltaba
 
 Sale de comparar el plan con los tres últimos gobiernos. El autor pidió corregir los tres puntos; los números nuevos son propuesta. No hay secciones nuevas y el núcleo no cambia.

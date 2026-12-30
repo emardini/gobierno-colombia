@@ -471,3 +471,9 @@ Queda una incomodidad sin resolver. Fals Borda desconfiaba de los gobiernos que 
 El autor preguntó qué tan original era el plan. Al compararlo con los tres últimos gobiernos aparecieron dos metas que ninguno había alcanzado, escritas como si bastara con querer. La de tierras se apoyaba en la cuenta más favorable que había, la del propio Ministerio. La de homicidios pedía en cuatro años más de lo que el país bajó en siete.
 
 Bajar una meta se siente como rendirse. Pero un plan que critica las promesas infladas no podía conservar dos de las suyas. También faltaba el antecedente más reciente del nodo, las Zonas Futuro, donde nadie acordó antes cómo medir y al final cada quien contó su versión.
+
+## v1.98: La pregunta que faltaba
+
+Al comparar el plan con el del gobierno actual apareció un silencio: hablaba de reconciliación y no decía qué haría con la JEP. El autor respondió sin rodeos: que termine, que tenga con qué, y que después se mire cómo le fue para hacerlo mejor.
+
+Al revisar los plazos se aclaró qué significa terminar. Para 2030 ya habrá pasado la etapa de acusar, y lo que quede serán juicios, sentencias y sanciones que duran más que el propio tribunal. Falta decidir qué hacer si en 2033 no ha acabado.

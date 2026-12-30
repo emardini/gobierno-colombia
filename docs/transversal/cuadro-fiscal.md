@@ -205,6 +205,8 @@ El primer presupuesto exige cuidado. El proyecto para 2031 lo presenta en julio 
 
 **Lo que está por fuera de la tabla.** Quedan $1,4 billones de compras de tierra anteriores sin pagar, por el monto que pase la auditoría, y la reserva rotativa de fertilizantes, que inmovilizaría entre $0,19 y $0,37 billones en producto. Las compras de TES por el Banco de la República y el crédito con garantía pública no aparecen porque no son ingreso ([Financiar el desarrollo](financiacion-del-desarrollo.md)). La salud tampoco está sumada y tiene cuenta propia, en la sección siguiente.
 
+La JEP tampoco aparece, porque es un gasto que ya existe. Para 2027 el Gobierno propuso $0,82 billones y las comisiones del Congreso [le quitaron $0,17](https://www.lafm.com.co/economia/jep-colombia-alerta-recorte-170000-millones-presupuesto-2027-412945), con lo que queda cerca de $0,65. Reponer ese recorte costaría unos $0,17 billones al año hasta 2033, sin fuente asegurada. Es un orden de magnitud: lo que de verdad falte en 2030 lo dirá el plan de cierre ([Dimensión deliberativa](dimension-deliberativa.md)). No se encontró cuánto cuestan las sanciones ni está costeada la investigación posterior.
+
 El aporte según el ingreso para el trabajador por cuenta propia solo está sumado en su primer año. Mantener el piloto cuesta $0,1 billones anuales desde el segundo, cuando el subsidio a la nómina ya ocupa toda la línea. Extenderlo costaría entre $0,4 y $1,5 billones, y quitar el salto al llegar al mínimo, entre $1,2 y $2,3 más, como techo. Ninguna de esas etapas tiene fuente, y no arrancan hasta tenerla ([Crecer y repartir](crecer-y-repartir.md)).
 
 ## La salud, la línea que faltaba
